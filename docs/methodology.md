@@ -262,7 +262,7 @@ Each window is scored with the same formula as today, using only that window's l
 | Hugging Face | <sub>`"Hugging Face"`</sub> | `hf_blog` | huggingface/transformers | — | — | — |
 | Stability AI | <sub>`"Stability AI"`</sub> | — | Stability-AI/generative-models | — | — | stabilityai |
 
-Google News headlines are kept only when the title names the lab. Anthropic publishes no RSS feed, so its newsroom comes from the public sitemap (page address and last-change date); the title and summary are then read from each page's own `og:title` and description tags (robots.txt allows these pages). If a page cannot be read, the title falls back to the page address in words. Leaderboard positions come from the LMArena leaderboard dataset on Hugging Face (CC BY 4.0).
+Google News headlines are kept only when the title names the lab. For Moonshot AI, "Kimi" followed by Antonelli or Räikkönen is a Formula 1 driver, not the model, and does not count. Anthropic publishes no RSS feed, so its newsroom comes from the public sitemap (page address and last-change date); the title and summary are then read from each page's own `og:title` and description tags (robots.txt allows these pages). If a page cannot be read, the title falls back to the page address in words. Leaderboard positions come from the LMArena leaderboard dataset on Hugging Face (CC BY 4.0).
 
 <a id="since"></a>
 

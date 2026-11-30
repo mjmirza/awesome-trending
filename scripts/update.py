@@ -1620,7 +1620,8 @@ LAB_TITLE_RE = {
     "google": r"gemini|deepmind|google", "meta": r"\bmeta\b|llama|zuckerberg", "microsoft": r"microsoft|copilot",
     "xai": r"\bxai\b|musk", "mistral": r"mistral", "cohere": r"cohere", "nvidia": r"nvidia|jensen huang",
     "amazon": r"amazon|\baws\b|bedrock", "apple": r"\bapple\b|siri", "deepseek": r"deepseek",
-    "qwen": r"qwen|alibaba", "moonshot": r"moonshot|\bkimi\b", "zhipu": r"zhipu|z\.ai|\bglm",
+    "qwen": r"qwen|alibaba", "zhipu": r"zhipu|z\.ai|\bglm",
+    "moonshot": r"moonshot|\bkimi\b(?![\s-]+(?:antonelli|r[aä]ikk[oö]nen))",   # Kimi Antonelli is an F1 driver
     "perplexity": r"perplexity", "huggingface": r"hugging ?face", "stability": r"stability ai|stable diffusion",
 }
 for _slug, _name, _q, *_rest in LABS:
