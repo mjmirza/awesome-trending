@@ -274,7 +274,7 @@ Today's ranked items are compared with the newest earlier archive file. An item 
 
 ## Feeds
 
-`feeds/daily.json` is rewritten every morning with the day's stories, markets strip, top 30 signals, the top 15 of each window, lab counts and the since-yesterday summary, using the same values as the pages. `feeds/daily.xml` is an RSS 2.0 feed with the top 10 stories and top 15 signals; each item's id includes the date, so readers show each day as new items.
+`feeds/daily.json` is rewritten every morning with the day's stories, markets strip, top 30 signals, the top 15 of each window, lab counts and the since-yesterday summary, using the same values as the pages. The markets list is that strip: FRED, the ECB euro reference rate, then Bitcoin and Ether from CoinGecko. A coin's value is the live USD price and its change is the 24-hour move CoinGecko published; there is no previous level, so `previous` is null and `as_of` is the fetch time in UTC. `feeds/daily.xml` is an RSS 2.0 feed with the top 10 stories and top 15 signals; each item's id includes the date, so readers show each day as new items.
 
 ## What is never done
 
