@@ -309,20 +309,35 @@ def canonical_url(url: str) -> str:
     if not url:
         return ""
     u = url.strip()
-    u = re.sub(r"^http://", "https://", u)
-    u = re.sub(r"^https://(www\.|m\.)", "https://", u)
+    u = re.sub(r"^http://", "https://", u, flags=re.I)
+    u = re.sub(r"^https://(www\.|m\.)", "https://", u, flags=re.I)
     u = u.split("#", 1)[0]
-    m = re.match(r"https://github\.com/([^/]+)/([^/?#]+)", u)
+    m = re.match(r"https://github\.com/([^/]+)/([^/?#]+)", u, flags=re.I)
     if m:
         return f"https://github.com/{m.group(1).lower()}/{m.group(2).lower()}"
-    m = re.match(r"https://(?:registry\.)?smithery\.ai/servers?/([^?#]+)", u)
+    m = re.match(r"https://(?:registry\.)?smithery\.ai/servers?/([^?#]+)", u, flags=re.I)
     if m:                                         # old smithery.ai/server/ links and registry records are one item
         return f"smithery:{m.group(1).rstrip('/').lower()}"
-    m = re.match(r"https://(?:arxiv\.org/(?:abs|pdf)|huggingface\.co/papers)/(\d{4}\.\d{4,5})", u)
+    m = re.match(r"https://(?:arxiv\.org/(?:abs|pdf)|huggingface\.co/papers)/(\d{4}\.\d{4,5})", u, flags=re.I)
     if m:
         return f"arxiv:{m.group(1)}"
-    u = re.sub(r"[?&](utm_[a-z]+|ref|source)=[^&]*", "", u)
-    return u.rstrip("/?").lower()
+    # Drop tracking params, then put "?" back in front of any real query left behind.
+    # Deleting "?utm_source=x" with a regex also deletes the "?", so "&id=1" sticks to the path.
+    u = u.lower()
+    base, sep, query = u.partition("?")
+    base = base.rstrip("/")
+    if sep:
+        kept = []
+        for part in query.split("&"):
+            if not part:
+                continue
+            key = part.split("=", 1)[0]
+            if key.startswith("utm_") or key in ("ref", "source"):
+                continue
+            kept.append(part)
+        if kept:
+            base = base + "?" + "&".join(kept)
+    return base.rstrip("/?&")
 
 
 def title_key(title: str) -> str:
@@ -4154,7 +4169,8 @@ def render_methodology() -> str:
          ", ".join(f"{VOLUME_SCALE_LABELS[g]} {v:,}" for g, v in VOLUME_SCALE.items()) + ".",
          f"- Items found only in *unranked* sources (news feeds, registries, advisories, releases, markets) get {UNRANKED_BASE}.",
          "- **sources** counts distinct platforms, not lists: GitHub trending today, this week and per language all count as GitHub.",
-         "- Items are merged by normalised URL (GitHub repos by owner/name, papers by arXiv id, a paper's code repo joins its repo) "
+         "- Items are merged by normalised URL (GitHub repos by owner/name, papers by arXiv id, a paper's code repo joins its repo; "
+         "`utm_*`, `ref` and `source` parameters are removed, and a real query that followed them is kept) "
          "and, for headlines and discussions, by normalised title.",
          "- **Top signals** leaves out items seen only on public-pulse sources (Google Trends, Wikipedia, Mastodon, Bluesky) "
          "and items with no ranked source. When scores tie, a secondary engagement score is used, normalised within each "
