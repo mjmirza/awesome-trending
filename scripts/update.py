@@ -1318,7 +1318,8 @@ def src_gtrends():
     return out, "Trending now RSS; search volume is Google's approximate bucket"
 
 
-@source("wikipedia", "Wikipedia · most read yesterday (English)", "https://en.wikipedia.org/wiki/Special:TopViews")
+@source("wikipedia", "Wikipedia · most read yesterday (English)",
+        "https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access")
 def src_wikipedia():
     day = now_berlin() - timedelta(days=1)
     url = f"https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access/{day:%Y/%m/%d}"
@@ -1508,6 +1509,23 @@ def gnews(query: str, days: int, limit: int) -> list[dict]:
     return out[:limit]
 
 
+# Shopping promos and token price calls are not news: sale and deals roundups, "% off" offers, coupon codes,
+# and "price prediction" / "trades above pivot" chart notes. Dropped from Google News results and from
+# What's shaking candidates.
+PROMO_TITLE_RE = re.compile(
+    r"\b(?:up to )?\d{1,2}\s?% (?:annual |yearly )?off\b|\bsave up to\b|\bcoupons?\b|\b(?:promo|discount) codes?\b"
+    r"|\bbest\b.{0,50}\bdeals?\b|\bdeals? (?:we'd|we would|we are|we're|we've|we love|you can|to (?:shop|grab))\b"
+    r"|\bshop (?:the|these)\b|\b(?:black friday|cyber monday|prime day|boxing day) sale\b"
+    r"|\b(?:black friday|cyber monday|prime day|boxing day)(?: 20\d\d)?:.{0,40}\bdeals?\b"
+    r"|\bprice predictions?\b|\btrades? (?:above|below) (?:its |the )?(?:pivot|support|resistance)\b"
+    r"|\bmomentum signals?\b",
+    re.I)
+
+
+def is_promo_title(title: str) -> bool:
+    return bool(PROMO_TITLE_RE.search((title or "").replace("\u2019", "'")))
+
+
 def gnews_page(query: str) -> str:
     return f"{GNEWS_HOST}/search?" + urlencode({"q": query, "hl": "en-US", "gl": "US", "ceid": "US:en"})
 
@@ -1520,6 +1538,7 @@ def _gnews_source(key: str, name: str, query: str, days: int, limit: int, indust
     def _src():
         rows = gnews(query, days, 40 if rx else limit)
         found = len(rows)
+        rows = [r for r in rows if not is_promo_title(r["title"])]
         if rx:
             rows = [r for r in rows if rx.search(r["title"])]
         out = [item("news", r["title"], r["url"], outlet=r["outlet"], publisher=r["publisher"], published=r["published"], desc="",
@@ -3563,7 +3582,7 @@ def story_candidates(results) -> list[tuple[str, dict]]:
         if k in ("hn_show", "hn_ask") or k.startswith("st_") or k.endswith("status"):
             continue
         for it in _ok_items(results, k):
-            if it["kind"] not in NEWS_KINDS or it.get("title_from_url"):
+            if it["kind"] not in NEWS_KINDS or it.get("title_from_url") or is_promo_title(it["title"]):
                 continue
             when = it.get("published") or it.get("created")
             if within(when, STORY_HOURS, ref):
@@ -4219,7 +4238,10 @@ def render_methodology() -> str:
           "words, or two when one of them is rare), so the same event told by different outlets ends up as one row. "
           "Stories are ranked by the number of distinct outlets (Google News results "
           "count the original outlet, not Google), then distinct platforms, then recency. Only stories carried by two "
-          "or more outlets are shown. \"Why it matters\" is the first sentence of a summary written by one of the "
+          "or more outlets are shown. Shopping promos and token price calls are left out before grouping: sale and "
+          "deals roundups (\"best Cyber Monday deals\", \"Black Friday Sale\"), \"% off\" offers, coupon and promo "
+          "codes, and \"price prediction\" or \"trades above pivot\" chart notes. The same rule drops them from every "
+          "Google News search (AI labs, AI media and the other Google News sources). \"Why it matters\" is the first sentence of a summary written by one of the "
           "outlets; Google News results carry no summary.", "",
           "**Google News links** open through a Google redirect to the original article. Resolving the redirect needs "
           "undocumented calls, so the link is kept as Google gives it and the publisher's own domain (from the feed's "
@@ -4242,7 +4264,8 @@ def render_methodology() -> str:
     for slug, name, q, feeds, repos, st, orp, hfo, _arena in LABS:
         p.append(f"| {name} | <sub>`{md_escape(q)}`</sub> | {', '.join(f'`{f}`' for f in feeds) or '—'} | "
                  f"{', '.join(repos) or '—'} | {f'`{st}`' if st else '—'} | {', '.join(orp) or '—'} | {', '.join(hfo) or '—'} |")
-    p += ["", "Google News headlines are kept only when the title names the lab. Anthropic publishes no RSS feed, so its "
+    p += ["", "Google News headlines are kept only when the title names the lab. For Moonshot AI, \"Kimi\" followed by "
+          "Antonelli or Räikkönen is a Formula 1 driver, not the model, and does not count. Anthropic publishes no RSS feed, so its "
           "newsroom comes from the public sitemap (page address and last-change date); the title and summary are then read "
           "from each page's own `og:title` and description tags (robots.txt allows these pages). If a page cannot be "
           "read, the title falls back to the page address in words. Leaderboard positions come "

@@ -214,7 +214,7 @@ All of them are free, public and keyless. If one fails, it is marked Skipped for
 | 152 | Industry outlets | [Tech.eu](https://tech.eu/feed/) | `techeu` |
 | 153 | Industry outlets | [Sifted](https://sifted.eu/feed) | `sifted` |
 | 154 | Public pulse | [Google Trends · daily searches (US and DE)](https://trends.google.com/trending) | `gtrends` |
-| 155 | Public pulse | [Wikipedia · most read yesterday (English)](https://en.wikipedia.org/wiki/Special:TopViews) | `wikipedia` |
+| 155 | Public pulse | [Wikipedia · most read yesterday (English)](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) | `wikipedia` |
 | 156 | Public pulse | [Mastodon · trending hashtags (mastodon.social)](https://mastodon.social/explore/tags) | `mastodon_tags` |
 | 157 | Public pulse | [Mastodon · most shared links (mastodon.social)](https://mastodon.social/explore/links) | `mastodon_links` |
 | 158 | Public pulse | [Bluesky · trending topics](https://bsky.app/) | `bluesky` |
