@@ -2,103 +2,122 @@
 
 News media, video, streaming, music, social platforms and creators.
 
-**30 November 2026** · 08:14 Europe/Berlin (UTC+1) · 42 items · daily snapshot, rebuilt every morning.
+**2 December 2026** · 08:07 Europe/Berlin (UTC+1) · 53 items · daily snapshot, rebuilt every morning.
 
 [← Main page](../README.md) · [Industry map](../README.md#map) · [How items get here](../docs/methodology.md#industries) · [Submit a repo](https://github.com/mjmirza/awesome-trending/issues/new?template=submit-repo.yml)
 
-**Sources with items here (24):** Bloomberg, Bluesky, CNBC, Canary Media, CoinDesk, EFF Deeplinks, GitHub, Google News, Hugging Face, MCP Registry, Mastodon, Modern Retail, NVIDIA blog, Nieman Lab, Retail Dive, Sifted, Simon Willison, SpaceNews, The Guardian, The Verge, Tubefilter, UploadVR, Wikipedia, npm
+**Sources with items here (25):** 9to5Mac, Bluesky, Canary Media, Dev.to, EFF Deeplinks, EdSurge, ElevenLabs blog, Financial Times, GitHub, Google News, Google Trends, Hacker News, MCP Registry, Mastodon, Modern Retail, Nieman Lab, Product Hunt, Retail Dive, Simon Willison, SpaceNews, Tech.eu, The Verge, Tubefilter, Wikipedia, npm
 
-**By type:** [Headlines](#headlines) (31) · [Repositories](#repositories) (4) · [Papers](#papers) (2) · [Packages](#packages) (2) · [Most-read articles](#most-read-articles) (1) · [MCP servers](#mcp-servers) (1) · [Topics](#topics) (1)
+**By type:** [Headlines](#headlines) (38) · [Repositories](#repositories) (4) · [MCP servers](#mcp-servers) (3) · [Packages](#packages) (2) · [Posts](#posts) (1) · [Searches](#searches) (1) · [Most-read articles](#most-read-articles) (1) · [Product launches](#product-launches) (1) · [Discussions](#discussions) (1) · [Topics](#topics) (1)
 
 ## Top 10
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) | Most-read articles | — | 169.9k views | 1 | 44 | [Wikipedia](https://en.wikipedia.org/wiki/Special:TopViews) |
-| 2 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Repositories | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then… | 77.7k stars · +552 today | 1 | 42 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | Repositories | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 stars · created 21 Oct | 1 | 39 | [GitHub](https://github.com/topics/bioinformatics) |
-| 4 | [MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's…](https://huggingface.co/papers/2611.32172) | Papers | MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset… | 30 upvotes | 1 | 32 | [Hugging Face](https://huggingface.co/papers) |
-| 5 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | Repositories | The only downloader you need. | 21.4k stars · +614 today | 1 | 30 | [GitHub trending](https://github.com/trending?since=daily) |
-| 6 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Repositories | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. | 18.9k stars · +557 today | 1 | 24 | [GitHub trending](https://github.com/trending?since=daily) |
-| 7 | [ShowNow: Fine-Grained Speculative Streaming for Responsive World…](https://huggingface.co/papers/2611.34693) | Papers | Interactive world models must generate video continuously while responding promptly to user actions. | 24 upvotes | 1 | 16 | [Hugging Face](https://huggingface.co/papers) |
-| 8 | [AgentAPIGate — 300+ Real-Time Web Data APIs](https://github.com/agentapigate/agentapigate-mcp) | MCP servers | One MCP hub for 300+ Real-Time Web Data APIs: SERP, X, Reddit, TikTok, RedNote, Douyin, B2B & Jobs. | v1.0.0 · 30 Nov 07:46 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 9 | [My Frame TV died on Black Friday, so I bought a Hisense instead](https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday) | Headlines | It was 4PM on Black Friday. | The Verge · 29 Nov 21:30 | 1 | 15 | [The Verge](https://www.theverge.com/rss/index.xml) |
-| 10 | [Qobuz is my streaming service of choice, and it’s on sale during…](https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale) | Headlines | Every audio review I do, I stream music with Qobuz. | The Verge · 29 Nov 21:00 | 1 | 15 | [The Verge](https://www.theverge.com/rss/index.xml) |
+| 1 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Repositories | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then… | 79.1k stars · +757 today | 1 | 42 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | Repositories | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 stars · created 21 Oct | 1 | 39 | [GitHub](https://github.com/topics/bioinformatics) |
+| 3 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | Repositories | The only downloader you need. | 23k stars · +821 today | 1 | 30 | [GitHub trending](https://github.com/trending?since=daily) |
+| 4 | [Tuesday music](https://dev.to/necoz/tuesday-music-2m4a) | Posts | #music, #necoz | 51 reactions · 19 comments | 1 | 30 | [Dev.to](https://dev.to/top/day) |
+| 5 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Repositories | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. | 20.5k stars · +799 today | 1 | 24 | [GitHub trending](https://github.com/trending?since=daily) |
+| 6 | [what time will spotify wrapped come out](https://trends.google.com/trending?geo=US&q=what%20time%20will%20spotify%20wrapped%20come%20out) | Searches | When Is Spotify Wrapped 2026 Coming Out? Here’s The Likely Release Date | 200+ searches (US) | 1 | 24 | [Google Trends](https://trends.google.com/trending) |
+| 7 | [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) | Most-read articles | — | 126k views | 1 | 24 | [Wikipedia](https://en.wikipedia.org/wiki/Special:TopViews) |
+| 8 | [Bowmark web data: LinkedIn, Amazon, YouTube, Reddit, Airbnb, Instagram](https://github.com/bowmark-ai/skill) | MCP servers | Web scraping and automation for AI agents: live prices, quotes, bookings, anything behind a login. | v8.239.2 · 2 Dec 08:03 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 9 | [Anaella](https://github.com/dahoai/anaella-agent-plugin) | MCP servers | One API for agents: web, SEO, media and doc tools, plus your email, calendars, ads and social. | v0.17.3 · 2 Dec 07:46 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 10 | [Ecommerce Data API](https://github.com/ecommercedataapi/ecommerce-data-api) | MCP servers | Amazon, Walmart, TikTok Shop, Meta Ads, 1688, Shopee, Temu & social data API (200+ MCP tools). | v2.0.0 · 2 Dec 06:07 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
 
 ## Headlines
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [My Frame TV died on Black Friday, so I bought a Hisense instead](https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday) | It was 4PM on Black Friday. | The Verge | 29 Nov 21:30 | 1 | Retail, Media | [The Verge](https://www.theverge.com/rss/index.xml) |
-| 2 | [Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday](https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale) | Every audio review I do, I stream music with Qobuz. | The Verge | 29 Nov 21:00 | 1 | Security, Retail +1 | [The Verge](https://www.theverge.com/rss/index.xml) |
-| 3 | [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/) | Lenny's Podcast: Coding is solved—now what do we do? | Simon Willison | 30 Nov 00:58 | 1 | AI, Media | [Simon Willison](https://simonwillison.net/atom/everything/) |
-| 4 | [Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’](https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists) | In an interview during Binance Blockchain Week in Bangkok, former Binance CEO Changpeng Zhao said he was… | CoinDesk | 29 Nov 13:43 | 1 | Crypto, Media | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 5 | [Solar is coming for the No. 2 spot on China’s grid](https://www.canarymedia.com/articles/solar/solar-no-2-china-grid) | See more from Canary Media’s “Chart of the Week” column . | Canary Media | 27 Nov 09:30 | 1 | Energy, Media | [Canary Media](https://www.canarymedia.com/rss.rss) |
+| 1 | [Best Buy is selling physical movies in stores again](https://www.theverge.com/entertainment/1048429/best-buy-physical-movies-films-stores) | After dropping physical movies from its stores in 2024, Best Buy is selling them from its retail locations… | The Verge | 1 Dec 22:33 | 1 | Retail, Media | [The Verge](https://www.theverge.com/rss/index.xml) |
+| 2 | [AT Protocol: The Spaces Public Beta is Now Live](https://simonwillison.net/2026/Dec/1/at-protocol-spaces/) | AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard… | Simon Willison | 1 Dec 21:48 | 1 | AI, Media | [Simon Willison](https://simonwillison.net/atom/everything/) |
+| 3 | [Solar is coming for the No. 2 spot on China’s grid](https://www.canarymedia.com/articles/solar/solar-no-2-china-grid) | See more from Canary Media’s “Chart of the Week” column . | Canary Media | 27 Nov 09:30 | 1 | Energy, Media | [Canary Media](https://www.canarymedia.com/rss.rss) |
+| 4 | [Brands Briefing: CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions. But can…](https://www.modernretail.co/marketing/brands-briefing-ceraves-dune-campaign-has-generated-3-5-billion-impressions-but-can-hollywood-sell-moisturizer/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | CeraVe's first film partnership has generated nearly 3.5 billion earned media impressions and over 7 million… | Modern Retail | 1 Dec 16:00 | 1 | Retail, Media | [Modern Retail](https://www.modernretail.co/feed/) |
+| 5 | [TikTok Shop shines during the Black Friday weekend](https://www.modernretail.co/marketing/tiktok-shop-shines-during-the-black-friday-weekend/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | This year, TikTok Shop brands saw Black Friday gains in beauty, appliances and even resale through live… | Modern Retail | 1 Dec 06:00 | 1 | Retail, Media | [Modern Retail](https://www.modernretail.co/feed/) |
 | 6 | [Instagram Reels and product demos are coming out ahead in creator content](https://www.modernretail.co/marketing/instagram-reels-and-product-demos-are-coming-out-ahead-in-creator-content/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | As brands take different approaches to creator content, Glossy took a look at what formats and platforms are… | Modern Retail | 30 Nov 06:00 | 1 | Retail, Media | [Modern Retail](https://www.modernretail.co/feed/) |
-| 7 | [Holiday shopping trends: TikTok Shop, AI search and glitzy celebrity ads](https://www.modernretail.co/podcasts/holiday-shopping-trends-tiktok-shop-ai-search-and-glitzy-celebrity-ads/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | The Modern Retail Podcast explores how TikTok Shop, AI assistants and celebrity ads are shaping retail and… | Modern Retail | 28 Nov 06:00 | 1 | AI, Retail +1 | [Modern Retail](https://www.modernretail.co/feed/) |
-| 8 | [How Ring Concierge is using the loose diamond social media trend to funnel buyers to its…](https://www.modernretail.co/marketing/how-ring-concierge-is-using-the-loose-diamond-social-media-trend-to-funnel-buyers-to-its-own-channels/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | Online diamond and jewelry brand Ring Concierge saw the appeal of the loose diamond trend for its customers… | Modern Retail | 27 Nov 06:00 | 1 | Retail, Media | [Modern Retail](https://www.modernretail.co/feed/) |
-| 9 | [Brands Briefing: Crocs has found a social media star in new mascot Niles](https://www.modernretail.co/marketing/brands-briefing-crocs-has-found-a-social-media-star-in-new-mascot-niles/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | With 40,000 Instagram followers and his own plush toy, Crocs' new mascot Niles is building hype ahead of the… | Modern Retail | 24 Nov 16:00 | 1 | Retail, Media | [Modern Retail](https://www.modernretail.co/feed/) |
-| 10 | [Holiday marketing hits inflection point in 2026: What brands need to know](https://www.retaildive.com/news/holiday-marketing-hits-inflection-point-in-2026-what-brands-need-to-know/875056/) | Consumers’ push-pull relationship with buzzy tactics like AI and tried-and-true strategies like creator… | Retail Dive | 25 Nov 16:57 | 1 | AI, Retail +1 | [Retail Dive](https://www.retaildive.com/feeds/news/) |
+| 7 | [Are employees retailers’ best brand ambassadors?](https://www.retaildive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/875535/) | Companies like Gap Inc. are leveraging their own staff to connect with customers on social media. | Retail Dive | 1 Dec 16:13 | 1 | Retail, Media | [Retail Dive](https://www.retaildive.com/feeds/news/) |
+| 8 | [Schools Think They Do a Good Job Communicating With Families. Parents Disagree.](https://www.edsurge.com/news/schools-think-they-do-a-good-job-communicating-with-families-parents-disagree) | District leaders lean on social media and push notifications to reach families. | EdSurge | 30 Nov 01:00 | 1 | Education, Media | [EdSurge](https://www.edsurge.com/articles_rss) |
+| 9 | [Newsletters kept alive by death-of-newsletters discourse](https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/) | Over the holiday weekend, two stories about the newsletter economy sent media industry (mostly) men into a… | Nieman Lab | 1 Dec 22:38 | 1 | Markets, Media | [Nieman Lab](https://www.niemanlab.org/feed/) |
+| 10 | [Inside the rise of AI-native newsrooms run by autonomous agents](https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents/) | The idea of newsrooms run by AI agents might be a nightmare for many journalists. | Nieman Lab | 1 Dec 21:40 | 1 | AI, Agents +1 | [Nieman Lab](https://www.niemanlab.org/feed/) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [Quest's Virtual Display Gets Camera, Microphone, USB & Input Upgrades](https://www.uploadvr.com/quests-virtual-display-gets-camera-microphone-usb-input-upgrades/) | Meta and Microsoft have updated Quest's Virtual Display with camera and microphone forwarding to PC apps… | UploadVR | 24 Nov 19:36 | 1 | Gaming, Media | [UploadVR](https://www.uploadvr.com/rss/) |
-| 12 | [The Wall Street Journal joins a growing list of publishers disallowing bots by default](https://www.niemanlab.org/2026/11/the-wall-street-journal-joins-growing-list-of-publishers-disallowing-bots-by-default/) | One of the world’s largest business publishers is shutting the door on unwelcome bots. | Nieman Lab | 24 Nov 20:27 | 1 | Markets, Media | [Nieman Lab](https://www.niemanlab.org/feed/) |
-| 13 | [Confident kids, cautious elders: What we get wrong (and right) about who really…](https://www.niemanlab.org/2026/11/confident-kids-cautious-elders-what-we-get-wrong-and-right-about-who-really-understands-social-media-algorithms/) | Ask a 19-year-old how TikTok decides what to show them, and you’ll likely get a fast, confident answer about… | Nieman Lab | 24 Nov 16:06 | 1 | Media | [Nieman Lab](https://www.niemanlab.org/feed/) |
-| 14 | [Newsletters, obits, and the world’s longest yard sale: How some local news sites saw…](https://www.niemanlab.org/2026/11/newsletters-obits-and-the-worlds-longest-yard-sale-how-some-local-news-sites-saw-their-traffic-spike/) | It’s time for our latest look at which newsrooms are having success increasing their web traffic. | Nieman Lab | 23 Nov 20:14 | 1 | Media | [Nieman Lab](https://www.niemanlab.org/feed/) |
-| 15 | [An open laptop, a crowded Orange Line train, and a tipster](https://www.niemanlab.org/2026/11/an-open-laptop-a-crowded-orange-line-train-and-a-tipster/) | Is “seen on the Orange Line” the new “overheard on the Acela”? | Nieman Lab | 23 Nov 20:00 | 1 | Media | [Nieman Lab](https://www.niemanlab.org/feed/) |
-| 16 | [Everyone wants a piece of creator IPs. Outshine Talent founder Barbara Jones is making…](https://www.tubefilter.com/2026/11/25/outshine-talent-creator-ips-barbara-jones/) | Creator IPs have been the talk of the town this year, and we don’t expect that to change as we head into 2027. | Tubefilter | 26 Nov 03:42 | 1 | Media | [Tubefilter](https://www.tubefilter.com/feed/) |
-| 17 | [Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 11/22/2026](https://www.tubefilter.com/2026/11/25/top-50-most-subscribed-youtube-channels-worldwide-week-of-11-22-2026/) | It's been a while since we had a leader in the Global Sub Top 50 other than SASHA SHOW, but the Turkey-based… | Tubefilter | 26 Nov 01:43 | 1 | Media | [Tubefilter](https://www.tubefilter.com/feed/) |
-| 18 | [X is doubling down on short-form vertical video with a series of updates](https://www.tubefilter.com/2026/11/25/x-doubles-down-on-short-form-vertical-video/) | Earlier this month, X launched a new feature that allows users to clip moments from their favorite videos… | Tubefilter | 26 Nov 01:28 | 1 | Media | [Tubefilter](https://www.tubefilter.com/feed/) |
-| 19 | [On OnlyFans, one-time transactions are winning out over subscriptions](https://www.tubefilter.com/2026/11/25/onlyfans-one-time-transactions-vs-subscriptions/) | Back in August, OnlyFans announced that 5,076 creators have brought in at least $1 million each since the… | Tubefilter | 25 Nov 23:49 | 1 | Media | [Tubefilter](https://www.tubefilter.com/feed/) |
-| 20 | [Top 50 Most Viewed YouTube Channels Worldwide • Week Of 11/22/2026](https://www.tubefilter.com/2026/11/25/top-50-most-viewed-youtube-channels-worldwide-week-of-11-22-2026/) | We have a new #1 channel in the Global Top 50. | Tubefilter | 25 Nov 23:03 | 1 | Media | [Tubefilter](https://www.tubefilter.com/feed/) |
+| 11 | [Meet the first-ever senior editor of talent partnerships at The Guardian U.S.](https://www.niemanlab.org/2026/11/meet-the-first-ever-senior-editor-of-talent-partnerships-at-the-guardian-u-s/) | As the first-ever senior editor for talent partnerships at The Guardian U.S., Louise Bokkenheuser has been… | Nieman Lab | 30 Nov 21:08 | 1 | Dev tools, Media | [Nieman Lab](https://www.niemanlab.org/feed/) |
+| 12 | [Apple will pay publishers to feature news in Siri AI answers](https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers/) | To make Siri AI responses “more timely and accurate,” Apple will begin paying publishers for news content… | Nieman Lab | 30 Nov 20:36 | 1 | AI, Media | [Nieman Lab](https://www.niemanlab.org/feed/) |
+| 13 | [Are creator BFFs a boon for brands?](https://www.tubefilter.com/2026/12/01/brand-creator-deals-currents-management-southern-mom-vault/) | Creator x brand sponsorships are one of the central pillars of our industry. | Tubefilter | 2 Dec 03:40 | 1 | Media | [Tubefilter](https://www.tubefilter.com/feed/) |
+| 14 | [A new holiday campaign argues that even coal is a good gift on Patreon](https://www.tubefilter.com/2026/12/01/patreon-holiday-campaign-gifting/) | This holiday season, Patreon wants you to remember that “when it comes to gifting, human creativity beats… | Tubefilter | 2 Dec 01:11 | 1 | Media | [Tubefilter](https://www.tubefilter.com/feed/) |
+| 15 | [The Dallas Cowboys have named their first official content creator: Dude Perfect](https://www.tubefilter.com/2026/12/01/the-dallas-cowboys-first-official-content-creator-dude-perfect/) | Two Dallas legends are teaming up for a picture-perfect collab. | Tubefilter | 1 Dec 22:05 | 1 | Media | [Tubefilter](https://www.tubefilter.com/feed/) |
+| 16 | [YouTube Recap is back with a scratch-off quiz and a nostalgic “scrapbook”](https://www.tubefilter.com/2026/12/01/youtube-annual-recap-2026/) | YouTube’s take on Spotify Wrapped is back for 2026. | Tubefilter | 1 Dec 15:00 | 1 | Media | [Tubefilter](https://www.tubefilter.com/feed/) |
+| 17 | [Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 11/29/2026](https://www.tubefilter.com/2026/11/30/top-50-most-subscribed-youtube-channels-worldwide-week-of-11-29-2026/) | It's been a while since we had a leader in the Global Sub Top 50 other than SASHA SHOW, but the Turkey-based… | Tubefilter | 1 Dec 03:53 | 1 | Media | [Tubefilter](https://www.tubefilter.com/feed/) |
+| 18 | [Top 50 Most Viewed YouTube Channels Worldwide • Week Of 11/29/2026](https://www.tubefilter.com/2026/11/30/top-50-most-viewed-youtube-channels-worldwide-week-of-11-29-2026/) | We have a new #1 channel in the Global Top 50. | Tubefilter | 1 Dec 02:54 | 1 | Media | [Tubefilter](https://www.tubefilter.com/feed/) |
+| 19 | [The ‘bare-knuckled’ future of life in space with Tim Marshall](https://spacenews.com/the-bare-knuckled-future-of-life-in-space-with-tim-marshall/) | In this episode, Mike Gruss speaks with journalist and best-selling author Tim Marshall. | SpaceNews | 26 Nov 18:53 | 1 | Media, Space | [SpaceNews](https://spacenews.com/feed/) |
+| 20 | [Privacy's Defenders Podcast: Privacy's Relay Race](https://www.eff.org/deeplinks/2026/11/privacys-defenders-podcast-privacys-relay-race) | After 9/11, the FBI turned National Security Letters – a tool previously used sparingly to track spies… | EFF Deeplinks | 1 Dec 17:00 | 1 | Security, Media +1 | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
 
 </details>
 
-<sub>11 more in today's archive.</sub>
+<sub>18 more in today's archive.</sub>
 
 ## Repositories
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then… | 77,714 | +552 today | +0.7% | Python | MIT | 1 | AI, Agents +5 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 | new | — | — | Other · 39 d old | 1 | Dev tools, Cloud +4 | [GitHub](https://github.com/topics/bioinformatics) |
-| 3 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | The only downloader you need. | 21,408 | +614 today | +3.0% | Python | GPL-3.0 | 1 | Dev tools, Web +1 | [GitHub trending](https://github.com/trending?since=daily) |
-| 4 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. | 18,925 | +557 today | +3.0% | Python | MIT | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending?since=daily) |
-
-## Papers
-
-| # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172) | MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset… | Ming Ma, Wenhao Hu +10 | 30 upvotes | [repo](https://github.com/MediaStorm-Tech/MediaStormBench) · 10 stars | 1 | AI, Media | [Hugging Face](https://huggingface.co/papers) |
-| 2 | [ShowNow: Fine-Grained Speculative Streaming for Responsive World Models](https://huggingface.co/papers/2611.34693) | Interactive world models must generate video continuously while responding promptly to user actions. | Yiren Song, Guian Fang +1 | 24 upvotes | [repo](https://github.com/showlab/ShowNow) · 11 stars | 1 | AI, Media | [Hugging Face](https://huggingface.co/papers) |
-
-## Packages
-
-| # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [@tanstack/ai](https://www.npmjs.com/package/@tanstack/ai) | Type-safe TypeScript AI SDK for streaming chat, tool calling, agents, structured outputs, and multimodal… | npm | `1.8.0` | 4.2M dl/week | 20 Nov | MIT · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
-| 2 | [assistant-stream](https://www.npmjs.com/package/assistant-stream) | Streaming utilities for AI assistants | npm | `0.3.59` | 3.7M dl/week | 22 Nov | MIT · pre-1.0 | 1 | AI, Dev tools +2 | [npm](https://www.npmjs.com/) |
-
-## Most-read articles
-
-| # | Article | Views | Rank | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) | 169,919 | 10 | 1 | Media | [Wikipedia](https://en.wikipedia.org/wiki/Special:TopViews) |
+| 1 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then… | 79,122 | +757 today | +1.0% | Python | MIT | 1 | AI, Agents +5 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 | new | — | — | Other · 41 d old | 1 | Dev tools, Cloud +4 | [GitHub](https://github.com/topics/bioinformatics) |
+| 3 | [XiaoYouChR/Ghost-Downloader-3](https://github.com/XiaoYouChR/Ghost-Downloader-3) | The only downloader you need. | 22,967 | +821 today | +3.7% | Python | GPL-3.0 | 1 | Dev tools, Web +1 | [GitHub trending](https://github.com/trending?since=daily) |
+| 4 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. | 20,453 | +799 today | +4.1% | Python | MIT | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending?since=daily) |
 
 ## MCP servers
 
 | # | Server | Why it matters | Signal | Maturity | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [AgentAPIGate — 300+ Real-Time Web Data APIs](https://github.com/agentapigate/agentapigate-mcp) | One MCP hub for 300+ Real-Time Web Data APIs: SERP, X, Reddit, TikTok, RedNote, Douyin, B2B & Jobs. | v1.0.0 · 30 Nov 07:46 | 1.0+ | 1 | Agents, SaaS +1 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 1 | [Bowmark web data: LinkedIn, Amazon, YouTube…](https://github.com/bowmark-ai/skill) | Web scraping and automation for AI agents: live prices, quotes, bookings, anything behind a login. | v8.239.2 · 2 Dec 08:03 | 1.0+ | 1 | AI, Agents +2 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 2 | [Anaella](https://github.com/dahoai/anaella-agent-plugin) | One API for agents: web, SEO, media and doc tools, plus your email, calendars, ads and social. | v0.17.3 · 2 Dec 07:46 | pre-1.0 | 1 | Agents, Media | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 3 | [Ecommerce Data API](https://github.com/ecommercedataapi/ecommerce-data-api) | Amazon, Walmart, TikTok Shop, Meta Ads, 1688, Shopee, Temu & social data API (200+ MCP tools). | v2.0.0 · 2 Dec 06:07 | 1.0+ | 1 | Agents, Retail +1 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+
+## Packages
+
+| # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [@tanstack/ai](https://www.npmjs.com/package/@tanstack/ai) | Type-safe TypeScript AI SDK for streaming chat, tool calling, agents, structured outputs, and multimodal… | npm | `1.11.0` | 4.3M dl/week | 1 Dec | MIT · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
+| 2 | [assistant-stream](https://www.npmjs.com/package/assistant-stream) | Streaming utilities for AI assistants | npm | `0.3.59` | 3.8M dl/week | 22 Nov | MIT · pre-1.0 | 1 | AI, Dev tools +2 | [npm](https://www.npmjs.com/) |
+
+## Posts
+
+| # | Post | Tags | Engagement | Author | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Tuesday music](https://dev.to/necoz/tuesday-music-2m4a) | #music, #necoz | 51 reactions · 19 comments | Sᴛᴀʀ | 1 | Media | [Dev.to](https://dev.to/top/day) |
+
+## Searches
+
+| # | Search | Country | Searches | Top story | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [what time will spotify wrapped come out](https://trends.google.com/trending?geo=US&q=what%20time%20will%20spotify%20wrapped%20come%20out) | US | 200+ | [When Is Spotify Wrapped 2026 Coming Out? Here’s The Likely Release…](https://www.forbes.com/sites/monicamercuri/2026/11/30/spotify-wrapped-2026-is-likely-dropping-this-week-heres-when/) | 1 | Media | [Google Trends](https://trends.google.com/trending) |
+
+## Most-read articles
+
+| # | Article | Views | Rank | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) | 126,025 | 14 | 1 | Media | [Wikipedia](https://en.wikipedia.org/wiki/Special:TopViews) |
+
+## Product launches
+
+| # | Product | Why it matters | Posted by | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Apple Music Replay ’26](https://www.producthunt.com/products/apple) | Your 2026 in music, and every year before it | Zac Zuo | 1 | Media | [Product Hunt](https://www.producthunt.com/) |
+
+## Discussions
+
+| # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Did social media kill personal spaces on the internet?](https://news.ycombinator.com/item?id=50721503) | Discussion thread on HN | 7 | 10 | 1 pts/h | [open](https://news.ycombinator.com/item?id=50721503) | 1 | Media | [Hacker News](https://news.ycombinator.com/ask) |
 
 ## Topics
 
 | # | Topic | Context | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Hexed underperforms at box office](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2fcd468eb9db) | Disney's animated film earned $57 million globally over Thanksgiving, on a $200 million budget. | 1 | Media | [Bluesky](https://bsky.app/) |
+| 1 | [ICE plans social media monitoring](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e4478c87e2fc) | Immigration and Customs Enforcement reportedly intends to watch users' online posts in real time. | 1 | Media | [Bluesky](https://bsky.app/) |
 
-<sub>Every figure comes from the linked source, fetched 08:14 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+<sub>Every figure comes from the linked source, fetched 08:07 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
