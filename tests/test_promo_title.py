@@ -20,7 +20,9 @@ class PromoTitleTest(unittest.TestCase):
                       "The best Cyber Monday deals you can already shop",
                       "NordVPN Black Friday Deal: Get 78% off VPN plans in 2026",
                       "Moonshot AI (MOONSHOT) Price Prediction: Oversold bounce meets heavy-volume distribution",
-                      "Moonshot AI Trades Above Pivot as Momentum Signals Stay Mixed"):
+                      "Moonshot AI Trades Above Pivot as Momentum Signals Stay Mixed",
+                      "125+ Online Learning Deals for December 2026",
+                      "Thanksgiving 2026 Green Deals Hub: EVs, e-bikes, power stations, tools, appliances, more"):
             self.assertTrue(update.is_promo_title(title), title)
 
     def test_news_about_sales_and_deals_is_kept(self) -> None:
@@ -30,7 +32,9 @@ class PromoTitleTest(unittest.TestCase):
                       "Cyber Monday raked in sales as shoppers sought out electronics",
                       "Black Friday Deals and Holiday Sales Are Big Money for Influencers",
                       "Moonshot AI opens Kimi for Science with up to $20,000 in research credits",
-                      "Rep. Greg Meeks says Nvidia CEO Jensen Huang admitted under oath before Congress"):
+                      "Rep. Greg Meeks says Nvidia CEO Jensen Huang admitted under oath before Congress",
+                      "Alphabet Energy Deals Delayed Amid Weak Muni Market",
+                      "NYC Startup Funding: Series A Deals Fall to 44 From 82 as 16 Mega-Rounds Take 61% of Q3"):
             self.assertFalse(update.is_promo_title(title), title)
 
 

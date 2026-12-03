@@ -920,6 +920,8 @@ def _feed_source(key, name, url, kind, hours, limit, niche=None):
         ref = datetime.now(timezone.utc)
         recent = [e for e in entries if e["published"] and within(e["published"], hours, ref)]
         recent.sort(key=lambda e: e["published"], reverse=True)
+        if kind == "news":
+            recent = [e for e in recent if not is_promo_title(e["title"])]
         out = [item(kind, e["title"], e["url"], outlet=name.split(" · ")[0], published=e["published"],
                     desc=clip(e["summary"], 140), author=e["author"], industry=niche) for e in recent[:limit]]
         return out, f"feed, items from the last {hours} h ({len(recent)} found)"
@@ -1510,11 +1512,12 @@ def gnews(query: str, days: int, limit: int) -> list[dict]:
 
 
 # Shopping promos and token price calls are not news: sale and deals roundups, "% off" offers, coupon codes,
-# and "price prediction" / "trades above pivot" chart notes. Dropped from Google News results and from
-# What's shaking candidates.
+# and "price prediction" / "trades above pivot" chart notes. Dropped from Google News results, from every
+# news feed and from What's shaking candidates.
 PROMO_TITLE_RE = re.compile(
     r"\b(?:up to )?\d{1,2}\s?% (?:annual |yearly )?off\b|\bsave up to\b|\bcoupons?\b|\b(?:promo|discount) codes?\b"
     r"|\bbest\b.{0,50}\bdeals?\b|\bdeals? (?:we'd|we would|we are|we're|we've|we love|you can|to (?:shop|grab))\b"
+    r"|\bdeals? (?:hub|for (?:january|february|march|april|may|june|july|august|september|october|november|december|20\d\d))\b"
     r"|\bshop (?:the|these)\b|\b(?:black friday|cyber monday|prime day|boxing day) sale\b"
     r"|\b(?:black friday|cyber monday|prime day|boxing day)(?: 20\d\d)?:.{0,40}\bdeals?\b"
     r"|\bprice predictions?\b|\btrades? (?:above|below) (?:its |the )?(?:pivot|support|resistance)\b"
@@ -2691,6 +2694,21 @@ def why(key: str, it: dict) -> str:
     return first_sentence(it.get("desc") or "", 110) or "—"
 
 
+FILLER_WHY_RE = re.compile(r"^(?:Link to \S+|Discussion thread on HN|Headline via Google News \(.*\)|—|)$")
+
+
+def entity_why(e) -> str:
+    """Why it matters for a merged item: its first source's line, or, when that only names the linked site, the
+    description another source gives for the same item (a lab blog post that Hacker News links, for example)."""
+    first = why(e.key, e.item)
+    if FILLER_WHY_RE.match(first):
+        for k, it, _p, _pos in e.hits[1:]:
+            w = why(k, it)
+            if not FILLER_WHY_RE.match(w):
+                return w
+    return first
+
+
 def momentum(key: str, it: dict) -> str:
     k = it["kind"]
     if k == "repo" and it.get("gained") is not None and it.get("stars"):
@@ -3001,7 +3019,7 @@ UNIFIED_H = ["Item", "Type", "Why it matters", "Key metric", "Seen on", "Score",
 def unified_row(e, results) -> list[str]:
     k, it = e.key, e.item
     t = ttype(it)
-    return [ttl(it, 70), f"{TYPE_LABEL.get(t, t)}", md_escape(why(k, it)), key_metric(k, it),
+    return [ttl(it, 70), f"{TYPE_LABEL.get(t, t)}", md_escape(entity_why(e)), key_metric(k, it),
             seen_cell(it), str(e.score), src_cell(k, results)]
 
 
@@ -3276,7 +3294,7 @@ def render_top_signals(ents, results, n: int, visible: int, prefix: str) -> list
     for e in top:
         k, it = e.key, e.item
         t = ttype(it)
-        rows.append([ttl(it, 60), f"{TYPE_LABEL.get(t, t)}", md_escape(why(k, it)),
+        rows.append([ttl(it, 60), f"{TYPE_LABEL.get(t, t)}", md_escape(entity_why(e)),
                      key_metric(k, it), momentum(k, it), seen_cell(it), ind_cell(it), f"**{e.score}**"])
     return fold_table(headers, rows, visible) + [
         "", f"<sub>Score = 100 × ({W_RANK} × best rank percentile + {W_SPREAD} × extra sources ÷ {SPREAD_CAP}, capped). "
@@ -4066,7 +4084,7 @@ def render_since(info, results, prefix: str) -> list[str]:
         p += ["**New and highest-scoring**", ""] + fold_table(
             ["Item", "Type", "Why it matters", "Key metric", "Score", "Source"],
             [[ttl(e.item, 70), f"{TYPE_LABEL.get(ttype(e.item), '')}",
-              md_escape(why(e.key, e.item)), key_metric(e.key, e.item), str(e.score), src_cell(e.key, results)]
+              md_escape(entity_why(e)), key_metric(e.key, e.item), str(e.score), src_cell(e.key, results)]
              for e in info["new"][:5]], 5) + [""]
     if info["has_ranks"]:
         rows = [[ttl(it, 50), f"#{pos}", f"#{before}", f"up {before - pos}"] for it, pos, before in info["climbers"]]
@@ -4093,7 +4111,7 @@ def _iso(dt):
 def _ent_json(e) -> dict:
     it = e.item
     return {"title": it["title"], "url": it["url"], "type": ttype(it), "score": e.score, "seen_on": e.families,
-            "industries": e.industries, "why": why(e.key, it), "key_metric": re.sub(r"[*`]", "", key_metric(e.key, it)),
+            "industries": e.industries, "why": entity_why(e), "key_metric": re.sub(r"[*`]", "", key_metric(e.key, it)),
             "source_key": e.key}
 
 
@@ -4197,7 +4215,8 @@ def render_methodology() -> str:
           "- **Exploited:** the CVE is in the CISA Known Exploited Vulnerabilities catalogue (the whole catalogue is checked).",
           "- **Downloads:** the period is always written next to the number (30 d for Hugging Face, week for npm and PyPI, 90 d for crates.io).",
           "- **Why it matters** is the item's own description, abstract or summary, cut to its first sentence. Where a source "
-          "has no description (Hacker News), the cell names the linked site instead.", "",
+          "has no description (Hacker News), the cell uses the description another source gives for the same item, and "
+          "names the linked site only when no source has one.", "",
           '<a id="industries"></a>', "", "## Industries", "",
           "An item can belong to several industries. It is placed by:", "",
           "1. **Source rule**: some sources always map to an industry (table below).",
@@ -4241,7 +4260,7 @@ def render_methodology() -> str:
           "or more outlets are shown. Shopping promos and token price calls are left out before grouping: sale and "
           "deals roundups (\"best Cyber Monday deals\", \"Black Friday Sale\"), \"% off\" offers, coupon and promo "
           "codes, and \"price prediction\" or \"trades above pivot\" chart notes. The same rule drops them from every "
-          "Google News search (AI labs, AI media and the other Google News sources). \"Why it matters\" is the first sentence of a summary written by one of the "
+          "Google News search (AI labs, AI media and the other Google News sources) and from every news feed. \"Why it matters\" is the first sentence of a summary written by one of the "
           "outlets; Google News results carry no summary.", "",
           "**Google News links** open through a Google redirect to the original article. Resolving the redirect needs "
           "undocumented calls, so the link is kept as Google gives it and the publisher's own domain (from the feed's "
