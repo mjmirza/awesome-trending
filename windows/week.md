@@ -1,8 +1,8 @@
 # This week — awesome-trending
 
-**This week** = the last 7 days. Native lists come straight from each platform's own week view. The archive rollup counts how many archived days an item appeared on; the archive started on 19 November 2026, so it covers **5 days** of this 7-day window so far.
+**This week** = the last 7 days. Native lists come straight from each platform's own week view. The archive rollup counts how many archived days an item appeared on; the archive started on 19 November 2026, so it covers **3 days** of this 7-day window so far.
 
-**2 December 2026** · 08:07 Europe/Berlin (UTC+1) · rebuilt every morning.
+**5 December 2026** · 08:05 Europe/Berlin (UTC+1) · rebuilt every morning.
 
 **[Today](../README.md#today) · Week · [Month](month.md) · [Year](year.md)**
 
@@ -12,37 +12,37 @@ Scored with the same formula as today ([methodology](../docs/methodology.md#wind
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | Repositories | The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share… | 16.1k stars · +1,222 this week | 1 | 60 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 2 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | Repositories | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data… | 3.8k stars · created 26 Nov | 1 | 60 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 3 | [Holy shit holy shit holy shit holy shit: The magnitude of what’s now…](https://scottaaronson.blog/?p=10379) | Discussions | Link to scottaaronson.blog | 2,056 pts · 1,899 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/best) |
-| 4 | [The mental toll of working in tech](https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k) | Posts | #mentalhealth, #discuss, #career | 157 reactions · 94 comments | 1 | 60 | [Dev.to](https://dev.to/top/week) |
-| 5 | [EponaX: Recipes for Training and Deploying World-Action Models in…](https://huggingface.co/papers/2611.35081) | Papers | World-action models promise to turn predictive scene representations directly into driving decisions. | 116 upvotes | 1 | 60 | [Hugging Face](https://huggingface.co/papers) |
-| 6 | [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) | Repositories | A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU… | 2.9k stars · created 26 Nov | 1 | 58 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 7 | [sol1560/Captae](https://github.com/sol1560/Captae) | Repositories | Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server… | 1.7k stars · created 26 Nov | 1 | 57 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 8 | [AAAWorld: How Far Are We From Generating AAA Games With a Single…](https://huggingface.co/papers/2611.38800) | Papers | As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging… | 112 upvotes | 1 | 57 | [Hugging Face](https://huggingface.co/papers) |
-| 9 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Repositories | A library of Agent Skills designed to work with the Stitch MCP server. | 15.4k stars · +2,622 this week | 1 | 56 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 10 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | Repositories | Portable GPU-accelerated macOS VM launcher for Windows. | 1.6k stars · created 28 Nov | 1 | 56 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 1 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Repositories | Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more | 45.6k stars · +2,050 this week | **2** <sub>GitHub, Hacker News</sub> | 69 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 2 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | Repositories | — | 2k stars · +761 this week | 1 | 60 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 3 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Repositories | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP… | 8.2k stars · created 2 Dec | 1 | 60 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 4 | [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | Discussions | Link to nsa.gov | 2,764 pts · 1,296 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/best) |
+| 5 | [Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the…](https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8) | Posts | #discuss, #career, #leadership | 249 reactions · 160 comments | 1 | 60 | [Dev.to](https://dev.to/top/week) |
+| 6 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | Repositories | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. | 1.5k stars · created 2 Dec | 1 | 58 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 7 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | Repositories | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） | 1.2k stars · created 1 Dec | 1 | 57 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 8 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | Repositories | Open-source market event engine. | 1.2k stars · created 30 Nov | 1 | 56 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 9 | [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) | Repositories | 去你妈的限速，百度网盘不限速下载！ | 984 stars · created 30 Nov | 1 | 54 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 10 | [Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) | Discussions | Link to cnbc.com | 2,110 pts · 875 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/best) |
 
 <details>
 <summary>Show 15 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | Repositories | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. | 1.6k stars · created 26 Nov | 1 | 54 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 12 | [1Password Security Incident](https://1password.com/blog/update-on-nov-2026-security-incident) | Discussions | Link to 1password.com | 1,724 pts · 738 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/best) |
-| 13 | [The Price You Pay for Passion](https://dev.to/thethirdcup/the-price-you-pay-for-passion-3h5l) | Posts | #discuss, #mentalhealth | 182 reactions · 115 comments | 1 | 54 | [Dev.to](https://dev.to/top/week) |
-| 14 | [LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://huggingface.co/papers/2611.34821) | Papers | Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. | 97 upvotes | 1 | 54 | [Hugging Face](https://huggingface.co/papers) |
-| 15 | [DoubleGhosty/cool_fox](https://github.com/DoubleGhosty/cool_fox) | Repositories | cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock… | 1.2k stars · created 26 Nov | 1 | 52 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 16 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Repositories | Keep your coding agent up to date with the latest web best practices | 12.3k stars · +1,487 this week | 1 | 52 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 17 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | Repositories | Open-source market event engine. | 1.2k stars · created 30 Nov | 1 | 51 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 18 | [Skill-Venus: Towards Agent-Oriented Skill Search](https://huggingface.co/papers/2611.38132) | Papers | As large language model (LLM) agents increasingly rely on external skills to solve complex tasks… | 85 upvotes | 1 | 51 | [Hugging Face](https://huggingface.co/papers) |
-| 19 | [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) | Repositories | 454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial… | 1.1k stars · created 27 Nov | 1 | 49 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 20 | [n8n-io/nod](https://github.com/n8n-io/nod) | Repositories | Open source personal agent with its own computer. | 6.1k stars · +2,504 this week | 1 | 48 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 21 | [eikkapine/jaxe](https://github.com/eikkapine/jaxe) | Repositories | jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. | 922 stars · created 27 Nov | 1 | 48 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 22 | [Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) | Discussions | Link to cnbc.com | 1,619 pts · 606 comments | 1 | 48 | [Hacker News](https://news.ycombinator.com/best) |
-| 23 | [Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the…](https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8) | Posts | #discuss, #career, #leadership | 167 reactions · 78 comments | 1 | 48 | [Dev.to](https://dev.to/top/week) |
-| 24 | [EmbodiedExploreGym: Completing Embodied Tasks through Exploration…](https://huggingface.co/papers/2611.36464) | Papers | Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke… | 84 upvotes | 1 | 48 | [Hugging Face](https://huggingface.co/papers) |
-| 25 | [dazacode/vilauncher](https://github.com/dazacode/vilauncher) | Repositories | VILauncher: install, update and play community game projects. | 920 stars · created 27 Nov | 1 | 46 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 11 | [What to do when users create multiple accounts to abuse your AI](https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2) | Posts | #ai, #webdev, #security | 100 reactions · 144 comments | 1 | 54 | [Dev.to](https://dev.to/top/week) |
+| 12 | [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax) | Repositories | An &lt;img&gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the… | 901 stars · created 30 Nov | 1 | 52 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 13 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Repositories | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681… | 35.4k stars · +9,864 this week | 1 | 51 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 14 | [finiteloop/truss](https://github.com/finiteloop/truss) | Repositories | Truss is a programming language designed for agent-written software | 827 stars · created 30 Nov | 1 | 51 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 15 | [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) | Repositories | Honeypots that hack the hacking agent back | 799 stars · created 1 Dec | 1 | 49 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 16 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | Repositories | A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions… | 795 stars · created 1 Dec | 1 | 48 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 17 | [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) | Discussions | Link to aboutamazon.com | 1,825 pts · 717 comments | 1 | 48 | [Hacker News](https://news.ycombinator.com/best) |
+| 18 | [Her AI Studio's year-end fundraiser is live, and we'd love your help!](https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha) | Posts | #ai, #womenintech, #arduino | 65 reactions · 3 comments | 1 | 48 | [Dev.to](https://dev.to/top/week) |
+| 19 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | Repositories | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. | 22.2k stars · +4,676 this week | 1 | 47 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 20 | [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) | Repositories | Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单 | 771 stars · created 3 Dec | 1 | 46 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 21 | [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) | Repositories | Dictator for Windows: an AI agent for your PC that types what you say. | 753 stars · created 3 Dec | 1 | 45 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 22 | [mocasus/unprompted](https://github.com/mocasus/unprompted) | Repositories | Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 &… | 659 stars · created 29 Nov | 1 | 44 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 23 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | Repositories | The #1 agentic social search engine. | 80.8k stars · +4,550 this week | 1 | 43 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 24 | [Lilpez/LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen) | Repositories | Frame generation for PPSA38500 on a jailbroken PS5: 30 -&gt; 60 FPS with MihawkGen + Guard and Lossless Scaling! | 547 stars · created 29 Nov | 1 | 42 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 25 | [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) | Discussions | Link to consumerrights.wiki | 1,538 pts · 565 comments | 1 | 42 | [Hacker News](https://news.ycombinator.com/best) |
 
 </details>
 
@@ -50,221 +50,189 @@ Scored with the same formula as today ([methodology](../docs/methodology.md#wind
 
 ### GitHub trending · this week
 
-<sub>[github.com](https://github.com/trending?since=weekly) · fetched 08:07 Europe/Berlin · 15 repos in the order GitHub shows them</sub>
+<sub>[github.com](https://github.com/trending?since=weekly) · fetched 08:05 Europe/Berlin · 14 repos in the order GitHub shows them</sub>
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share… | 16,106 | +1,222 wk | +8.2% | TypeScript | Apache-2.0 | 1 | AI, Agents | [GitHub trending](https://github.com/trending?since=weekly) |
-| 2 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | A library of Agent Skills designed to work with the Stitch MCP server. | 15,377 | +2,622 wk | +20.6% | TypeScript | Apache-2.0 | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 3 | [GoogleChrome/modern-web-guidance-src](https://github.com/GoogleChrome/modern-web-guidance-src) | Keep your coding agent up to date with the latest web best practices | 12,299 | +1,487 wk | +13.8% | TypeScript | Apache-2.0 | 1 | Agents | [GitHub trending](https://github.com/trending?since=weekly) |
-| 4 | [n8n-io/nod](https://github.com/n8n-io/nod) | Open source personal agent with its own computer. | 6,060 | +2,504 wk | +70.4% | TypeScript | Apache-2.0 | 1 | AI, Agents +6 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 5 | [alibaba/open-code-review](https://github.com/alibaba/open-code-review) | Secure, fast, efficient, battle-tested at Alibaba's scale. | 57,778 | +1,761 wk | +3.1% | Go | Apache-2.0 | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 6 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then… | 79,122 | +4,939 wk | +6.7% | Python | MIT | 1 | AI, Agents +5 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Chrome DevTools for coding agents | 60,133 | +969 wk | +1.6% | TypeScript | Apache-2.0 | 1 | Agents, Dev tools +1 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 8 | [tradermonty/claude-trading-skills](https://github.com/tradermonty/claude-trading-skills) | Claude Code skills for equity investors and traders — market analysis, technical charting, economic… | 9,416 | +1,116 wk | +13.4% | Python | MIT | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 9 | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) | AG-UI: the Agent-User Interaction Protocol. | 22,427 | +883 wk | +4.1% | TypeScript | MIT | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 10 | [meta/astryx](https://github.com/meta/astryx) | An open source design system that's fully customizable and agent ready | 34,356 | +1,529 wk | +4.7% | TypeScript | MIT | 1 | Agents, Dev tools | [GitHub trending](https://github.com/trending?since=weekly) |
+| 1 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | — | 1,957 | +761 wk | +63.6% | Lean | Apache-2.0 | 1 | Other | [GitHub trending](https://github.com/trending?since=weekly) |
+| 2 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more | 45,557 | +2,050 wk | +4.7% | Python | AGPL-3.0 | **2** <sub>GitHub, Hacker News</sub> | AI | [GitHub trending](https://github.com/trending?since=weekly) |
+| 3 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681… | 35,414 | +9,864 wk | +38.6% | Python | MIT | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 4 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. | 22,167 | +4,676 wk | +26.7% | Python | MIT | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 5 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | The #1 agentic social search engine. | 80,785 | +4,550 wk | +6.0% | Python | MIT | 1 | AI, Agents +5 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 6 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | A collection of DESIGN.md files analysis by popular brand design systems. | 133,750 | +3,289 wk | +2.5% | — | MIT | 1 | Agents | [GitHub trending](https://github.com/trending?since=weekly) |
+| 7 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. | 79,282 | +4,880 wk | +6.6% | HTML | MIT | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 8 | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/ | 71,080 | +4,236 wk | +6.3% | Python | Apache-2.0 | 1 | Agents, Dev tools | [GitHub trending](https://github.com/trending?since=weekly) |
+| 9 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | 332,953 | +6,175 wk | +1.9% | Shell | MIT | 1 | AI, Agents | [GitHub trending](https://github.com/trending?since=weekly) |
+| 10 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | A library of Agent Skills designed to work with the Stitch MCP server. | 16,549 | +2,963 wk | +21.8% | TypeScript | Apache-2.0 | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=weekly) |
 
 <details>
-<summary>Show 5 more</summary>
+<summary>Show 4 more</summary>
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [pookjw/HermesEnabler](https://github.com/pookjw/HermesEnabler) | Enable Hermès Watch Faces on any Apple Watch devices | 2,734 | +253 wk | +10.2% | Objective-C | MIT | 1 | Mobile | [GitHub trending](https://github.com/trending?since=weekly) |
-| 12 | [we-promise/sure](https://github.com/we-promise/sure) | The personal finance app for everyone (by everyone) | 18,754 | +1,015 wk | +5.7% | Ruby | AGPL-3.0 | 1 | Other | [GitHub trending](https://github.com/trending?since=weekly) |
-| 13 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. | 55,692 | +1,935 wk | +3.6% | Shell | MIT | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 14 | [dream-num/univer](https://github.com/dream-num/univer) | Build your own AI office with Univer Office SDK. | 32,358 | +826 wk | +2.6% | TypeScript | Apache-2.0 | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 15 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | Local video editor for coding agents: 42 FFmpeg tools with a machine-readable contract and an MCP server… | 13,479 | +2,804 wk | +26.3% | Python | MIT | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 11 | [stablyai/orca](https://github.com/stablyai/orca) | Orca lets you run a fleet of bots with your own subscription (e.g. | 156,962 | +14,211 wk | +10.0% | TypeScript | MIT | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 12 | [toeverything/AFFiNE](https://github.com/toeverything/AFFiNE) | There can be more than Notion and Miro. | 82,429 | +3,257 wk | +4.1% | TypeScript | Other | 1 | Dev tools, SaaS +1 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 13 | [yc-software/qm](https://github.com/yc-software/qm) | Multiplayer agent harness for teams | 16,300 | +440 wk | +2.8% | TypeScript | MIT | 1 | AI, Agents | [GitHub trending](https://github.com/trending?since=weekly) |
+| 14 | [cursor/plugins](https://github.com/cursor/plugins) | Cursor plugin specification and official plugins | 21,728 | +1,667 wk | +8.3% | TypeScript | no licence | 1 | Dev tools | [GitHub trending](https://github.com/trending?since=weekly) |
 
 </details>
 
 ### GitHub · new repos gaining stars (created in the last 7 days)
 
-<sub>[docs.github.com](https://docs.github.com/en/rest/search/search#search-repositories) · fetched 08:07 Europe/Berlin · GitHub search API, sorted by stars; 40 repos that state a licence and a description</sub>
+<sub>[docs.github.com](https://docs.github.com/en/rest/search/search#search-repositories) · fetched 08:05 Europe/Berlin · GitHub search API, sorted by stars; 40 repos that state a licence and a description</sub>
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers) | f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data… | 3,810 | new | — | Python | MIT · 5 d old | 1 | Agents, Dev tools +1 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 2 | [readmet3xt-lab/foxhound](https://github.com/readmet3xt-lab/foxhound) | A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU… | 2,930 | new | — | Rust | GPL-3.0 · 5 d old | 1 | Chips, Gaming | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 3 | [sol1560/Captae](https://github.com/sol1560/Captae) | Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server… | 1,716 | new | — | Rust | AGPL-3.0 · 5 d old | 1 | AI, Agents +4 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 4 | [Nwflower/Reims-Go](https://github.com/Nwflower/Reims-Go) | Portable GPU-accelerated macOS VM launcher for Windows. | 1,610 | new | — | Go | Apache-2.0 · 3 d old | 1 | Dev tools, Chips | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 5 | [beautifulrem/tdl-next](https://github.com/beautifulrem/tdl-next) | A fast, resumable Telegram downloader, uploader and exporter, written in Rust. | 1,578 | new | — | Rust | AGPL-3.0 · 5 d old | 1 | Dev tools | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 6 | [DoubleGhosty/cool_fox](https://github.com/DoubleGhosty/cool_fox) | cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock… | 1,245 | new | — | Rust | GPL-3.0 · 5 d old | 1 | Gaming | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 7 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | Open-source market event engine. | 1,160 | new | — | TypeScript | MIT · 1 d old | 1 | Dev tools, Markets +2 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 8 | [gokayfem/glsl-studies](https://github.com/gokayfem/glsl-studies) | 454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial… | 1,080 | new | — | GLSL | MIT · 4 d old | 1 | Other | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 9 | [eikkapine/jaxe](https://github.com/eikkapine/jaxe) | jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. | 922 | new | — | Rust | GPL-3.0 · 4 d old | 1 | Gaming | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 10 | [dazacode/vilauncher](https://github.com/dazacode/vilauncher) | VILauncher: install, update and play community game projects. | 920 | new | — | Rust | GPL-3.0 · 5 d old | 1 | Dev tools, Gaming | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 1 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP… | 8,156 | new | — | Rust | GPL-3.0 · 2 d old | 1 | AI, Agents +1 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 2 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. | 1,486 | new | — | Python | Apache-2.0 · 2 d old | 1 | AI | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 3 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） | 1,228 | new | — | HTML | MIT · 3 d old | 1 | AI | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 4 | [Wangdev0/ebti](https://github.com/Wangdev0/ebti) | Open-source market event engine. | 1,161 | new | — | TypeScript | MIT · 4 d old | 1 | Dev tools, Markets +2 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 5 | [Futureppo/fuck_baidunetdisk](https://github.com/Futureppo/fuck_baidunetdisk) | 去你妈的限速，百度网盘不限速下载！ | 984 | new | — | Go | Other · 4 d old | 1 | Other | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 6 | [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax) | An &lt;img&gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the… | 901 | new | — | TypeScript | MIT · 4 d old | 1 | Web | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 7 | [finiteloop/truss](https://github.com/finiteloop/truss) | Truss is a programming language designed for agent-written software | 827 | new | — | Rust | Apache-2.0 · 5 d old | 1 | Agents, Dev tools | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 8 | [NebuSec/ArtexPot](https://github.com/NebuSec/ArtexPot) | Honeypots that hack the hacking agent back | 799 | new | — | Python | Other · 4 d old | 1 | Agents | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 9 | [seeARMS/keystone](https://github.com/seeARMS/keystone) | A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions… | 795 | new | — | Python | Apache-2.0 · 3 d old | 1 | AI, Dev tools +2 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 10 | [RX-003/g1-multiline-research](https://github.com/RX-003/g1-multiline-research) | Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单 | 771 | new | — | Python | MIT · 1 d old | 1 | Other | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
 
 <details>
 <summary>Show 30 more</summary>
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [stonemillkeystone33/nsp-box-emulator-x64](https://github.com/stonemillkeystone33/nsp-box-emulator-x64) | NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator | 671 | new | — | Python | MIT · 1 d old | 1 | Other | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 12 | [HSgod/ps5-fpsunlocker-gta6](https://github.com/HSgod/ps5-fpsunlocker-gta6) | Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf] | 664 | new | — | C | GPL-3.0 · 5 d old | 1 | Gaming | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 13 | [oatraven/pro-tools-audio-x64](https://github.com/oatraven/pro-tools-audio-x64) | Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools | 663 | new | — | Python | MIT · 1 d old | 1 | Other | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 14 | [antfu/img-auto-parallax](https://github.com/antfu/img-auto-parallax) | An &lt;img&gt; drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the… | 644 | new | — | TypeScript | MIT · 1 d old | 1 | Web | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 15 | [AttilaHuff/roblox-executor-x64](https://github.com/AttilaHuff/roblox-executor-x64) | Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat Hack, Roblox Executor Download | 628 | new | — | Lua | MIT · 2 d old | 1 | Other | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 16 | [sherwinvishesh/clara](https://github.com/sherwinvishesh/clara) | Project management for software teams that work with coding agents. | 622 | new | — | TypeScript | Apache-2.0 · 5 d old | 1 | AI, Agents +1 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 17 | [Robbyant/lingbot-map-v2](https://github.com/Robbyant/lingbot-map-v2) | LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction | 617 | new | — | Python | Other · 5 d old | 1 | Media | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 18 | [Root0ne/gguf-radar](https://github.com/Root0ne/gguf-radar) | Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean… | 599 | new | — | Python | MIT · 4 d old | 1 | AI, Security | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 19 | [egretprairie62787/solana-bot-cli](https://github.com/egretprairie62787/solana-bot-cli) | Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana | 590 | new | — | TypeScript | MIT · 2 d old | 1 | Dev tools, Fintech +1 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 20 | [douglas3554/uniswap-v4-mev-bot](https://github.com/douglas3554/uniswap-v4-mev-bot) | Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 MEV Bot | 575 | new | — | TypeScript | MIT · 2 d old | 1 | Fintech, Crypto | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 21 | [tantivyassembly/american-truck-simulator-companion-x64](https://github.com/tantivyassembly/american-truck-simulator-companion-x64) | American Truck Simulator Companion, American Truck Simulator Companion Windows, American Truck Simulator… | 574 | new | — | Python | MIT · 2 d old | 1 | Other | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 22 | [Fanch-hui/agy-lab](https://github.com/Fanch-hui/agy-lab) | 将你的GPT订阅、第三方模型接入agy Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel)… | 574 | new | — | JavaScript | MIT · 5 d old | 1 | AI, Dev tools +2 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 23 | [DimitriFourny/fast-decomp](https://github.com/DimitriFourny/fast-decomp) | Ultrafast x86-64 decompiler | 537 | new | — | Rust | MIT · 5 d old | 1 | Other | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 24 | [statorwander4815/reaper-daw](https://github.com/statorwander4815/reaper-daw) | Reaper Daw, Reaper Daw Windows, Reaper Daw, Reaper | 534 | new | — | Python | MIT · 2 d old | 1 | Other | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 25 | [forguse/ref-to-pptx-skill](https://github.com/forguse/ref-to-pptx-skill) | Ref-to-PPTX · 从视觉参考拆解到可编辑 PowerPoint 的制作 Skill | 523 | new | — | Python | MIT · 4 d old | 1 | Other | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 26 | [mocasus/unprompted](https://github.com/mocasus/unprompted) | Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 &… | 510 | new | — | JavaScript | MIT · 2 d old | 1 | AI, Agents +2 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 27 | [rickhayashi296/codex-executor-luau](https://github.com/rickhayashi296/codex-executor-luau) | Codex Executor Luau, Codex Executor Luau Windows, Codex Executor Luau, Codex Executor | 507 | new | — | Lua | MIT · 2 d old | 1 | Agents | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 28 | [uplandmiller/claude-code-cli-studio-x64](https://github.com/uplandmiller/claude-code-cli-studio-x64) | Claude Code CLI, Claude Code CLI Download Free Windows x64, Claude Code CLI Pro Portable Setup Studio… | 502 | new | — | Python | MIT · 1 d old | 1 | AI, Agents +1 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 29 | [Graysons504/liveportrait-webui](https://github.com/Graysons504/liveportrait-webui) | LivePortrait, LivePortrait Windows x64 Portable, LivePortrait Local AI WebUI FP8 CUDA Download, Liveportrait… | 498 | new | — | Python | MIT · 2 d old | 1 | AI, AI media +1 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 30 | [Keel62155/VIctoryUnified](https://github.com/Keel62155/VIctoryUnified) | An enhanced fork of VIctory, combining performance optimizations, improved NVIDIA compatibility, advanced… | 498 | new | — | Rust | GPL-3.0 · 5 d old | 1 | Chips | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 31 | [mays69426/oobabooga-webui](https://github.com/mays69426/oobabooga-webui) | Oobabooga Webui, Oobabooga Webui Windows, Oobabooga Webui, Oobabooga | 488 | new | — | Python | MIT · 2 d old | 1 | AI, AI media | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 32 | [nullmoth/daisy](https://github.com/nullmoth/daisy) | Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. | 475 | new | — | C | Other · 3 d old | 1 | Other | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 33 | [firecrawl/yoji](https://github.com/firecrawl/yoji) | yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused… | 466 | new | — | TypeScript | Apache-2.0 · 4 d old | 1 | Agents | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 34 | [Mata60/jupiter-trading-bot](https://github.com/Mata60/jupiter-trading-bot) | Jupiter Trading Bot, Jupiter Trading Bot Windows, Jupiter Trading Bot, Jupiter | 462 | new | — | TypeScript | MIT · 2 d old | 1 | Fintech, Crypto | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 35 | [finiteloop/truss](https://github.com/finiteloop/truss) | Truss is a programming language designed for agent-written software | 454 | new | — | Rust | Apache-2.0 · 2 d old | 1 | Agents, Dev tools | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 36 | [owl663/minecraft-overlay-x64](https://github.com/owl663/minecraft-overlay-x64) | Minecraft Cheat, Minecraft Ghost Client Vape V4 Doomsday Hacked Client, Minecraft Cheat, Minecraft Cheats… | 448 | new | — | C++ | MIT · 2 d old | 1 | Other | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 37 | [Lilpez/LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen) | Frame generation for PPSA38500 on a jailbroken PS5: 30 -&gt; 60 FPS with MihawkGen + Guard | 423 | new | — | C | GPL-3.0 · 2 d old | 1 | AI, Chips +1 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 38 | [vix0e0e/VIctory-LITE](https://github.com/vix0e0e/VIctory-LITE) | VIctory LITE — VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low… | 423 | new | — | Rust | GPL-3.0 · 4 d old | 1 | Chips, Media | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 39 | [catherinehosseini/trellis-3d-cuda](https://github.com/catherinehosseini/trellis-3d-cuda) | Trellis 3D Cuda, Trellis 3D Cuda Windows, Trellis 3D Cuda, TRELLIS 3D | 422 | new | — | Python | MIT · 2 d old | 1 | AI, AI media +1 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 40 | [DEEIX-AI/cpui](https://github.com/DEEIX-AI/cpui) | Native desktop apps in Rust, rendered on the CPU. | 412 | new | — | Rust | Apache-2.0 · 3 d old | 1 | Dev tools | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 11 | [sarvarbekabdupattoyev/dictator-win](https://github.com/sarvarbekabdupattoyev/dictator-win) | Dictator for Windows: an AI agent for your PC that types what you say. | 753 | new | — | Python | Apache-2.0 · 1 d old | 1 | AI, Agents | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 12 | [mocasus/unprompted](https://github.com/mocasus/unprompted) | Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 &… | 659 | new | — | JavaScript | MIT · 5 d old | 1 | AI, Agents +2 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 13 | [Lilpez/LPZ-Framegen](https://github.com/Lilpez/LPZ-Framegen) | Frame generation for PPSA38500 on a jailbroken PS5: 30 -&gt; 60 FPS with MihawkGen + Guard and Lossless Scaling! | 547 | new | — | C | GPL-3.0 · 5 d old | 1 | AI, Chips +1 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 14 | [JamesDimachkie/make-the-film](https://github.com/JamesDimachkie/make-the-film) | Agent skill for coding agents making short films and motion pieces with synced picture and sound from an… | 520 | new | — | — | Apache-2.0 · 6 d old | 1 | AI, Agents +2 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 15 | [Swordpdf/ps5-mvfg](https://github.com/Swordpdf/ps5-mvfg) | Frame generation for PS5 games on a jailbroken PS5 or PS5 Pro: 30 → 60 and 40 → 120 fps, with an in-game menu | 516 | new | — | C | GPL-3.0 · 5 d old | 1 | Gaming | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 16 | [VRonGitHub/RustCord](https://github.com/VRonGitHub/RustCord) | Lightweight native Discord client for Windows, Linux and macOS, written in Rust. | 486 | new | — | Rust | Other · 2 d old | 1 | Dev tools, Cloud +1 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 17 | [xuliang2024/wechat-notify-agent](https://github.com/xuliang2024/wechat-notify-agent) | 企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 \| Self-hosted WeCom /… | 473 | new | — | Python | MIT · 4 d old | 1 | AI, Agents +2 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 18 | [rinbayconra1977/mit-institute-free-ai-api](https://github.com/rinbayconra1977/mit-institute-free-ai-api) | Massachusetts Institute of Technology - Institute of AI. | 465 | new | — | — | MIT · 0 d old | 1 | AI, Dev tools | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 19 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. | 460 | new | — | — | MIT · 0 d old | 1 | AI, Agents +1 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 20 | [sfumato-ai/tela](https://github.com/sfumato-ai/tela) | Bare-metal C++20/CUDA inference engine for MiniMax-H3 — +81% faster than ComfyUI, 6 GB VRAM streaming… | 459 | new | — | C++ | Other · 5 d old | 1 | AI, AI media +2 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 21 | [openai/mcpfs](https://github.com/openai/mcpfs) | MCP Filesystem Tools | 436 | new | — | Rust | Apache-2.0 · 3 d old | 1 | Agents | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 22 | [starx237/readable-ai-writing](https://github.com/starx237/readable-ai-writing) | 解决 GPT 不说人话问题的强效 prompt | 400 | new | — | — | CC-BY-4.0 · 6 d old | 1 | AI | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 23 | [l0K1ngg/how-to-train-your-gpt-zh](https://github.com/l0K1ngg/how-to-train-your-gpt-zh) | How to Train Your GPT 中文版：从零手写一个 GPT（分词、注意力、训练、推理、LoRA/QLoRA/DPO 微调），每行代码都有中文注释 | 397 | new | — | Jupyter Notebook | MIT · 3 d old | 1 | AI, Education | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 24 | [dqev/rustorizer](https://github.com/dqev/rustorizer) | Rust based PNG to SVG Vectorizer | 387 | new | — | Rust | MIT · 4 d old | 1 | Dev tools | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 25 | [DimitriFourny/vibeOS](https://github.com/DimitriFourny/vibeOS) | From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. | 376 | new | — | Rust | MIT · 0 d old | 1 | AI, Dev tools +1 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 26 | [matheusmongarde/zapflow](https://github.com/matheusmongarde/zapflow) |  Seu WhatsApp virou CRM. Grátis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA… | 363 | new | — | JavaScript | MIT · 3 d old | 1 | AI, Agents +6 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 27 | [SandBar-developer/VIctory-SandBar](https://github.com/SandBar-developer/VIctory-SandBar) | VIctory continued: a unified-memory / resizable-BAR memory model for running an Xbox Series title on PC… | 343 | new | — | Rust | GPL-3.0 · 3 d old | 1 | Gaming | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 28 | [imbbbbb/bb-cast](https://github.com/imbbbbb/bb-cast) | Local-network APK installer, remote typing & web remote for Android TV / Android TV 局域网推送安装、远程输入与手机遥控 | 327 | new | — | C++ | Other · 4 d old | 1 | Mobile, Media | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 29 | [HappyFox001/CleanJepa](https://github.com/HappyFox001/CleanJepa) | Clean, minimal, pure-PyTorch JEPA & latent world models (LeWM, LpWM, I-JEPA, V-JEPA, DINO-WM) for ML… | 322 | new | — | Python | MIT · 4 d old | 1 | AI, Dev tools | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 30 | [naziraseraezra/Gta6-port](https://github.com/naziraseraezra/Gta6-port) | Fork of KytyPS5 focused on running GTA 6 on PC. | 318 | new | — | — | MIT · 0 d old | 1 | Robotics, Gaming | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 31 | [Donglai-Wang/scholar-board](https://github.com/Donglai-Wang/scholar-board) | 懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning… | 312 | new | — | TypeScript | MIT · 4 d old | 1 | AI, Agents +2 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 32 | [Steller-Chen/VideoRSI-code](https://github.com/Steller-Chen/VideoRSI-code) | Code for VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation | 297 | new | — | Python | Apache-2.0 · 4 d old | 1 | AI media | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 33 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | An Agent Skill for making pixel art games and animations | 293 | new | — | JavaScript | MIT · 1 d old | 1 | Agents | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 34 | [eunomia-bpf/ebpfos](https://github.com/eunomia-bpf/ebpfos) | Compile Linux into eBPF and make it a dynamically composable operating system | 285 | new | — | Python | GPL-2.0 · 3 d old | 1 | Cloud | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 35 | [theNetworkChuck/the-burrow](https://github.com/theNetworkChuck/the-burrow) | A local-first family portal and 1920x1080 kitchen wall dashboard you can run anywhere and shape with AI. | 283 | new | — | TypeScript | MIT · 4 d old | 1 | AI, Dev tools +2 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 36 | [StarKnightt/golden-line](https://github.com/StarKnightt/golden-line) | An endless cinematic steam train ride from golden hour to dusk, in your browser. | 280 | new | — | HTML | MIT · 6 d old | 1 | AI, Agents +3 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 37 | [0x-402/GTA-VI-PS5-Arabic-Patch](https://github.com/0x-402/GTA-VI-PS5-Arabic-Patch) | Arabic localization patch for GTA VI on jailbroken PS5 consoles. | 274 | new | — | — | GPL-3.0 · 5 d old | 1 | Gaming | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 38 | [CacheTherapistGrow/poker-stackbook](https://github.com/CacheTherapistGrow/poker-stackbook) | Free poker tracker: winnings graph with all-in EV, bb/100 by stake and position, hands played and your… | 273 | new | — | Rust | MIT · 5 d old | 1 | Dev tools, Energy | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 39 | [andylizf/open-daytona](https://github.com/andylizf/open-daytona) | Self-hosted sandboxes for agent RL on Slurm clusters: rootless gVisor, no Docker, no root, driven by the… | 269 | new | — | Python | Apache-2.0 · 6 d old | 1 | AI, Agents +2 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 40 | [CyanMillerSaw/poker-pushfold](https://github.com/CyanMillerSaw/poker-pushfold) | Free push/fold calculator for tournaments: pick your position, stack in big blinds and payout structure, get… | 267 | new | — | Rust | MIT · 5 d old | 1 | Dev tools | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
 
 </details>
 
 ### Hacker News · best of the week
 
-<sub>[news.ycombinator.com](https://news.ycombinator.com/best) · fetched 08:07 Europe/Berlin · Algolia HN API, stories from the last 7 days with 300+ points</sub>
+<sub>[news.ycombinator.com](https://news.ycombinator.com/best) · fetched 08:05 Europe/Berlin · Algolia HN API, stories from the last 7 days with 300+ points</sub>
 
 | # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Holy shit holy shit holy shit holy shit: The magnitude of what’s now happening](https://scottaaronson.blog/?p=10379) | Link to scottaaronson.blog | 2,056 | 1,899 | 13 pts/h | [open](https://news.ycombinator.com/item?id=50646108) | 1 | Other | [Hacker News](https://news.ycombinator.com/best) |
-| 2 | [1Password Security Incident](https://1password.com/blog/update-on-nov-2026-security-incident) | Link to 1password.com | 1,724 | 738 | 11 pts/h | [open](https://news.ycombinator.com/item?id=50644817) | 1 | Cloud, Security | [Hacker News](https://news.ycombinator.com/best) |
-| 3 | [Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) | Link to cnbc.com | 1,619 | 606 | 201 pts/h | [open](https://news.ycombinator.com/item?id=50722317) | 1 | Other | [Hacker News](https://news.ycombinator.com/best) |
-| 4 | [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) | Link to consumerrights.wiki | 1,529 | 564 | 17 pts/h | [open](https://news.ycombinator.com/item?id=50676723) | 1 | Other | [Hacker News](https://news.ycombinator.com/best) |
-| 5 | [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) | Link to aboutamazon.com | 1,316 | 535 | 99 pts/h | [open](https://news.ycombinator.com/item?id=50718402) | 1 | Retail | [Hacker News](https://news.ycombinator.com/best) |
-| 6 | [AI made self-hosting fun again](https://janlukas.blog/posts/ai-self-hosting) | Link to janlukas.blog | 1,176 | 557 | 9 pts/h | [open](https://news.ycombinator.com/item?id=50660180) | 1 | AI, Cloud | [Hacker News](https://news.ycombinator.com/best) |
-| 7 | [Farewell](https://github.com/p-e-w/heretic/issues/601) | Link to github.com | 1,175 | 463 | 13 pts/h | [open](https://news.ycombinator.com/item?id=50676672) | 1 | Other | [Hacker News](https://news.ycombinator.com/best) |
-| 8 | [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) | Link to reddit.com | 1,101 | 373 | 26 pts/h | [open](https://news.ycombinator.com/item?id=50698797) | 1 | AI | [Hacker News](https://news.ycombinator.com/best) |
-| 9 | [Silently degrading the model's capabilities is sabotage](https://twitter.com/TimSweeneyEpic/status/2126682647862862063) | Link to twitter.com | 1,054 | 404 | 12 pts/h | [open](https://news.ycombinator.com/item?id=50678901) | 1 | Other | [Hacker News](https://news.ycombinator.com/best) |
-| 10 | [Does Task Framing Change How Claude Code Works? A Preliminary Study](https://xinyadu.github.io/blog/claude-code-sabotage.html) | Link to xinyadu.github.io | 998 | 398 | 11 pts/h | [open](https://news.ycombinator.com/item?id=50676390) | 1 | AI, Agents | [Hacker News](https://news.ycombinator.com/best) |
+| 1 | [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | Link to nsa.gov | 2,764 | 1,296 | 44 pts/h | [open](https://news.ycombinator.com/item?id=50730738) | 1 | Security, Crypto | [Hacker News](https://news.ycombinator.com/best) |
+| 2 | [Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) | Link to cnbc.com | 2,110 | 875 | 26 pts/h | [open](https://news.ycombinator.com/item?id=50722317) | 1 | Other | [Hacker News](https://news.ycombinator.com/best) |
+| 3 | [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo) | Link to aboutamazon.com | 1,825 | 717 | 21 pts/h | [open](https://news.ycombinator.com/item?id=50718402) | 1 | Retail | [Hacker News](https://news.ycombinator.com/best) |
+| 4 | [Audible removes download option for purchased audiobooks](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks) | Link to consumerrights.wiki | 1,538 | 565 | 9 pts/h | [open](https://news.ycombinator.com/item?id=50676723) | 1 | Other | [Hacker News](https://news.ycombinator.com/best) |
+| 5 | [I wish we’d stop talking about how we’re going to cure cancer](https://www.science.org/content/blog-post/stop-it-just-stop-it) | Link to science.org | 1,290 | 833 | 30 pts/h | [open](https://news.ycombinator.com/item?id=50744748) | 1 | Health | [Hacker News](https://news.ycombinator.com/best) |
+| 6 | [Farewell](https://github.com/p-e-w/heretic/issues/601) | Link to github.com | 1,181 | 463 | 7 pts/h | [open](https://news.ycombinator.com/item?id=50676672) | **2** <sub>GitHub, Hacker News</sub> | AI | [Hacker News](https://news.ycombinator.com/best) |
+| 7 | [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) | Link to words.filippo.io | 1,149 | 330 | 19 pts/h | [open](https://news.ycombinator.com/item?id=50734452) | 1 | Other | [Hacker News](https://news.ycombinator.com/best) |
+| 8 | [People report Claude sabotages any ML-related projects/tasks](https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/) | Link to reddit.com | 1,121 | 376 | 10 pts/h | [open](https://news.ycombinator.com/item?id=50698797) | 1 | AI | [Hacker News](https://news.ycombinator.com/best) |
+| 9 | [Don't Trust People Who Talk Like This](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this) | Link to honest-broker.com | 1,082 | 457 | 16 pts/h | [open](https://news.ycombinator.com/item?id=50728302) | 1 | Other | [Hacker News](https://news.ycombinator.com/best) |
+| 10 | [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) | Link to superlogical.com | 1,072 | 375 | 28 pts/h | [open](https://news.ycombinator.com/item?id=50749139) | 1 | Other | [Hacker News](https://news.ycombinator.com/best) |
 
 ### Dev.to · top this week
 
-<sub>[dev.to](https://dev.to/top/week) · fetched 08:07 Europe/Berlin · Forem API top=7</sub>
+<sub>[dev.to](https://dev.to/top/week) · fetched 08:05 Europe/Berlin · Forem API top=7</sub>
 
 | # | Post | Tags | Engagement | Author | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [The mental toll of working in tech](https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k) | #mentalhealth, #discuss, #career | 157 reactions · 94 comments | Klaudia Grzondziel | 1 | Other | [Dev.to](https://dev.to/top/week) |
-| 2 | [The Price You Pay for Passion](https://dev.to/thethirdcup/the-price-you-pay-for-passion-3h5l) | #discuss, #mentalhealth | 182 reactions · 115 comments | Sylwia Laskowska | 1 | Other | [Dev.to](https://dev.to/top/week) |
-| 3 | [Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era](https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8) | #discuss, #career, #leadership | 167 reactions · 78 comments | Sylwia Laskowska | 1 | AI, Dev tools | [Dev.to](https://dev.to/top/week) |
-| 4 | [What was your win this week!?](https://dev.to/devteam/what-was-your-win-this-week-h3d) | #weeklyretro | 111 reactions · 59 comments | Jess Lee | 1 | Other | [Dev.to](https://dev.to/top/week) |
-| 5 | [Nostalgia and the AI Productivity Paradox](https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33) | #ai, #productivity, #watercooler | 135 reactions · 106 comments | Daniel Balcarek | 1 | AI, SaaS | [Dev.to](https://dev.to/top/week) |
-| 6 | [I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected](https://dev.to/hemapriya_kanagala/i-built-my-first-multi-agent-system-on-aws-and-it-was-easier-than-i-expected-58c2) | #discuss, #aws, #beginners | 121 reactions · 70 comments | Hemapriya Kanagala | 1 | Agents, Cloud | [Dev.to](https://dev.to/top/week) |
-| 7 | [I Know It's You, But I Can't Prove It](https://dev.to/codingwithjiro/i-know-its-you-but-i-cant-prove-it-39i2) | #jwt, #security, #backend | 36 reactions · 22 comments | Elmar Chavez | 1 | Security | [Dev.to](https://dev.to/top/week) |
-| 8 | [ Welcome to the OSS Potluck Party! ](https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl) | #opensource, #discuss, #watercooler | 107 reactions · 157 comments | nyaomaru | 1 | Other | [Dev.to](https://dev.to/top/week) |
-| 9 | [I Built AI Test Automation. Today, I Went Back to Manual Testing.](https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh) | #discuss, #testing, #ai | 122 reactions · 146 comments | xulingfeng | 1 | AI | [Dev.to](https://dev.to/top/week) |
-| 10 | [What to do when users create multiple accounts to abuse your AI](https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2) | #ai, #webdev, #security | 48 reactions · 51 comments | Aliaksei Zelianouski | 1 | AI, Security +1 | [Dev.to](https://dev.to/top/week) |
+| 1 | [Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era](https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8) | #discuss, #career, #leadership | 249 reactions · 160 comments | Sylwia Laskowska | 1 | AI, Dev tools | [Dev.to](https://dev.to/top/week) |
+| 2 | [What to do when users create multiple accounts to abuse your AI](https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2) | #ai, #webdev, #security | 100 reactions · 144 comments | Aliaksei Zelianouski | 1 | AI, Security +1 | [Dev.to](https://dev.to/top/week) |
+| 3 | [Her AI Studio's year-end fundraiser is live, and we'd love your help!](https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha) | #ai, #womenintech, #arduino | 65 reactions · 3 comments | Jess Lee | 1 | AI, Robotics | [Dev.to](https://dev.to/top/week) |
+| 4 | [is-kit Reached 200 Stars  It's No Longer Just My Project!](https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f) | #typescript, #opensource, #webdev | 129 reactions · 41 comments | nyaomaru | 1 | Dev tools, Web | [Dev.to](https://dev.to/top/week) |
+| 5 | [Congrats to November's MLH x DEV Writing Challenge Winner!](https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e) | #devchallenge, #mlhacks, #hackathon | 63 reactions · 7 comments | Jem | 1 | Other | [Dev.to](https://dev.to/top/week) |
+| 6 | [What was your win this week?](https://dev.to/devteam/what-was-your-win-this-week-2j2k) | #weeklyretro | 82 reactions · 44 comments | Jess Lee | 1 | Other | [Dev.to](https://dev.to/top/week) |
+| 7 | [2026 Developer Advent Calendars.](https://dev.to/jarvisscript/2026-developer-advent-calendars-djd) | #coding, #learning, #programming | 73 reactions · 14 comments | Chris Jarvis | 1 | Dev tools, Education | [Dev.to](https://dev.to/top/week) |
+| 8 | [Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship…](https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e) | #discuss, #community, #opportunities | 78 reactions · 15 comments | Hemapriya Kanagala | 1 | AI, Dev tools +2 | [Dev.to](https://dev.to/top/week) |
+| 9 | [ Welcome to the OSS Potluck Party! ](https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl) | #opensource, #discuss, #watercooler | 135 reactions · 243 comments | nyaomaru | 1 | Other | [Dev.to](https://dev.to/top/week) |
+| 10 | [Has an AI Agent Ever Deleted Your Data? Tell Us What Happened](https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a) | #codenewbie, #ai, #beginners | 20 reactions · 2 comments | Lauren Lee | 1 | AI, Agents +1 | [Dev.to](https://dev.to/top/week) |
 
 ### Hugging Face · papers of the week
 
-<sub>[huggingface.co](https://huggingface.co/papers) · fetched 08:08 Europe/Berlin · daily_papers API week=2026-W49, sorted by community upvotes</sub>
-
-| # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [EponaX: Recipes for Training and Deploying World-Action Models in the Real World](https://huggingface.co/papers/2611.35081) | World-action models promise to turn predictive scene representations directly into driving decisions. | Mingxiao Li, Zhijian Shu +13 | 116 upvotes | [repo](https://github.com/GarlicBa/EponaX) · 13 stars | 1 | Other | [Hugging Face](https://huggingface.co/papers) |
-| 2 | [AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?](https://huggingface.co/papers/2611.38800) | As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging… | Pengfei Zhou, Yixing Ma +49 | 112 upvotes | [repo](https://github.com/InfRec-Cardinal/AAAWorld) · 35 stars | 1 | AI, Dev tools | [Hugging Face](https://huggingface.co/papers) |
-| 3 | [LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?](https://huggingface.co/papers/2611.34821) | Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. | Zichen Tian, Yudong Lu +5 | 97 upvotes | [repo](https://github.com/datamllab/LoopTitan) · 184 stars | 1 | Other | [Hugging Face](https://huggingface.co/papers) |
-| 4 | [Skill-Venus: Towards Agent-Oriented Skill Search](https://huggingface.co/papers/2611.38132) | As large language model (LLM) agents increasingly rely on external skills to solve complex tasks… | Venus Team, Sunhao Dai +11 | 85 upvotes | [repo](https://github.com/inclusionAI/Skill-Venus) · 13 stars | 1 | AI, Agents | [Hugging Face](https://huggingface.co/papers) |
-| 5 | [EmbodiedExploreGym: Completing Embodied Tasks through Exploration, Interaction, and Memory](https://huggingface.co/papers/2611.36464) | Multimodal large language models (MLLMs) increasingly serve as embodied brains that plan tasks and invoke… | Yiyan Ji, Ziteng Feng +17 | 84 upvotes | [repo](https://github.com/NJU-LINK/EmbodiedExploreGym) · 15 stars | 1 | AI | [Hugging Face](https://huggingface.co/papers) |
-| 6 | [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://huggingface.co/papers/2611.41434) | Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet… | Dongrui Liu, Qingyu Liu +39 | 83 upvotes | preprint | 1 | AI, Agents | [Hugging Face](https://huggingface.co/papers) |
-| 7 | [BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free…](https://huggingface.co/papers/2611.24578) | Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward… | Mingda Zhang, Yuanhao Dong +9 | 83 upvotes | [repo](https://github.com/beita6969/BaseRSI) · 36 stars | 1 | AI | [Hugging Face](https://huggingface.co/papers) |
-| 8 | [When Does Temporal Grounding Help Video Reasoning?](https://huggingface.co/papers/2611.37452) | Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then… | Yan Shu, Thomas De Min +3 | 73 upvotes | [repo](https://github.com/shuyansy/TGR-Reliance) · 43 stars | 1 | Other | [Hugging Face](https://huggingface.co/papers) |
-| 9 | [Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond](https://huggingface.co/papers/2612.02428) | Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video… | Xinye Li, Liuzhou Zhang +40 | 69 upvotes | [repo](https://github.com/GenRender-Hub/Awesome-Generative-Renderers) · 22 stars | 1 | AI, AI media | [Hugging Face](https://huggingface.co/papers) |
-| 10 | [LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction](https://huggingface.co/papers/2611.36088) | Short-term visual quality and action following offer limited evidence of whether an interactive world model… | Jiaming Wang, Yufei Chen +12 | 62 upvotes | [repo](https://github.com/NJU-LINK/LongWM-Bench) · 9 stars | 1 | Other | [Hugging Face](https://huggingface.co/papers) |
-
-<details>
-<summary>Show 10 more</summary>
-
-| # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [Eidetic Code World Model](https://huggingface.co/papers/2611.28878) | Executable code can preserve a world's structural layout, yet video renderers frequently alter the… | Wenqing Tian, Zijian Zhang +2 | 60 upvotes | [repo](https://github.com/Gabrielinger/Eidetic-Code-World-Model) · 1 stars | 1 | Other | [Hugging Face](https://huggingface.co/papers) |
-| 12 | [MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?](https://huggingface.co/papers/2611.38006) | Multimodal agents increasingly do visual work, yet their vision is evaluated by answering questions about… | Jiaqi Tang, Xiaogang Xu +14 | 60 upvotes | [repo](https://github.com/OceanMind-Lab/MarrBench) · 13 stars | 1 | AI, Agents | [Hugging Face](https://huggingface.co/papers) |
-| 13 | [DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video](https://huggingface.co/papers/2611.40972) | Vision-language models (VLMs) have made steady progress as in-vehicle driving assistants, yet existing… | Yi Wang, Xin Zhao +11 | 56 upvotes | [repo](https://github.com/AMAP-ML/DriveStreamBench) · 59 stars | 1 | AI, Media | [Hugging Face](https://huggingface.co/papers) |
-| 14 | [Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation](https://huggingface.co/papers/2611.41909) | Streaming interactive video generation enables users to dynamically guide evolving video narratives through… | Xu He, Runqi Wang +11 | 55 upvotes | [repo](https://github.com/KlingAIResearch/Semantic-Forcing) · 8 stars | 1 | AI, AI media +1 | [Hugging Face](https://huggingface.co/papers) |
-| 15 | [MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?](https://huggingface.co/papers/2611.32172) | MediaStormBench is a multimodal benchmark for real-world film and television production, with each subset… | Ming Ma, Wenhao Hu +10 | 51 upvotes | [repo](https://github.com/MediaStorm-Tech/MediaStormBench) · 99 stars | 1 | AI, Media | [Hugging Face](https://huggingface.co/papers) |
-| 16 | [LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model](https://huggingface.co/papers/2611.37375) | A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded… | 1 Team, Junhao Shen +9 | 50 upvotes | [repo](https://github.com/LightDecision/lightdecision-1) · 33 stars | 1 | AI, Agents | [Hugging Face](https://huggingface.co/papers) |
-| 17 | [Mundo: Towards Customizable World Models](https://huggingface.co/papers/2611.37932) | World models simulate how environments evolve under actions and physical conditions. | Yihang Luo, Zunnan Xu +13 | 46 upvotes | [repo](https://github.com/Luo-Yihang/Mundo) · 376 stars | 1 | Other | [Hugging Face](https://huggingface.co/papers) |
-| 18 | [LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant](https://huggingface.co/papers/2611.40933) | Streaming video assistants must follow ongoing user tasks and decide whether, when, and what to report as… | Yuandong Yang, Xiangyu Zeng +7 | 43 upvotes | preprint | 1 | Media | [Hugging Face](https://huggingface.co/papers) |
-| 19 | [Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning](https://huggingface.co/papers/2611.34703) | Mixed-task reinforcement learning (MixRL) directly trains a unified policy across domains to continually… | Jiacheng Zhang, Qixing Zhou +7 | 42 upvotes | [repo](https://github.com/LiberCoders/Maco-RL) · 16 stars | 1 | Agents | [Hugging Face](https://huggingface.co/papers) |
-| 20 | [Native Scalable Memory Models with Transformers](https://huggingface.co/papers/2611.37432) | We introduce Memory Transformer (MeT), a novel method for native visual memory modeling that opens a new… | Ziyang Xu, Lucia Cascone +4 | 41 upvotes | [repo](https://github.com/hustvl/MeT) · 56 stars | 1 | AI | [Hugging Face](https://huggingface.co/papers) |
-
-</details>
+_Skipped today: HTTP 429 (rate limited)._ <sub>[huggingface.co](https://huggingface.co/papers) · fetched 08:05 Europe/Berlin</sub>
 
 ## Archive rollup
 
-Items that appeared on at least two archived days in this window (5 days of history so far; the archive starts 2026-11-19).
+Items that appeared on at least two archived days in this window (3 days of history so far; the archive starts 2026-11-19).
 
 | # | Item | Days seen | First seen | Last seen |
 | --- | --- | --- | --- | --- |
-| 1 | [@modelcontextprotocol/sdk](https://npmjs.com/package/@modelcontextprotocol/sdk) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 2 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/claude-bughunter) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 3 | [Brave Search](smithery:brave) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 4 | [swiper](https://jsdelivr.com/package/npm/swiper) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 5 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/inkling-2-mini) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 6 | [Vyber07/cyber-security](https://huggingface.co/datasets/vyber07/cyber-security) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 7 | [cursor/plugins](https://github.com/cursor/plugins) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 8 | [janhq/jan](https://github.com/janhq/jan) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 9 | [datazip-inc/olake-go](https://github.com/datazip-inc/olake-go) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 10 | [LosaLosSantos/aurelio-finance](https://github.com/losalossantos/aurelio-finance) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 11 | [heise3/ExtremaRank](https://github.com/heise3/extremarank) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 12 | [KingKongRobotics/jumper](https://github.com/kingkongrobotics/jumper) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 13 | [ai](https://npmjs.com/package/ai) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 14 | [bootstrap](https://jsdelivr.com/package/npm/bootstrap) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 15 | [obra/superpowers](https://github.com/obra/superpowers) | 5 of 5 | 2026-11-26 | 2026-12-02 |
+| 1 | [@modelcontextprotocol/sdk](https://npmjs.com/package/@modelcontextprotocol/sdk) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 2 | [Brave Search](smithery:brave) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 3 | [swiper](https://jsdelivr.com/package/npm/swiper) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 4 | [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/inkling-2-mini) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 5 | [Vyber07/cyber-security](https://huggingface.co/datasets/vyber07/cyber-security) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 6 | [KingKongRobotics/jumper](https://github.com/kingkongrobotics/jumper) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 7 | [cursor/plugins](https://github.com/cursor/plugins) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 8 | [@modelcontextprotocol/core](https://npmjs.com/package/@modelcontextprotocol/core) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 9 | [bootstrap](https://jsdelivr.com/package/npm/bootstrap) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 10 | [prism-ml/Ternary-Bonsai-2.5-27B-GGUF](https://huggingface.co/prism-ml/ternary-bonsai-2.5-27b-gguf) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 11 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 12 | [kandinskylab/Kandinsky-ImageSR-2.0-Demo](https://huggingface.co/spaces/kandinskylab/kandinsky-imagesr-2.0-demo) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 13 | [ai](https://npmjs.com/package/ai) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 14 | [uk-due-diligence](smithery:bouch/uk-due-diligence) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 15 | [MiniMaxAI/minimax-h3-image](https://huggingface.co/spaces/minimaxai/minimax-h3-image) | 3 of 3 | 2026-11-30 | 2026-12-05 |
 
 <details>
 <summary>Show 35 more</summary>
 
 | # | Item | Days seen | First seen | Last seen |
 | --- | --- | --- | --- | --- |
-| 16 | [unsloth/Inkling-2-Mini-GGUF](https://huggingface.co/unsloth/inkling-2-mini-gguf) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 17 | [Angais/pixel-art-atlas-1.4m](https://huggingface.co/datasets/angais/pixel-art-atlas-1.4m) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 18 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 19 | [apple/FastFrames-L](https://huggingface.co/apple/fastframes-l) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 20 | [H3-Tiny/MiniMax-H3-Tiny-ComfyUI](https://huggingface.co/h3-tiny/minimax-h3-tiny-comfyui) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 21 | [Lightricks/LTX-2.5](https://huggingface.co/lightricks/ltx-2.5) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 22 | [OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-Tri…](https://huggingface.co/oliviarossi/minimax-h3-sulphur3-10erosmax-singularityv2-triprism-turbofusion) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 23 | [nvidia/Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/nemotron-labs-image-30b-a3b) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 24 | [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized](https://huggingface.co/chatrlabs/qwen-image-2.1-uncensored-omni-quantized) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 25 | [stabilityai/stable-audio-3-small-sfx](https://huggingface.co/stabilityai/stable-audio-3-small-sfx) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 26 | [stabilityai/stable-audio-3-medium](https://huggingface.co/stabilityai/stable-audio-3-medium) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 27 | [HKUDS/CLI-Anything](https://github.com/hkuds/cli-anything) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 28 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 29 | [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 30 | [MiniMaxAI/minimax-h3-image](https://huggingface.co/spaces/minimaxai/minimax-h3-image) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 31 | [openvinotoolkit/openvino](https://github.com/openvinotoolkit/openvino) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 32 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 33 | [mastra-ai/mastra](https://github.com/mastra-ai/mastra) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 34 | [malisper/pgrust](https://github.com/malisper/pgrust) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 35 | [Tencent/LoopForge](https://github.com/tencent/loopforge) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 36 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 37 | [nginx/nginx](https://github.com/nginx/nginx) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 38 | [The canceled Tesla Cybertruck is the fastest-selling used truck in…](https://techcrunch.com/2026/11/25/the-canceled-tesla-cybertruck-is-the-fastest-selling-used-truck-in-america) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 39 | [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 40 | [pola-rs/polars](https://github.com/pola-rs/polars) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 41 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/advanced-bioinformatics) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 42 | [hls.js](https://jsdelivr.com/package/npm/hls.js) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 43 | [prebid-universal-creative](https://jsdelivr.com/package/npm/prebid-universal-creative) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 44 | [emoji-datasource-apple](https://jsdelivr.com/package/npm/emoji-datasource-apple) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 45 | [t8y2/dbx](https://github.com/t8y2/dbx) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 46 | [slick-carousel](https://jsdelivr.com/package/npm/slick-carousel) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 47 | [appwrite/appwrite](https://github.com/appwrite/appwrite) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 48 | [chat](https://npmjs.com/package/chat) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 49 | [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) | 5 of 5 | 2026-11-26 | 2026-12-02 |
-| 50 | [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 5 of 5 | 2026-11-26 | 2026-12-02 |
+| 16 | [Angais/pixel-art-atlas-1.4m](https://huggingface.co/datasets/angais/pixel-art-atlas-1.4m) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 17 | [bones-studio/seed](https://huggingface.co/datasets/bones-studio/seed) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 18 | [@modelcontextprotocol/server](https://npmjs.com/package/@modelcontextprotocol/server) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 19 | [LosaLosSantos/aurelio-finance](https://github.com/losalossantos/aurelio-finance) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 20 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/advanced-bioinformatics) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 21 | [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 22 | [hls.js](https://jsdelivr.com/package/npm/hls.js) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 23 | [prebid-universal-creative](https://jsdelivr.com/package/npm/prebid-universal-creative) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 24 | [slick-carousel](https://jsdelivr.com/package/npm/slick-carousel) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 25 | [emoji-datasource-apple](https://jsdelivr.com/package/npm/emoji-datasource-apple) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 26 | [chat](https://npmjs.com/package/chat) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 27 | [Agent News](smithery:theagenttimes/news) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 28 | [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 29 | [Shubhamkumartrichy/claude-trading-skills-india](https://github.com/shubhamkumartrichy/claude-trading-skills-india) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 30 | [Ngochiendev/vietqr-core](https://github.com/ngochiendev/vietqr-core) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 31 | [Stellar-Pathfinder/stellar-pathfinder](https://github.com/stellar-pathfinder/stellar-pathfinder) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 32 | [World Liberty Financial (WLFI)](https://coingecko.com/en/coins/world-liberty-financial) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 33 | [Pudgy Penguins (PENGU)](https://coingecko.com/en/coins/pudgy-penguins) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 34 | [Bitcoin (BTC)](https://coingecko.com/en/coins/bitcoin) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 35 | [Hyperliquid (HYPE)](https://coingecko.com/en/coins/hyperliquid) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 36 | [heise3/ExtremaRank](https://github.com/heise3/extremarank) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 37 | [Paper Search](smithery:adamamer20/paper-search-mcp-openai) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 38 | [NingyuSUN/bioai-evidence-validator](https://github.com/ningyusun/bioai-evidence-validator) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 39 | [JkingYu/DiffExplorer](https://github.com/jkingyu/diffexplorer) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 40 | [styczynski/bioseqdb](https://github.com/styczynski/bioseqdb) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 41 | [ssinder/bioinformatics-agent-skills](https://github.com/ssinder/bioinformatics-agent-skills) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 42 | [poplarity/GelFigure](https://github.com/poplarity/gelfigure) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 43 | [robosimstudio/robosimstudio](https://github.com/robosimstudio/robosimstudio) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 44 | [showlab/Show-Harness](https://github.com/showlab/show-harness) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 45 | [muellerberndt/cadence](https://github.com/muellerberndt/cadence) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 46 | [kissqy/Microduck-kissqy](https://github.com/kissqy/microduck-kissqy) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 47 | [jushengzhang/robot-weight-debugging](https://github.com/jushengzhang/robot-weight-debugging) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 48 | [eust-w/opengeniemaster](https://github.com/eust-w/opengeniemaster) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 49 | [torch](https://pypi.org/project/torch) | 3 of 3 | 2026-11-30 | 2026-12-05 |
+| 50 | [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/list_of_highest-grossing_indian_films) | 3 of 3 | 2026-11-30 | 2026-12-05 |
 
 </details>
 
-<sub>Every figure comes from the linked source, fetched 08:07 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+<sub>Every figure comes from the linked source, fetched 08:05 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
