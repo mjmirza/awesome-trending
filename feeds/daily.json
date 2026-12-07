@@ -1,312 +1,324 @@
 {
- "date": "2026-12-06",
- "fetched_at": "2026-12-06T07:14:18Z",
+ "date": "2026-12-07",
+ "fetched_at": "2026-12-07T07:11:00Z",
  "timezone_shown": "Europe/Berlin",
  "home": "https://github.com/mjmirza/awesome-trending",
  "methodology": "https://github.com/mjmirza/awesome-trending/blob/main/docs/methodology.md",
- "sources_ok": 176,
+ "sources_ok": 174,
  "sources_total": 179,
  "stories": [
   {
-   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-   "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
-   "why": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two…",
+   "title": "Wall Street's 23-Hour Trading Day Gets Underway in Asia",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/the-china-show-12-7-2026-video",
+   "why": "“Bloomberg: The China Show” is your definitive source for news and analysis on the world's second-biggest economy.",
    "outlets": [
-    "The Hacker News",
-    "BleepingComputer",
-    "The Verge",
-    "TechCrunch",
-    "OpenAI News",
-    "Anthropic",
-    "The Information",
-    "Simon Willison",
-    "www.trendingtopics.eu",
-    "The Indian Express"
-   ],
-   "industries": [
-    "ai-llms",
-    "cybersecurity",
-    "crypto-web3",
-    "policy-regulation"
-   ],
-   "latest": "2026-12-06T06:34:00Z"
-  },
-  {
-   "title": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
-   "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
-   "why": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing…",
-   "outlets": [
-    "CNBC",
-    "Financial Times",
+    "New York Times",
     "Bloomberg",
-    "조선일보",
-    "Storyboard18",
-    "shattered.io"
+    "BBC",
+    "Financial Times"
    ],
    "industries": [
-    "ai-llms",
-    "cybersecurity",
-    "crypto-web3",
-    "media-creator",
-    "markets-economy"
+    "markets-economy",
+    "fintech"
    ],
-   "latest": "2026-12-06T05:07:53Z"
+   "latest": "2026-12-07T07:01:01Z"
   },
   {
-   "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSWI5cllJbmtULWg0dUxNQzdFTENTOUJja0tmUlIxdUFLOVNaa2NiNnRJWlgzbk5kVUVBY2dpQUw4cGk4aDNySjZzQjRCTDBsYTJEOU5fd0twanpKZjBqRDVfS21USFNzNmhPV3BPNFJuZVJiLUdjTVB3OHYtRWFqcFN4SVd6UUdCem91VU9nWlFMWV9qcE1KS3N6ZEZYY25faE9zemc5Mk94bi16dVN4SldTTy1hbHZUcFR6VEltNTdJY3FlR3duR29n?oc=5",
-   "why": "",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "why": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
    "outlets": [
-    "The Decoder",
-    "Crypto Briefing",
-    "OrcaRouter",
-    "www.tokenpost.com",
-    "KarloBag.eu",
-    "Brief IA"
-   ],
-   "industries": [
-    "ai-llms",
-    "ai-media"
-   ],
-   "latest": "2026-12-05T20:21:57Z"
-  },
-  {
-   "title": "Jensen Huang's scandal highlights TSMC and SK Hynix's reliance on Nvidia, and their need to diversify; Nvidia accounts for ~20% of their respective revenues (Financial Times)",
-   "url": "https://www.techmeme.com/261206/p2#a261206p2",
-   "why": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-   "outlets": [
-    "Techmeme",
     "TechCrunch",
-    "New York Times",
-    "CNBC",
-    "BBC"
-   ],
-   "industries": [
-    "fintech",
-    "semiconductors",
-    "ai-llms",
-    "devtools",
-    "markets-economy"
-   ],
-   "latest": "2026-12-06T06:15:00Z"
-  },
-  {
-   "title": "Black Forest Labs releases FLUNG 8B, its first text model",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa3JKRk56VnRaUkZROTZPY3NqeUtubmwtUUxibmljSVdZcnhEVUxOeE52T2t4Qi1UbWRyclVkZVBzREJoMHR1LVlKeVVsWl9GMzBmcExRTU5TVkxwSFdRNzUyTGxCRUJrSTVoakpGcFp2c2ZVTTV5ZjFBdkRCbW9DVlh6QQ?oc=5",
-   "why": "",
-   "outlets": [
-    "AI Weekly",
-    "MLQ.ai",
-    "App Developer Magazine",
-    "OrcaRouter",
-    "Pasquale Pillitteri"
-   ],
-   "industries": [
-    "ai-media"
-   ],
-   "latest": "2026-12-05T21:16:56Z"
-  },
-  {
-   "title": "Nvidia Delays Quarterly Filing, Citing ‘Material Weaknesses’ in Internal Controls",
-   "url": "https://www.theinformation.com/articles/nvidia-delays-quarterly-filing-citing-material-weaknesses-internal-controls",
-   "why": "Nvidia delayed the filing of its third-quarter financial report to securities regulators for the second time, citing “material weaknesses”…",
-   "outlets": [
-    "The Information",
-    "The Guardian",
-    "조선일보"
-   ],
-   "industries": [
-    "fintech",
-    "semiconductors",
-    "policy-regulation",
-    "ai-llms"
-   ],
-   "latest": "2026-12-06T04:36:49Z"
-  },
-  {
-   "title": "Trump names Michael Waltz as White House press secretary",
-   "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-   "why": "Michael Waltz, the current U.S. Ambassador to the U.N., was named by President Donald Trump as the next White House press secretary.",
-   "outlets": [
-    "The Washington Post",
-    "CNBC",
-    "AP News"
-   ],
-   "industries": [
-    "markets-economy"
-   ],
-   "latest": "2026-12-05T15:01:02Z"
-  },
-  {
-   "title": "Alibaba's Free Qwen4 Model Runs on 24 GB of VRAM, Nearing Larger Local AI",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95alhMNGU2ZDVRcXlPZUEtS0Z5aEk2dEpJRTY5ZVBibFg0Tmg5RHRkSERUYTZhNE1zdEdsU3c3NUFrbzdoZk1NRHR6emlfVk1fY2hOVE02TGpJcGhBaUdrbVBPNnpMNTdSSWFkVkU0RFhROS03Qnc?oc=5",
-   "why": "",
-   "outlets": [
-    "Wccftech",
-    "BigGo Finance",
-    "Notebookcheck"
-   ],
-   "industries": [
-    "ai-llms"
-   ],
-   "latest": "2026-12-05T15:55:00Z"
-  },
-  {
-   "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-   "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-   "why": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-   "outlets": [
-    "Android Police",
-    "TechCrunch"
-   ],
-   "industries": [
-    "ai-llms",
-    "media-creator",
-    "mobile"
-   ],
-   "latest": "2026-12-05T21:07:17Z"
-  },
-  {
-   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
-   "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
-   "why": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure…",
-   "outlets": [
-    "The Hacker News",
-    "Bloomberg"
-   ],
-   "industries": [
-    "ai-llms",
-    "cloud-devops",
-    "cybersecurity",
-    "policy-regulation"
-   ],
-   "latest": "2026-12-05T17:28:53Z"
-  },
-  {
-   "title": "Mistral Vibe Coding Agent – Pro Plans from $14.99/Month",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVi04NGxVSm5nNElyU3otdDJPMkVCNzM0TTdjYmhjUEcyVmhJbXNiZTFqM0UxRlVPTzhVUVZZZVlvdmRCUVIwaDRid0FvZHFmQXoxaWhrb2FuYWJRS09vVkNKYllfWmFsbGVVZk80YnNqaDEwNFJQMWRNRDJxQ2ZsTHhOTWxWRE0wVGctaHFhelI?oc=5",
-   "why": "",
-   "outlets": [
-    "Hacker News",
-    "Meteora Web"
-   ],
-   "industries": [
-    "ai-llms",
-    "ai-agents"
-   ],
-   "latest": "2026-12-05T17:04:15Z"
-  },
-  {
-   "title": "Nvidia C.E.O. Said He Met With Alice Huang After Trump’s May Visit to China",
-   "url": "https://www.nytimes.com/2026/12/04/technology/jensen-huang-congress-testimony.html",
-   "why": "In a closed-door session, Jensen Huang also told House members that he met with a woman linked to Chinese intelligence after he joined…",
-   "outlets": [
-    "New York Times",
+    "Decrypt",
+    "Anthropic",
     "The Information"
    ],
    "industries": [
-    "semiconductors"
+    "ai-llms",
+    "cybersecurity",
+    "crypto-web3"
    ],
-   "latest": "2026-12-05T13:08:28Z"
+   "latest": "2026-12-06T11:37:58Z"
   },
   {
-   "title": "Sympathy and Indignation in China After Huang’s Grilling in Congress",
-   "url": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-   "why": "Some Chinese commentators saw a racial dimension during the hearings, while analysts saw a hardening bipartisan consensus for tougher…",
+   "title": "Apple could build an App Store for AI agents",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "why": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services.",
    "outlets": [
-    "New York Times",
-    "BBC"
+    "The Verge",
+    "PhoneArena",
+    "KarloBag.eu",
+    "NeoTeo"
    ],
    "industries": [
-    "policy-regulation",
-    "markets-economy",
-    "semiconductors"
+    "ai-llms",
+    "ai-agents",
+    "mobile"
    ],
-   "latest": "2026-12-05T09:55:43Z"
+   "latest": "2026-12-06T21:53:32Z"
   },
   {
-   "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-   "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-   "why": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+   "title": "Microsoft Copilot Limits: Weekly Usage Caps for Premium and Pro Subscribers, Extra Credits on Sale",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSk5IS0pJYjJLUm9GZlM4V29GSE5pMV9vZmVJT09oYWNyb0JTUmRoak00b1dRcjNzVklXNlhrUElmQlRaT0NZX09fYm5pYlVubU53cXZyNFVZX2h4THpMN012MjZDTVIyS09uVkkyMHljcXpkelJjRnRMZDRQOFZaVGlmbWU4OWkyVmFqTzMyMHY0RTktMFow?oc=5",
+   "why": "",
    "outlets": [
-    "TechCrunch Enterprise",
-    "TechCrunch"
+    "Livemint",
+    "theopenpress.in",
+    "The Times of India",
+    "NewsBytes"
+   ],
+   "industries": [
+    "ai-llms",
+    "enterprise-saas"
+   ],
+   "latest": "2026-12-07T06:15:43Z"
+  },
+  {
+   "title": "Veterans of Foreign Wars & Meta AI Glasses Donation Event",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZsbUhYQ25GQ0pRNHNadS1KdmhYMXJTUHNXbDQ2X0t2bkxtcS15RnJHN2tJbC1WZC1uLXNEOVZ0VTIybmdvMms0c3ZOVTJSRDhaZ25VVy1RTVdRcmVTVGJDTHlNd0sybkdLNUk5UHBRWFl5dk51NF9aSTI5b2xqdkFubDJCaGxScW83T0xFRURlOW83RldNZko1TjJoTXNnc1BPQnFVUkNmeEtBV3pjSy1KUWgzM2pscDNXWjRhOGMtWWpVbkotM0hrVHUyTFBNTWc?oc=5",
+   "why": "",
+   "outlets": [
+    "The Killeen Daily Herald",
+    "Rutland Herald",
+    "Go Skagit",
+    "chronicleonline.com"
+   ],
+   "industries": [
+    "ai-llms"
+   ],
+   "latest": "2026-12-07T02:42:11Z"
+  },
+  {
+   "title": "DeepSeek Pulled Its AI Safety Policy. That Doesn’t Mean It Abandoned Open Weights",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeXVVeEtvWV9DYkRoNjdrQktrVTNJQ0p5cXVqcHFPNzJHcjB2WEJ0OFpaaUIxbHlnMjdfNjZfYW9IdjhKeUVXRHdVVUtrTGtNOVkzWHRvZHNnTV9Bc2Vpb0JoNHdHNG9SajJpbHBJOEtkZDFlLVZwS1M0dUU1NFk5anAzRm16akJXT1Q1QWtjeXhpVkxnTFdTd1lQVFk2Q1FWbWNEOQ?oc=5",
+   "why": "",
+   "outlets": [
+    "Vocal",
+    "shattered.io",
+    "The Next Web",
+    "Table.Briefings"
+   ],
+   "industries": [
+    "ai-llms"
+   ],
+   "latest": "2026-12-06T23:36:43Z"
+  },
+  {
+   "title": "Hugging Face CEO calls AI labs' encryption warning 'risky' and 'scary'",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT3JwTFNpZWhDYmxfOXNPYjdtTjVQbDJFdTY3Sm93eEM0U2gtb2gwVUVBQVVhdHNManh2eUIwSXQtVGJKWUM3TjhsWk1PV3VEY09lZm9NM3Y1azdja18waTBOWXBTaklIZ0xiNUNXT2ZTbDlSaS1tRmNuRS1VbmxHZzVpb0ZNckhKcEF6Y3gwSQ?oc=5",
+   "why": "",
+   "outlets": [
+    "www.tokenpost.com",
+    "Wisevoter",
+    "MLQ.ai",
+    "Anadolu Ajansı"
+   ],
+   "industries": [
+    "ai-llms",
+    "devtools"
+   ],
+   "latest": "2026-12-06T22:54:00Z"
+  },
+  {
+   "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+   "url": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
+   "why": "China’s vast carbon emissions and its enormous push into green technology paint a complex picture.",
+   "outlets": [
+    "CNBC",
+    "New York Times",
+    "The Verge"
+   ],
+   "industries": [
+    "markets-economy",
+    "climate-energy",
+    "media-creator"
+   ],
+   "latest": "2026-12-07T06:47:44Z"
+  },
+  {
+   "title": "Jensen Huang to Face More Questions as Nvidia Scandal Deepens",
+   "url": "https://www.bloomberg.com/news/videos/2026-12-07/the-asia-trade-12-7-2026-video",
+   "why": "\"Bloomberg: The Asia Trade\" brings you everything you need to know to get ahead as the trading day begins in Asia.",
+   "outlets": [
+    "Bloomberg",
+    "TechCrunch",
+    "The Hill"
    ],
    "industries": [
     "ai-llms",
     "semiconductors",
-    "enterprise-saas"
+    "markets-economy",
+    "fintech",
+    "media-creator",
+    "policy-regulation"
    ],
-   "latest": "2026-12-04T22:07:35Z"
+   "latest": "2026-12-07T06:42:33Z"
   },
   {
-   "title": "What DeepSeek and MiniMax document about Huawei chips",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMXNSMzJzUFJlSF9hN1FMM0lJVENKSWo0U29zLV9BWnptQ1htUHdkdmNjS0c4RUhBdy1BQTdEbEJsQ3hMY0xtZ21kWklZYy1FczRaNlBMRkFnLW90MFVFY1BGMkFrTUxxSlVkd0w5bVA1LU91WWJBdkpwOUpXRktDTXdCZ1Jmdw?oc=5",
+   "title": "Trump reportedly used TikTok settlement to fund DC arch and ballroom projects",
+   "url": "https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover",
+   "why": "The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking…",
+   "outlets": [
+    "The Verge",
+    "The New York Times",
+    "CNBC"
+   ],
+   "industries": [
+    "media-creator",
+    "markets-economy",
+    "fintech"
+   ],
+   "latest": "2026-12-07T05:49:05Z"
+  },
+  {
+   "title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+   "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+   "why": "The voluntary pauses come as the agency weighs sweeping restrictions on AI code-breaking research, according to Reuters.",
+   "outlets": [
+    "CoinDesk",
+    "Forbes",
+    "ForkLog"
+   ],
+   "industries": [
+    "ai-llms",
+    "crypto-web3",
+    "cybersecurity",
+    "policy-regulation"
+   ],
+   "latest": "2026-12-07T06:09:18Z"
+  },
+  {
+   "title": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipm",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUF9SejJQRFUtZUtNMmk0dnQ2bzhEb18wdzJXd0ZTeWJULVdwTDhBMXA4X1JJOFlkOUtCaEFwamhrWGkyREJ0WGlzSWwyN0F2czFzUTBvU2t6SjAyNDFoMmZwdTdaVHVMcGxTTDdqWXU5N1FEQ2dTTXN5bEM5aUpNcTlWbnZZOXJwOHhF?oc=5",
    "why": "",
    "outlets": [
+    "Benzinga",
+    "BigGo Finance",
+    "The New Indian Express"
+   ],
+   "industries": [
+    "ai-llms",
+    "semiconductors",
+    "policy-regulation"
+   ],
+   "latest": "2026-12-07T06:49:09Z"
+  },
+  {
+   "title": "Nvidia’s Nemotron 3.5 Embed 8B Beats Qwen Model in Document Search",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBObndsVFQyUEhnRUNrR1AtbzhPWVRoUVVIM2E3ZWhxU19XdENXdzY4aWFPX1duTWs3REloUXl6VjdlTHNYLXAwSmZRXzV5SU85WG1kSUtoYzJJcDg?oc=5",
+   "why": "",
+   "outlets": [
+    "www.tokenpost.com",
     "Crypto Briefing",
     "NeoTeo"
    ],
    "industries": [
     "ai-llms",
-    "ai-media",
     "semiconductors"
    ],
-   "latest": "2026-12-06T05:11:57Z"
+   "latest": "2026-12-07T01:33:34Z"
   },
   {
-   "title": "[Korean Startup Weekly News #147] APR's $290M Brand501 Deal and HD Hydrogen's Growth Fund Pick Lead a Week of Policy Money",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fckY0SXRaUGlsczJTbVYxVnlfLUVPZGpaZTVRZXJqSUkybjZrWWVDRnQxSmRsMXMydUxWWHNaMmVibm85MnllQWgybGd4NW42QUJF?oc=5",
-   "why": "",
+   "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
+   "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
+   "why": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
    "outlets": [
-    "Wowtale",
-    "TechStory"
-   ],
-   "industries": [
-    "markets-economy",
-    "climate-energy"
-   ],
-   "latest": "2026-12-06T04:49:38Z"
-  },
-  {
-   "title": "Musk has a two-word reaction to Google’s Gemini 4 Neon crossing 100 trillion tokens; Pichai reports surge in AI users",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNaVBCdTM3Q292NGd2YUg0RHAtUndRUDFsV21Wcm1fWmZqaVhZcjdCdi1XQUkxeFFQcXlxdE1iX0o5bkRVVklZVkxsZTgtTC1BN2ZBbmdnSm5UZUgxNUdpN2ZYRFpmU3JPcm1FQlpIX0FkM2lZQVI5S3BwVmpkQ1hxamw0Wk5zX2xvMTVXa3llbkJBdXBGMmZteDdZOUxEckg0dzUycFNQOTg4MU5mZGY3QWNjNmtlWVFDUEFqX1hjMmNQQ0tDWFI3NTk4bDVxdUY0dmVrU09oTnRCZkl6cmd3Xzh4MEhnbHZfUTA2OWdjZUJoNm4wOEM0MElTZjY0cTVVQjVqU1lYM3FTVnQzR1pqOG9Vc3Fac3fSAZwCQVVfeXFMUHF1UzdLMmNOR1dLYnNfUi1nbEpRMkFFNUxlYTA2UTFOcEZBc0RMOTYwZ1FpYmM0N0VHTkhySjlIaDh4OHhqbTQzWDdMaG5NNTY1TGg3dkFFYzVnTmVkeVBPd1lYZU0ydTNGWjRtX1lhYU05SHFoMkNJZmNWVVVSNm1idk9IRlphc2lGRlloWG92UnIxUF94V3J6UUVJemxZTWFpeVE5OEpxd1Axb28wdzRyd0FEZHhTU3FqcVF1dXR5cjVOczZ3ZlEwckpDT2lHUUtaZEg5a3IxVFR0UmwyaE5PdTE2VWEtd2dIT2trTF9tRFVvRWZZcVByR3Q5SkctY29RNGRwYmFOSXRIc3c3VGx5RW1qcjZqc2ZXcWQ?oc=5",
-   "why": "",
-   "outlets": [
-    "Livemint",
-    "TechGig"
-   ],
-   "industries": [
-    "ai-llms"
-   ],
-   "latest": "2026-12-06T03:02:27Z"
-  },
-  {
-   "title": "Mistral Crashtral Predicts Full-Vehicle Crash Deformation in Seconds",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PSk1DVlRMcUVvaU5uNjVYbW9rNDNzR2tTS1k2SFB6Y243a0hSSEtvdzhEQ3VqYWVvWWt4dmFhYk5kMUNxU1JEUTFfQncyYVliOV90MUpIc05uckhhb2JoUjdGM3BJa0J6VURrR1JIVG4yWWdTYnVER1Nrbw?oc=5",
-   "why": "",
-   "outlets": [
-    "TechnoSports Media Group",
-    "mistral.ai"
-   ],
-   "industries": [
-    "ai-llms"
-   ],
-   "latest": "2026-12-05T21:56:12Z"
-  },
-  {
-   "title": "Prediction: Microsoft Stock Could Reach $570 by the End of 2027",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQUJSZ2NiUkNGZTgxM280SDBBcFdIcEhmaEJqT0E4SEtONk1pZWNuQWl3UnZqNlFER2pyVzJTVWdNTW5Nc3c1cXNGaGxkMHozbERSWVpsN2VKMFVsRFJuVzdhMlptbEpPNnp1bFZId2ZEV3ZnQlVlcjNWWWh3QmRLS3pIdlh1THNXeWFGbDZwWkRQZw?oc=5",
-   "why": "",
-   "outlets": [
-    "SSBCrack",
-    "The Globe and Mail"
+    "TechCrunch",
+    "TechCrunch Transportation"
    ],
    "industries": [
     "ai-llms",
+    "markets-economy",
+    "robotics-hardware",
+    "space-mobility"
+   ],
+   "latest": "2026-12-06T17:05:00Z"
+  },
+  {
+   "title": "Greg Brockman has become OpenAI's de facto number two, overseeing more than half the company, as he is tasked with bringing discipline and focus before its IPO (Financial Times)",
+   "url": "https://www.techmeme.com/261207/p7#a261207p7",
+   "why": "The pragmatic engineer has stepped out of Sam Altman’s shadow and is tasked with bringing discipline and focus before IPO",
+   "outlets": [
+    "Techmeme",
+    "Financial Times"
+   ],
+   "industries": [
+    "ai-llms",
+    "markets-economy",
+    "fintech"
+   ],
+   "latest": "2026-12-07T06:50:09Z"
+  },
+  {
+   "title": "Filing: Japanese HR software provider WHI Holdings postpones what was set to be Japan's biggest IPO of 2026 after a data leak derailed the ~$652M listing plan (Yasutaka Tamura/Bloomberg)",
+   "url": "https://www.techmeme.com/261207/p5#a261207p5",
+   "why": "WHI Holdings Co. postponed what was set to be Japan’s biggest initial public offering of the year after a data leak derailed the ¥105…",
+   "outlets": [
+    "Techmeme",
+    "Bloomberg"
+   ],
+   "industries": [
     "markets-economy"
    ],
-   "latest": "2026-12-05T21:37:13Z"
+   "latest": "2026-12-07T06:15:00Z"
+  },
+  {
+   "title": "LLM UI Smells & How to Avoid Them",
+   "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+   "why": "",
+   "outlets": [
+    "Hacker News",
+    "Simon Willison"
+   ],
+   "industries": [
+    "ai-llms"
+   ],
+   "latest": "2026-12-07T05:33:18Z"
+  },
+  {
+   "title": "Dormant Bitcoin Wallets Move $1.2 Billion Amid Security Woes",
+   "url": "https://www.pymnts.com/cryptocurrency/2026/dormant-bitcoin-wallets-move-1-2-billion-amid-security-woes/",
+   "why": "The sudden transfer of some of the market’s oldest bitcoin has prompted fears about its long-term security.",
+   "outlets": [
+    "PYMNTS",
+    "CoinDesk"
+   ],
+   "industries": [
+    "cybersecurity",
+    "fintech",
+    "crypto-web3",
+    "ai-llms"
+   ],
+   "latest": "2026-12-07T04:39:32Z"
+  },
+  {
+   "title": "NSA Said to Consider Restrictions on AI-Powered Cryptography Work",
+   "url": "https://www.theinformation.com/briefings/nsa-said-consider-restrictions-ai-powered-cryptography-work",
+   "why": "The National Security Agency is considering broad restrictions on cryptography research by AI companies, Reuters reported Sunday, citing…",
+   "outlets": [
+    "Hacker News",
+    "The Information"
+   ],
+   "industries": [
+    "ai-llms",
+    "cybersecurity",
+    "crypto-web3"
+   ],
+   "latest": "2026-12-06T21:52:55Z"
+  },
+  {
+   "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+   "why": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+   "outlets": [
+    "CNBC",
+    "TechCrunch"
+   ],
+   "industries": [
+    "ai-llms",
+    "semiconductors"
+   ],
+   "latest": "2026-12-06T20:29:22Z"
   }
  ],
  "markets": [
@@ -376,72 +388,49 @@
  ],
  "top_signals": [
   {
-   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-   "type": "hn",
-   "score": 73,
-   "seen_on": [
-    "Hacker News",
-    "Anthropic"
-   ],
-   "industries": [
-    "ai-llms",
-    "cybersecurity",
-    "crypto-web3"
-   ],
-   "why": "Anthropic is an AI safety and research company that's working to build reliable, interpretable, and…",
-   "key_metric": "1,050 pts · 717 comments",
-   "source_key": "hn_front"
-  },
-  {
-   "title": "Agentic Geometric Perception",
-   "url": "https://huggingface.co/papers/2612.06322",
-   "type": "paper",
-   "score": 73,
-   "seen_on": [
-    "Hugging Face",
-    "arXiv"
-   ],
-   "industries": [
-    "ai-llms",
-    "ai-agents"
-   ],
-   "why": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect…",
-   "key_metric": "77 upvotes",
-   "source_key": "hf_papers"
-  },
-  {
-   "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-   "url": "https://huggingface.co/papers/2612.06137",
-   "type": "paper",
-   "score": 61,
-   "seen_on": [
-    "Hugging Face",
-    "arXiv"
-   ],
-   "industries": [
-    "ai-llms",
-    "ai-agents",
-    "cybersecurity"
-   ],
-   "why": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple…",
-   "key_metric": "37 upvotes",
-   "source_key": "hf_papers"
-  },
-  {
-   "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-   "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+   "title": "The Last Human Release of SQLite",
+   "url": "https://hackernoon.com/the-last-human-release-of-sqlite",
    "type": "post",
    "score": 60,
    "seen_on": [
     "Lobsters"
    ],
    "industries": [
-    "cybersecurity"
+    "data-analytics"
    ],
-   "why": "#security",
-   "key_metric": "77 score · 25 comments",
+   "why": "#databases, #person",
+   "key_metric": "48 score · 16 comments",
    "source_key": "lobsters"
+  },
+  {
+   "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ",
+   "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
+   "type": "post",
+   "score": 60,
+   "seen_on": [
+    "Dev.to"
+   ],
+   "industries": [
+    "other"
+   ],
+   "why": "#discuss, #community, #showdev",
+   "key_metric": "128 reactions · 46 comments",
+   "source_key": "devto_day"
+  },
+  {
+   "title": "Qwen/Qwen4-35B-A3B",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "type": "model",
+   "score": 60,
+   "seen_on": [
+    "Hugging Face"
+   ],
+   "industries": [
+    "ai-llms"
+   ],
+   "why": "image-text-to-text · transformers",
+   "key_metric": "6,003 likes · 102.8k dl/30d",
+   "source_key": "hf_models"
   },
   {
    "title": "@modelcontextprotocol/sdk",
@@ -456,7 +445,7 @@
     "devtools"
    ],
    "why": "Model Context Protocol implementation for TypeScript",
-   "key_metric": "96.8M dl/week",
+   "key_metric": "99.2M dl/week",
    "source_key": "npm"
   },
   {
@@ -490,19 +479,22 @@
    "source_key": "jsdelivr"
   },
   {
-   "title": "Qwen/Qwen4-35B-A3B",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-   "type": "model",
+   "title": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "type": "repo",
    "score": 60,
    "seen_on": [
-    "Hugging Face"
+    "GitHub"
    ],
    "industries": [
-    "ai-llms"
+    "ai-llms",
+    "cloud-devops",
+    "robotics-hardware",
+    "semiconductors"
    ],
-   "why": "image-text-to-text · transformers",
-   "key_metric": "5,362 likes · 63.6k dl/30d",
-   "source_key": "hf_models"
+   "why": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac.",
+   "key_metric": "54.8k stars · +1,170 today",
+   "source_key": "gh_daily"
   },
   {
    "title": "Vyber07/cyber-security",
@@ -519,42 +511,23 @@
     "enterprise-saas"
    ],
    "why": "Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most…",
-   "key_metric": "2,604 likes · 143.2k dl/30d",
+   "key_metric": "2,682 likes · 144.3k dl/30d",
    "source_key": "hf_datasets"
   },
   {
-   "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-   "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
-   "type": "post",
+   "title": "LLM UI smells and how to avoid them",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "type": "hn",
    "score": 60,
    "seen_on": [
-    "Dev.to"
+    "Hacker News"
    ],
    "industries": [
-    "ai-llms",
-    "devtools",
-    "web-frontend"
+    "ai-llms"
    ],
-   "why": "#ai, #buildinpublic, #opensource",
-   "key_metric": "61 reactions · 27 comments",
-   "source_key": "devto_day"
-  },
-  {
-   "title": "dmtrKovalenko/fframes",
-   "url": "https://github.com/dmtrKovalenko/fframes",
-   "type": "repo",
-   "score": 60,
-   "seen_on": [
-    "GitHub"
-   ],
-   "industries": [
-    "ai-llms",
-    "ai-agents",
-    "media-creator"
-   ],
-   "why": "programmatic video rendering framework that is actually fast",
-   "key_metric": "5.9k stars · +512 today",
-   "source_key": "gh_rust"
+   "why": "Link to gist.github.com",
+   "key_metric": "896 pts · 298 comments",
+   "source_key": "hn_front"
   },
   {
    "title": "Infisical/infisical",
@@ -573,8 +546,55 @@
     "data-analytics"
    ],
    "why": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-   "key_metric": "32.1k stars · +499 today",
+   "key_metric": "32.7k stars · +702 today",
    "source_key": "gh_daily"
+  },
+  {
+   "title": "dmtrKovalenko/fframes",
+   "url": "https://github.com/dmtrKovalenko/fframes",
+   "type": "repo",
+   "score": 60,
+   "seen_on": [
+    "GitHub"
+   ],
+   "industries": [
+    "ai-llms",
+    "ai-agents",
+    "media-creator"
+   ],
+   "why": "programmatic video rendering framework that is actually fast",
+   "key_metric": "6.2k stars · +480 today",
+   "source_key": "gh_rust"
+  },
+  {
+   "title": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "type": "repo",
+   "score": 60,
+   "seen_on": [
+    "GitHub"
+   ],
+   "industries": [
+    "other"
+   ],
+   "why": "—",
+   "key_metric": "21.6k stars · +427 today",
+   "source_key": "gh_daily"
+  },
+  {
+   "title": "Show HN: German Enigma Machine Walkthrough",
+   "url": "https://raemond.com/enigma/",
+   "type": "hn",
+   "score": 60,
+   "seen_on": [
+    "Hacker News"
+   ],
+   "industries": [
+    "other"
+   ],
+   "why": "Link to raemond.com",
+   "key_metric": "114 pts · 10 comments",
+   "source_key": "hn_front"
   },
   {
    "title": "KingKongRobotics/jumper",
@@ -590,21 +610,6 @@
    "why": " Jumper — an crab robot.",
    "key_metric": "3.3k stars · created 28 Sep",
    "source_key": "gh_topic_robotics"
-  },
-  {
-   "title": "Show HN: Post-quantum secure boot for the ESP32 and Pico 2",
-   "url": "https://github.com/microtun/microtun-boot",
-   "type": "hn",
-   "score": 58,
-   "seen_on": [
-    "Hacker News"
-   ],
-   "industries": [
-    "robotics-hardware"
-   ],
-   "why": "Link to github.com",
-   "key_metric": "85 pts · 29 comments",
-   "source_key": "hn_show"
   },
   {
    "title": "@modelcontextprotocol/core",
@@ -623,69 +628,36 @@
    "source_key": "npm"
   },
   {
-   "title": "Owls in Towels",
-   "url": "https://owlsintowels.org/",
+   "title": "Making open-source models reliable research assistants for mathematicians",
+   "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
    "type": "hn",
    "score": 57,
    "seen_on": [
     "Hacker News"
    ],
    "industries": [
-    "other"
+    "devtools"
    ],
-   "why": "Link to owlsintowels.org",
-   "key_metric": "404 pts · 42 comments",
+   "why": "Link to hy.tencent.ai",
+   "key_metric": "862 pts · 305 comments",
    "source_key": "hn_front"
   },
   {
-   "title": "alibaba/open-code-review",
-   "url": "https://github.com/alibaba/open-code-review",
+   "title": "ollama/ollama",
+   "url": "https://github.com/ollama/ollama",
    "type": "repo",
    "score": 57,
    "seen_on": [
-    "GitHub"
+    "GitHub",
+    "GitHub releases"
    ],
    "industries": [
     "ai-llms",
-    "ai-agents",
-    "cybersecurity"
+    "devtools"
    ],
-   "why": "Secure, fast, efficient, battle-tested at Alibaba's scale.",
-   "key_metric": "58.4k stars · +156 today",
+   "why": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+   "key_metric": "189.4k stars · +146 today",
    "source_key": "gh_go"
-  },
-  {
-   "title": "Minisign 2 is here",
-   "url": "https://00f.net/2026/12/04/minisign2/",
-   "type": "post",
-   "score": 56,
-   "seen_on": [
-    "Lobsters"
-   ],
-   "industries": [
-    "cybersecurity",
-    "crypto-web3"
-   ],
-   "why": "#cryptography",
-   "key_metric": "36 score · 6 comments",
-   "source_key": "lobsters"
-  },
-  {
-   "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-   "url": "https://huggingface.co/papers/2612.05524",
-   "type": "paper",
-   "score": 56,
-   "seen_on": [
-    "Hugging Face"
-   ],
-   "industries": [
-    "ai-llms",
-    "ai-media",
-    "education"
-   ],
-   "why": "Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while…",
-   "key_metric": "49 upvotes",
-   "source_key": "hf_papers"
   },
   {
    "title": "bootstrap",
@@ -714,23 +686,53 @@
     "ai-llms"
    ],
    "why": "text-generation · transformers",
-   "key_metric": "2,409 likes · 20.3k dl/30d",
+   "key_metric": "2,572 likes · 22.5k dl/30d",
    "source_key": "hf_models"
   },
   {
-   "title": "jundot/omlx",
-   "url": "https://github.com/jundot/omlx",
-   "type": "repo",
+   "title": "What are the filter / map / reduce of error handling?",
+   "url": "https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/",
+   "type": "post",
    "score": 56,
+   "seen_on": [
+    "Lobsters"
+   ],
+   "industries": [
+    "other"
+   ],
+   "why": "#plt",
+   "key_metric": "17 score · 11 comments",
+   "source_key": "lobsters"
+  },
+  {
+   "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+   "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+   "type": "space",
+   "score": 56,
+   "seen_on": [
+    "Hugging Face"
+   ],
+   "industries": [
+    "ai-llms"
+   ],
+   "why": "One-step image enhancement and super-resolution",
+   "key_metric": "334 likes",
+   "source_key": "hf_spaces"
+  },
+  {
+   "title": "bitcoin/bitcoin",
+   "url": "https://github.com/bitcoin/bitcoin",
+   "type": "repo",
+   "score": 55,
    "seen_on": [
     "GitHub"
    ],
    "industries": [
-    "ai-llms",
-    "semiconductors"
+    "cybersecurity",
+    "crypto-web3"
    ],
-   "why": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu…",
-   "key_metric": "24.6k stars · +81 today",
+   "why": "Bitcoin Core integration/staging tree",
+   "key_metric": "91.9k stars · +276 today",
    "source_key": "gh_daily"
   },
   {
@@ -746,23 +748,24 @@
     "data-analytics"
    ],
    "why": "Physical-Engineering’s Last Exam (Dev Set) Physical-Engineering’s Last Exam (PLE) is a…",
-   "key_metric": "393 likes · 784.9k dl/30d",
+   "key_metric": "445 likes · 804.2k dl/30d",
    "source_key": "hf_datasets"
   },
   {
-   "title": "kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-   "url": "https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
-   "type": "space",
+   "title": "GopeedLab/gopeed",
+   "url": "https://github.com/GopeedLab/gopeed",
+   "type": "repo",
    "score": 55,
    "seen_on": [
-    "Hugging Face"
+    "GitHub"
    ],
    "industries": [
-    "ai-llms"
+    "devtools",
+    "mobile"
    ],
-   "why": "One-step image enhancement and super-resolution",
-   "key_metric": "290 likes",
-   "source_key": "hf_spaces"
+   "why": "A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k.",
+   "key_metric": "29.1k stars · +128 today",
+   "source_key": "gh_go"
   },
   {
    "title": "ai",
@@ -797,54 +800,23 @@
    "source_key": "smithery"
   },
   {
-   "title": "Mistral Vibe: The coding agent for chonky codebases",
-   "url": "https://mistral.ai/products/vibe/",
-   "type": "hn",
-   "score": 54,
-   "seen_on": [
-    "Hacker News"
-   ],
-   "industries": [
-    "ai-llms",
-    "ai-agents"
-   ],
-   "why": "Link to mistral.ai",
-   "key_metric": "378 pts · 131 comments",
-   "source_key": "hn_front"
-  },
-  {
-   "title": "I Built a Programming Language with Inline Assembly in 5 Hours (On a $150 Phone). Here’s How H-Code Works.",
-   "url": "https://dev.to/hynaweb/i-built-a-programming-language-with-inline-assembly-in-5-hours-on-a-150-phone-heres-how-h-code-54i8",
+   "title": "Necoz Has 53 Cats and Still No House!! ",
+   "url": "https://dev.to/necoz/necoz-has-53-cats-and-still-no-house-2j8b",
    "type": "post",
    "score": 54,
    "seen_on": [
     "Dev.to"
    ],
    "industries": [
-    "devtools"
+    "other"
    ],
-   "why": "#c, #opensource, #buildinpublic",
-   "key_metric": "34 reactions · 10 comments",
+   "why": "#necoz, #opensource, #community",
+   "key_metric": "85 reactions · 18 comments",
    "source_key": "devto_day"
   },
   {
-   "title": "cursor/plugins",
-   "url": "https://github.com/cursor/plugins",
-   "type": "repo",
-   "score": 54,
-   "seen_on": [
-    "GitHub"
-   ],
-   "industries": [
-    "devtools"
-   ],
-   "why": "Cursor plugin specification and official plugins",
-   "key_metric": "22k stars · +274 today",
-   "source_key": "gh_daily"
-  },
-  {
-   "title": "robosimstudio/robosimstudio",
-   "url": "https://github.com/robosimstudio/robosimstudio",
+   "title": "ChromeDevTools/chrome-devtools-mcp",
+   "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
    "type": "repo",
    "score": 54,
    "seen_on": [
@@ -852,11 +824,44 @@
    ],
    "industries": [
     "ai-agents",
-    "robotics-hardware"
+    "devtools",
+    "web-frontend"
    ],
-   "why": "An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks",
-   "key_metric": "751 stars · created 12 Oct",
-   "source_key": "gh_topic_robotics"
+   "why": "Chrome DevTools for coding agents",
+   "key_metric": "61.5k stars · +405 today",
+   "source_key": "gh_daily"
+  },
+  {
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "type": "hn",
+   "score": 54,
+   "seen_on": [
+    "Hacker News"
+   ],
+   "industries": [
+    "ai-agents",
+    "education"
+   ],
+   "why": "Link to hatchery.build",
+   "key_metric": "601 pts · 180 comments",
+   "source_key": "hn_front"
+  },
+  {
+   "title": "jundot/omlx",
+   "url": "https://github.com/jundot/omlx",
+   "type": "repo",
+   "score": 54,
+   "seen_on": [
+    "GitHub"
+   ],
+   "industries": [
+    "ai-llms",
+    "semiconductors"
+   ],
+   "why": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu…",
+   "key_metric": "24.8k stars · +306 today",
+   "source_key": "gh_daily"
   }
  ],
  "windows": {
@@ -873,7 +878,7 @@
      "other"
     ],
     "why": "—",
-    "key_metric": "2.1k stars · +864 this week",
+    "key_metric": "2.2k stars · +949 this week",
     "source_key": "gh_weekly"
    },
    {
@@ -890,7 +895,7 @@
      "devtools"
     ],
     "why": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP…",
-    "key_metric": "10.3k stars · created 2 Dec",
+    "key_metric": "11.7k stars · created 2 Dec",
     "source_key": "gh_new"
    },
    {
@@ -906,7 +911,7 @@
      "crypto-web3"
     ],
     "why": "Link to nsa.gov",
-    "key_metric": "2,773 pts · 1,296 comments",
+    "key_metric": "2,777 pts · 1,296 comments",
     "source_key": "hn_best"
    },
    {
@@ -922,44 +927,14 @@
      "devtools"
     ],
     "why": "#discuss, #career, #leadership",
-    "key_metric": "253 reactions · 161 comments",
+    "key_metric": "255 reactions · 163 comments",
     "source_key": "devto_week"
    },
    {
-    "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-    "url": "https://huggingface.co/papers/2611.41659",
-    "type": "paper",
-    "score": 60,
-    "seen_on": [
-     "Hugging Face"
-    ],
-    "industries": [
-     "ai-agents"
-    ],
-    "why": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time.",
-    "key_metric": "272 upvotes",
-    "source_key": "hf_papers_week"
-   },
-   {
-    "title": "mxhm11cr/WSM",
-    "url": "https://github.com/mxhm11cr/WSM",
+    "title": "larpcity/larp",
+    "url": "https://github.com/larpcity/larp",
     "type": "repo",
     "score": 58,
-    "seen_on": [
-     "GitHub"
-    ],
-    "industries": [
-     "other"
-    ],
-    "why": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-    "key_metric": "3.9k stars · created 2 Dec",
-    "source_key": "gh_new"
-   },
-   {
-    "title": "gamingwithhomie/larp",
-    "url": "https://github.com/gamingwithhomie/larp",
-    "type": "repo",
-    "score": 57,
     "seen_on": [
      "GitHub"
     ],
@@ -967,24 +942,38 @@
      "gaming-xr"
     ],
     "why": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608).",
-    "key_metric": "3.1k stars · created 5 Dec",
+    "key_metric": "6.8k stars · created 5 Dec",
     "source_key": "gh_new"
    },
    {
-    "title": "PuzzleMixEscape: Let Multimodal Large Language Models Explore, Think, and Act",
-    "url": "https://huggingface.co/papers/2612.00725",
-    "type": "paper",
+    "title": "mxhm11cr/WSM",
+    "url": "https://github.com/mxhm11cr/WSM",
+    "type": "repo",
     "score": 57,
     "seen_on": [
-     "Hugging Face"
+     "GitHub"
     ],
     "industries": [
-     "ai-llms",
+     "other"
+    ],
+    "why": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "key_metric": "4.6k stars · created 2 Dec",
+    "source_key": "gh_new"
+   },
+   {
+    "title": "VoltAgent/awesome-design-md",
+    "url": "https://github.com/VoltAgent/awesome-design-md",
+    "type": "repo",
+    "score": 56,
+    "seen_on": [
+     "GitHub"
+    ],
+    "industries": [
      "ai-agents"
     ],
-    "why": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do…",
-    "key_metric": "234 upvotes",
-    "source_key": "hf_papers_week"
+    "why": "A collection of DESIGN.md files analysis by popular brand design systems.",
+    "key_metric": "136.1k stars · +5,939 this week",
+    "source_key": "gh_weekly"
    },
    {
     "title": "openai/mcpfs",
@@ -998,23 +987,8 @@
      "ai-agents"
     ],
     "why": "MCP Filesystem Tools",
-    "key_metric": "2k stars · created 1 Dec",
+    "key_metric": "2.7k stars · created 1 Dec",
     "source_key": "gh_new"
-   },
-   {
-    "title": "p-e-w/heretic",
-    "url": "https://github.com/p-e-w/heretic",
-    "type": "repo",
-    "score": 55,
-    "seen_on": [
-     "GitHub"
-    ],
-    "industries": [
-     "ai-llms"
-    ],
-    "why": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-    "key_metric": "45.8k stars · +2,158 this week",
-    "source_key": "gh_weekly"
    },
    {
     "title": "luka0x12/Lyra",
@@ -1043,47 +1017,77 @@
      "other"
     ],
     "why": "Link to cnbc.com",
-    "key_metric": "2,112 pts · 879 comments",
+    "key_metric": "2,114 pts · 882 comments",
     "source_key": "hn_best"
    },
    {
-    "title": "What to do when users create multiple accounts to abuse your AI",
-    "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
+    "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community ",
+    "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
     "type": "post",
     "score": 54,
     "seen_on": [
      "Dev.to"
     ],
     "industries": [
-     "ai-llms",
-     "cybersecurity",
-     "policy-regulation"
+     "other"
     ],
-    "why": "#ai, #webdev, #security",
-    "key_metric": "110 reactions · 159 comments",
+    "why": "#discuss, #community, #showdev",
+    "key_metric": "128 reactions · 46 comments",
     "source_key": "devto_week"
    },
    {
-    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-    "url": "https://huggingface.co/papers/2612.04362",
+    "title": "CodeV: Taming Video Generation via Agentic Coding",
+    "url": "https://huggingface.co/papers/2612.07890",
     "type": "paper",
-    "score": 54,
+    "score": 53,
     "seen_on": [
      "Hugging Face"
     ],
     "industries": [
-     "ai-llms",
-     "robotics-hardware"
+     "ai-agents",
+     "ai-media"
     ],
-    "why": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and…",
-    "key_metric": "215 upvotes",
+    "why": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward…",
+    "key_metric": "31 upvotes",
     "source_key": "hf_papers_week"
+   },
+   {
+    "title": "okimesem1983/blender-ai-mcp-addon",
+    "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+    "type": "repo",
+    "score": 52,
+    "seen_on": [
+     "GitHub"
+    ],
+    "industries": [
+     "ai-llms",
+     "ai-agents",
+     "devtools"
+    ],
+    "why": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows.",
+    "key_metric": "1.6k stars · created 4 Dec",
+    "source_key": "gh_new"
+   },
+   {
+    "title": "p-e-w/heretic",
+    "url": "https://github.com/p-e-w/heretic",
+    "type": "repo",
+    "score": 52,
+    "seen_on": [
+     "GitHub"
+    ],
+    "industries": [
+     "ai-llms"
+    ],
+    "why": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+    "key_metric": "46.1k stars · +2,057 this week",
+    "source_key": "gh_weekly"
    },
    {
     "title": "paipiange/uncensored-nsfw-ai-zh",
     "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
     "type": "repo",
-    "score": 52,
+    "score": 51,
     "seen_on": [
      "GitHub"
     ],
@@ -1097,8 +1101,8 @@
   ],
   "month": [
    {
-    "title": "backnotprop/plannotator",
-    "url": "https://github.com/backnotprop/plannotator",
+    "title": "elementalsouls/Claude-BugHunter",
+    "url": "https://github.com/elementalsouls/Claude-BugHunter",
     "type": "repo",
     "score": 60,
     "seen_on": [
@@ -1106,10 +1110,12 @@
     ],
     "industries": [
      "ai-llms",
-     "ai-agents"
+     "ai-agents",
+     "cloud-devops",
+     "cybersecurity"
     ],
-    "why": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share…",
-    "key_metric": "16.6k stars · +6,788 this month",
+    "why": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681…",
+    "key_metric": "36k stars · +30,664 this month",
     "source_key": "gh_monthly"
    },
    {
@@ -1128,7 +1134,7 @@
      "mobile"
     ],
     "why": "Rewrite your app in Rust, piece by piece, checked against the original at every step.",
-    "key_metric": "14.5k stars · created 16 Nov",
+    "key_metric": "14.8k stars · created 16 Nov",
     "source_key": "gh_new_month"
    },
    {
@@ -1173,12 +1179,12 @@
      "ai-agents"
     ],
     "why": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time.",
-    "key_metric": "272 upvotes",
+    "key_metric": "279 upvotes",
     "source_key": "hf_papers_month"
    },
    {
-    "title": "ersinkoc/phonebox",
-    "url": "https://github.com/ersinkoc/phonebox",
+    "title": "wrong-nebula/forma",
+    "url": "https://github.com/wrong-nebula/forma",
     "type": "repo",
     "score": 58,
     "seen_on": [
@@ -1187,12 +1193,10 @@
     "industries": [
      "ai-llms",
      "ai-agents",
-     "cloud-devops",
-     "mobile",
-     "media-creator"
+     "devtools"
     ],
-    "why": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS.",
-    "key_metric": "12.6k stars · created 7 Nov",
+    "why": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP…",
+    "key_metric": "11.7k stars · created 2 Dec",
     "source_key": "gh_new_month"
    },
    {
@@ -1223,12 +1227,12 @@
      "ai-agents"
     ],
     "why": "As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do…",
-    "key_metric": "234 upvotes",
+    "key_metric": "238 upvotes",
     "source_key": "hf_papers_month"
    },
    {
-    "title": "google-labs-code/stitch-skills",
-    "url": "https://github.com/google-labs-code/stitch-skills",
+    "title": "backnotprop/plannotator",
+    "url": "https://github.com/backnotprop/plannotator",
     "type": "repo",
     "score": 56,
     "seen_on": [
@@ -1236,11 +1240,10 @@
     ],
     "industries": [
      "ai-llms",
-     "ai-agents",
-     "devtools"
+     "ai-agents"
     ],
-    "why": "A library of Agent Skills designed to work with the Stitch MCP server.",
-    "key_metric": "16.8k stars · +8,026 this month",
+    "why": "The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share…",
+    "key_metric": "16.8k stars · +6,904 this month",
     "source_key": "gh_monthly"
    },
    {
@@ -1262,20 +1265,19 @@
     "source_key": "devto_month"
    },
    {
-    "title": "wrong-nebula/forma",
-    "url": "https://github.com/wrong-nebula/forma",
+    "title": "huami1314/GestaltX",
+    "url": "https://github.com/huami1314/GestaltX",
     "type": "repo",
     "score": 55,
     "seen_on": [
      "GitHub"
     ],
     "industries": [
-     "ai-llms",
-     "ai-agents",
-     "devtools"
+     "devtools",
+     "mobile"
     ],
-    "why": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP…",
-    "key_metric": "10.3k stars · created 2 Dec",
+    "why": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
+    "key_metric": "9.4k stars · created 9 Nov",
     "source_key": "gh_new_month"
    },
    {
@@ -1290,7 +1292,7 @@
      "semiconductors"
     ],
     "why": "Link to cnbc.com",
-    "key_metric": "2,871 pts · 3,839 comments",
+    "key_metric": "2,871 pts · 3,838 comments",
     "source_key": "hn_month"
    },
    {
@@ -1306,45 +1308,46 @@
      "robotics-hardware"
     ],
     "why": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and…",
-    "key_metric": "215 upvotes",
+    "key_metric": "218 upvotes",
     "source_key": "hf_papers_month"
    },
    {
-    "title": "anthropics/skills",
-    "url": "https://github.com/anthropics/skills",
+    "title": "google-labs-code/stitch-skills",
+    "url": "https://github.com/google-labs-code/stitch-skills",
     "type": "repo",
     "score": 53,
     "seen_on": [
      "GitHub"
     ],
     "industries": [
-     "ai-agents"
+     "ai-llms",
+     "ai-agents",
+     "devtools"
     ],
-    "why": "Public repository for Agent Skills",
-    "key_metric": "204.9k stars · +17,641 this month",
+    "why": "A library of Agent Skills designed to work with the Stitch MCP server.",
+    "key_metric": "17k stars · +8,309 this month",
     "source_key": "gh_monthly"
    },
    {
-    "title": "huami1314/GestaltX",
-    "url": "https://github.com/huami1314/GestaltX",
+    "title": "Hut-hzf/ung220z-tool",
+    "url": "https://github.com/Hut-hzf/ung220z-tool",
     "type": "repo",
     "score": 53,
     "seen_on": [
      "GitHub"
     ],
     "industries": [
-     "devtools",
-     "mobile"
+     "other"
     ],
-    "why": "An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups.",
-    "key_metric": "9.4k stars · created 9 Nov",
+    "why": "ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+    "key_metric": "7.5k stars · created 15 Nov",
     "source_key": "gh_new_month"
    }
   ],
   "year": [
    {
-    "title": "MisoLabsAI/MisoTTS",
-    "url": "https://github.com/MisoLabsAI/MisoTTS",
+    "title": "Donchitos/Claude-Code-Game-Studios",
+    "url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
     "type": "repo",
     "score": 60,
     "seen_on": [
@@ -1352,10 +1355,11 @@
     ],
     "industries": [
      "ai-llms",
-     "ai-media"
+     "ai-agents",
+     "gaming-xr"
     ],
-    "why": "Miso TTS is an 8 billion, highly emotive text-to-speech model",
-    "key_metric": "3.2k stars · created 20 May",
+    "why": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination…",
+    "key_metric": "42.4k stars · created 12 Feb",
     "source_key": "gh_new_year"
    },
    {
@@ -1389,18 +1393,20 @@
     "source_key": "devto_year"
    },
    {
-    "title": "maaslalani/sheets",
-    "url": "https://github.com/maaslalani/sheets",
+    "title": "openai/codex-plugin-cc",
+    "url": "https://github.com/openai/codex-plugin-cc",
     "type": "repo",
     "score": 58,
     "seen_on": [
      "GitHub"
     ],
     "industries": [
+     "ai-llms",
+     "ai-agents",
      "devtools"
     ],
-    "why": "Terminal based spreadsheet tool",
-    "key_metric": "2.3k stars · created 1 Apr",
+    "why": "Use Codex from Claude Code to review code or delegate tasks.",
+    "key_metric": "35.8k stars · created 30 Mar",
     "source_key": "gh_new_year"
    },
    {
@@ -1434,18 +1440,20 @@
     "source_key": "devto_year"
    },
    {
-    "title": "noahdunnagan/fsearch",
-    "url": "https://github.com/noahdunnagan/fsearch",
+    "title": "Vincentwei1021/video-shotcraft",
+    "url": "https://github.com/Vincentwei1021/video-shotcraft",
     "type": "repo",
     "score": 55,
     "seen_on": [
      "GitHub"
     ],
     "industries": [
-     "other"
+     "ai-llms",
+     "ai-agents",
+     "ai-media"
     ],
-    "why": "Whole-disk file search for macOS: fuzzy names, typo tolerance, indexed content grep.",
-    "key_metric": "2.2k stars · created 8 Oct",
+    "why": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe…",
+    "key_metric": "25.5k stars · created 19 Jul",
     "source_key": "gh_new_year"
    },
    {
@@ -1464,8 +1472,8 @@
     "source_key": "hn_year"
    },
    {
-    "title": "peteromallet/dataclaw",
-    "url": "https://github.com/peteromallet/dataclaw",
+    "title": "op7418/Humanizer-zh",
+    "url": "https://github.com/op7418/Humanizer-zh",
     "type": "repo",
     "score": 53,
     "seen_on": [
@@ -1473,11 +1481,10 @@
     ],
     "industries": [
      "ai-llms",
-     "ai-agents",
-     "data-analytics"
+     "ai-agents"
     ],
-    "why": "Agent harness to publish your agent chat history as Huggingface datasets.",
-    "key_metric": "2.1k stars · created 24 Feb",
+    "why": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。",
+    "key_metric": "24.5k stars · created 19 Jan",
     "source_key": "gh_new_year"
    },
    {
@@ -1511,35 +1518,36 @@
     "source_key": "hn_year"
    },
    {
-    "title": "Shpigford/knockoff",
-    "url": "https://github.com/Shpigford/knockoff",
+    "title": "1jehuang/jcode",
+    "url": "https://github.com/1jehuang/jcode",
     "type": "repo",
     "score": 50,
     "seen_on": [
      "GitHub"
     ],
     "industries": [
-     "web-frontend",
-     "mobile",
-     "ecommerce-retail"
+     "ai-llms",
+     "ai-agents",
+     "devtools"
     ],
-    "why": "Chrome extension that filters pseudo-brand junk out of Amazon.",
-    "key_metric": "2k stars · created 6 Jul",
+    "why": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "key_metric": "22.4k stars · created 5 Jan",
     "source_key": "gh_new_year"
    },
    {
-    "title": "QVerisAI/QVerisFlow",
-    "url": "https://github.com/QVerisAI/QVerisFlow",
+    "title": "Renhuai123/ziwei-doushu",
+    "url": "https://github.com/Renhuai123/ziwei-doushu",
     "type": "repo",
     "score": 48,
     "seen_on": [
      "GitHub"
     ],
     "industries": [
-     "ai-agents"
+     "devtools",
+     "web-frontend"
     ],
-    "why": "Automatic multi-agent workflow generation, fully integrated with QVeris unified data and tool layer",
-    "key_metric": "1.8k stars · created 3 Feb",
+    "why": "紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据",
+    "key_metric": "20.9k stars · created 1 May",
     "source_key": "gh_new_year"
    },
    {
@@ -1579,7 +1587,7 @@
    "name": "Anthropic",
    "headlines": 8,
    "official_posts": 8,
-   "models": 5,
+   "models": 4,
    "sdk_releases": 4,
    "incidents_72h": 0
   },
@@ -1589,7 +1597,7 @@
    "official_posts": 4,
    "models": 7,
    "sdk_releases": 4,
-   "incidents_72h": 4
+   "incidents_72h": 5
   },
   "google": {
    "name": "Google DeepMind & Gemini",
@@ -1617,7 +1625,7 @@
   },
   "xai": {
    "name": "xAI",
-   "headlines": 8,
+   "headlines": 7,
    "official_posts": 0,
    "models": 0,
    "sdk_releases": 0,
@@ -1625,7 +1633,7 @@
   },
   "mistral": {
    "name": "Mistral AI",
-   "headlines": 8,
+   "headlines": 6,
    "official_posts": 0,
    "models": 2,
    "sdk_releases": 2,
@@ -1658,7 +1666,7 @@
   "apple": {
    "name": "Apple",
    "headlines": 8,
-   "official_posts": 5,
+   "official_posts": 0,
    "models": 4,
    "sdk_releases": 1,
    "incidents_72h": null
@@ -1681,7 +1689,7 @@
   },
   "moonshot": {
    "name": "Moonshot AI (Kimi)",
-   "headlines": 8,
+   "headlines": 2,
    "official_posts": 0,
    "models": 1,
    "sdk_releases": 0,
@@ -1689,7 +1697,7 @@
   },
   "zhipu": {
    "name": "Zhipu (Z.ai, GLM)",
-   "headlines": 8,
+   "headlines": 2,
    "official_posts": 0,
    "models": 2,
    "sdk_releases": 0,
@@ -1697,7 +1705,7 @@
   },
   "perplexity": {
    "name": "Perplexity",
-   "headlines": 3,
+   "headlines": 2,
    "official_posts": 0,
    "models": 0,
    "sdk_releases": 0,
@@ -1713,7 +1721,7 @@
   },
   "stability": {
    "name": "Stability AI",
-   "headlines": 1,
+   "headlines": 0,
    "official_posts": 0,
    "models": 1,
    "sdk_releases": 0,
@@ -1721,9 +1729,9 @@
   }
  },
  "since_previous_day": {
-  "compared_with": "2026-12-05",
-  "new_ranked_items": 108,
-  "carried_over": 641
+  "compared_with": "2026-12-06",
+  "new_ranked_items": 104,
+  "carried_over": 562
  },
  "licence": "LicenseRef-OpenRoots-ORA-2.3"
 }
