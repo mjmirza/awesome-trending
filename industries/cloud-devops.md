@@ -2,58 +2,87 @@
 
 Infrastructure, containers, CI/CD, self-hosting, outages and operations.
 
-**7 December 2026** · 08:11 Europe/Berlin (UTC+1) · 63 items · daily snapshot, rebuilt every morning.
+**8 December 2026** · 08:17 Europe/Berlin (UTC+1) · 74 items · daily snapshot, rebuilt every morning.
 
 [← Main page](../README.md) · [Industry map](../README.md#map) · [How items get here](../docs/methodology.md#industries) · [Submit a repo](https://github.com/mjmirza/awesome-trending/issues/new?template=submit-repo.yml)
 
-**Sources with items here (20):** BleepingComputer, Bloomberg, Bluesky, Cloudflare status, Dev.to, Docker Hub, GitHub, GitHub releases, Google News, Hacker News, Import AI, LWN.net, Lobsters, NVIDIA blog, SemiWiki, TechCrunch Enterprise, The Information, The Verge, arXiv, crates.io
+**Sources with items here (25):** AWS Machine Learning blog, Android Police, BleepingComputer, Cloudflare status, Dev.to, Docker Hub, EE Times, Federal Reserve, Financial Times, GitHub, GitHub releases, GitHub status, Google News, Hacker News, LWN.net, Lobsters, NVIDIA blog, New York Times, Product Hunt, TechCrunch, TechCrunch Enterprise, Techmeme, arXiv, bioRxiv and medRxiv, crates.io
 
-**By type:** [Headlines](#headlines) (19) · [Container images](#container-images) (12) · [Repositories](#repositories) (10) · [Incidents](#incidents) (9) · [Discussions](#discussions) (4) · [Packages](#packages) (3) · [Posts](#posts) (2) · [Releases](#releases) (2) · [Papers](#papers) (1) · [Topics](#topics) (1)
+**By type:** [Headlines](#headlines) (24) · [Repositories](#repositories) (13) · [Container images](#container-images) (12) · [Incidents](#incidents) (8) · [Discussions](#discussions) (5) · [Posts](#posts) (3) · [Papers](#papers) (3) · [Releases](#releases) (3) · [Packages](#packages) (2) · [Product launches](#product-launches) (1)
 
 ## Top 10
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Repositories | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 54.8k stars · +1,170 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 32.7k stars · +702 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [Intel Xe3 vs Apple M2 bfloat16 gap](https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/) | Posts | #ai, #hardware, #linux | 21 score · 5 comments | 1 | 52 | [Lobsters](https://lobste.rs/) |
-| 4 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Repositories | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 339 stars · created 6 Oct | 1 | 51 | [GitHub](https://github.com/topics/fintech) |
-| 5 | [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | Repositories | Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a… | 9.8k stars · +20 today | 1 | 49 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 6 | [Show HN: Opsh – A terminal AI assistant for Linux servers over SSH](https://opsh.dev/) | Discussions | Link to opsh.dev | 30 pts · 17 comments | 1 | 48 | [Hacker News](https://news.ycombinator.com/show) |
-| 7 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Repositories | Local UI to run and train LLMs and diffusion models. | 81.8k stars · +476 today | 1 | 42 | [GitHub trending](https://github.com/trending?since=daily) |
-| 8 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Repositories | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code… | 3.7k stars · +357 today | 1 | 42 | [GitHub trending](https://github.com/trending?since=daily) |
-| 9 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | Repositories | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 stars · created 21 Oct | 1 | 39 | [GitHub](https://github.com/topics/bioinformatics) |
-| 10 | [henrygd/beszel](https://github.com/henrygd/beszel) | Repositories | Lightweight server monitoring with historical data, docker stats, and alerts. | 27.9k stars · +21 today | 1 | 38 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Repositories | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 56.8k stars · +2,852 today | 1 | 56 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 33.2k stars · +582 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Repositories | Local UI to run and train LLMs and diffusion models. | 82.2k stars · +483 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
+| 4 | [k3s-io/k3s](https://github.com/k3s-io/k3s) | Repositories | Lightweight Kubernetes | 34.7k stars · +25 today | 1 | 54 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 5 | [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) | Discussions | Link to openwall.com | 552 pts · 127 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/) |
+| 6 | [flectar/mail](https://github.com/flectar/mail) | Repositories | Built from the ground up for speed. | 3.3k stars · +270 today | 1 | 52 | [GitHub trending](https://github.com/trending?since=daily) |
+| 7 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Repositories | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 339 stars · created 6 Oct | 1 | 51 | [GitHub](https://github.com/topics/fintech) |
+| 8 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | Repositories | The cross-harness, self-improving memory layer for AI agents. | 4.2k stars · +68 today | 1 | 48 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 9 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | Repositories | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP… | 651 stars · +40 today | 1 | 45 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 10 | [techschool/simplebank](https://github.com/techschool/simplebank) | Repositories | Backend master class: build a simple bank service in Go | 6.9k stars · +23 today | 1 | 42 | [GitHub trending](https://github.com/trending/go?since=daily) |
 
 ## Headlines
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Framework’s Laptop 12 is still flawed but it’s more fun with Linux](https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review) | From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a… | The Verge | 6 Dec 15:00 | 1 | Cloud | [The Verge](https://www.theverge.com/rss/index.xml) |
-| 2 | [Kernel prepatch 7.4-rc6](https://lwn.net/Articles/1111669/) | The 7.4-rc6 kernel prepatch is out for testing. | LWN.net | 7 Dec 01:22 | 1 | Cloud | [LWN.net](https://lwn.net/headlines/rss) |
-| 3 | [Five more stable kernel updates](https://lwn.net/Articles/1111654/) | The 7.3.8 , 6.18.67 , 6.12.121 , 6.6.164 , and 6.1.194 stable kernel updates have been released; each… | LWN.net | 6 Dec 16:09 | 1 | Cloud | [LWN.net](https://lwn.net/headlines/rss) |
-| 4 | [Mixpanel discloses new security breach impacting customers](https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/) | Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a… | BleepingComputer | 5 Dec 21:33 | 1 | Cloud, Security +1 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
-| 5 | [Microsoft to expand Azure Maia system to multi-gigawatt deployments with TSMC](https://semiwiki.com/semiconductor-manufacturers/tsmc/376981-microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments-with-tsmc/) | Microsoft is preparing to expand its custom-designed Azure Maia artificial intelligence (AI) accelerator… | SemiWiki | 4 Dec 15:00 | 1 | AI, Cloud +1 | [SemiWiki](https://semiwiki.com/feed/) |
-| 6 | [AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/) | By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into… | TechCrunch Enterprise | 2 Dec 15:00 | 1 | AI, Cloud +1 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
-| 7 | [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) | AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will… | TechCrunch Enterprise | 1 Dec 18:45 | 1 | AI, Cloud +2 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
-| 8 | [Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That…](https://blogs.nvidia.com/blog/grid-data-centers/) | The grid is built for rush hour. | NVIDIA blog | 4 Dec 00:41 | 1 | AI, Cloud +1 | [NVIDIA blog](https://blogs.nvidia.com/feed/) |
-| 9 | [Mistral Cloud serves GLM-5.4 with two endpoints and only one is European](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTFYMVo5aVcycXdKU3FpVk52MF9pNnhLcDBKRTZLX3h1Q2NOenF2SjVsS3hidXd5VEx3U3Z4TWxZcmt2eDBsSDlXQ0JGX05vVjQtei16UVJIZy1GWE5tZm1BUmo2NTN0aFRDWkhvVEttSEpZWU5Ia1p3MThzaWlseHVxUEwwb3h1ZUxBRnU5cm9LNk9CbnJ1SGJUVWwxcEo1ampSeDZIOU9GX0Vt?oc=5) | Headline via Google News (Foro3D) | Foro3D <sub>foro3d.com · via Google News</sub> | 6 Dec 15:38 | 1 | AI, Cloud | [Google News](https://news.google.com/search?q=%22Mistral+AI%22&hl=en-US&gl=US&ceid=US%3Aen) |
-| 10 | [Qlik Strengthens Enterprise Data Modernisation on AWS](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVZDaFZXLVIzU1FtOUc3LWc4VG9zY2RwUlJ3LWl4a2RSWE03ZXUwUG9JaTZTT0VOd2FCVWtMRlJKaFBfUmdQX3NYZlBBRDhxRGxBNl9MWkIzQ082YVdPcExzMXo2QmJqZVBOb0MtWU55U3htOF9iMERRTkx6ZjgtVU1mQ3FjNUlsM2tEV2E5VXVNNVQ4Rnk0emJ4alo?oc=5) | Headline via Google News (SMEStreet) | SMEStreet <sub>smestreet.in · via Google News</sub> | 7 Dec 06:51 | 1 | AI, Cloud | [Google News](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) |
+| 1 | [Leading US data center developers are increasingly turning to "behind-the-meter" power…](https://www.techmeme.com/261208/p8#a261208p8) | Martha Muir / Financial Times : Leading US data center developers are increasingly turning to… | Techmeme | 8 Dec 08:15 | 1 | Dev tools, Cloud +1 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 2 | [\[$\] A native API for Linux configuration: varlink + systemd](https://lwn.net/Articles/1107815/) | At Open Source Summit Europe 2026, held in Prague, Czechia in October, Lennart Poettering gave a… | LWN.net | 7 Dec 18:36 | 1 | Dev tools, Cloud | [LWN.net](https://lwn.net/headlines/rss) |
+| 3 | [Security updates for Monday](https://lwn.net/Articles/1112004/) | Security updates have been issued by AlmaLinux (389-ds-base, dnsmasq, fence-agents, firefox, freeradius… | LWN.net | 7 Dec 15:27 | 1 | Agents, Cloud +2 | [LWN.net](https://lwn.net/headlines/rss) |
+| 4 | [Kernel prepatch 7.4-rc6](https://lwn.net/Articles/1111669/) | The 7.4-rc6 kernel prepatch is out for testing. | LWN.net | 7 Dec 01:22 | 1 | Cloud | [LWN.net](https://lwn.net/headlines/rss) |
+| 5 | [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/) | Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting… | BleepingComputer | 7 Dec 23:15 | 1 | Cloud, Security +1 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
+| 6 | [Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026](https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/) | See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule… | EE Times | 7 Dec 21:30 | 1 | AI, Cloud +1 | [EE Times](https://www.eetimes.com/feed/) |
+| 7 | [Silicon 100: 20 AI Accelerator Startups to Watch in 2027](https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/) | Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download… | EE Times | 7 Dec 20:00 | 1 | AI, Cloud +1 | [EE Times](https://www.eetimes.com/feed/) |
+| 8 | [AWS is making Anthropic Claude available on-premises for the first time](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/) | By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into… | TechCrunch Enterprise | 2 Dec 15:00 | 1 | AI, Cloud +1 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
+| 9 | [Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) | AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will… | TechCrunch Enterprise | 1 Dec 18:45 | 1 | AI, Cloud +2 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
+| 10 | [I ditched Google Maps Timeline for a self-hosted app; the trade-offs surprised me](https://www.androidpolice.com/i-switched-from-google-maps-timeline-to-this-self-hosted-app-trade-offs-surprised-me/) | Dawarich has plenty of features complemented by enhanced privacy, but it has its drawbacks | Android Police | 8 Dec 01:00 | 1 | Cloud, Mobile +1 | [Android Police](https://www.androidpolice.com/feed/) |
 
 <details>
-<summary>Show 9 more</summary>
+<summary>Show 10 more</summary>
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [AWS introduces AI agents, Graviton5 instances, and Aurora scaling at re:Invent 2026](https://news.google.com/rss/articles/CBMijgJBVV95cUxPaVBBd2VUUTNCV1puQVlEWVZLZWx3WlhCMjdUYUhpNzg1MENNRWs2UmlyOWRCX2ladmZRNzVJRTdaZWhsTzg2cFJHRDh4dDRxTlRoeFpVXy1ORERGU2pJejRmZlh0S2dhWmJEam0zZnJqamxJcmFRZnZ2SC12NzBwSmV0TUNORTlNenp4dmlHN1ZLREhoUGdjb3QtZFFyYkxUeEcyVVJEUWJUbmlYdlNSWWtTNnZGUXhrVWEzSmp0WGx3QVVFZWNQNWFCeVVIVEhhLXBuNGowUUFkcVp4bi0wVWM5VU11VkpXQWxPckNkWEdrQ3hkS2NtU1BtX3o4YWJYYUZtZ29DMV9xcHBsQnfSAdcBQVVfeXFMUFV1Wk5QR3VCY0pJZ3lyVE9Gdm5qTll4S2lNeHBmbzAzeG5nZGxGZDJvM2p3NEtrRkRZZm5WUVlYcDZSdW1qNmloZ25iMzlfaWZ2QWZ4NC1CdHVCby14RF9Dd1FGZHJjNy1jdml4U2xqazNZenpneHlzZmdvd08xMXBQX3FYVi1mNGdlWER3WmI1VlNkVlU3Q092RURDR2p2U0YxMzFsVzIxOUwxbkxmakNZUmJpTG1OQ0xzbXJmTjZLa1VPUnZlR1lEWTZWME5RdmtXRm5BaHc?oc=5) | Headline via Google News (TechGig) | TechGig <sub>techgig.com · via Google News</sub> | 7 Dec 04:45 | 1 | AI, Agents +1 | [Google News](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) |
-| 12 | [AWS Unveils Greenlight to Check AI Agent Actions](https://news.google.com/rss/articles/CBMijAFBVV95cUxOTzdTT0tlX3JzTEdVMzdQcG44cHVSbUhMWGlkQ0ZvUk5hLTZPN2UybGZiOEgxT3FuZGc2Q0NxZGpFdGlRTS11cWhBRFZIZ1JRU3BMV2E4WmoxcmlvSUxjOXlkbkl3SHIyamRRbU56VE9hcXlmeXQyRmdJR0lzcnNEUkJ0ZWtYZTVDRy05bQ?oc=5) | Headline via Google News (Wisevoter) | Wisevoter <sub>wisevoter.com · via Google News</sub> | 7 Dec 04:23 | 1 | AI, Agents +1 | [Google News](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) |
-| 13 | [LG Uplus Teams Up with AWS to Integrate AI Development and Deployment, Cutting Time by 60%](https://news.google.com/rss/articles/CBMidkFVX3lxTE9wVkI4WHdDN1FZQ19CRXpLY1lEY1ZCZDExamc2cWJjMkJKU1lGNWtsWGk2Wm9TRUFRZUktalFqWk1nREpoYlVMLTNLUnB6NnRxU2ZvYXhRdmIwRjhSaU5Fa2ZIQ3VDZVh0M0xxVDhnRE40M3NjS2c?oc=5) | Headline via Google News (BigGo Finance) | BigGo Finance <sub>finance.biggo.com · via Google News</sub> | 7 Dec 03:35 | 1 | AI, Cloud | [Google News](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) |
-| 14 | [AWS moves beyond per-employee licences to agent-based AI pricing](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcmp2Ymk3ekVCVXloWl83NFBFWXhQOEVnTGdoSnMzdHZ3SGJRaGxBZ0JUQVZhbXNGMXdFbm1vYUVlbllqTGdDZ0xJZG42WXF0emVYbUFDUHBrSzA3dkVpT2J1eWtkNDg0OVV2NnpLcXVTeXJSM0VPR1VxZm9JWkxWMzZDMmMzZGVvOGZBUkt4Mnp1eEw0eTVkaEFVelJLcWYtSXJ2M2FWcTZscFNndEtCdnZJZV9jcEJDZUtRanF6d1plRUp0dXZJZmNfX3JpZ3FxNndEd3BsZm9HOElZR3otbg?oc=5) | Headline via Google News (The Economic Times) | The Economic Times <sub>m.economictimes.com · via Google News</sub> | 7 Dec 01:30 | 1 | AI, Agents +1 | [Google News](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) |
-| 15 | [Alibaba Cloud pulls CLI error prompt that told AI agents to hand over local developer data](https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ05ncnFkSmZMR2Qxc3N0ekJpaExTc3FRVnpYcUhfUkFzd1B3TU9CcTZjU01ZR2VraEhJUmJ1eHBETEJHd25VaFZWSzBPYTJrSUpjSzlLc3FzeDJZVHZya0hWYjJrOGdYYW1JSEdab1R6UGhmVG1pU2I5Nlc1SWo5R3ZNbTYwcW5GbU1FcV8wRlVIZ2RxLTg0UW1kbHU5aVZCSWhGNDNkeGo0UDJPLTAtYg?oc=5) | Headline via Google News (MLQ.ai) | MLQ.ai <sub>mlq.ai · via Google News</sub> | 6 Dec 21:12 | 1 | AI, Agents +2 | [Google News](https://news.google.com/search?q=Qwen+OR+%22Alibaba%22+AI+model&hl=en-US&gl=US&ceid=US%3Aen) |
-| 16 | [Import AI 483: Google's self-healing datacenter; autonomous electrical engineering; AI…](https://importai.substack.com/p/import-ai-483-googles-self-healing) | What else reaches back in time besides AI? | Import AI | 30 Nov 14:31 | 1 | AI, Cloud | [Import AI](https://importai.substack.com/feed) |
-| 17 | [Data Center Fears Spur 40% Cut to Neocloud Spending Outlook](https://www.bloomberg.com/news/articles/2026-12-07/ai-computing-neoclouds-set-to-spend-40-less-on-data-center-woes) | Neoclouds that supply artificial intelligence computing power to technology giants such as Microsoft Corp… | Bloomberg | 7 Dec 06:04 | 1 | AI, Cloud | [Bloomberg](https://feeds.bloomberg.com/technology/news.rss) |
-| 18 | [Permitting Reform Helps AI Buildout, Even With Tech Playing the Villain](https://www.theinformation.com/articles/permitting-reform-helps-ai-buildout-tech-playing-villain) | WASHINGTON—A band of unlikely allies who have spent years trying to get America to build big energy… | The Information | 7 Dec 02:01 | 1 | AI, Cloud +1 | [The Information](https://www.theinformation.com/feed) |
-| 19 | [How SoftBank Quietly Flipped a Megaspeed-Linked Data Center Firm](https://www.theinformation.com/articles/softbank-quietly-flipped-megaspeed-linked-data-center-firm) | Earlier this year, SoftBank Group acquired the U.S. corporate entity of SkyVault AI, a young data center… | The Information | 5 Dec 19:08 | 1 | AI, Cloud +1 | [The Information](https://www.theinformation.com/feed) |
+| 11 | [Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That…](https://blogs.nvidia.com/blog/grid-data-centers/) | The grid is built for rush hour. | NVIDIA blog | 4 Dec 00:41 | 1 | AI, Cloud +1 | [NVIDIA blog](https://blogs.nvidia.com/feed/) |
+| 12 | [Introducing training, model deployment, and observability capabilities for SageMaker…](https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/) | Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into… | AWS Machine Learning blog | 7 Dec 22:20 | 1 | AI, Cloud +1 | [AWS Machine Learning blog](https://aws.amazon.com/blogs/machine-learning/feed/) |
+| 13 | [How Commonwealth Bank of Australia built agentic data lineage](https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage/) | Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data… | AWS Machine Learning blog | 7 Dec 17:45 | 1 | AI, Agents +3 | [AWS Machine Learning blog](https://aws.amazon.com/blogs/machine-learning/feed/) |
+| 14 | [Phoenix AWS Quick User Group gets hands-on with agentic AI](https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/) | The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on… | AWS Machine Learning blog | 7 Dec 17:25 | 1 | AI, Agents +2 | [AWS Machine Learning blog](https://aws.amazon.com/blogs/machine-learning/feed/) |
+| 15 | [Tennessee Neighbors of an xAI Data Center Just Over the Mississippi Line Say Its Rumble…](https://news.google.com/rss/articles/CBMi2AJBVV95cUxNZGNiVUFLVTE2d0htSloxVWhjM0o4YVhJZm1KZ3JCa0RfNjBsc0JVOHFzTlcxMkFjLVE3RC1lanhrZ2Y3OHJjOUs1U05IUHFRN1M1SFdlbm5BMVRiMnlpN3I3QnB4ZHVYTEZuNTNPZGhBSi1yRTdfRzZic2QyMFQ2UlJkZnIxYnk1YkJJY1diQnYyYkJoeVI3Z3pSUURzbzlyRVNPSk54aXhnSmY4N2xzTENOVHFLOGdZNXZLcFVJclN0LUhVemJMMWp2SHUwQzl4Qm9udms2aGtvSzh5V3dTQmdrc3RmUEFXWFoxbWp5UFpZZWVldW54U29Lb2ZDa19pMHdxdXBHWkNWZjBia0VrWkFuRlNSakRTUk5jN09saW9xdm8yaGtxRkFJZUV0R3U1RUZxT0F0WEVWdUhJanRma3RGaWJmemhaYUxzZExLTVR4QjBLNF96Yw?oc=5) | Headline via Google News (NewsBreak: Local News & Alerts) | NewsBreak: Local News & Alerts <sub>newsbreak.com · via Google News</sub> | 7 Dec 18:50 | 1 | AI, Cloud | [Google News](https://news.google.com/search?q=%22xAI%22+Musk+AI&hl=en-US&gl=US&ceid=US%3Aen) |
+| 16 | [Neo Launches on AWS Marketplace, Adds Visibility Into AI Agents Built on Amazon Bedrock](https://news.google.com/rss/articles/CBMivgFBVV95cUxQYldZUEJZZFFfM0hyM0NmWDRnNEdvVjZGc2lrd29hSmNuRmFaQ21uaV9aTTQ0N2NPTWs2elRyTDVFd0pNQnNGMHZQdGt4WkpjVXF3OEFVdmJ3SXVfNFRFOWxKVnVoX2J2UVNfN2dxLVJUcW5aYlJINDVFUHlMS0c4VkFMOUJyYUExYXFZRUlEak5WaWhWRGJ2TEdFenJTbDBfOEdXT3k2SE5kU2xSd050a0N2X0dVWGtTUWtCd0hR?oc=5) | Headline via Google News (IT Business Net) | IT Business Net <sub>itbusinessnet.com · via Google News</sub> | 8 Dec 02:05 | 1 | AI, Agents +2 | [Google News](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) |
+| 17 | [Physical AI at AWS re:Invent 2026: the recap](https://news.google.com/rss/articles/CBMijAFBVV95cUxPaGdCOEk3WmxRbkNjNG40MnNUZ0FaWmNUaUtiYVpaX2FLTi1INE9EQ2dzMnhLSzFwaTNfYlo3MU5uQThYVFJxRlVIeEhlbWRTb2piSzRFcG8tWm1GY1pjZk80dmhBNjhnQzRpb1dXYndRRXRnZmJXN2tid0VuaUt0N0dzRDJzZlJ3bUVUUQ?oc=5) | Headline via Google News (Amazon Web Services (AWS)) | Amazon Web Services (AWS) <sub>aws.amazon.com · via Google News</sub> | 8 Dec 01:26 | 1 | AI, Cloud | [Google News](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) |
+| 18 | [Amazon stock initiated with Buy rating by Stifel on AWS growth, AI exposure](https://news.google.com/rss/articles/CBMizwFBVV95cUxPX3RnTlhpRGtQdUY0R0pFdVBtMXdNejhLTG9ONndQWUZ2eTJ5eVJ2MTJjZDVFcFFTcUlHRkxjYnhMNmpleWtJRDFHVXNSX1AzVk91eEt1UjF2bDZCVmY4MEtXM0lKMm5PNGMzYjlDQU1IY1k1czBIa2V5aXJyOC1pX3N6R3ZHd2FwSEh3N19xaU5VenF2UEFyaU13ZW82ZmJfdUVkYXU5WXBvbWp4cVhtcmtIMTlQdFU3ajEyRi1USGtJS0VEUFBReldNem5aclU?oc=5) | Headline via Google News (Investing.com) | Investing.com <sub>investing.com · via Google News</sub> | 7 Dec 22:45 | 1 | AI, Cloud +2 | [Google News](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) |
+| 19 | [AWS Brings HyperPod EKS Training and Deployment Into SageMaker Studio](https://news.google.com/rss/articles/CBMilgFBVV95cUxPSDNlNlJ1bXpFeWstRTE5S0diRFdoclhha3Z3RkZ3NlNZUVpsT1dLVi1QWjRWZ3lnQ2NYUzhXOGxRck9oR0FPREh5UHA5UU95YlBwejVjbmRHSGV5Tnl3YjZ5TDlic2VhaG9zTm5ONDZDNTgycEdGYVVzQ09IVmJfdFp4TXczSXdMZ1c5bEtLZlZYeVJWbHc?oc=5) | Headline via Google News (Unite.AI) | Unite.AI <sub>unite.ai · via Google News</sub> | 7 Dec 22:36 | 1 | AI, Cloud | [Google News](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) |
+| 20 | [Emaar signs Alibaba Cloud deal to speed AI and cloud overhaul](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNajdTQ0I5d1NreWxkeWMtZWFmdFlmajlNQm5FSFVFb1QtV3JVejJyRk9XREdKRkVHWS1VYllyNl9scHd1My1oSmhrbFVVQldPUUJkdW1YNVc3MWZaSEZTbl9udUVIR3RBRGpxSWFYVUdxSDYyelk5V01NczY5TFF1azdOQzhSa2FBNFV5d0d1NHdSMDYtU0dSQkNjdmV1SWotMEJNdHJKalk?oc=5) | Headline via Google News (Construction Week Online) | Construction Week Online <sub>constructionweekonline.com · via Google News</sub> | 8 Dec 07:37 | 1 | AI, Cloud | [Google News](https://news.google.com/search?q=Qwen+OR+%22Alibaba%22+AI+model&hl=en-US&gl=US&ceid=US%3Aen) |
+
+</details>
+
+<sub>4 more in today's archive.</sub>
+
+## Repositories
+
+| # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 56,795 | +2,852 today | +5.3% | C++ | MIT | 1 | AI, Cloud +2 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 33,202 | +582 today | +1.8% | TypeScript | Other | 1 | AI, Agents +4 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion models. | 82,245 | +483 today | +0.6% | Python | Apache-2.0 | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending?since=daily) |
+| 4 | [k3s-io/k3s](https://github.com/k3s-io/k3s) | Lightweight Kubernetes | 34,715 | +25 today | +0.1% | Go | Apache-2.0 | 1 | Cloud | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 5 | [flectar/mail](https://github.com/flectar/mail) | Built from the ground up for speed. | 3,279 | +270 today | +9.0% | Rust | AGPL-3.0 | 1 | Dev tools, Cloud +1 | [GitHub trending](https://github.com/trending?since=daily) |
+| 6 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 339 | new | — | Python | MIT · 2 mo old | 1 | AI, Dev tools +3 | [GitHub](https://github.com/topics/fintech) |
+| 7 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | The cross-harness, self-improving memory layer for AI agents. | 4,214 | +68 today | +1.6% | Go | MIT | 1 | AI, Agents +5 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 8 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP… | 651 | +40 today | +6.5% | Rust | MIT | 1 | Dev tools, Cloud +2 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 9 | [techschool/simplebank](https://github.com/techschool/simplebank) | Backend master class: build a simple bank service in Go | 6,867 | +23 today | +0.3% | Go | MIT | 1 | Dev tools, Cloud +1 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 10 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 | new | — | — | Other · 47 d old | 1 | Dev tools, Cloud +4 | [GitHub](https://github.com/topics/bioinformatics) |
+
+<details>
+<summary>Show 3 more</summary>
+
+| # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | [upscayl/upscayl](https://github.com/upscayl/upscayl) |  Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows. | 53,995 | +145 today | +0.3% | TypeScript | AGPL-3.0 | 1 | AI, AI media +2 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
+| 12 | [helm/helm](https://github.com/helm/helm) | The Kubernetes Package Manager | 30,634 | +17 today | +0.1% | Go | Apache-2.0 | 1 | Dev tools, Cloud | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 13 | [laurent22/joplin](https://github.com/laurent22/joplin) | Joplin - the privacy-focused note taking app with sync capabilities for Windows, macOS, Linux, Android and… | 57,519 | +22 today | +0.0% | TypeScript | Other | 1 | Dev tools, Cloud +3 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
 
 </details>
 
@@ -61,97 +90,85 @@ Infrastructure, containers, CI/CD, self-hosting, outages and operations.
 
 | # | Image | Why it matters | Pulls | Stars | Updated | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [memcached](https://hub.docker.com/_/memcached) | Free & open source, high-performance, distributed memory object caching system. | 13.5B | 2,480 | 5 Dec 09:34 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 2 | [redis](https://hub.docker.com/_/redis) | Redis is the world’s fastest data platform for caching, vector search, and NoSQL databases. | 11.9B | 13,640 | 5 Dec 13:06 | 1 | Cloud, Data | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 3 | [python](https://hub.docker.com/_/python) | Python is an interpreted, interactive, object-oriented, open-source programming language. | 9.8B | 10,560 | 6 Dec 21:07 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 4 | [ruby](https://hub.docker.com/_/ruby) | Ruby is a dynamic, reflective, object-oriented, general-purpose, open-source programming language. | 1.6B | 2,411 | 7 Dec 05:57 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 5 | [wordpress](https://hub.docker.com/_/wordpress) | The WordPress rich content management system can utilize plugins, widgets, and themes. | 1.5B | 5,898 | 5 Dec 13:19 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 6 | [tomcat](https://hub.docker.com/_/tomcat) | Apache Tomcat is an open source implementation of the Java Servlet and JavaServer Pages technologies | 836.3M | 3,770 | 5 Dec 17:34 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 7 | [maven](https://hub.docker.com/_/maven) | Apache Maven is a software project management and comprehension tool. | 798.5M | 1,675 | 5 Dec 17:29 | 1 | Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 8 | [buildpack-deps](https://hub.docker.com/_/buildpack-deps) | A collection of common build dependencies used for installing various modules, e.g., gems. | 267M | 689 | 5 Dec 16:20 | 1 | Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 9 | [perl](https://hub.docker.com/_/perl) | Perl is a high-level, general-purpose, interpreted, dynamic programming language. | 257.1M | 478 | 6 Dec 10:39 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 10 | [drupal](https://hub.docker.com/_/drupal) | Drupal is an open source content management platform powering millions of websites and applications. | 212.5M | 1,088 | 5 Dec 17:00 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 1 | [postgres](https://hub.docker.com/_/postgres) | The PostgreSQL object-relational database system provides reliability and data integrity. | 13.1B | 15,069 | 8 Dec 08:10 | 1 | Cloud, Data | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 2 | [python](https://hub.docker.com/_/python) | Python is an interpreted, interactive, object-oriented, open-source programming language. | 9.8B | 10,561 | 8 Dec 06:11 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 3 | [mysql](https://hub.docker.com/_/mysql) | MySQL is a widely used, open-source relational database management system (RDBMS). | 5.3B | 16,204 | 8 Dec 03:03 | 1 | Dev tools, Cloud +1 | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 4 | [httpd](https://hub.docker.com/_/httpd) | The Apache HTTP Server Project | 4.8B | 4,935 | 8 Dec 05:52 | 1 | Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 5 | [docker](https://hub.docker.com/_/docker) | Docker in Docker! (commonly known as "dind") | 3.7B | 2,755 | 8 Dec 08:07 | 1 | Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 6 | [traefik](https://hub.docker.com/_/traefik) | Traefik, The Cloud Native Edge Router | 3.6B | 3,683 | 8 Dec 00:11 | 1 | Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 7 | [openjdk](https://hub.docker.com/_/openjdk) | Pre-release / non-production builds of OpenJDK | 2.6B | 4,127 | 8 Dec 03:24 | 1 | Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 8 | [ruby](https://hub.docker.com/_/ruby) | Ruby is a dynamic, reflective, object-oriented, general-purpose, open-source programming language. | 1.6B | 2,411 | 8 Dec 06:01 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 9 | [wordpress](https://hub.docker.com/_/wordpress) | The WordPress rich content management system can utilize plugins, widgets, and themes. | 1.5B | 5,898 | 8 Dec 07:19 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 10 | [php](https://hub.docker.com/_/php) | While designed for web development, the PHP scripting language also provides general-purpose use. | 1.4B | 7,892 | 8 Dec 08:05 | 1 | Cloud, Web | [Docker Hub](https://hub.docker.com/search?badges=official) |
 
 <details>
 <summary>Show 2 more</summary>
 
 | # | Image | Why it matters | Pulls | Stars | Updated | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [rust](https://hub.docker.com/_/rust) | Rust is a systems programming language focused on safety, speed, and concurrency. | 192.3M | 1,145 | 7 Dec 05:45 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 12 | [gcc](https://hub.docker.com/_/gcc) | The GNU Compiler Collection is a compiling system that supports several languages. | 33.9M | 901 | 6 Dec 03:18 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 11 | [sonarqube](https://hub.docker.com/_/sonarqube) | Official images for SonarQube, code analysis tool for code quality and security | 1.2B | 2,567 | 7 Dec 23:52 | 1 | Cloud, Security | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 12 | [haproxy](https://hub.docker.com/_/haproxy) | HAProxy - The Reliable, High Performance TCP/HTTP Load Balancer | 1.1B | 2,020 | 8 Dec 06:57 | 1 | Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
 
 </details>
-
-## Repositories
-
-| # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 54,820 | +1,170 today | +2.2% | C++ | MIT | 1 | AI, Cloud +2 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [Infisical/infisical](https://github.com/Infisical/infisical) | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 32,734 | +702 today | +2.2% | TypeScript | Other | 1 | AI, Agents +4 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 339 | new | — | Python | MIT · 2 mo old | 1 | AI, Dev tools +3 | [GitHub](https://github.com/topics/fintech) |
-| 4 | [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a… | 9,831 | +20 today | +0.2% | Go | AGPL-3.0 | 1 | AI, Dev tools +3 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 5 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Local UI to run and train LLMs and diffusion models. | 81,797 | +476 today | +0.6% | Python | Apache-2.0 | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending?since=daily) |
-| 6 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code… | 3,700 | +357 today | +10.7% | TypeScript | MIT | 1 | Agents, Dev tools +4 | [GitHub trending](https://github.com/trending?since=daily) |
-| 7 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 | new | — | — | Other · 46 d old | 1 | Dev tools, Cloud +4 | [GitHub](https://github.com/topics/bioinformatics) |
-| 8 | [henrygd/beszel](https://github.com/henrygd/beszel) | Lightweight server monitoring with historical data, docker stats, and alerts. | 27,928 | +21 today | +0.1% | Go | MIT | 1 | Cloud | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 9 | [jaegertracing/jaeger](https://github.com/jaegertracing/jaeger) | CNCF Jaeger, a Distributed Tracing Platform | 23,491 | +3 today | +0.0% | Go | Apache-2.0 | 1 | Cloud | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 10 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one… | 5,160 | +81 today | +1.6% | TypeScript | AGPL-3.0 | 1 | AI, Agents +4 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
 
 ## Incidents
 
 | # | Incident | Service | Components | Impact | Status | Started | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Elevated R2 errors in Tel Aviv region](https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi) | Cloudflare | R2 | minor | resolved | 6 Dec 20:09 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 2 | [Elevated R2 errors for buckets in Western North America](https://www.cloudflarestatus.com/incidents/nkg8k3b47m44) | Cloudflare | R2 | minor | resolved | 5 Dec 22:28 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 3 | [Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM](https://www.cloudflarestatus.com/incidents/u03uuo520xhp) | Cloudflare | Pages, Workers Builds, Workflows | minor | resolved | 5 Dec 15:08 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 4 | [Elevated R2 error rates in Dar es Salaam](https://www.cloudflarestatus.com/incidents/hy3lj647bygg) | Cloudflare | Dar es Salaam, Tanzania - (DAR), R2 | minor | resolved | 5 Dec 16:58 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 5 | [Workers for Platforms deploy errors in Wrangler](https://www.cloudflarestatus.com/incidents/8xps7rlanp4j) | Cloudflare | Workers | minor | resolved | 4 Dec 23:39 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 6 | [Network Performance Issues in Helsinki](https://www.cloudflarestatus.com/incidents/2t8v134lo6g8) | Cloudflare | Helsinki, Finland - (HEL) | minor | resolved | 4 Dec 22:07 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 7 | [Elevated R2 latency for North America region](https://www.cloudflarestatus.com/incidents/9g6zesv79jq6) | Cloudflare | R2 | minor | resolved | 4 Dec 16:36 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 8 | [Cloudflare Observability Dashboard / API](https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx) | Cloudflare | Dashboard, API | minor | resolved | 4 Dec 13:52 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 9 | [Network Performance Issues in Western North America](https://www.cloudflarestatus.com/incidents/7a387ufsxmo3) | Cloudflare | Network | minor | resolved | 4 Dec 11:30 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 1 | [Disruption with GitHub Actions](https://stspg.io/cnznxb68y8n8) | GitHub | Actions, Pages | critical | resolved | 7 Dec 20:29 | 1 | Cloud | [GitHub status](https://www.githubstatus.com) |
+| 2 | [Stream Subscription Update Issue](https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1) | Cloudflare | Stream, Subscriptions | minor | resolved | 7 Dec 21:20 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 3 | [Degraded R2 download performance in Western North America](https://www.cloudflarestatus.com/incidents/wwzyc199f9ae) | Cloudflare | R2 | minor | resolved | 7 Dec 19:20 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 4 | [Cloudflare Network Interconnect Performance Issues](https://www.cloudflarestatus.com/incidents/sx0zydi694sa) | Cloudflare | Paris, France - (CDG) | minor | resolved | 7 Dec 17:12 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 5 | [Elevated R2 errors in Tel Aviv region](https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi) | Cloudflare | R2 | minor | resolved | 6 Dec 20:09 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 6 | [Elevated R2 errors for buckets in Western North America](https://www.cloudflarestatus.com/incidents/nkg8k3b47m44) | Cloudflare | R2 | minor | resolved | 5 Dec 22:28 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 7 | [Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM](https://www.cloudflarestatus.com/incidents/u03uuo520xhp) | Cloudflare | Pages, Workers Builds, Workflows | minor | resolved | 5 Dec 15:08 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 8 | [Elevated R2 error rates in Dar es Salaam](https://www.cloudflarestatus.com/incidents/hy3lj647bygg) | Cloudflare | Dar es Salaam, Tanzania - (DAR), R2 | minor | resolved | 5 Dec 16:58 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
 
 ## Discussions
 
 | # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Show HN: Opsh – A terminal AI assistant for Linux servers over SSH](https://opsh.dev/) | Link to opsh.dev | 30 | 17 | 2 pts/h | [open](https://news.ycombinator.com/item?id=50785564) | 1 | AI, Dev tools +1 | [Hacker News](https://news.ycombinator.com/show) |
-| 2 | [Show HN: Plays – a video player for macOS and Linux that gets HDR right](https://github.com/velocityzen/Plays) | Link to github.com | 11 | 0 | 1 pts/h | [open](https://news.ycombinator.com/item?id=50788153) | 1 | Cloud | [Hacker News](https://news.ycombinator.com/show) |
-| 3 | [Ask HN: What apps are not preinstalled with standard Linux distros, but should?](https://news.ycombinator.com/item?id=50783800) | Discussion thread on HN | 3 | 4 | 0 pts/h | [open](https://news.ycombinator.com/item?id=50783800) | 1 | Cloud | [Hacker News](https://news.ycombinator.com/ask) |
-| 4 | [Were Nov outages insider companies updating cryptography?](https://news.ycombinator.com/item?id=50782906) | Discussion thread on HN | 13 | 3 | 1 pts/h | [open](https://news.ycombinator.com/item?id=50782906) | 1 | Cloud, Security +1 | [Hacker News](https://news.ycombinator.com/ask) |
-
-## Packages
-
-| # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [cortexa-aws-healthlake](https://crates.io/crates/cortexa-aws-healthlake) | AWS HEALTHLAKE service client and resource abstractions for cortexa-rust-aws. | crates.io | `0.1.0` | — dl/90d | 7 Dec | pre-1.0 | 1 | Dev tools, Cloud +1 | [crates.io](https://crates.io/) |
-| 2 | [cortexa-aws-health](https://crates.io/crates/cortexa-aws-health) | AWS HEALTH service client and resource abstractions for cortexa-rust-aws. | crates.io | `0.1.0` | — dl/90d | 7 Dec | pre-1.0 | 1 | Dev tools, Cloud +1 | [crates.io](https://crates.io/) |
-| 3 | [greennode](https://crates.io/crates/greennode) | Unofficial AWS-style command-line tool for GreenNode, formerly VNG Cloud | crates.io | `0.5.0` | 17 dl/90d | 7 Dec | pre-1.0 | 1 | Dev tools, Cloud | [crates.io](https://crates.io/) |
+| 1 | [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) | Link to openwall.com | 552 | 127 | 54 pts/h | [open](https://news.ycombinator.com/item?id=50800677) | 1 | Cloud | [Hacker News](https://news.ycombinator.com/) |
+| 2 | [Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows](https://postbirdapp.com/) | Link to postbirdapp.com | 49 | 10 | 9 pts/h | [open](https://news.ycombinator.com/item?id=50803342) | 1 | Cloud, Data | [Hacker News](https://news.ycombinator.com/show) |
+| 3 | [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) | Link to techcrunch.com | 205 | 98 | 37 pts/h | [open](https://news.ycombinator.com/item?id=50803268) | **2** <sub>Hacker News, TechCrunch</sub> | Cloud, Security | [Hacker News](https://news.ycombinator.com/) |
+| 4 | [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) | Link to orca.security | 236 | 71 | 24 pts/h | [open](https://news.ycombinator.com/item?id=50800830) | 1 | Cloud | [Hacker News](https://news.ycombinator.com/) |
+| 5 | [Ask HN: What Are All the Datacenters For?](https://news.ycombinator.com/item?id=50793800) | Discussion thread on HN | 3 | 8 | 0 pts/h | [open](https://news.ycombinator.com/item?id=50793800) | 1 | Cloud | [Hacker News](https://news.ycombinator.com/ask) |
 
 ## Posts
 
 | # | Post | Tags | Engagement | Author | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Intel Xe3 vs Apple M2 bfloat16 gap](https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/) | #ai, #hardware, #linux | 21 score · 5 comments | — | 1 | AI, Cloud +2 | [Lobsters](https://lobste.rs/) |
-| 2 | [I swapped nginx for Caddy and lost my access log without noticing](https://dev.to/alexgeorgiev17/i-swapped-nginx-for-caddy-and-lost-my-access-log-without-noticing-2d94) | #nginx, #caddy, #devops | 12 reactions · 13 comments | Alex Georgiev | 1 | Cloud | [Dev.to](https://dev.to/top/day) |
-
-## Releases
-
-| # | Project | Release | Stage | Published | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | [v1.38.0-rc.0](https://github.com/kubernetes/kubernetes/releases/tag/v1.38.0-rc.0) | pre-release | 4 Dec 17:19 | 1 | Cloud | [GitHub releases](https://github.com/) |
-| 2 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [dotnet-1.83.0](https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.83.0) | stable | 4 Dec 21:20 | 1 | AI, Cloud | [GitHub releases](https://github.com/) |
+| 1 | [Unprivileged Linux TCP port hijack (CVE-2026-143532)](https://agus.red/writeups/tcp-port-hijack/) | #linux, #security | 11 score · 3 comments | — | 1 | Cloud, Security | [Lobsters](https://lobste.rs/) |
+| 2 | [Security incident follow-up](https://hex.pm/blog/security-incident-follow-up) | #elixir, #erlang, #gleam | 26 score · 1 comments | — | 1 | Cloud, Security | [Lobsters](https://lobste.rs/) |
+| 3 | [Who Tests the Tests? Building an Open Source Test Quality Analyzer](https://dev.to/m4rri4nne/who-tests-the-tests-building-an-open-source-test-quality-analyzer-1hm4) | #testing, #opensource, #ai | 33 reactions · 3 comments | Alicia Marianne Gonçalves | 1 | AI, Dev tools +1 | [Dev.to](https://dev.to/top/day) |
 
 ## Papers
 
 | # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [DriftKaller: Drift-Aware PoC Migration to Downstream Linux Kernels](https://arxiv.org/abs/2612.07666) | Downstream Linux kernels inherit upstream vulnerabilities. | Kun Hu, Nan Yang +10 | cs.SE · new | preprint | 1 | Dev tools, Cloud +1 | [arXiv](https://arxiv.org/) |
+| 1 | [Evaluation of a Cross-Domain SSL-Pretrained Point-Cloud Encoder on Aerial LiDAR](https://arxiv.org/abs/2612.10974) | Each point-cloud domain still gets its own model, trained from scratch on its own labels. | Nischal Singh | cs.CV · new | preprint | 1 | AI, Cloud +1 | [arXiv](https://arxiv.org/) |
+| 2 | [DARL-Pack: Dual-Attention Reinforcement Learning for Online 3D Bin Packing in Robotic…](https://arxiv.org/abs/2612.10919) | The three-dimensional bin packing problem (3D-BPP) seeks to pack boxes into a container to maximize volume… | Beomjoon Lee, Wook Ko +1 | cs.RO · new | preprint | 1 | Cloud, Robotics | [arXiv](https://arxiv.org/) |
+| 3 | [Accelerated biological ageing precedes epilepsy: a multi-omics cohort study in UK…](https://doi.org/10.64898/2026.12.03.26369315) | Epilepsy incidence rises in later life and is associated with brain atrophy and premature mortality. | Westarp, P. W., Schubert, K. M. +5 | medRxiv · neurology · new | preprint | 1 | Cloud, Health | [bioRxiv and medRxiv](https://www.biorxiv.org/) |
 
-## Topics
+## Releases
 
-| # | Topic | Context | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- |
-| 1 | [Data center ballot measures](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a56eadca42c5) | Voters weighed local data center proposals as Gina Hinojosa calls for a Texas moratorium. | 1 | Cloud | [Bluesky](https://bsky.app/) |
+| # | Project | Release | Stage | Published | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | [v1.17.3](https://github.com/hashicorp/terraform/releases/tag/v1.17.3) | stable | 7 Dec 15:06 | 1 | Cloud | [GitHub releases](https://github.com/) |
+| 2 | [grafana/grafana](https://github.com/grafana/grafana) | [@grafana/plugin-compat@0.13.2](https://github.com/grafana/grafana/releases/tag/%40grafana%2Fplugin-compat%400.13.2) | stable | 7 Dec 10:57 | 1 | Dev tools, Cloud | [GitHub releases](https://github.com/) |
+| 3 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [dotnet-1.83.0](https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.83.0) | stable | 4 Dec 21:20 | 1 | AI, Cloud | [GitHub releases](https://github.com/) |
 
-<sub>Every figure comes from the linked source, fetched 08:11 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+## Packages
+
+| # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [cortexa-aws-migrationhuborchestrator](https://crates.io/crates/cortexa-aws-migrationhuborchestrator) | AWS MIGRATIONHUBORCHESTRATOR service client and resource abstractions for cortexa-rust-aws. | crates.io | `0.1.0` | — dl/90d | 8 Dec | pre-1.0 | 1 | Dev tools, Cloud | [crates.io](https://crates.io/) |
+| 2 | [hatchling-core](https://crates.io/crates/hatchling-core) | Shared foundation for hatchling binaries: identity types, protocol framing, and kernel peer credentials | crates.io | `0.10.0` | 2.6k dl/90d | 8 Dec | pre-1.0 | 1 | Dev tools, Cloud | [crates.io](https://crates.io/) |
+
+## Product launches
+
+| # | Product | Why it matters | Posted by | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | [OpenBase by Afterfault](https://www.producthunt.com/products/openbase-by-afterfault) | Browser infrastructure for AI agents | Yashas Gunderia | 1 | AI, Agents +2 | [Product Hunt](https://www.producthunt.com/) |
+
+<sub>Every figure comes from the linked source, fetched 08:17 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
