@@ -4,9 +4,9 @@
 
 **Who it is for:** developers and maintainers, AI engineers and researchers, founders and product people, investors and analysts, security teams, and anyone who wants the day's tech and market news without opening forty tabs.
 
-[![Last commit](https://img.shields.io/github/last-commit/mjmirza/awesome-trending)](https://github.com/mjmirza/awesome-trending/commits/main) [![License](https://img.shields.io/badge/License-OpenRoots_ORA_2.3-2ea44f)](LICENSE) [![Sources](https://img.shields.io/badge/sources_live_today-174%2F179-informational)](#sources) [![Industries](https://img.shields.io/badge/industries_with_items-23%2F23-blueviolet)](#map)
+[![Last commit](https://img.shields.io/github/last-commit/mjmirza/awesome-trending)](https://github.com/mjmirza/awesome-trending/commits/main) [![License](https://img.shields.io/badge/License-OpenRoots_ORA_2.3-2ea44f)](LICENSE) [![Sources](https://img.shields.io/badge/sources_live_today-176%2F179-informational)](#sources) [![Industries](https://img.shields.io/badge/industries_with_items-23%2F23-blueviolet)](#map)
 
-**7 December 2026** · snapshot at 08:11 Europe/Berlin (UTC+1) · 174/179 sources answered · 1142 distinct items today
+**8 December 2026** · snapshot at 08:17 Europe/Berlin (UTC+1) · 176/179 sources answered · 1201 distinct items today
 
 **Read it in this order:** 30 seconds → what's shaking the market → since yesterday → top signals → month → AI labs → your industry. Everything else is folded.
 
@@ -20,17 +20,17 @@
 
 ## Today in 30 seconds
 
-- **Biggest story:** [Wall Street's 23-Hour Trading Day Gets Underway in Asia](https://www.bloomberg.com/news/videos/2026-12-07/the-china-show-12-7-2026-video) — carried by 4 outlets (New York Times, Bloomberg, BBC, Financial Times).
-- **Most stars today:** [RinDig/icm-architect](https://github.com/RinDig/icm-architect) — Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent… (+2,723 today, +55.2%).
-- **On the most sources:** [TechCrunch Mobility: Motional CEO on Zoox, AI, and…](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/) — 3 sources (TechCrunch, TechCrunch Transportation, Google News).
-- **Top on Hacker News:** [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) — 896 pts · 298 comments.
-- **US markets (last close published on FRED):** S&P 500 7,405.98 (+0.06%, 2026-12-03), Nasdaq Composite 24,186.78 (-2.37%, 2026-12-04).
-- **Most upvoted paper:** [CodeV: Taming Video Generation via Agentic Coding](https://huggingface.co/papers/2612.07890) — 31 upvotes.
+- **Biggest story:** [Tesla under pressure to find new growth driver as SpaceX merger talks hit wall](https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html) — carried by 12 outlets (CNBC, New York Times, TechCrunch Transportation, TechCrunch +8).
+- **Most stars today:** [Niko1221/Strata](https://github.com/Niko1221/Strata) — Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. (+2,852 today, +5.3%).
+- **On the most sources:** [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/) — 2 sources (Hacker News, Lobsters).
+- **Top on Hacker News:** [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — 875 pts · 94 comments.
+- **US markets (last close published on FRED):** S&P 500 7,222.54 (-1.02%, 2026-12-07), Nasdaq Composite 23,826.04 (-1.49%, 2026-12-07).
+- **Most upvoted paper:** [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429) — 123 upvotes.
 - **Newest hosted model:** [Tinsel Alpha](https://openrouter.ai/stealth/tinsel-alpha) — $0 in / $0 out per 1M · 1M ctx.
-- **Exploited in the wild:** CISA added 3 on 2026-12-04 (PingIDM (2 CVEs), Azure API Management); 24 in 14 days.
-- **Crypto:** [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) at $48,174.00 (+10.9% in 24 h, -19.9% in 7 d).
-- **Tech on X:** [Bitcoin](https://x.com/search?q=Bitcoin) (209,923 posts, Germany list).
-- **Next launch:** [Falcon 9 Block 5 \| OneWeb 21](https://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/) — NET 7 Dec 16:50 · Go.
+- **Exploited in the wild:** CISA added 1 on 2026-12-07 (Exchange Server); 23 in 14 days.
+- **Crypto:** [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) at $47,435.00 (-1.4% in 24 h, -21.2% in 7 d).
+- **Tech on X:** [Bitcoin](https://x.com/search?q=Bitcoin) (170,279 posts, Germany list).
+- **Next launch:** [Long March 4B \| Unknown Payload](https://ll.thespacedevs.com/2.2.0/launch/269aaac7-1875-4fd8-88df-dadfdea16c50/) — NET 10 Dec 00:25 · Go.
 
 <a id="shaking"></a>
 
@@ -40,16 +40,16 @@ The biggest stories of the last 36 hours across tech, innovation and the economy
 
 | # | Story | Why it matters | Outlets | Read it at | Industry | Latest |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Wall Street's 23-Hour Trading Day Gets Underway in Asia](https://www.bloomberg.com/news/videos/2026-12-07/the-china-show-12-7-2026-video) | “Bloomberg: The China Show” is your definitive source for news and analysis on the world's second-biggest economy. | **4** <sub>New York Times, Bloomberg, BBC, Financial Times</sub> | [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-07/the-china-show-12-7-2026-video) · [BBC](https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss) · [Financial Times](https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1) | Markets, Fintech | 7 Dec 08:01 |
-| 2 | [OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate…](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/) | OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies. | **4** <sub>TechCrunch, Decrypt, Anthropic, The Information</sub> | [TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/) · [Decrypt](https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai) · [Anthropic](https://www.anthropic.com/news/joint-statement-cryptography) | AI, Security | 6 Dec 12:37 |
-| 3 | [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) | We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. | **4** <sub>The Verge, PhoneArena, KarloBag.eu, NeoTeo</sub> | [The Verge](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) · [PhoneArena](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZkFoRVpudmtTNlZfcWdvY21OUm1PVTEyZ1EtX0pqempoVkRQcmFGUG55RWdFd2p6TFdIMy02QlJ3MlhtQkdLX2tlMFBtb3dvSWhPSVhnUkw1cXVMY1ByZE1UeWc3V1I4X3Y2MnhKU19mVVpjS2JFUDdpenBXMmV0bWhCTnh1d1V0UE1wallmSjZRQWxQUzV2YWRIUDVTbGVNb25TTUk5aGZreUZCQkdNQ0l6c3c0M1U5QVRkM21HNWRYTmlpS0hVUg?oc=5) · [KarloBag.eu](https://news.google.com/rss/articles/CBMivgFBVV95cUxOREJaUFFCSlVVQlJiak96RXhyWFdodFliZEIwZnl6eTNXejdxZm1VNlk2MkhlLTBWR2NGTzBxTXJ2a0dXTjc5YTlSNHFmc1RVOEZPVkFhY2tlSHltQzU5cHZQXzFfYTEwLW4zUFY5OUZoREdjdU1laE5tRmZGaTFMQzJoVFBVTHIzLXJlanVQbklrRHB4WnpqZVlhOHZQamhCTnFzQ2ozZ2VUcVZFcEQweTcyWE5kY1BObFJFX0dR?oc=5) | AI, Agents | 6 Dec 22:53 |
-| 4 | [Microsoft Copilot Limits: Weekly Usage Caps for Premium and Pro Subscribers, Extra…](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSk5IS0pJYjJLUm9GZlM4V29GSE5pMV9vZmVJT09oYWNyb0JTUmRoak00b1dRcjNzVklXNlhrUElmQlRaT0NZX09fYm5pYlVubU53cXZyNFVZX2h4THpMN012MjZDTVIyS09uVkkyMHljcXpkelJjRnRMZDRQOFZaVGlmbWU4OWkyVmFqTzMyMHY0RTktMFow?oc=5) | — | **4** <sub>Livemint, theopenpress.in, The Times of India, NewsBytes</sub> | [theopenpress.in](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSk5IS0pJYjJLUm9GZlM4V29GSE5pMV9vZmVJT09oYWNyb0JTUmRoak00b1dRcjNzVklXNlhrUElmQlRaT0NZX09fYm5pYlVubU53cXZyNFVZX2h4THpMN012MjZDTVIyS09uVkkyMHljcXpkelJjRnRMZDRQOFZaVGlmbWU4OWkyVmFqTzMyMHY0RTktMFow?oc=5) · [The Times of India](https://news.google.com/rss/articles/CBMi9gJBVV95cUxNcG9GUE56LWJsZXFKZDVNdkRfaHJUUmNXNkNxTmFhekVXc0Z3WHY5SUJYMDJfcXdXa0RfdW5MVWE3MEtjcWp2aEp5RHlrOVF5SEJPMTJpWFpkNUdDUUhmRllSQ0xmaGtOQy1YREprVmhyUTFJLWtNVlRSR0FFWjFEUVQ1WlhkankzMUlKVUNMZkZZNjRNVGlqd3ctSkR0Rlc1MFFaUzFtU3hiQ0NSNGQ3RllUUng0VWxJS2JIOW11YmFtaUFvbTVVMzdyRjBaX0FNYWV2anVCdXkwLWpZS2lXR3VtNDFJa1lYUUpIaDJyOHRKVmNBekxtc01qTXlpVDF4dTNRMExMWl9SS2ljY3JJaGlPd3ZzeGFYUVNCYWY1c20yLU95SFBHckMxb1FmZ0lGZlZIeU1PWVRndkJ1UnNMMENrZS1hRFVIaEF2LTJoR05ZbzZydEh5ZktxdkpjeHozWVJPdzhTTWgxVElMMVo2R0JKckV1d9IB-wJBVV95cUxPOU51Y0JpcUo4VGtFTEVHeEY3T2tyVEtBLWRfN1Ryc3BUeTNvZzdiWDg1OGZ0YWxwMDNDQ1RCTF8zVElVODA3TWwxRklwNUxET1oteWlqd2daVldVWG91NkJBNHB2V3laZ0Rfb3IxZEstMGJWcXhlenlpeWxFN1hWTUhXTjlXeEhFY29CVk1nT2dYZ3VYOHpkN3AxQVQ2aG5tb2E3UlNHX1VpMmVpRjMxWmMwN0pQRnVrN002OTh0TkxTWlR6a1QxbmVFaUR0S0FBM3Mza3VMeW83dTgtM0RkTVJ3T1RrdDBOSURoLTRHMzc0enJIVG9PM0ttVWRnSDZsQjhmMzBnNmgxZlFqRmxaSGhabHYtOE5VMks0RVNLRkVuWElqX0NCT0k5NnlESl93QlY0LW5FQTBuNnlRX3p4SkxnLUhCd3BtX1lNR2VuOEsyVVU5QTY2WDRzNG9JUXZkS28xR3R1cng0bU9JRlFMcDJEd0RlWTQ3UDM4?oc=5) · [Livemint](https://news.google.com/rss/articles/CBMigwJBVV95cUxNSTFmQ3N1UGJSN053MWdESTFvTFdHUWVzcFlla0FJaThEcEp1NmFTRnRFUXZuVTlVOUZ5V0ZiVV8ydEpNQWQ3cUxEU2stZ3JaWHgwTG5EelpYUFR0ajZ5Q2U4d1BSX1lBUjNNcGhhWFE4R191R1pvZ3B3NVlaM0xVUWZsVXVkUVVPQ0lyTC1oSHZPUlRNTnFMMnVKMF9OdzhIUGJXcU1FRGhJMVVCMWxHTjVodlF1VF9Hd0ZhLW9BdEsyVmw0ZzhzdzZfcFFRNkdGcXhseUg3TDZsRHJ5WjJwQXdTeFE3blRFcld6OUVmN3VLMWhUS3pMU3lRQnlXS3A2LV9Z0gGIAkFVX3lxTE9vWmIydnRoSnhCV1RnLTFLeTlVWFU1TktMQkU4a3ZIVlVUeVl1UDgtUDVGNWFkeE1KeDZLZEd2TWlNeWNTNldsS2lkTUdJR1ZPU0VoalNweXlvSkZUNkkxdHNqSU5mVURhd1FEMzdCbjlPaHBLRjRfUDctbTluTE9EMnBpWG1XcnVRVzlRcU9LZzVkQURwZmhpUnpxaFgwSzQweXNvUHdsa2I0TDN0eTFkR3kzR0RVeV9aQVozclJ2RndVMXZDQV9HZnVYSmRQb19CY3dpVUI3cnB3VldkQkVEcGRxXzI3UWpzV3pUdkxIeENEZEdtNllpaXVhUGpuLUJiS0Z2OURWNQ?oc=5) | AI, SaaS | 7 Dec 07:15 |
-| 5 | [Veterans of Foreign Wars & Meta AI Glasses Donation Event](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZsbUhYQ25GQ0pRNHNadS1KdmhYMXJTUHNXbDQ2X0t2bkxtcS15RnJHN2tJbC1WZC1uLXNEOVZ0VTIybmdvMms0c3ZOVTJSRDhaZ25VVy1RTVdRcmVTVGJDTHlNd0sybkdLNUk5UHBRWFl5dk51NF9aSTI5b2xqdkFubDJCaGxScW83T0xFRURlOW83RldNZko1TjJoTXNnc1BPQnFVUkNmeEtBV3pjSy1KUWgzM2pscDNXWjRhOGMtWWpVbkotM0hrVHUyTFBNTWc?oc=5) | — | **4** <sub>The Killeen Daily Herald, Rutland Herald, Go Skagit, chronicleonline.com</sub> | [The Killeen Daily Herald](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVUZsbUhYQ25GQ0pRNHNadS1KdmhYMXJTUHNXbDQ2X0t2bkxtcS15RnJHN2tJbC1WZC1uLXNEOVZ0VTIybmdvMms0c3ZOVTJSRDhaZ25VVy1RTVdRcmVTVGJDTHlNd0sybkdLNUk5UHBRWFl5dk51NF9aSTI5b2xqdkFubDJCaGxScW83T0xFRURlOW83RldNZko1TjJoTXNnc1BPQnFVUkNmeEtBV3pjSy1KUWgzM2pscDNXWjRhOGMtWWpVbkotM0hrVHUyTFBNTWc?oc=5) · [Rutland Herald](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNjNkRUJVLWg1aHN5RWVaVkJONHl5VXY5TG1tZXhWa3NCVlJiOXFJSHpoc1BEcWlCVi1ITThVZ0RZLXdBbmZjOXY4dEFuN21BTFQwRm9vakJ5MWdnYk9MY0J1cmFoRk9sYzBNQ08zUks4RE90Wm5YTEp1THNNV3NfcDRLaDRITVl3SVRNS1FVeThabURabGJ1V052U2djTVljVDJTX3h2YVdrQXVrZm8zWmRQeDdzS2E2cjk0QzlQaWQ4VzZxSXRkQVBaNWlnZ041RjZieWk0RXFwek0wZEE?oc=5) · [Go Skagit](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSTQ5ZEpDZU9wWkd6Q3FlODNTWEpURVV5WUZHSnF3RHFUNjZDSzVydlAydUp5MDRpblB6aUpZSEZ0WmdQRUlmN1l6WXV4VjBmQXN5ZXRXUG1LMlZKd3FPWDl1ZzZvWWJ3Tm5vRjVKWUl4b21UeEU2OW9Tci1aM2ZxMmVRTmRCVU5vc3pEX0RNdlN5S0NSMmxSSUk3V3o4NFBRTElIT200LW92cWVJTkZPV2JKZE9OVGkyZExnWUpIMk9uRnBtNmhtZHdaR0s1SEcxQkUtVFZrNA?oc=5) | AI | 7 Dec 03:42 |
-| 6 | [DeepSeek Pulled Its AI Safety Policy. That Doesn’t Mean It Abandoned Open Weights](https://news.google.com/rss/articles/CBMipAFBVV95cUxOeXVVeEtvWV9DYkRoNjdrQktrVTNJQ0p5cXVqcHFPNzJHcjB2WEJ0OFpaaUIxbHlnMjdfNjZfYW9IdjhKeUVXRHdVVUtrTGtNOVkzWHRvZHNnTV9Bc2Vpb0JoNHdHNG9SajJpbHBJOEtkZDFlLVZwS1M0dUU1NFk5anAzRm16akJXT1Q1QWtjeXhpVkxnTFdTd1lQVFk2Q1FWbWNEOQ?oc=5) | — | **4** <sub>Vocal, shattered.io, The Next Web, Table.Briefings</sub> | [Vocal](https://news.google.com/rss/articles/CBMipAFBVV95cUxOeXVVeEtvWV9DYkRoNjdrQktrVTNJQ0p5cXVqcHFPNzJHcjB2WEJ0OFpaaUIxbHlnMjdfNjZfYW9IdjhKeUVXRHdVVUtrTGtNOVkzWHRvZHNnTV9Bc2Vpb0JoNHdHNG9SajJpbHBJOEtkZDFlLVZwS1M0dUU1NFk5anAzRm16akJXT1Q1QWtjeXhpVkxnTFdTd1lQVFk2Q1FWbWNEOQ?oc=5) · [shattered.io](https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFp1Sms3RENDLXYyRkZYY2VDc1ltYkJmSlpHbDJzLS1RVEtJcl80OFBRMTZmMjNFUXEwc2VsOG14WTA3Z01sWWFvU1BNWGlhU0NZbzFjb1lzUzV6dmVQNXFJZkx6Nkl0ZlpiamRLQVgtSm1Pd3A5S1NfWThFczdwejNFc2VZbC1oVE5V?oc=5) · [The Next Web](https://news.google.com/rss/articles/CBMihgFBVV95cUxPRU1OcUx3VzdGVVMxeldHb1lsX28tS3F4bEh1ZEp1b1dYNU1xMlBOSWF5Uk1rR0tDdElLTlYwUVFIU2NjdEJKc0tKT0dXX3V2WV9qTWJUQ1pfd1doR25ueUxZV1JiblJSQ2dUdEtBUFNnYVh2dmJCVjRzLWhFWDVFZ3lRN29PUQ?oc=5) | AI | 7 Dec 00:36 |
-| 7 | [Hugging Face CEO calls AI labs' encryption warning 'risky' and 'scary'](https://news.google.com/rss/articles/CBMijwFBVV95cUxOT3JwTFNpZWhDYmxfOXNPYjdtTjVQbDJFdTY3Sm93eEM0U2gtb2gwVUVBQVVhdHNManh2eUIwSXQtVGJKWUM3TjhsWk1PV3VEY09lZm9NM3Y1azdja18waTBOWXBTaklIZ0xiNUNXT2ZTbDlSaS1tRmNuRS1VbmxHZzVpb0ZNckhKcEF6Y3gwSQ?oc=5) | — | **4** <sub>www.tokenpost.com, Wisevoter, MLQ.ai, Anadolu Ajansı</sub> | [MLQ.ai](https://news.google.com/rss/articles/CBMijwFBVV95cUxOT3JwTFNpZWhDYmxfOXNPYjdtTjVQbDJFdTY3Sm93eEM0U2gtb2gwVUVBQVVhdHNManh2eUIwSXQtVGJKWUM3TjhsWk1PV3VEY09lZm9NM3Y1azdja18waTBOWXBTaklIZ0xiNUNXT2ZTbDlSaS1tRmNuRS1VbmxHZzVpb0ZNckhKcEF6Y3gwSQ?oc=5) · [Anadolu Ajansı](https://news.google.com/rss/articles/CBMirAFBVV95cUxPbDc2aW45YUJfX2xuTlAzeTU2YlRINFExQ2F5eWZfWGtjZWhuT2h3dEkyZ3ZteTRMSnd6NVNFZ1RqM3Q3MndMR25zaDRWWVBXN1ZSQUhUOXBNQjN3aTl5YVZ5UzIyazdZZmljMlZwS29wV0E4aVhsYWg4M05IZDRsV3Q4NjdvWG4wUmY3V1FpV25aOFRBVTRSRUhpaXZHU2M4QXA3em41ZVowVXJ5?oc=5) · [www.tokenpost.com](https://news.google.com/rss/articles/CBMiUEFVX3lxTFBQa3l3d3NhUWx3UGU2V2FKY3Y0dmJOSkxFRHhxb1pIQXFuaUZoWmNEd21GRmplMnZaUzlEYktfM0EzM05EN1djdnVmbHJpM0l3?oc=5) | AI, Dev tools | 6 Dec 23:54 |
-| 8 | [China has the world’s highest carbon emissions. It’s also the world's biggest exporter…](https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html) | China’s vast carbon emissions and its enormous push into green technology paint a complex picture. | **3** <sub>CNBC, New York Times, The Verge</sub> | [CNBC](https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html) · [New York Times](https://www.nytimes.com/2026/12/06/science/james-russell-dead.html) · [The Verge](https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died) | Markets, Energy | 7 Dec 07:47 |
-| 9 | [Jensen Huang to Face More Questions as Nvidia Scandal Deepens](https://www.bloomberg.com/news/videos/2026-12-07/the-asia-trade-12-7-2026-video) | "Bloomberg: The Asia Trade" brings you everything you need to know to get ahead as the trading day begins in Asia. | **3** <sub>Bloomberg, TechCrunch, The Hill</sub> | [Bloomberg](https://www.bloomberg.com/news/videos/2026-12-07/the-asia-trade-12-7-2026-video) · [TechCrunch](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/) · [The Hill](https://news.google.com/rss/articles/CBMijAFBVV95cUxOekJRdDRKd2E4OUhkRTRHYnAwZFFKZS0xUUlZRFpvODJaMWMyeEcxeGNXUzlieHh0czFIblpLRzhya0JXMzhDZWp1YUMtcXdiWWI2NmdSQ2t0VWJoMXR3eUhhb1NJMDJmLUpaY0k0eVc2ZHc4RG92RG5qYnJ2YTNZWE8xWFBycW9XVURzMNIBkgFBVV95cUxNXzRXVzdLeFh6LUxmakRoYWRkVUZ2b0drS3hGaTF3bmRUcVdJQWtBc1pIUXpZVjlCdGx6VkFrdnFtV2xsSVpkWTNIZFFoNmlDUWdwNXNhX3B3TUo4a3U5b05vNm04Yi0tZ3RUcFYzb19iWTU4T0V4RnBzVUIzVld1dUgyTGtwT2VobkpKODhfeUxVQQ?oc=5) | AI, Chips | 7 Dec 07:42 |
-| 10 | [Trump reportedly used TikTok settlement to fund DC arch and ballroom projects](https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover) | The New York Times is reporting that the Trump administration used $300 million from the TikTok settlement to fund its dramatic remaking… | **3** <sub>The Verge, The New York Times, CNBC</sub> | [The Verge](https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover) · [The New York Times](https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html) · [CNBC](https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html) | Media, Markets | 7 Dec 06:49 |
+| 1 | [Tesla under pressure to find new growth driver as SpaceX merger talks hit wall](https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html) | With a SpaceX merger off the table at least for now, Tesla investors need other reasons to buy Elon Musk's automaker. | **12** <sub>CNBC, New York Times, TechCrunch Transportation, TechCrunch +8</sub> | [CNBC](https://www.cnbc.com/2026/12/07/tesla-under-pressure-to-find-growth-with-spacex-merger-talks-on-ice.html) · [New York Times](https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html) · [Hacker News](https://news.ycombinator.com/item?id=50794287) | AI, Markets | 8 Dec 04:14 |
+| 2 | [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/) | Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one "nano" variant… | **9** <sub>Simon Willison, TechCrunch, Hacker News, Brief IA +5</sub> | [Hacker News](https://news.ycombinator.com/item?id=50799662) · [Simon Willison](https://simonwillison.net/2026/Dec/7/transcribe-2/) · [TechCrunch](https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/) | AI, Web | 8 Dec 06:10 |
+| 3 | [Fal adds Alibaba’s HappyWan, promising 45-second AI videos in one generation](https://news.google.com/rss/articles/CBMirgFBVV95cUxORTJ6UHVCNmEwRHo5VmtYSHdaa29BS1pPay1uTUxqZm5rYzhvcm1mTWJxRXFfM3ZwZVlGZWFJdzV6Zk5NOHRudFRXZnQ4SFFGTGpIMTZTUzRTcmV1dWkzWWNCeUhETy1WZzJHT09rUjJSRGRrZFRvU1ZGUVlQNWNqSHhrczlJQXNwRmkzaWlhVlN5Z3liT0RhMzhTbmJWV0hvR3gxb2FqMlhUVVZGOWc?oc=5) | — | **8** <sub>AAstocks, Superpower Daily, TechNode, Cryptopolitan +4</sub> | [Superpower Daily](https://news.google.com/rss/articles/CBMirgFBVV95cUxORTJ6UHVCNmEwRHo5VmtYSHdaa29BS1pPay1uTUxqZm5rYzhvcm1mTWJxRXFfM3ZwZVlGZWFJdzV6Zk5NOHRudFRXZnQ4SFFGTGpIMTZTUzRTcmV1dWkzWWNCeUhETy1WZzJHT09rUjJSRGRrZFRvU1ZGUVlQNWNqSHhrczlJQXNwRmkzaWlhVlN5Z3liT0RhMzhTbmJWV0hvR3gxb2FqMlhUVVZGOWc?oc=5) · [Cryptopolitan](https://news.google.com/rss/articles/CBMimwFBVV95cUxPUXBHYjRaYjl3dDBVVVZGNzFpcTF5ei1RZHdpRF81WGt3N210d0hhaVRiV181OUlHWUZoc0g5ZkJFZS1SakFzb0RnYWdZZUJIaHBQd2tsZEFBZmxreWR4OTFZcUVvTEZPcEZwM1d4WUxDdks3TW9odkU5RU9ySDFUdjNuU3M2ZjhSXzk5Z0NwRHhibWFDWFhRVXMxOA?oc=5) · [TechBullion](https://news.google.com/rss/articles/CBMimgFBVV95cUxNejdVWHBEWHB4QXpJSE1RYUV6alJ6Uk5nRXZQSFV3TzZNSEhrbTRMSm83VjlwMEJoSTNDOVFzTWd6eS1KTEM0c1JDNzVCVXg3bjNXbTR5Zy1paHpwWllnX0VRdVlpc1lhY1hoZFh3NzJwNHI2YWJRUlVJSTk4VS1Ta25CZTVoRFRzVXNaWEh6XzlyWllGZnQ3RlZn?oc=5) | AI, AI media | 8 Dec 07:01 |
+| 4 | [Meta Launches Muse and Local Connectors in EU](https://www.pymnts.com/news/artificial-intelligence/2026/meta-launches-muse-and-local-connectors-in-eu/) | Meta’s personal artificial intelligence (AI) agent, Muse, is now available in the European Union (EU), the company said in a Monday (Dec… | **7** <sub>PYMNTS, iThinkDifferent, NewsBytes, Sportskeeda Tech +3</sub> | [PYMNTS](https://www.pymnts.com/news/artificial-intelligence/2026/meta-launches-muse-and-local-connectors-in-eu/) · [iThinkDifferent](https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VQnBfYmR2LUpnYnZKZGE0WDVmSkdFMlZTeVFqZDFhdmN1WTFkbFJOWlR4ZlBPMnJnaEVrekRyWnRIVlM0QlU1U25nYU5VNGh5YURCZXR0elZOd21SMXQ5Q1ZiMng?oc=5) · [NewsBytes](https://news.google.com/rss/articles/CBMilwFBVV95cUxPUDUzUFRfZjJORzZUVWJqWXJUTUVRMDhydHREbEFRaXVMSlNSUGo2M19PaVJUX3I1LVVrdExBMDJsd0t4V0NCNzNNOEUxWDFWdzlaZWh3YUxqVHhJZ0wxZUVLYy1RalZBZmtEWXM0eXpoY3F4djJtdWJxQkFsWnFXZVFnQllyRlFicTkxRDdiZV9weFJFekRN?oc=5) | AI, Agents | 8 Dec 07:35 |
+| 5 | [Microsoft AI Chief Says Trailing OpenAI and Anthropic by Two to Three Months Is…](https://news.google.com/rss/articles/CBMidkFVX3lxTE54NW5aVUNKeEhpRzNzMUV5bzd5ckQ0RjFwWEVqaVI0alRXLXhuZUZfRmF2WTg0U1ZoMkZtbGRZS3BxS1NlcXhCWlJMSlNIUkYyamlUNmdVRWhfQ3EyWmtxYzgxNGNobXJob1VTR2c0UGw5V21pQ1E?oc=5) | — | **7** <sub>Dealroom, The Block, BigGo Finance, FlipItMoney +3</sub> | [BigGo Finance](https://news.google.com/rss/articles/CBMidkFVX3lxTE54NW5aVUNKeEhpRzNzMUV5bzd5ckQ0RjFwWEVqaVI0alRXLXhuZUZfRmF2WTg0U1ZoMkZtbGRZS3BxS1NlcXhCWlJMSlNIUkYyamlUNmdVRWhfQ3EyWmtxYzgxNGNobXJob1VTR2c0UGw5V21pQ1E?oc=5) · [FlipItMoney](https://news.google.com/rss/articles/CBMipgFBVV95cUxOakZTLUxPVUtWWEhYcEZnS2tGNGpXejMtSUVacG9RYV9BV19JNHlIVTBGblluN2NtbmpZRTF6MkNDY1hqZUtNSV95ZTRtRW5YVEFqTXdTS0FTVXNaZHF2Z1FsUDlqOXdXS3pLOXFYb2ZGaUlxekMwSUFXY19ySDd6QXUwQXJZUFM0YUxfRGNUYTVXa1RaRUtITGdIeURzRlBqZWhEcUJ3?oc=5) · [Dealroom](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNktyWXpSQmxWRlpYek9VVTJWSWxaNEF2ZXpLTGZmeHBCSXg3YkRFd3g5N0FKY3VTY1hwSnY2TUU4RXRocjZ5X2h5THZSazBIbjg2ZzZsM19RNTkzWDhLeEh4MUZzSnhKZF9HaXFKNDZmYjc5clR3QmpObTMwY2NGVC1BeThsUmVmNHdMZnBlZmZSQkJxQzJ5OGZROEN0bmoybTJ5THlFSEN6MzM5b0l5ekd0ZXZSYnBNWkVyRE1HWHZGYWJfRi0xXzlyMDAzMlBOdTRDSjYwc2YtdzdtZWpDY0d0VUgybU1zWkRHUjVpQQ?oc=5) | AI, Security | 8 Dec 08:05 |
+| 6 | [Kimi K3.1 Pro API pricing: what it costs, how caching and batch work, and how to move…](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmxEWkxqbFVvcnVUaFVmdjZKTzgxaFFmdDVsOWg5QVZqUkRKSl9DNEtxY04xQ01UTlI4WkZkeWt4U1d4QkxJcTFsQlhURW56LTRNVnNYdnBsZnpuU2w2M1ZYWFBpTTFmVUlnNlN2NkkxMFB6bUNTNXRxNmhaTkNmX09JUy1lTWJENnRycA?oc=5) | — | **6** <sub>OpenTools, OrcaRouter, www.tokenpost.com, The Defiant +2</sub> | [OpenTools](https://news.google.com/rss/articles/CBMijAFBVV95cUxQcmxEWkxqbFVvcnVUaFVmdjZKTzgxaFFmdDVsOWg5QVZqUkRKSl9DNEtxY04xQ01UTlI4WkZkeWt4U1d4QkxJcTFsQlhURW56LTRNVnNYdnBsZnpuU2w2M1ZYWFBpTTFmVUlnNlN2NkkxMFB6bUNTNXRxNmhaTkNmX09JUy1lTWJENnRycA?oc=5) · [OrcaRouter](https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0dHlEaFNUd2VIVWZMbHVxLWhRd3M1MVJEbnVmSXpWeTFrS2FMRHVoOEdUbThpTkVRNGNldTlER3ZxNFZPZF8yelBhUjZRbEVLb3pQQlVlUG1pbzJ6SG81ejZrNU5ZQQ?oc=5) · [www.tokenpost.com](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hQk5TYTFKaTFFa0xhY2xKSjZHaHdPRkZUdHZhNVpWYkxqbHBUY1FqXzlkbGFMWFZHVnpvRzlmMkRjWUZsREl1cFh1Q0ZQSFVVM3M3T2hnOE4zbXc?oc=5) | AI | 8 Dec 07:04 |
+| 7 | [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) | DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024. | **5** <sub>TechCrunch, Firstpost, India Today, NewsBytes +1</sub> | [TechCrunch](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) · [India Today](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR0Eya1FnN29kUnFaYzhCaktVWllCT0o0bW9yel9DbFRGa0tMc1NaTVFpdkdZanUweTcwZ3phMm5Ia1VibUl0QTM5cFRNM3oxT2JhcWFlcGNBV3d4TWhnbU1iQ2xKS3FrRVI5VjVkbjNhR0xZNGdSUlZNRTNjNGZaMWZvQnZlVGtFU3hCUzVWdEFlOGxWbllWaWhmek50N1dNQ2h4ZVhzVkFHbm5aTnFCR1VzNUoxZEJvbHljRjEwVTZJc2xjVUhmUFNXWWhFbEdkbmdRVXpXNDVjZnpoN3NianRpMmg?oc=5) · [Firstpost](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPTGwxMXp1aHhjaFN0UlFJd2JuSlV5Sk1WWFp1SHNlOXhKWnRTQ3ZQZnRBZ2JsN0U0YUwxNE9Rb09yZTZxWTY1Y2FyaUpuMzZZRVE2WVlwYzFsZG5DOTlkSUZzSmFnS3BkcmFqUGZpRHFaMUcxRWkyM1VTMG9KT2xJS1JjU3lXNFJxaDNYTzZOeFByRTY2QWdoZFhJb0M0d04xc3dTVmNGOFcxSTVtbUNKa21pZ2h1T3NSOE5JNE9kb2JDNTZqY0FJd2VGcjJwMFRQVDFJ0gHYAUFVX3lxTE9nUzBxZnBfOGZUb0pma2xWOWxZb1NXZ210cHp3elRvTFpaMFFYNWUyNnVTcjVtdU9QRHlYUlZEYW94R1VUaV9BM0FKbVdMZmtvNmdJMjJyU2hkRmhwcWs1ZVhjdE44VE5Jalg1YmQ2RFFWemtyc21ESXlpNTFkblVkOWtCS3Q1U1ppTGMyYnpHMHBPOF9kMFlrSG4wQzYzUHN4ZjdFODFYVDBFZWJhbmFjakVRTGtVZ1hHVjFSRUFjWDlZYU9pdmtCV1d0V2xTaDlhQTJORWdZYQ?oc=5) | AI, Chips | 8 Dec 06:38 |
+| 8 | [Hugging Face CEO Clément Delangue Dismisses U.S. AI Compute Fears, Says The Country…](https://news.google.com/rss/articles/CBMikAFBVV95cUxORy1PSFR1dmRIbEJ5dXlNMXVMUUhMbV9GcWZRVFRvY1N0X3pBSTZvSy0zSDd4Mll2bUV2dElIeVdNYWxueTFKNk1UM1hPaHR1b1IwcTZQV0J4U3BJZWV1NTV0bkxGS05EY2V6TklHWDViSHFPNS14M2d4QUxSbjBXVVg5RWJxNGpDTlJRRkEtcG3SAZYBQVVfeXFMUE0zM0psSlZqalBBeEZfeHVpVnJSWHlONjZzeWpuMlROUWhkaHQyb1U3b3djaWc5ajMzeVE0QnFRTW9hUERtVHdSRlNGWEVFaEk3QkZWUnJQSE5fTVV2dm9pU2xPdXNYQndMNTFBZ2ZtcHhHdHRRWDQxdC15d29hdF96ejNMWDlLZXFRSmZKM2d6TWxCdm93?oc=5) | — | **5** <sub>Wccftech, Wisevoter, CNBC, www.tokenpost.com +1</sub> | [Wccftech](https://news.google.com/rss/articles/CBMikAFBVV95cUxORy1PSFR1dmRIbEJ5dXlNMXVMUUhMbV9GcWZRVFRvY1N0X3pBSTZvSy0zSDd4Mll2bUV2dElIeVdNYWxueTFKNk1UM1hPaHR1b1IwcTZQV0J4U3BJZWV1NTV0bkxGS05EY2V6TklHWDViSHFPNS14M2d4QUxSbjBXVVg5RWJxNGpDTlJRRkEtcG3SAZYBQVVfeXFMUE0zM0psSlZqalBBeEZfeHVpVnJSWHlONjZzeWpuMlROUWhkaHQyb1U3b3djaWc5ajMzeVE0QnFRTW9hUERtVHdSRlNGWEVFaEk3QkZWUnJQSE5fTVV2dm9pU2xPdXNYQndMNTFBZ2ZtcHhHdHRRWDQxdC15d29hdF96ejNMWDlLZXFRSmZKM2d6TWxCdm93?oc=5) · [CNBC](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSXZqa1Z1TXJjZTNscC1NR1o0ekFFYWlQdmQyc0d5ZVZMeElCMnpxSXFiaEd3YldodWVockJNXy0zcDdUeG5qN1RjWF9SWW0yaTNJVHl6SmNCMFAwc0dXOHF2TFpkQ1Ewcmk3YnUtVjRkYlpCMDJsZ1RBREQwbUg3RHg1ZV80YWZxNW1TNUxFWGdzWTRLY0toQ0E2SWJwdkF5OWVISGdPQ3ZmMHRu?oc=5) · [Wisevoter](https://news.google.com/rss/articles/CBMijAFBVV95cUxNZlJPempVYjlvd0JFM013cjZSdHFxN0dQNExmUzR2X3JrTzNvYkxPd1ZtMVp5akpQZU9XSURZN3A2Ung2VEtjclNqaGtjQkN0LTJNLTZPNl9lMGNFSVJWMjlfWFhtMFBZVkVWZ2ZYd2lNNllvT3RKdUsxejdqMmR0Q3M0d2lKT05KS2kwbQ?oc=5) | AI, Chips | 7 Dec 21:18 |
+| 9 | [TCS selected as first systems integrator for Mistral's Crash Dynamics model](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX0dSY2tEOHBTTkh3RHJwcHczMUt1S2l4X1RpUUNwNzdaR1k4Yk5ieHZSYVBXdU1LN3pURUNzWDlRRG4xQVRFc3UxSm1hLWNaLVVabTA0ZEFsTnVhWWpxTEZXTUM2Zm1BQXMwZko5ZUM2dzBHSm1va01EelZVd195VTZyN3N5V0pJZEpNNTNqb09ZTEF1b1F1MFlUbjJPR0JydkFCakwwSzBOQVN5WU1mVThrWS15VkpQQ25meGFJMjhMY09zckNYdTZJS2RvRHVvNV82YkNjOVR6ZEZX0gHiAUFVX3lxTE9DNlBmWVJCYmQ1em5HZ3ZGS2NScHhGR1M3WGV6TzFEc0hLMDcydDdWb3BuYmJJLTNSZmZSOHdsUHROREl6dFhOLTlEOUdCTlJuVkxVTDJFYmNZalN4RTlCZWRoaUhvYUtPcjFBbGp3MUM0a2dmSnRNa2hMWTJqaDNKMm1ISFVNSDFPeEhHOXhRSzg4Y3NKT0NPbUpES3c1VlpBTG1GUDA5QUdaZWtHdkRaM2dFZlRaSU5BelRVajUtMFFmUjE2NmhIRFlIQ1ZzS0ktNTRCTk41SDBRQ0EzLTRpM3c?oc=5) | — | **4** <sub>Business Upturn, mistral.ai, Business Standard, Sahi</sub> | [Business Standard](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX0dSY2tEOHBTTkh3RHJwcHczMUt1S2l4X1RpUUNwNzdaR1k4Yk5ieHZSYVBXdU1LN3pURUNzWDlRRG4xQVRFc3UxSm1hLWNaLVVabTA0ZEFsTnVhWWpxTEZXTUM2Zm1BQXMwZko5ZUM2dzBHSm1va01EelZVd195VTZyN3N5V0pJZEpNNTNqb09ZTEF1b1F1MFlUbjJPR0JydkFCakwwSzBOQVN5WU1mVThrWS15VkpQQ25meGFJMjhMY09zckNYdTZJS2RvRHVvNV82YkNjOVR6ZEZX0gHiAUFVX3lxTE9DNlBmWVJCYmQ1em5HZ3ZGS2NScHhGR1M3WGV6TzFEc0hLMDcydDdWb3BuYmJJLTNSZmZSOHdsUHROREl6dFhOLTlEOUdCTlJuVkxVTDJFYmNZalN4RTlCZWRoaUhvYUtPcjFBbGp3MUM0a2dmSnRNa2hMWTJqaDNKMm1ISFVNSDFPeEhHOXhRSzg4Y3NKT0NPbUpES3c1VlpBTG1GUDA5QUdaZWtHdkRaM2dFZlRaSU5BelRVajUtMFFmUjE2NmhIRFlIQ1ZzS0ktNTRCTk41SDBRQ0EzLTRpM3c?oc=5) · [Sahi](https://news.google.com/rss/articles/CBMiowFBVV95cUxQN0loVXl4QzJHWkZ1b3pJV19sVE8zTzZweVV1UTFFSUFlWjA3VjVZNE4tM3FHc0dvaTBoMFRJMUszekhDQWtSd2pyTmllZFZXUTBab1g1Z3lzbk1HSlBETURkS0R5cFJ1MWZydWZGZ3hoQkhjNmtlZllJOGhUZEQ5SFpWb21BVUJXc2FONzdrWm9HTW8wY0R1aFRsOVZRdE9RWG5r?oc=5) · [Business Upturn](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOZ250eXJBMm5UbEtfZV91VlZBd1ZDbk9xZnVFNmphcWEtYjREQTEwLVl1OGxMU0E5elFtYUgzWkM4dkREbm00Zi1BWElOandwZVpzSnpOdm14QVB5THhXbHlSaThCYmVOeTlVVWdKQm9LeHpMMTQ0bHA4a1dVSXpnRjd2RUpTUE5veFhIU0Q3MVJKWnJTZGtlMjF0LXFWLUNZQnV5Wjh2SENCZG5BTnd4T3E3NENHWjFHeGNyQVZOVlpNMnNiRURsYkdMOU9RcVFJQVJtZnR5YlhIdU5yM2c?oc=5) | AI | 8 Dec 07:57 |
+| 10 | [MiniMax Open-Sources MFlashKV to Offload KV Cache to SSDs, With Ascend 950DT Support](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwVnBONGU2T05ESjF4Nzh6Zkkyd2Njb014dzdVRjZ5QnVXS0dYT2xiQzFrSVp3RXB0OUljT1ZXQndYM1JJQS0wTFREQjRtdzFianNybDVVeXVCQk9wOEMyaXJCc2ZtaXRHZHl1S0pB?oc=5) | — | **4** <sub>Pandaily, TechNode, Pasquale Pillitteri, NeoTeo</sub> | [Pandaily](https://news.google.com/rss/articles/CBMibkFVX3lxTFAwVnBONGU2T05ESjF4Nzh6Zkkyd2Njb014dzdVRjZ5QnVXS0dYT2xiQzFrSVp3RXB0OUljT1ZXQndYM1JJQS0wTFREQjRtdzFianNybDVVeXVCQk9wOEMyaXJCc2ZtaXRHZHl1S0pB?oc=5) · [TechNode](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWktZTMyWUE4MjJQX05VdEh4ZGxMVjl4bmN0WlRGWUd5TGFkWUJvbkg3QXpHeGpyWXN0Q2tLTDRKVE1jRndiczNGQWxDUl9SNzhBRUtvS2c4N2xZV2h0QUtORm12OW92ZkRoeVJmUUp5SWlaY29hQXFmeGstUW1neUVtbWV2cVR1cnV3Z0NoaUFVaTkwSHRmb3Q3c0g3M0JZNmwtelhFRU5oLTA?oc=5) · [Pasquale Pillitteri](https://news.google.com/rss/articles/CBMiggFBVV95cUxObkNmcVFFS19LenBGM2xHal9qcWRnSHJVbDRGQjdjVjZNN28tWDRYaXJwZzlDVTByQ09KbTZ1VktMQW1Uemt4WGZsQUhnNF9sRlk0MkxIaFVKVFQxLUxGN21QZnBUcVRqb0xnUUFVcWFvSmtjYlJDaVBBNjk4NHZnUlBB?oc=5) | AI media, AI | 8 Dec 07:15 |
 
 <a id="markets"></a>
 
@@ -57,15 +57,15 @@ The biggest stories of the last 36 hours across tech, innovation and the economy
 
 | Indicator | Level | Change | As of | Source |
 | --- | --- | --- | --- | --- |
-| [S&P 500](https://fred.stlouisfed.org/series/SP500) | 7,405.98 | +0.06% | 2026-12-03 <sub>vs 2026-12-02</sub> | FRED |
-| [Nasdaq Composite](https://fred.stlouisfed.org/series/NASDAQCOM) | 24,186.78 | -2.37% | 2026-12-04 <sub>vs 2026-12-03</sub> | FRED |
-| [Dow Jones Industrial Average](https://fred.stlouisfed.org/series/DJIA) | 50,760.79 | -0.77% | 2026-12-04 <sub>vs 2026-12-03</sub> | FRED |
-| [VIX volatility index](https://fred.stlouisfed.org/series/VIXCLS) | 18.46 | +0.44% | 2026-12-03 <sub>vs 2026-12-02</sub> | FRED |
-| [US 10-year Treasury yield](https://fred.stlouisfed.org/series/DGS10) | 5.08% | +1 bp | 2026-12-03 <sub>vs 2026-12-02</sub> | FRED |
+| [S&P 500](https://fred.stlouisfed.org/series/SP500) | 7,222.54 | -1.02% | 2026-12-07 <sub>vs 2026-12-04</sub> | FRED |
+| [Nasdaq Composite](https://fred.stlouisfed.org/series/NASDAQCOM) | 23,826.04 | -1.49% | 2026-12-07 <sub>vs 2026-12-04</sub> | FRED |
+| [Dow Jones Industrial Average](https://fred.stlouisfed.org/series/DJIA) | 50,420.61 | -0.67% | 2026-12-07 <sub>vs 2026-12-04</sub> | FRED |
+| [VIX volatility index](https://fred.stlouisfed.org/series/VIXCLS) | 21.67 | +17.39% | 2026-12-04 <sub>vs 2026-12-03</sub> | FRED |
+| [US 10-year Treasury yield](https://fred.stlouisfed.org/series/DGS10) | 5.01% | -7 bp | 2026-12-04 <sub>vs 2026-12-03</sub> | FRED |
 | [Brent crude oil](https://fred.stlouisfed.org/series/DCOILBRENTEU) | 98.28 | -0.86% | 2026-12-01 <sub>vs 2026-11-30</sub> | FRED |
-| [EUR/USD (ECB reference rate)](https://data.ecb.europa.eu/data/datasets/EXR) | 1.0801 | -0.24% | 2026-12-04 <sub>vs 2026-12-03</sub> | ECB |
-| [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) | $48,174.00 | +10.9% | 7 Dec 08:11 <sub>live, 24 h change</sub> | CoinGecko |
-| [Ethereum (ETH)](https://www.coingecko.com/en/coins/ethereum) | $1,493.61 | +7.8% | 7 Dec 08:11 <sub>live, 24 h change</sub> | CoinGecko |
+| [EUR/USD (ECB reference rate)](https://data.ecb.europa.eu/data/datasets/EXR) | 1.0865 | +0.59% | 2026-12-07 <sub>vs 2026-12-04</sub> | ECB |
+| [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) | $47,435.00 | -1.4% | 8 Dec 08:17 <sub>live, 24 h change</sub> | CoinGecko |
+| [Ethereum (ETH)](https://www.coingecko.com/en/coins/ethereum) | $1,440.65 | -3.5% | 8 Dec 08:17 <sub>live, 24 h change</sub> | CoinGecko |
 
 <sub>Index levels, the 10-year yield and Brent are the latest values FRED has published (US closes, one or more days old). EUR/USD is the ECB's daily reference rate. Changes compare the last two published values. DAX, gold and single stocks (NVDA, MSFT, AAPL, GOOGL, AMZN, META, TSLA, TSM) are not shown: no keyless source that allows this kind of reuse was found.</sub>
 
@@ -73,32 +73,32 @@ The biggest stories of the last 36 hours across tech, innovation and the economy
 
 ## Since yesterday
 
-Compared with the archive for **6 December 2026**: **104** ranked items are new today, **562** were already listed.
+Compared with the archive for **7 December 2026**: **116** ranked items are new today, **413** were already listed.
 
 **New and highest-scoring**
 
 | # | Item | Type | Why it matters | Key metric | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | Discussions | Link to gist.github.com | 896 pts · 298 comments | 60 | [Hacker News](https://news.ycombinator.com/) |
-| 2 | [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/) | Discussions | Link to raemond.com | 114 pts · 10 comments | 60 | [Hacker News](https://news.ycombinator.com/) |
-| 3 | [DEV Wrapped 2026: A Little Year-End Surprise for Our Community ](https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la) | Posts | #discuss, #community, #showdev | 128 reactions · 46 comments | 60 | [Dev.to](https://dev.to/top/day) |
-| 4 | [The Last Human Release of SQLite](https://hackernoon.com/the-last-human-release-of-sqlite) | Posts | #databases, #person | 48 score · 16 comments | 60 | [Lobsters](https://lobste.rs/) |
-| 5 | [Making open-source models reliable research assistants for…](https://hy.tencent.ai/research/hymath?langVersion=en) | Discussions | Link to hy.tencent.ai | 862 pts · 305 comments | 57 | [Hacker News](https://news.ycombinator.com/) |
+| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Repositories | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs… | 12.2k stars · +1,026 today | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | Repositories | A curated list of awesome Go frameworks, libraries and software | 198.3k stars · +219 today | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) | Discussions | Discussion thread on HN | 875 pts · 94 comments | 60 | [Hacker News](https://news.ycombinator.com/) |
+| 4 | [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) | Discussions | Discussion thread on HN | 574 pts · 500 comments | 60 | [Hacker News](https://news.ycombinator.com/) |
+| 5 | [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/) | Discussions | Link to defyallchallenges.com | 290 pts · 67 comments | 60 | [Hacker News](https://news.ycombinator.com/) |
 
 **GitHub trending today: climbers and new entries**
 
-<sub>Against the top 14 archived for 6 December 2026.</sub>
+<sub>Against the top 12 archived for 7 December 2026.</sub>
 
 | # | Repository | Today | Previous day | Move |
 | --- | --- | --- | --- | --- |
-| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | #1 | #6 | up 5 |
-| 2 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | #7 | #12 | up 5 |
-| 3 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | #2 | #5 | up 3 |
-| 4 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | #11 | #14 | up 3 |
-| 5 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | #3 | not listed | new |
-| 6 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | #5 | not listed | new |
-| 7 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | #8 | not listed | new |
-| 8 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | #12 | not listed | new |
+| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | #1 | #8 | up 7 |
+| 2 | [thesysdev/openui](https://github.com/thesysdev/openui) | #4 | #10 | up 6 |
+| 3 | [Infisical/infisical](https://github.com/Infisical/infisical) | #5 | #6 | up 1 |
+| 4 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | #8 | #9 | up 1 |
+| 5 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | #7 | not listed | new |
+| 6 | [lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) | #10 | not listed | new |
+| 7 | [flectar/mail](https://github.com/flectar/mail) | #11 | not listed | new |
+| 8 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | #12 | not listed | new |
 
 **[Today](#today) · [Week](#week) · [Month](#month) · [Year](#year)**
 
@@ -110,27 +110,27 @@ One score for everything: how high an item ranks in its own source, plus how man
 
 | # | Item | Type | Why it matters | Key metric | Momentum | Seen on | Industry | Score |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [The Last Human Release of SQLite](https://hackernoon.com/the-last-human-release-of-sqlite) | Posts | #databases, #person | 48 score · 16 comments | — | 1 | Data | **60** |
-| 2 | [DEV Wrapped 2026: A Little Year-End Surprise for Our…](https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la) | Posts | #discuss, #community, #showdev | 128 reactions · 46 comments | — | 1 | Other | **60** |
-| 3 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Models | image-text-to-text · transformers | 6,003 likes · 102.8k dl/30d | — | 1 | AI | **60** |
+| 1 | [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) | Discussions | Discussion thread on HN | 875 pts · 94 comments | 70 pts/h | 1 | Other | **60** |
+| 2 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Models | image-text-to-text · transformers | 6,599 likes · 133.4k dl/30d | — | 1 | AI | **60** |
+| 3 | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven…](https://huggingface.co/papers/2612.05429) | Papers | We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. | 123 upvotes | — | 1 | AI, Gaming | **60** |
 | 4 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | Packages | Model Context Protocol implementation for TypeScript | 99.2M dl/week | — | 1 | Agents, Dev tools | **60** |
 | 5 | [Brave Search](https://registry.smithery.ai/servers/brave) | MCP servers | Search the web with Brave's independent index — web, news, images, and videos. | 87,579 uses | — | 1 | Agents | **60** |
-| 6 | [swiper](https://www.jsdelivr.com/package/npm/swiper) | CDN traffic | Served from the jsDelivr CDN | 4.6B hits/week | -4.1% w/w | 1 | Web | **60** |
-| 7 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Repositories | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 54.8k stars · +1,170 today | +2.2% | 1 | AI, Cloud +2 | **60** |
-| 8 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 2,682 likes · 144.3k dl/30d | — | 1 | AI, Security +2 | **60** |
-| 9 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | Discussions | Link to gist.github.com | 896 pts · 298 comments | 51 pts/h | 1 | AI | **60** |
-| 10 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 32.7k stars · +702 today | +2.2% | 1 | AI, Agents +4 | **60** |
+| 6 | [swiper](https://www.jsdelivr.com/package/npm/swiper) | CDN traffic | Served from the jsDelivr CDN | 4.5B hits/week | -5.0% w/w | 1 | Web | **60** |
+| 7 | [thesysdev/openui](https://github.com/thesysdev/openui) | Repositories | The Open Standard for Generative UI | 20.9k stars · +1,306 today | +6.6% | 1 | AI, Agents +2 | **60** |
+| 8 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 2,768 likes · 146.4k dl/30d | — | 1 | AI, Security +2 | **60** |
+| 9 | [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) | Discussions | Discussion thread on HN | 574 pts · 500 comments | 42 pts/h | 1 | Other | **60** |
+| 10 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Repositories | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent… | 9.3k stars · +1,293 today | +16.2% | 1 | Agents | **60** |
 
 <details>
 <summary>Show 5 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Momentum | Seen on | Industry | Score |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | Repositories | programmatic video rendering framework that is actually fast | 6.2k stars · +480 today | +8.5% | 1 | AI, Agents +1 | **60** |
-| 12 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Repositories | — | 21.6k stars · +427 today | +2.0% | 1 | Other | **60** |
-| 13 | [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/) | Discussions | Link to raemond.com | 114 pts · 10 comments | 12 pts/h | 1 | Other | **60** |
-| 14 | [KingKongRobotics/jumper](https://github.com/KingKongRobotics/jumper) | Repositories |  Jumper — an crab robot. | 3.3k stars · created 28 Sep | — | 1 | Robotics | **60** |
-| 15 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Packages | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | 50.7M dl/week | — | 1 | Agents, Dev tools | **57** |
+| 11 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Repositories | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs… | 12.2k stars · +1,026 today | +9.2% | 1 | AI, Dev tools +1 | **60** |
+| 12 | [DEVengers Pushing to the Theoretical Limits with Exclusive…](https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55) | Posts | #discuss, #community, #css | 86 reactions · 13 comments | — | 1 | Web | **60** |
+| 13 | [Show HN: I found a dead Microsoft URL on a $3 shirt and…](https://defyallchallenges.com/) | Discussions | Link to defyallchallenges.com | 290 pts · 67 comments | 24 pts/h | 1 | Other | **60** |
+| 14 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | Repositories | A curated list of awesome Go frameworks, libraries and software | 198.3k stars · +219 today | +0.1% | 1 | Dev tools | **60** |
+| 15 | [KingKongRobotics/jumper](https://github.com/KingKongRobotics/jumper) | Repositories |  Jumper — an crab robot. | 3.3k stars · created 28 Sep | — | 1 | Robotics | **60** |
 
 </details>
 
@@ -140,36 +140,36 @@ One score for everything: how high an item ranks in its own source, plus how man
 
 ## This month
 
-Native month lists from GitHub, Hacker News, Dev.to and Hugging Face papers, scored together. Archive history in this window: 15 of 30 days. [Full month list →](windows/month.md)
+Native month lists from GitHub, Hacker News, Dev.to and Hugging Face papers, scored together. Archive history in this window: 16 of 30 days. [Full month list →](windows/month.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Repositories | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681… | 36k stars · +30,664 this month | 1 | 60 | [GitHub trending](https://github.com/trending?since=monthly) |
-| 2 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Repositories | Rewrite your app in Rust, piece by piece, checked against the original at every step. | 14.8k stars · created 16 Nov | 1 | 60 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 1 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | Repositories | A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681… | 36.5k stars · +31,033 this month | 1 | 60 | [GitHub trending](https://github.com/trending?since=monthly) |
+| 2 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | Repositories | Rewrite your app in Rust, piece by piece, checked against the original at every step. | 15k stars · created 16 Nov | 1 | 60 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
 | 3 | [Jensen Huang resigns](https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f) | Discussions | Link to apnews.com | 4,060 pts · 3,493 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/best) |
-| 4 | [The mental toll of working in tech](https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k) | Posts | #mentalhealth, #discuss, #career | 168 reactions · 96 comments | 1 | 60 | [Dev.to](https://dev.to/top/month) |
-| 5 | [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://huggingface.co/papers/2611.41659) | Papers | GUI tasks require repeated visual grounding, whose efficiency is key to completion time. | 279 upvotes | 1 | 60 | [Hugging Face](https://huggingface.co/papers) |
-| 6 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Repositories | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP… | 11.7k stars · created 2 Dec | 1 | 58 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 4 | [DEV Wrapped 2026: A Little Year-End Surprise for Our Community ](https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la) | Posts | #discuss, #community, #showdev | 197 reactions · 71 comments | 1 | 60 | [Dev.to](https://dev.to/top/month) |
+| 5 | [EmbodiVerse: Benchmarking General Physical Intelligence for…](https://huggingface.co/papers/2612.04362) | Papers | Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and… | 209 upvotes | 1 | 60 | [Hugging Face](https://huggingface.co/papers) |
+| 6 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Repositories | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP… | 13.1k stars · created 2 Dec | 1 | 58 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
 | 7 | [Levent Alpöge claims proof of the Generalized Riemann Hypothesis \[pdf\]](https://alpo.ge/remark.pdf) | Discussions | Link to alpo.ge | 2,935 pts · 2,128 comments | 1 | 57 | [Hacker News](https://news.ycombinator.com/best) |
-| 8 | [PuzzleMixEscape: Let Multimodal Large Language Models Explore…](https://huggingface.co/papers/2612.00725) | Papers | As multimodal large language models (MLLMs) move from static perception into embodied agents, they must do… | 238 upvotes | 1 | 57 | [Hugging Face](https://huggingface.co/papers) |
-| 9 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | Repositories | The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share… | 16.8k stars · +6,904 this month | 1 | 56 | [GitHub trending](https://github.com/trending?since=monthly) |
-| 10 | [Is Coding with AI Actually Faster and Cheaper?](https://dev.to/sylwia-lask/is-coding-with-ai-actually-faster-and-cheaper-2810) | Posts | #ai, #programming, #productivity | 257 reactions · 256 comments | 1 | 56 | [Dev.to](https://dev.to/top/month) |
+| 8 | [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://huggingface.co/papers/2611.41659) | Papers | GUI tasks require repeated visual grounding, whose efficiency is key to completion time. | 175 upvotes | 1 | 57 | [Hugging Face](https://huggingface.co/papers) |
+| 9 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Repositories | A library of Agent Skills designed to work with the Stitch MCP server. | 17.2k stars · +8,521 this month | 1 | 57 | [GitHub trending](https://github.com/trending?since=monthly) |
+| 10 | [The mental toll of working in tech](https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k) | Posts | #mentalhealth, #discuss, #career | 168 reactions · 96 comments | 1 | 56 | [Dev.to](https://dev.to/top/month) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [huami1314/GestaltX](https://github.com/huami1314/GestaltX) | Repositories | An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups. | 9.4k stars · created 9 Nov | 1 | 55 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 12 | [Nvidia Reinstates Jensen Huang as CEO](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) | Discussions | Link to cnbc.com | 2,871 pts · 3,838 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/best) |
-| 13 | [EmbodiVerse: Benchmarking General Physical Intelligence for…](https://huggingface.co/papers/2612.04362) | Papers | Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and… | 218 upvotes | 1 | 54 | [Hugging Face](https://huggingface.co/papers) |
-| 14 | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Repositories | A library of Agent Skills designed to work with the Stitch MCP server. | 17k stars · +8,309 this month | 1 | 53 | [GitHub trending](https://github.com/trending?since=monthly) |
-| 15 | [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | Repositories | ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。 | 7.5k stars · created 15 Nov | 1 | 53 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 16 | [Long Live Rails](https://dev.to/ben/long-live-rails-3p21) | Posts | #rails, #ruby, #rust | 143 reactions · 24 comments | 1 | 52 | [Dev.to](https://dev.to/top/month) |
-| 17 | [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | Discussions | Link to nsa.gov | 2,777 pts · 1,296 comments | 1 | 51 | [Hacker News](https://news.ycombinator.com/best) |
-| 18 | [Freehand: The Bitter Lesson Comes to Agent Harnesses](https://huggingface.co/papers/2612.02442) | Papers | The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by… | 188 upvotes | 1 | 51 | [Hugging Face](https://huggingface.co/papers) |
-| 19 | [EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything) | Repositories | Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your… | 6.9k stars · created 21 Nov | 1 | 50 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 20 | [anthropics/skills](https://github.com/anthropics/skills) | Repositories | Public repository for Agent Skills | 205.3k stars · +17,647 this month | 1 | 49 | [GitHub trending](https://github.com/trending?since=monthly) |
+| 11 | [larpcity/larp](https://github.com/larpcity/larp) | Repositories | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). | 10k stars · created 5 Dec | 1 | 55 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 12 | [microsoft/FreeHand](https://github.com/microsoft/FreeHand) | Repositories | An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the… | 6.6k stars · created 17 Nov | **2** <sub>GitHub, Hugging Face</sub> | 54 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 13 | [Nvidia Reinstates Jensen Huang as CEO](https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html) | Discussions | Link to cnbc.com | 2,871 pts · 3,838 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/best) |
+| 14 | [Recurloop Transformer: Superposition Across Depth and Tokens](https://huggingface.co/papers/2612.03907) | Papers | Scaling large language models has relied on growing parameters, data, and compute together, leaving open how… | 133 upvotes | 1 | 54 | [Hugging Face](https://huggingface.co/papers) |
+| 15 | [backnotprop/plannotator](https://github.com/backnotprop/plannotator) | Repositories | The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share… | 16.9k stars · +7,015 this month | 1 | 53 | [GitHub trending](https://github.com/trending?since=monthly) |
+| 16 | [huami1314/GestaltX](https://github.com/huami1314/GestaltX) | Repositories | An MobileGestalt editor for iOS 27.x, featuring region-code tweaks, device presets, backups. | 9.4k stars · created 9 Nov | 1 | 53 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 17 | [Is Coding with AI Actually Faster and Cheaper?](https://dev.to/sylwia-lask/is-coding-with-ai-actually-faster-and-cheaper-2810) | Posts | #ai, #programming, #productivity | 257 reactions · 256 comments | 1 | 52 | [Dev.to](https://dev.to/top/month) |
+| 18 | [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | Discussions | Link to nsa.gov | 2,780 pts · 1,297 comments | 1 | 51 | [Hacker News](https://news.ycombinator.com/best) |
+| 19 | [Video Models as Generative Renderers: Foundations, Interfaces…](https://huggingface.co/papers/2612.02428) | Papers | Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video… | 124 upvotes | 1 | 51 | [Hugging Face](https://huggingface.co/papers) |
+| 20 | [Hut-hzf/ung220z-tool](https://github.com/Hut-hzf/ung220z-tool) | Repositories | ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。 | 7.6k stars · created 15 Nov | 1 | 50 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
 
 </details>
 
@@ -177,31 +177,31 @@ Native month lists from GitHub, Hacker News, Dev.to and Hugging Face papers, sco
 
 ## This week
 
-Native week lists from GitHub, Hacker News, Dev.to and Hugging Face papers, scored together. Archive history in this window: 4 of 7 days. [Full week list →](windows/week.md)
+Native week lists from GitHub, Hacker News, Dev.to and Hugging Face papers, scored together. Archive history in this window: 5 of 7 days. [Full week list →](windows/week.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | Repositories | — | 2.2k stars · +949 this week | 1 | 60 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 2 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | Repositories | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP… | 11.7k stars · created 2 Dec | 1 | 60 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 3 | [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | Discussions | Link to nsa.gov | 2,777 pts · 1,296 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/best) |
-| 4 | [Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the…](https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8) | Posts | #discuss, #career, #leadership | 255 reactions · 163 comments | 1 | 60 | [Dev.to](https://dev.to/top/week) |
-| 5 | [larpcity/larp](https://github.com/larpcity/larp) | Repositories | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). | 6.8k stars · created 5 Dec | 1 | 58 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 6 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | Repositories | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. | 4.6k stars · created 2 Dec | 1 | 57 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 7 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Repositories | A collection of DESIGN.md files analysis by popular brand design systems. | 136.1k stars · +5,939 this week | 1 | 56 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 8 | [openai/mcpfs](https://github.com/openai/mcpfs) | Repositories | MCP Filesystem Tools | 2.7k stars · created 1 Dec | 1 | 56 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 9 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | Repositories | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. | 1.7k stars · created 2 Dec | 1 | 54 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 10 | [Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) | Discussions | Link to cnbc.com | 2,114 pts · 882 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/best) |
+| 1 | [shengshu-ai/Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) | Repositories | The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming. | 448 stars · created 7 Dec | **2** <sub>GitHub, Hugging Face</sub> | 73 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 2 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | Repositories | — | 2.3k stars · +1,039 this week | 1 | 60 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 3 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | Repositories | A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP… | 13.1k stars · created 2 Dec | 1 | 60 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 4 | [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | Discussions | Link to nsa.gov | 2,780 pts · 1,297 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/best) |
+| 5 | [DEV Wrapped 2026: A Little Year-End Surprise for Our Community ](https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la) | Posts | #discuss, #community, #showdev | 197 reactions · 71 comments | 1 | 60 | [Dev.to](https://dev.to/top/week) |
+| 6 | [larpcity/larp](https://github.com/larpcity/larp) | Repositories | larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). | 10k stars · created 5 Dec | 1 | 58 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 7 | [mxhm11cr/WSM](https://github.com/mxhm11cr/WSM) | Repositories | Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. | 5.3k stars · created 2 Dec | 1 | 57 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 8 | [ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in…](https://huggingface.co/papers/2612.04464) | Papers | Can an agent carry out a full day of organizational work correctly without supervision? | 78 upvotes | 1 | 57 | [Hugging Face](https://huggingface.co/papers) |
+| 9 | [VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md) | Repositories | A collection of DESIGN.md files analysis by popular brand design systems. | 137k stars · +6,680 this week | 1 | 56 | [GitHub trending](https://github.com/trending?since=weekly) |
+| 10 | [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything) | Repositories | Game-Anything: Play Games. | 2.9k stars · created 6 Dec | 1 | 56 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
 
 <details>
 <summary>Show 5 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [DEV Wrapped 2026: A Little Year-End Surprise for Our Community ](https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la) | Posts | #discuss, #community, #showdev | 128 reactions · 46 comments | 1 | 54 | [Dev.to](https://dev.to/top/week) |
-| 12 | [CodeV: Taming Video Generation via Agentic Coding](https://huggingface.co/papers/2612.07890) | Papers | Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward… | 31 upvotes | 1 | 53 | [Hugging Face](https://huggingface.co/papers) |
-| 13 | [okimesem1983/blender-ai-mcp-addon](https://github.com/okimesem1983/blender-ai-mcp-addon) | Repositories | AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. | 1.6k stars · created 4 Dec | 1 | 52 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 14 | [p-e-w/heretic](https://github.com/p-e-w/heretic) | Repositories | Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more | 46.1k stars · +2,057 this week | 1 | 52 | [GitHub trending](https://github.com/trending?since=weekly) |
-| 15 | [paipiange/uncensored-nsfw-ai-zh](https://github.com/paipiange/uncensored-nsfw-ai-zh) | Repositories | 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） | 1.3k stars · created 1 Dec | 1 | 51 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 11 | [luka0x12/Lyra](https://github.com/luka0x12/Lyra) | Repositories | A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. | 1.8k stars · created 2 Dec | 1 | 54 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 12 | [Warren Buffett has died](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) | Discussions | Link to cnbc.com | 2,118 pts · 882 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/best) |
+| 13 | [Her AI Studio's year-end fundraiser is live, and we'd love your help!](https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha) | Posts | #ai, #womenintech, #arduino | 87 reactions · 7 comments | 1 | 54 | [Dev.to](https://dev.to/top/week) |
+| 14 | [Seoul Drive Model: Turning Real-World Streets into Programmable…](https://huggingface.co/papers/2612.11222) | Papers | For world models of real cities, grounding has so far covered only appearance, by conditioning video… | 60 upvotes | 1 | 54 | [Hugging Face](https://huggingface.co/papers) |
+| 15 | [xikhar/pixelcore](https://github.com/xikhar/pixelcore) | Repositories | An Agent Skill for making pixel art games and animations | 1.6k stars · created 4 Dec | 1 | 52 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
 
 </details>
 
@@ -209,19 +209,19 @@ Native week lists from GitHub, Hacker News, Dev.to and Hugging Face papers, scor
 
 ## This year
 
-Native year lists from GitHub, Hacker News, Dev.to and Hugging Face papers, scored together. Archive history in this window: 15 of 365 days. [Full year list →](windows/year.md)
+Native year lists from GitHub, Hacker News, Dev.to and Hugging Face papers, scored together. Archive history in this window: 16 of 365 days. [Full year list →](windows/year.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | Repositories | Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination… | 42.4k stars · created 12 Feb | 1 | 60 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 1 | [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | Repositories | A self-improving RLM agent for coding workflows and long-running autonomous tasks. | 23.1k stars · created 8 May | 1 | 60 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
 | 2 | [Don't post generated/AI-edited comments. HN is for conversation…](https://news.ycombinator.com/newsguidelines.html#generated) | Discussions | Discussion thread on HN | 4,229 pts · 1,668 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/best) |
 | 3 | [A New Chapter: DEV is Joining Forces with Major League Hacking (MLH)](https://dev.to/devteam/a-new-chapter-dev-is-joining-forces-with-major-league-hacking-mlh-3kfd) | Posts | #news, #devto, #hackathon | 455 reactions · 125 comments | 1 | 60 | [Dev.to](https://dev.to/top/year) |
-| 4 | [openai/codex-plugin-cc](https://github.com/openai/codex-plugin-cc) | Repositories | Use Codex from Claude Code to review code or delegate tasks. | 35.8k stars · created 30 Mar | 1 | 58 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 4 | [vercel-labs/native](https://github.com/vercel-labs/native) | Repositories | Toolkit for building native desktop apps | 7.9k stars · created 8 May | 1 | 58 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
 | 5 | [Jensen Huang resigns](https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f) | Discussions | Link to apnews.com | 4,060 pts · 3,493 comments | 1 | 57 | [Hacker News](https://news.ycombinator.com/best) |
 | 6 | [How to Become a Tech Conference Speaker (And Why You Might Regret It)](https://dev.to/sylwia-lask/how-to-become-a-tech-conference-speaker-and-why-you-might-regret-it-2ink) | Posts | #career, #speaking, #techtalks | 235 reactions · 120 comments | 1 | 56 | [Dev.to](https://dev.to/top/year) |
-| 7 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Repositories | AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe… | 25.5k stars · created 19 Jul | 1 | 55 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 7 | [zarazhangrui/beautiful-html-templates](https://github.com/zarazhangrui/beautiful-html-templates) | Repositories | A library of HTML slide templates designed so any coding agent can pick the right one and produce a… | 5.2k stars · created 5 May | 1 | 55 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
 | 8 | [Ghostty is leaving GitHub](https://mitchellh.com/writing/ghostty-leaving-github) | Discussions | Link to mitchellh.com | 3,521 pts · 1,051 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/best) |
-| 9 | [op7418/Humanizer-zh](https://github.com/op7418/Humanizer-zh) | Repositories | Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。 | 24.5k stars · created 19 Jan | 1 | 53 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 9 | [liustack/modlens](https://github.com/liustack/modlens) | Repositories | The first vision plugin for DeepSeek Harness, and the vision bridge for every text-only coding agent. | 5.2k stars · created 22 Feb | 1 | 53 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
 | 10 | [We're Building AI to Replace Ourselves. What's the Plan?](https://dev.to/sylwia-lask/were-building-ai-to-replace-ourselves-whats-the-plan-4oll) | Posts | #discuss, #ai | 240 reactions · 219 comments | 1 | 52 | [Dev.to](https://dev.to/top/year) |
 
 <details>
@@ -230,8 +230,8 @@ Native year lists from GitHub, Hacker News, Dev.to and Hugging Face papers, scor
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 11 | [Show HN: Gemini Pro 3 imagines the HN front page 10 years from now](https://dosaygo-studio.github.io/hn-front-page-2035/news) | Discussions | Link to dosaygo-studio.github.io | 3,346 pts · 965 comments | 1 | 51 | [Hacker News](https://news.ycombinator.com/best) |
-| 12 | [1jehuang/jcode](https://github.com/1jehuang/jcode) | Repositories | High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows | 22.4k stars · created 5 Jan | 1 | 50 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
-| 13 | [Renhuai123/ziwei-doushu](https://github.com/Renhuai123/ziwei-doushu) | Repositories | 紫微斗数开源排盘引擎 — 基于倪海厦《天纪》体系，含完整排盘算法、四化系统、格局知识库、古籍原文数据 | 20.9k stars · created 1 May | 1 | 48 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 12 | [net-merge/net-merge](https://github.com/net-merge/net-merge) | Repositories | Use all your internet connections at once on Windows, macOS, Linux and Android: per-connection load… | 4.7k stars · created 12 Oct | 1 | 50 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
+| 13 | [Leonxlnx/unlazy](https://github.com/Leonxlnx/unlazy) | Repositories | Anti-laziness skill for AI agents. | 4.6k stars · created 10 Aug | 1 | 48 | [GitHub](https://docs.github.com/en/rest/search/search#search-repositories) |
 | 14 | [Patrick Stewart has died](https://www.nytimes.com/2026/10/29/arts/television/patrick-stewart-dead.html) | Discussions | Link to nytimes.com | 3,314 pts · 769 comments | 1 | 48 | [Hacker News](https://news.ycombinator.com/best) |
 | 15 | [Join our April Fools Challenge for a chance at TEA-RRIFIC prizes!!!](https://dev.to/devteam/join-our-april-fools-challenge-for-a-chance-at-tea-rrific-prizes-1ofa) | Posts | #devchallenge, #418challenge, #jokes | 331 reactions · 94 comments | 1 | 48 | [Dev.to](https://dev.to/top/year) |
 
@@ -245,23 +245,23 @@ One row per lab. Click a lab for its announcements, models, SDK releases, incide
 
 | Lab | Headlines + official posts | Latest | Newest model | Latest SDK release | Incidents 72 h | Best on LMArena text |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Anthropic](labs/README.md#lab-anthropic) | 8 + 8 | [Anthropic pays Bloomsbury £7.2 mln in first legal settlement payment](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdlpGMGJaemw5aDdTcFpyV3hzR2RZbHZpV1Z5c3RGMFhlRnh1UVpHenlweHg2YVQwUEFIaHdkaURaUDMycERHQ1lmZlUzSUlGSF8zYmZLdnlRNzZzMnZIZjY2WDRSVzJnd0tuUnVGamZhLXNQdGp0YXJ2bmxLclhfdWl6MDdEVzNCQUZwZ3k4UTY5WlVkYlp3V1RuYTlld3M2M1JsS2o4aHNXcUQxNFlyczd5VUFyRDVJUEFaUE1EUlc?oc=5) <sub>Investing.com · 7 Dec 08:08</sub> | [Anthropic: Claude Fable 5.2](https://openrouter.ai/anthropic/claude-fable-5.2) <sub>9 Nov 20:49</sub> | [v2.1.337](https://github.com/anthropics/claude-code/releases/tag/v2.1.337) <sub>claude-code · 4 Dec 20:25</sub> | 0 | #4 Claude Opus 5.5 (High) |
-| [OpenAI](labs/README.md#lab-openai) | 8 + 4 | [OpenAI shuts off GPT-5 and o3 in its API on Dec. 11: what replaces…](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTTdWYS1FQkRoT0NIZ3Q3alp0UExXQ1VjZzNjNUxZQ3dxN29CUl9oYXpfM0xBTXg0UXpubU1uYldNbHIyZFpraVpDWEptVUlQbmY5aXV6R29OOVJVam16TzVEUFVhbzBHU2t0UlhXQk1SRHZOS1dMd0dHeE5UYUV4MkNLWGVMdGhVY1VibUdTZTB4dl9w?oc=5) <sub>MLQ.ai · 7 Dec 08:02</sub> | [OpenAI: GPT-6.2 Astra Pro](https://openrouter.ai/openai/gpt-6.2-astra-pro) <sub>17 Nov 19:00</sub> | [0.176.0-alpha.31](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31) <sub>codex · 7 Dec 08:11</sub> | **5** | — |
-| [Google DeepMind & Gemini](labs/README.md#lab-google) | 8 + 11 | [Google Bans Accounts as Chinese Labs Target Gemini 4: Report](https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDFwT2ZsWFR4alI5dDg4M0Z2dlFBdlAtOF9waDBkM1liWkxQU3AtX25MUVFJRkRZdm03TnJLNHVLWkxHcTRSUnI4RUdnY1NlOEZVRFVmLVBycFpBVUI2UGxJOE9jd05OS0JNY0xPSjRESk1VUmxES0ZTbGVKdVIyM0lSTXZVcnB4bTBzRHg5VlU?oc=5) <sub>FourWeekMBA · 7 Dec 07:47</sub> | [google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it) <sub>1 Dec 11:30</sub> | [Release…](https://github.com/google-gemini/gemini-cli/releases/tag/v0.73.0-nightly.20261207.g8ba1fdb29) <sub>gemini-cli · 7 Dec 02:17</sub> | — | #1 Gemini 4 Carbon (High) |
-| [Meta AI](labs/README.md#lab-meta) | 8 + 0 | [Meta Ray-Ban Wayfarer Smart AI Glasses dips to $344.99](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSm9BV2VxVDZvTG4wMU9Yb1p0UzN2dk1Bc0w0bXJ6Ty1YdXp1T0w3eGVtTUJrbTZ2aWhuVEhTVjlINURmSHJlNDVVNG9keFNJSEtQVFNaMndmaU80djRXS0o3VVA4R1VINUcxUU5WSVc0b2JzWmluY3duMlhxQW5QLTJ1eDFnc2V0dzZ6dExR?oc=5) <sub>Technobezz · 7 Dec 04:44</sub> | [facebook/DeFormer](https://huggingface.co/facebook/DeFormer) <sub>1 Dec 11:15</sub> | — | — | #7 Muse Wonder (Max) |
-| [Microsoft AI](labs/README.md#lab-microsoft) | 8 + 2 | [Microsoft Copilot Limits: Weekly Usage Caps for Premium and Pro…](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSk5IS0pJYjJLUm9GZlM4V29GSE5pMV9vZmVJT09oYWNyb0JTUmRoak00b1dRcjNzVklXNlhrUElmQlRaT0NZX09fYm5pYlVubU53cXZyNFVZX2h4THpMN012MjZDTVIyS09uVkkyMHljcXpkelJjRnRMZDRQOFZaVGlmbWU4OWkyVmFqTzMyMHY0RTktMFow?oc=5) <sub>theopenpress.in · 7 Dec 07:15</sub> | [microsoft/Sico-GUI-9B](https://huggingface.co/microsoft/Sico-GUI-9B) <sub>4 Dec 08:06</sub> | [dotnet-1.83.0](https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.83.0) <sub>semantic-kernel · 4 Dec 21:20</sub> | — | — |
-| [xAI](labs/README.md#lab-xai) | 7 + 0 | [Musk Says AI Has Entered Recursive Self-Improvement Phase](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YTWE0LWJuVmtoSng4ckQtRDRJeXh0TG1TMXdFZG82dVRKLWl2TlFZRG5scjd0a2lnQ3dRazFyN2pJcWtESDVlZjVLcUp4VG5OOW1CekF3dHdubFk?oc=5) <sub>www.tokenpost.com · 7 Dec 04:37</sub> | — | — | — | — |
-| [Mistral AI](labs/README.md#lab-mistral) | 6 + 0 | [Mistral Crash Dynamics (Crashtral): physics foundation model](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5) <sub>mistral.ai · 7 Dec 04:22</sub> | [Mistral: Pixtral Large 2502](https://openrouter.ai/mistralai/pixtral-large-2502) <sub>20 Nov 01:51</sub> | [python - v3.9.0 - 2026-11-24…](https://github.com/mistralai/client-python/releases/tag/v3.9.0) <sub>client-python · 24 Nov 16:02</sub> | **1** | — |
-| [Cohere](labs/README.md#lab-cohere) | 0 + 0 | — | — | — | 0 | — |
-| [NVIDIA](labs/README.md#lab-nvidia) | 8 + 5 | [Taiwan reviews chip export controls after Nvidia scandal](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRWJ2RUZpWTUtUTl2ZUE0T2cybFVTdXJSV284eG82R09zWHNkYWxqdG9Vak10NGtSbHd5RUJFemNYQzA4WUp3b1RpXzhuRVZsVlByWHR3QW15NE1td3MyeVdSTm1QcU02ejdicWtWTkh3ZWRqaWdfUDJRakh4bV9NMDdSQTZtaGwycmhXUDItMzJyNFUtRFF4MkxIT2hjTkJBM2RJS0pnSU1HZEHSAbgBQVVfeXFMUHNRLWZWSTZiUmZwWFJxSXVWU0hQbnpfRk1ETk1UVUlzR1ZnSUdMdGZialN1SDVQZFNob2RxQWhTSVh1V19rbG1GcnZyakt4NEFZa3RsRF9FSFVObDk5YkcwM0NOb2dDSmpLU255eV9KWU1uRWVMQXpraUUybWdwYm9DZG9lT2gyTlVXU2NEZXZabVZzSFVRVzI3Y3AyalItRFZPU3EtV1hMOTJfcnRXSXM2RzBNTjJIVw?oc=5) <sub>The New Indian Express · 7 Dec 07:49</sub> | [nvidia/failure-gen-yam-bimanual-inferen…](https://huggingface.co/nvidia/failure-gen-yam-bimanual-inference) <sub>3 Dec 23:44</sub> | [v1.4.0rc5](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc5) <sub>TensorRT-LLM · 2 Dec 04:12</sub> | — | — |
-| [Amazon & AWS](labs/README.md#lab-amazon) | 8 + 0 | [Qlik Strengthens Enterprise Data Modernisation on AWS](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVZDaFZXLVIzU1FtOUc3LWc4VG9zY2RwUlJ3LWl4a2RSWE03ZXUwUG9JaTZTT0VOd2FCVWtMRlJKaFBfUmdQX3NYZlBBRDhxRGxBNl9MWkIzQ082YVdPcExzMXo2QmJqZVBOb0MtWU55U3htOF9iMERRTkx6ZjgtVU1mQ3FjNUlsM2tEV2E5VXVNNVQ4Rnk0emJ4alo?oc=5) <sub>SMEStreet · 7 Dec 06:51</sub> | [amazon/ivus_ddpm_generation](https://huggingface.co/amazon/ivus_ddpm_generation) <sub>3 Dec 02:29</sub> | — | — | — |
-| [Apple](labs/README.md#lab-apple) | 8 + 0 | [Apple explores App Store for AI agents as it looks to rethink iOS…](https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFqZVhNbjhKaldqS1V4OGVlaVN0U3Z4c1liRUdLd0Nnbi1NcGRSTnNRZDdVdnhPNzVUVjY3UGhBOEE2cUVkNEg1WDR1eXVQWjAyYkc1N0dFSmF4Q28zeFBHVkRybGdINUZod1M5eVZMeGllYkRfRnVqLVRXUmFXaEZQX0UyQ2h2SHFJNG51QURad9IBlwFBVV95cUxNYUN6WmtXRXo5NFZRR21XY1NsaERUSFhOdHBjc1B3aWJsZ2xXWnRIRHR3aVNjaWIwaWU5dGw4Y0F5Ul9PVmpoMmQySTM2QmdFTlZ4b3ZiUWFNa05tamhwUlpSUzh1T0NfRktGNmNoYjllYzg1ZVN1MHlhZENTRFdiOHE3aVFhaHdjdkt1bUdEUzhTTEJETEtB?oc=5) <sub>FoneArena.com · 7 Dec 06:32</sub> | [apple/dStreamer](https://huggingface.co/apple/dStreamer) <sub>19 Nov 21:17</sub> | [v0.32.5](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) <sub>mlx · 25 Nov 08:24</sub> | — | — |
-| [DeepSeek](labs/README.md#lab-deepseek) | 8 + 0 | [Australia's Agentaus 1 AI model shows signs of a DeepSeek base, ASPI…](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTUzbGo2M0IzVi1IbDMzOEZja2k4TG1lQWVOSjdfaHpQTGw3X2tSeGkyRWdmUTcwS1Q1THRRQ0RKblAtZE1tWUt3Q0t2dEdmeVJYeGsxdHFUSUM3aXpWU0xUWmpQTWdEYzA0S3NidmNxY1h4Z240bDZtTnczaW84SEVKX1JRNTNEb01CcjBMR0xpaHEzc25CNA?oc=5) <sub>MLQ.ai · 7 Dec 06:15</sub> | [DeepSeek: DeepSeek V4.1 Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) <sub>17 Oct 10:27</sub> | — | — | — |
-| [Qwen & Alibaba](labs/README.md#lab-qwen) | 8 + 0 | [Qwen 4 Matches Opus 5.5 on Accuracy but Runs Slower](https://news.google.com/rss/articles/CBMiekFVX3lxTE4yRVluMmpGWmZEdm00Qi1SZGd6SWRyZFJhWlVta1RJZ1NqSmcxSEVRanZaOVZMbGNkRG40S2t0Ty04WFpiTDdpSkpDSnNEb3ZIbG0yMHlaOFdmLWdLQ1JaMlVreVIwTGgyTnBaa0NFQnQyUGdEYTVKcjZn?oc=5) <sub>Wisevoter · 7 Dec 02:34</sub> | [Qwen: Qwen4 35B A3B](https://openrouter.ai/qwen/qwen4-35b-a3b) <sub>4 Dec 03:21</sub> | [Release…](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.5-nightly.20261206.ca374af9) <sub>qwen-code · 7 Dec 03:50</sub> | — | — |
-| [Moonshot AI (Kimi)](labs/README.md#lab-moonshot) | 2 + 0 | [DeepSeek, MiniMax, Kimi Rush to Enter the Market: Why Are All LLM…](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wbUM0UjVLSkw5ZVoyOF9td2Q5YzB3Qy1mOE5OOWZnMU1jQnZfM0xwbUV3Y2ZDSjd1dDJUMFdOa19TLWhVUWdURkRnMDB2YVdHM05J?oc=5) <sub>36Kr · 7 Dec 02:32</sub> | [MoonshotAI: Kimi K3.1 Pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro) <sub>23 Oct 19:56</sub> | — | — | — |
-| [Zhipu (Z.ai, GLM)](labs/README.md#lab-zhipu) | 2 + 0 | [Mistral Cloud serves GLM-5.4 with two endpoints and only one is…](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTFYMVo5aVcycXdKU3FpVk52MF9pNnhLcDBKRTZLX3h1Q2NOenF2SjVsS3hidXd5VEx3U3Z4TWxZcmt2eDBsSDlXQ0JGX05vVjQtei16UVJIZy1GWE5tZm1BUmo2NTN0aFRDWkhvVEttSEpZWU5Ia1p3MThzaWlseHVxUEwwb3h1ZUxBRnU5cm9LNk9CbnJ1SGJUVWwxcEo1ampSeDZIOU9GX0Vt?oc=5) <sub>Foro3D · 6 Dec 15:38</sub> | [Z.ai: GLM 5.4](https://openrouter.ai/z-ai/glm-5.4) <sub>2 Dec 05:47</sub> | — | — | — |
-| [Perplexity](labs/README.md#lab-perplexity) | 2 + 0 | [Perplexity launches health platform with Apple Health… Your smart…](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcXJqRWxkdFUtRHRBRXpDOWJkS0V3SndmLVozR01LalltYXRGeXB5cHRZM2dEeG1yTnVBNzJ3V2phTTNVQi1IZ0Y0OUJoV19sUmVMSWZaWXFWRmg1SjhCbjhCX0FRM3hHZkxXUVFMcDRGWkc2NkYtdWVpbG92WE1PbWRwMGg4OTBhckpiWnZfUjBrZzB0ci1LTHRQZzhrN0h0UU9PRFlqbGN1M25ZNUd2U2ptZ2JON3BaSWQ5ckhIRkZJYVg4dDlCeGp4bUZNRHJvOS1TdkJNQm1icGFz?oc=5) <sub>آي-فون إسلام · 6 Dec 09:52</sub> | — | — | **2** | — |
-| [Hugging Face](labs/README.md#lab-huggingface) | 8 + 4 | [Hugging Face CEO calls Jensen Huang scandal ‘trial by headlines, not…](https://news.google.com/rss/articles/CBMijAFBVV95cUxOekJRdDRKd2E4OUhkRTRHYnAwZFFKZS0xUUlZRFpvODJaMWMyeEcxeGNXUzlieHh0czFIblpLRzhya0JXMzhDZWp1YUMtcXdiWWI2NmdSQ2t0VWJoMXR3eUhhb1NJMDJmLUpaY0k0eVc2ZHc4RG92RG5qYnJ2YTNZWE8xWFBycW9XVURzMNIBkgFBVV95cUxNXzRXVzdLeFh6LUxmakRoYWRkVUZ2b0drS3hGaTF3bmRUcVdJQWtBc1pIUXpZVjlCdGx6VkFrdnFtV2xsSVpkWTNIZFFoNmlDUWdwNXNhX3B3TUo4a3U5b05vNm04Yi0tZ3RUcFYzb19iWTU4T0V4RnBzVUIzVld1dUgyTGtwT2VobkpKODhfeUxVQQ?oc=5) <sub>The Hill · 7 Dec 04:53</sub> | — | [Release v5.26.0](https://github.com/huggingface/transformers/releases/tag/v5.26.0) <sub>transformers · 4 Dec 13:19</sub> | — | — |
+| [Anthropic](labs/README.md#lab-anthropic) | 8 + 8 | [Anthropic Mathematician Claims Claude-Aided Proofs](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUh2ZW5GcGxRMGVwYi10aGZaZmJEU29KclJiSWtuRzlJN1hDRk8wLXdMUEFoZEtGMnVfVjYxUW12emxXaUxCYXpCRXBDdjNGX2JDRnVVUHdTTFMwczRrVzYyZHNLVy1wdk9qWmxEUElJOGgyNWY5TzdGUWZZQXFPVWoxa2VrRWlRSUVScQ?oc=5) <sub>The Defiant · 8 Dec 08:11</sub> | [Anthropic: Claude Fable 5.2](https://openrouter.ai/anthropic/claude-fable-5.2) <sub>9 Nov 20:49</sub> | [v2.1.339](https://github.com/anthropics/claude-code/releases/tag/v2.1.339) <sub>claude-code · 7 Dec 22:23</sub> | **1** | #4 Claude Opus 5.5 (High) |
+| [OpenAI](labs/README.md#lab-openai) | 8 + 4 | [OpenAI and Anthropic unveil AI speedometers but no brakes](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZURkZS02TnlaOEJoNUtMLUtOSG5ZMHZDN203MGNnZXZYNjdLWHY2QUN5Vmc2MmoySG5MWDQ5cmh6NENDS0hpRnBaZHY0dHctc2txWGJLZWRkWkwyZXN0VlBZZ0k5cllsNC1LWl9FcWQ4b2w1LWVOYzNRR1hNNm9tTDQxcTlTc3ZENmFTczZBYk5fSnd0YmlvQVBYTm1zdERQaXpsMWpQVQ?oc=5) <sub>France 24 · 8 Dec 08:05</sub> | [OpenAI: GPT-6.2 Astra Pro](https://openrouter.ai/openai/gpt-6.2-astra-pro) <sub>17 Nov 19:00</sub> | [rust-v0.176.0-alpha.40](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40) <sub>codex · 8 Dec 07:44</sub> | **4** | — |
+| [Google DeepMind & Gemini](labs/README.md#lab-google) | 8 + 11 | [I tested Google Drive’s AI cleanup tool on 14 years of clutter…](https://news.google.com/rss/articles/CBMidEFVX3lxTFBhVzNyWE9MMWF0TkNlRndRTmtwMGJQeEN4TmZFUjNoQ2VYdkRScmNhZG9MQUFEQXMwb29pN2s2ckg5dUpFVzJHZFZXUWRucE40bDVhblBTN2xzQ09mb2NLOE9RWFBvUjlGUTNFQVo5OWFiYlQ5?oc=5) <sub>ZDNET · 8 Dec 08:13</sub> | [google/medgemma-2-26B-A4B-it](https://huggingface.co/google/medgemma-2-26B-A4B-it) <sub>1 Dec 11:30</sub> | [v3.8.0](https://github.com/googleapis/python-genai/releases/tag/v3.8.0) <sub>python-genai · 8 Dec 03:57</sub> | — | #1 Gemini 4 Carbon (High) |
+| [Meta AI](labs/README.md#lab-meta) | 8 + 0 | [Prisjakt Partners With Meta's AI Agent Muse](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOS00eWlLckpyX29FSk1uY3Z1NVE3bkNPY3FWSnV1WGVLUFBSYVBLNHlEYnRSOEdreGRZMWRzSmxtYWNzU0hYRzd0aDlQbmZEcjhNMUFNVzhOMERKdWk4MU94NXFpSHVOYjBqTGlPVkVDZm8taDVMbllqZ0I3N0dHU2hlNnlBZDVYcVFxYkxfUWswdmFka2lmSThmR20xYmNnb1RBaE9BUVQ2ZE9fdmxWUHA4Zw?oc=5) <sub>TradingView · 8 Dec 07:35</sub> | [facebook/memor](https://huggingface.co/facebook/memor) <sub>7 Dec 12:06</sub> | — | — | #7 Muse Wonder (Max) |
+| [Microsoft AI](labs/README.md#lab-microsoft) | 8 + 2 | [Microsoft AI Chief Says Trailing OpenAI and Anthropic by Two to…](https://news.google.com/rss/articles/CBMidkFVX3lxTE54NW5aVUNKeEhpRzNzMUV5bzd5ckQ0RjFwWEVqaVI0alRXLXhuZUZfRmF2WTg0U1ZoMkZtbGRZS3BxS1NlcXhCWlJMSlNIUkYyamlUNmdVRWhfQ3EyWmtxYzgxNGNobXJob1VTR2c0UGw5V21pQ1E?oc=5) <sub>BigGo Finance · 8 Dec 06:55</sub> | [microsoft/Sico-GUI-9B](https://huggingface.co/microsoft/Sico-GUI-9B) <sub>4 Dec 08:06</sub> | [dotnet-1.83.0](https://github.com/microsoft/semantic-kernel/releases/tag/dotnet-1.83.0) <sub>semantic-kernel · 4 Dec 21:20</sub> | — | — |
+| [xAI](labs/README.md#lab-xai) | 8 + 0 | [Tesla stock registers biggest monthly loss of 10% as Elon Musk…](https://news.google.com/rss/articles/CBMijAJBVV95cUxOemxrdzlqR2NielhhdDNiVDgzQXBOSjRBOEVQUzYxRDA4YktybUIzR1VpTFIyTXBycXk3ZU9VaWw1VUREMFNUR3JKNjdIOTFOWmRLMF9fZVlPOUxOUkZSQ1NqaUxGclZqSWFWeGxfZVR3UklmV0NUNE5ZNHNEeW05cWxDTkZ0N0RDeXU2UVdxOEkxdy1CajBMV2w2RXRMZXM5VHZGN3BabXozLUl5aHNqMF9BMWlKM1JRWlJJanVMZE9JQWx0VG5aWGhWQkpGUWFtOE15T0dUT0xZdFBKamdUYUxMdzhYMkl4UDNxdjRlWVFsRVBtNWNGbnpPOThBSF9jTjgyVTRLRDBicHhY0gGSAkFVX3lxTE5jdWtzajVMUEVKdUJkRlc2NzFrcmRzajdDcngxMlJnZnZveXI4bjJPZXJ0NWZjeGpZd0czOGJvN053Xy1iS2NwVGFDSzRPNjAtc1duQkQwYWpGd1ZHRUdka1kzbDE2WmFzZThlcnpqeVZOdmIxRTN3YjZuMDRHUzdUc09wYmsyZDkxZ0pnQ0pwRmQteWJNd3pVdlBOT0JPZ1pfVFp1TUc5eGJUS2JmN2FqakN1eEJTUWdkVDJkNE9CZHA3ejdJZVlnN3JvWmtsWjBwWVpndnNtT1ZaWVE0Tk5vZzcyZ1liR3ZURFdxMWd6VFRydEVMYWtMY1NKXzhPcktDdncwcElKbU1kYmpjUHB5alE?oc=5) <sub>Livemint · 8 Dec 04:14</sub> | — | — | — | — |
+| [Mistral AI](labs/README.md#lab-mistral) | 8 + 0 | [TCS selected as first systems integrator for Mistral's Crash…](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX0dSY2tEOHBTTkh3RHJwcHczMUt1S2l4X1RpUUNwNzdaR1k4Yk5ieHZSYVBXdU1LN3pURUNzWDlRRG4xQVRFc3UxSm1hLWNaLVVabTA0ZEFsTnVhWWpxTEZXTUM2Zm1BQXMwZko5ZUM2dzBHSm1va01EelZVd195VTZyN3N5V0pJZEpNNTNqb09ZTEF1b1F1MFlUbjJPR0JydkFCakwwSzBOQVN5WU1mVThrWS15VkpQQ25meGFJMjhMY09zckNYdTZJS2RvRHVvNV82YkNjOVR6ZEZX0gHiAUFVX3lxTE9DNlBmWVJCYmQ1em5HZ3ZGS2NScHhGR1M3WGV6TzFEc0hLMDcydDdWb3BuYmJJLTNSZmZSOHdsUHROREl6dFhOLTlEOUdCTlJuVkxVTDJFYmNZalN4RTlCZWRoaUhvYUtPcjFBbGp3MUM0a2dmSnRNa2hMWTJqaDNKMm1ISFVNSDFPeEhHOXhRSzg4Y3NKT0NPbUpES3c1VlpBTG1GUDA5QUdaZWtHdkRaM2dFZlRaSU5BelRVajUtMFFmUjE2NmhIRFlIQ1ZzS0ktNTRCTk41SDBRQ0EzLTRpM3c?oc=5) <sub>Business Standard · 8 Dec 07:57</sub> | [Mistral: Pixtral Large 2502](https://openrouter.ai/mistralai/pixtral-large-2502) <sub>20 Nov 01:51</sub> | [python - v3.9.0 - 2026-11-24…](https://github.com/mistralai/client-python/releases/tag/v3.9.0) <sub>client-python · 24 Nov 16:02</sub> | 0 | — |
+| [Cohere](labs/README.md#lab-cohere) | 8 + 0 | [Cohere Releases Open-Weight Transcribe 2 Speech Models](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR1hOSWlpUlVGbnI3QWtJYXpRbXVoMDF1eWE5bEdFSkk2dVV1M0lGSE01RDZMTlJTOHVDV0JVaWNhZDBFYXQ0dFFPR1NhRV95TWFHVVNGYnZEWnk4NTNZY25LUWc0M3Fwc0NEaWJNa1lLX3V1WExoVFJxZ1FKSG1KeTdFNEtHYjNsTl9NV3lzYTFRYktCZ0twNlh5YjRmMmt0UGp5UE5OZE0wWjRISUxHbGVtMy1NS3FKNjRMVzZZelNIbk1xaXlDQS14N0pPYWdY?oc=5) <sub>UrduPoint · 8 Dec 06:10</sub> | [CohereLabs/cohere-transcribe-2.0-nano-v…](https://huggingface.co/CohereLabs/cohere-transcribe-2.0-nano-vllm) <sub>4 Dec 17:26</sub> | — | 0 | — |
+| [NVIDIA](labs/README.md#lab-nvidia) | 8 + 5 | [Nvidia lawyer says Megaspeed raised no 'red flags' during customer…](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5) <sub>Reuters · 8 Dec 07:51</sub> | [nvidia/failure-gen-yam-bimanual-inferen…](https://huggingface.co/nvidia/failure-gen-yam-bimanual-inference) <sub>3 Dec 23:44</sub> | [v1.4.0rc5](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc5) <sub>TensorRT-LLM · 2 Dec 04:12</sub> | — | — |
+| [Amazon & AWS](labs/README.md#lab-amazon) | 8 + 5 | [CelcomDigi to offer Amazon’s Quick AI assistant to 20m customers](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRVYyWHRIRnR6VXpyYTVjUmN0ZWxXM0JZc3BoLVYtNG9BTzdqeU1zRV9lN1dleTlFU3hBTlRITWpuNnVfQ1BWeXhFWnowZXhKSjNvRGIxRl9JcFhOS3FmbjF6cUJDLXNVTmxwSkh1NVVLcnBYU3UzeG9wOEFLYTlqMWFQNW8tZDU1SlU5VGtlNk5PS3BTVlRSRU5aYlNoSHlnaUNVNE1hQl9NWDQ?oc=5) <sub>The Malaysian Reserve · 8 Dec 06:51</sub> | [amazon/ivus_ddpm_generation](https://huggingface.co/amazon/ivus_ddpm_generation) <sub>3 Dec 02:29</sub> | — | — | — |
+| [Apple](labs/README.md#lab-apple) | 8 + 5 | [Apple Releases iOS 27.3 RC With 26 New Features, Including Major…](https://news.google.com/rss/articles/CBMia0FVX3lxTE5IemxUX0M0QUFsbTZmeW04SDVuSm5QVVdIa0c4MG1wWFZLTmN6Z3FTcF9kb1ZnZjR4a29BbXhVRjVIdUY0dGV0WEZrakpVcjJfY1VIZDJmVlV1bWxiY0VvS1VXblJCQW1HZ2Vj?oc=5) <sub>WinCentral · 8 Dec 07:34</sub> | [apple/dStreamer](https://huggingface.co/apple/dStreamer) <sub>19 Nov 21:17</sub> | [v0.32.5](https://github.com/ml-explore/mlx/releases/tag/v0.32.5) <sub>mlx · 25 Nov 08:24</sub> | — | — |
+| [DeepSeek](labs/README.md#lab-deepseek) | 8 + 0 | [DeepSeek's Fourth Embodied AI Investment: Who Is the Recipient?](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOXZ5c3gwV3hrSXlaSTh2V0xsSmdKTVRKV3gtcEdSMkkyZmF3WkJzdUxJNjJqcVd6WEUwYTV5WUJLb2JGRGpyYzBGMGRjVEFuNTdlY18zamJ1OGNPNE5xc1RfWmJTTWpPSXFyWm1XYzlaQmVYWmJ3Rnc0TzRjRDZGUFprTU9xV1o1NkVmblI1OGtqU2hvTnl3ZlVnRXA1WGtxS1NGanVDT2V6T0t5S3M3YURRejdYWWJNVzFWbm9mdw?oc=5) <sub>Gasgoo · 8 Dec 07:18</sub> | [DeepSeek: DeepSeek V4.1 Flash 1017](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1017) <sub>17 Oct 10:27</sub> | — | — | — |
+| [Qwen & Alibaba](labs/README.md#lab-qwen) | 8 + 0 | [Emaar signs Alibaba Cloud deal to speed AI and cloud overhaul](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNajdTQ0I5d1NreWxkeWMtZWFmdFlmajlNQm5FSFVFb1QtV3JVejJyRk9XREdKRkVHWS1VYllyNl9scHd1My1oSmhrbFVVQldPUUJkdW1YNVc3MWZaSEZTbl9udUVIR3RBRGpxSWFYVUdxSDYyelk5V01NczY5TFF1azdOQzhSa2FBNFV5d0d1NHdSMDYtU0dSQkNjdmV1SWotMEJNdHJKalk?oc=5) <sub>Construction Week Online · 8 Dec 07:37</sub> | [Qwen: Qwen4 35B A3B](https://openrouter.ai/qwen/qwen4-35b-a3b) <sub>4 Dec 03:21</sub> | [Release…](https://github.com/QwenLM/qwen-code/releases/tag/v0.29.6-nightly.20261207.38f7c8bf) <sub>qwen-code · 7 Dec 23:30</sub> | — | — |
+| [Moonshot AI (Kimi)](labs/README.md#lab-moonshot) | 8 + 0 | [Kimi K3.1 Pro Review: 47 on the New Index, 1.56 TB](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zdldmNGRsZnZQblBLTllXZGpxQVhrOW8wTjg0VnpIYjV6VEtTdk5BM2tDT0lZZTlYM2JFa0lzbWdJYktIdzVxVDVsQ2VHeC1MR3dGSlY2M3I3d25nLWRlSg?oc=5) <sub>OrcaRouter · 8 Dec 07:04</sub> | [MoonshotAI: Kimi K3.1 Pro](https://openrouter.ai/moonshotai/kimi-k3.1-pro) <sub>23 Oct 19:56</sub> | — | — | — |
+| [Zhipu (Z.ai, GLM)](labs/README.md#lab-zhipu) | 1 + 0 | [DeepSeek and Zhipu Models Complied More With Harmful Requests](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QVndZTFlfRHpIeXZ5Ykt2OGxvWmZQM1ZlS2xwWW5rUjh6M3ZqNkI3b00yYnNhRWczMVRrdks1QWkxVV9lczNDZ2pvLVRxQ0RsQ3U0QkwyaFpWaDg?oc=5) <sub>TOKENPOST · 7 Dec 20:46</sub> | [Z.ai: GLM 5.4](https://openrouter.ai/z-ai/glm-5.4) <sub>2 Dec 05:47</sub> | — | — | — |
+| [Perplexity](labs/README.md#lab-perplexity) | 1 + 0 | [Perplexity launches health platform with Apple Health… Your smart…](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcXJqRWxkdFUtRHRBRXpDOWJkS0V3SndmLVozR01LalltYXRGeXB5cHRZM2dEeG1yTnVBNzJ3V2phTTNVQi1IZ0Y0OUJoV19sUmVMSWZaWXFWRmg1SjhCbjhCX0FRM3hHZkxXUVFMcDRGWkc2NkYtdWVpbG92WE1PbWRwMGg4OTBhckpiWnZfUjBrZzB0ci1LTHRQZzhrN0h0UU9PRFlqbGN1M25ZNUd2U2ptZ2JON3BaSWQ5ckhIRkZJYVg4dDlCeGp4bUZNRHJvOS1TdkJNQm1icGFz?oc=5) <sub>آي-فون إسلام · 6 Dec 09:52</sub> | — | — | 0 | — |
+| [Hugging Face](labs/README.md#lab-huggingface) | 8 + 4 | [GitHub’s Copilot CLI ties for first on Hugging Face’s Harness…](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVXRhTEc5b1RvNG5JVzQzYXdGOVNTclNvTHZ1OGNoeUJWVW9hYWp0MklmZ0Y2azV3dlk4Sl8zb0tuZFlNaGZuY0JtZmZSLTQxaGFPY05CRDhSdGQyWUxWU2JpYzlvcm1ENEpJdWVRRlJoMGE5Y3JTel92cWkxZjBNOVRFM2hIMjdMcmdZ?oc=5) <sub>Crypto Briefing · 8 Dec 02:22</sub> | — | [Release v5.27.0](https://github.com/huggingface/transformers/releases/tag/v5.27.0) <sub>transformers · 7 Dec 18:05</sub> | — | — |
 | [Stability AI](labs/README.md#lab-stability) | 0 + 0 | — | [stabilityai/sdxl-turbo_m1.0_npu](https://huggingface.co/stabilityai/sdxl-turbo_m1.0_npu) <sub>9 Nov 13:06</sub> | — | — | — |
 
 <sub>Headlines: Google News search for the lab, last 48 h. Official posts: the lab's own blog or newsroom feed, last 14 days. Models: OpenRouter (60 days) and Hugging Face (30 days). SDK releases: GitHub releases feeds (14 days). Incidents: the lab's public status page. A dash means no source covers it.</sub>
@@ -274,42 +274,42 @@ Video, image, music, speech and voice generation: provider headlines (Google New
 
 | # | Model or story | Provider | Modality | What's new | Date | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [MiniMax Wants to Put More Compute Into Reinforcement Learning](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYa0dpZERPMmRoWmYwVVZsYzlwR0twSzVmbUd0NS14dUVpUFBoUzhFZUdrQlM2Snd0cEVGVGFBWGVFbWZMN1duMi1Zd1l0bElMY2tjYkxjbGRfSGNGOW1ZOXZEOTc2dmdpTXoyN2VmQQ?oc=5) | MiniMax Hailuo | video | Headline · Kingy AI | 7 Dec 07:55 | [Google News](https://news.google.com/search?q=Hailuo+OR+MiniMax+video+OR+Higgsfield+OR+Midjourney&hl=en-US&gl=US&ceid=US%3Aen) |
-| 2 | [JPM Says M4 Model of MINIMAX-W Helps Alleviate Investor Concerns, Maintains…](https://news.google.com/rss/articles/CBMifEFVX3lxTE9PRjBwRENoVldodjFXWXYyQkhxSUM3MTVHOWU1aDJ1bjI4eXRydjRTb1RWdGFKbWRBZVdkT3RPeG5tRGpJUGNRY3BtcUtKTXltWEVpdk1rZENndGd0NnRqWlQydkZlRlNiV29zSU9KUXM1cE5CcVhyWXY1dGo?oc=5) | MiniMax Hailuo | video | Headline · AAstocks | 7 Dec 04:47 | [Google News](https://news.google.com/search?q=Hailuo+OR+MiniMax+video+OR+Higgsfield+OR+Midjourney&hl=en-US&gl=US&ceid=US%3Aen) |
-| 3 | [China’s Migu Music launches MGC Music AI model to rival Suno](https://news.google.com/rss/articles/CBMikgFBVV95cUxNS25zb3p2Y3BfNG5OdWwzUU8zR0s0SFV6ZFFZc2Rja1k4SktlUG8xcndlQ2ZaOVdSdFR1ek9IQ3oyaTRMb2dMN2dlRlhSblhzNlNRNEJhMi1ZakcyUzRZUHgtMzJIZThkQm5INDJLOElWSFk1VFlvT2M2WVZIUHJIWTMtUlpRWk56TE1rUDJLOTVQZw?oc=5) | Suno | music | Headline · RouteNote | 7 Dec 00:36 | [Google News](https://news.google.com/search?q=Udio+OR+HeyGen+OR+Synthesia+OR+%22Nano+Banana%22&hl=en-US&gl=US&ceid=US%3Aen) |
-| 4 | [Black Forest Labs releases FLUNG 8B, its first flow-based LLM](https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVNzbHB6RmEzRU00NDlCRk5Idm1DOFROclM2dXRKYmFqVWpabnhRNTBUTEFycE5aSDRfN1cxZUxuWHRXOUVzOXhOZFRHaU01OXl1dWppdVcxZ1MyOGowMFY1VDFaVUtOV0RHQTlKUnE0SU1qQVQ0YkE2emhNcUYzeEtORHZ0TnZoVkRUbUt1M1Q?oc=5) | Black Forest Labs (FLUX) | image | Headline · AI Weekly | 6 Dec 10:12 | [Google News](https://news.google.com/search?q=%22Black+Forest+Labs%22+OR+FLUX+image+model+OR+ElevenLabs+OR+Suno&hl=en-US&gl=US&ceid=US%3Aen) |
-| 5 | [Black Forest Labs launches FLUNG 8B, its first text model](https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFl5alB1Q0NsM0ZHUllrVTJnVjhqeTc4UGNRU0N0N09JdlQ0aTg2SG9Da2wxcDE4U0RUNE9YQkZZdGdJV0N3V25aN3VVOVFncEdIQUNtQTh6SjAwc25aVEtTOURmTmV5SUxVbEJacmRQeXVKLXBQWmlENEZ3bVZxdXJfaVZxblliLUpoM0IxOHM?oc=5) | Black Forest Labs (FLUX) | image | Headline · Pasquale Pillitteri | 5 Dec 09:48 | [Google News](https://news.google.com/search?q=%22Black+Forest+Labs%22+OR+FLUX+image+model+OR+ElevenLabs+OR+Suno&hl=en-US&gl=US&ceid=US%3Aen) |
-| 6 | [Google Phone May Let You Remix Calling Cards with Nano Banana AI](https://news.google.com/rss/articles/CBMipAFBVV95cUxOb0d4R1U5bmdnZVpRMVZFdmhKWmx3ODRIeDNZNUltSFR1YlFkMTBMRHd5LVZmLUFrWHdLOXJabHhjOTJCeFp5Qi1rMEY5eEw0SXlQcWpxWjJLTWpUeHJzSkljQUNzRHVnQjJ1NUVUaXpET2R2ZHMySUlmZWhyZHZPUkpOWF9GVHdBYnM4OFYtWGdnSjVCZTREM2xXXzN2bURaQlVwetIBsgFBVV95cUxNRUpMQ3puc3hHZHctV21icGhhbkRMeGtmTHZZUTVscmotdTFjbGxPSm4wU0pqOENwcl9PMmRNWjVpc1pWb3dPcWNjTWtaVXNUUVdpMGl6NW9UX1ZlN09jVFNwUTQ1LXhTamY2QkdoSl93X2pzRlBHTVJsVEpWellfeG9STFhNUDVJR0ZUb21LS3hPSndsNW41MUtvRmU4Y2NpZEEwN29wVi1lUnF5SFZRS2V3?oc=5) | Google Nano Banana | image | Headline · Analytics Insight | 4 Dec 18:30 | [Google News](https://news.google.com/search?q=Udio+OR+HeyGen+OR+Synthesia+OR+%22Nano+Banana%22&hl=en-US&gl=US&ceid=US%3Aen) |
-| 7 | [Google Phone could soon let you create personalized Calling Cards with Nano…](https://news.google.com/rss/articles/CBMikAFBVV95cUxNQjFhT1NTSGdxcVJPc3czRllmek1NeWttX3lqTmhrLU52eTA5RDJZdlNSRENPY1pwdWt2a0JsZ2dfdWpVNjZVM01VYm9TRjF3WnRGdTNhanpndThoZVo5TER5RHg5QmRRdHgtZF9RbGF5VWFwVTVucko0OEgxZmxaLU93ZUdnemRfMTFzTmVhRnE?oc=5) | Google Nano Banana | image | Headline · Android Authority | 4 Dec 10:09 | [Google News](https://news.google.com/search?q=Udio+OR+HeyGen+OR+Synthesia+OR+%22Nano+Banana%22&hl=en-US&gl=US&ceid=US%3Aen) |
-| 8 | [ElevenLabs earns Spain’s highest government security certification to support…](https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain) | ElevenLabs | voice, audio | Headline · ElevenLabs blog | 4 Dec 13:00 | [ElevenLabs blog](https://elevenlabs.io/blog/rss.xml) |
-| 9 | [Gemini Omni 1.2 Flash](https://lmarena.ai/leaderboard) | google | video | #1 on LMArena text-to-video, rating 1541 (32,626 votes) | 2026-11-30 | [LMArena](https://lmarena.ai/leaderboard/text-to-video) |
-| 10 | [Gemini Omni 1.1 Flash](https://lmarena.ai/leaderboard) | google | video | #2 on LMArena text-to-video, rating 1514 (1,786 votes) | 2026-11-30 | [LMArena](https://lmarena.ai/leaderboard/text-to-video) |
+| 1 | [MiniMax open-sources MFlashKV, shifting AI inference cache from HBM to SSDs](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWktZTMyWUE4MjJQX05VdEh4ZGxMVjl4bmN0WlRGWUd5TGFkWUJvbkg3QXpHeGpyWXN0Q2tLTDRKVE1jRndiczNGQWxDUl9SNzhBRUtvS2c4N2xZV2h0QUtORm12OW92ZkRoeVJmUUp5SWlaY29hQXFmeGstUW1neUVtbWV2cVR1cnV3Z0NoaUFVaTkwSHRmb3Q3c0g3M0JZNmwtelhFRU5oLTA?oc=5) | MiniMax Hailuo | video | Headline · TechNode | 8 Dec 07:15 | [Google News](https://news.google.com/search?q=Hailuo+OR+MiniMax+video+OR+Higgsfield+OR+Midjourney&hl=en-US&gl=US&ceid=US%3Aen) |
+| 2 | [MiniMax M4 Review: 47 for $1.74 a Task, With Caveats](https://news.google.com/rss/articles/CBMiXEFVX3lxTE9zMHhyMm5UVXJwLUlHTmR1cWpQSEVRT1pFLVVYbWE2VDFFQ3VkSVdrTlppQzRhQk1yejUxMk5jMVJHeHF2UFFRS09VLV83dF9aN2FYVzBZNGVna0tG?oc=5) | MiniMax Hailuo | video | Headline · OrcaRouter | 8 Dec 07:05 | [Google News](https://news.google.com/search?q=Hailuo+OR+MiniMax+video+OR+Higgsfield+OR+Midjourney&hl=en-US&gl=US&ceid=US%3Aen) |
+| 3 | [Google's Next Nano Banana AI Model Could Be a Huge Upgrade for Creators](https://news.google.com/rss/articles/CBMid0FVX3lxTE5zLWdhVVU2WS1FeGRiLVNVZWhjQzNIMy10ZXRvWlFpYVV3YTByRkZzWXBIeDBQOTI1aVRwMVk1WWZHVWtJTUlza0k1Sm8wTzhkaUFNOWN6UHJibmNwYnQyRHlkR2lwaDVlWDVITmRjTnRKZ01CWGhB?oc=5) | Google Nano Banana | image | Headline · nokiapoweruser.com | 8 Dec 05:47 | [Google News](https://news.google.com/search?q=Udio+OR+HeyGen+OR+Synthesia+OR+%22Nano+Banana%22&hl=en-US&gl=US&ceid=US%3Aen) |
+| 4 | [Zanther Sues Udio Over Alleged Copyright and DMCA Violations](https://news.google.com/rss/articles/CBMimgFBVV95cUxORlJBWVNxMkEyVzhEU21hWDRzVkF5dUp6bTVrMnFXQmthQlVXdGdtbGdWYzQydDlOSHdnLUdUQ1BxdTlXYVY3dE1zdnl6YXpUbzk4b2JEdXkxOW1sRGJEVVZ1YWJ4dDFFem5ONFZHUVpjTnFFMFBXUzItWHNJRlZqOGR2QVIwTnhOVE5fTjRueWh2WVRNa3RLZUlB?oc=5) | Udio | music | Headline · InterSpace Music Distribution | 8 Dec 02:38 | [Google News](https://news.google.com/search?q=Udio+OR+HeyGen+OR+Synthesia+OR+%22Nano+Banana%22&hl=en-US&gl=US&ceid=US%3Aen) |
+| 5 | [Indie Artist Zanther Slaps Udio With DMCA & Infringement Lawsuit](https://news.google.com/rss/articles/CBMic0FVX3lxTE9LUGVoQzcyQzBFSi1aYnVlWjlsZ2tGZEN2S2tLRjVFTExrNE5nTlhxTXpQbUlEbVg5bWhOQkk2czlrbjB6bXFLMXUzcFZ4Sjh6YVV6NExMQy1fckw5aFhZRjBBbWVtTUhKRGFDVDgtMzlWTG8?oc=5) | Udio | music | Headline · Digital Music News | 8 Dec 00:16 | [Google News](https://news.google.com/search?q=Udio+OR+HeyGen+OR+Synthesia+OR+%22Nano+Banana%22&hl=en-US&gl=US&ceid=US%3Aen) |
+| 6 | [Suno wants to redefine what counts as AI-generated music with new label](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/) | Suno | music | Headline · TechCrunch | 7 Dec 21:00 | [TechCrunch](https://techcrunch.com/feed/) |
+| 7 | [China’s Migu Music launches MGC Music AI model to rival Suno](https://news.google.com/rss/articles/CBMikgFBVV95cUxNS25zb3p2Y3BfNG5OdWwzUU8zR0s0SFV6ZFFZc2Rja1k4SktlUG8xcndlQ2ZaOVdSdFR1ek9IQ3oyaTRMb2dMN2dlRlhSblhzNlNRNEJhMi1ZakcyUzRZUHgtMzJIZThkQm5INDJLOElWSFk1VFlvT2M2WVZIUHJIWTMtUlpRWk56TE1rUDJLOTVQZw?oc=5) | Suno | music | Headline · RouteNote | 7 Dec 00:36 | [Google News](https://news.google.com/search?q=Udio+OR+HeyGen+OR+Synthesia+OR+%22Nano+Banana%22&hl=en-US&gl=US&ceid=US%3Aen) |
+| 8 | [Creality Pika Review: Solid 3D Scanning For Smaller Projects](https://news.google.com/rss/articles/CBMijAFBVV95cUxQS0hzY3g5bExCWWgxcmJQVi04SGNrZWUwZE9EVk41azRSaDByenAteEdTU0VBV0tTQ3hWVjltTlFHdWtfaDNUT3FhQnJ5QWZYclVyeDllUDFKYTh4cFdlR2d4czh6aVZGb0l4ckdTNkVTT0RHYVVVckx5bFlkVTNmRUtKUDZaSFFUWWVUNw?oc=5) | Pika | video | Headline · Yahoo Tech | 7 Dec 20:57 | [Google News](https://news.google.com/search?q=%22Luma+AI%22+OR+%22Pika%22+AI+video+OR+%22Kling%22+AI&hl=en-US&gl=US&ceid=US%3Aen) |
+| 9 | [Eep! Volunteers with our Cascades Pika Watch program reported higher numbers…](https://news.google.com/rss/articles/CBMizgJBVV95cUxQM2k2RDAyVGlheE5GV1ZKd194NTlXVWhWQXNWWUVWVHpkMEoxaDdBYjRxcnZ2YUNsd1hzemtkcUtWYkp5ankwSkpqRVE4ckg4MXJVWHNGS0NXa1ZxVVJ3Y2JMa2FGUUtsZkpsYm5nRlRDV2pOSm13MFpxXy1jUjl2Sl9zWlF4RnJWbTZsWmpZM3lTcTMtNDV3UmV5enJmZXF5bVNfZHhnWEtlX2drOTRXUUJpTnJuMlBGR1NNYTZYZzhxck95UndHUlp6Sm1VWmhPR3ZabktJRDZMVDMyc3JNQS1MZ3JvLXpyTHZNZkRUN0M0dk1PNHNJS1ZSMDlRU0NLdlJsOWR5eVoySTJaSWM2b0Y5X3VDMlo1LW5rcXVUUzJFcDB2d0s5eEVSWjh4UEVmSUpTekhRREhXZW9vWWNFTGJJc3hFclYyVEVPNm1R?oc=5) | Pika | video | Headline · NewsBreak: Local News & Alerts | 7 Dec 18:43 | [Google News](https://news.google.com/search?q=%22Luma+AI%22+OR+%22Pika%22+AI+video+OR+%22Kling%22+AI&hl=en-US&gl=US&ceid=US%3Aen) |
+| 10 | [Black Forest Labs Releases FLUNG 8B Language Model](https://news.google.com/rss/articles/CBMihwFBVV95cUxNam5kcFhPNV80VXdQYmdFb3EzRFhwVGNPWFdUYVp4Z1U3ejVhWWdVc3lfb0VXbklwcUxDcnR1NmxjbDZLeXBsMkxWYXd4TGtnVHdTTVBpQ3AxWk1ncGljSmo0NXBXQ2dJamU4NGxnVHBnSmVDS0NPU1lYd3NiLWlPYmF5a3FHX2s?oc=5) | Black Forest Labs (FLUX) | image | Headline · Wisevoter | 7 Dec 09:14 | [Google News](https://news.google.com/search?q=%22Black+Forest+Labs%22+OR+FLUX+image+model+OR+ElevenLabs+OR+Suno&hl=en-US&gl=US&ceid=US%3Aen) |
 
 <details>
 <summary>Show 20 more</summary>
 
 | # | Model or story | Provider | Modality | What's new | Date | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [gemini-omni-flash](https://lmarena.ai/leaderboard) | google | video | #3 on LMArena text-to-video, rating 1511 (57,873 votes) | 2026-11-30 | [LMArena](https://lmarena.ai/leaderboard/text-to-video) |
-| 12 | [kling-4.0-20261103](https://lmarena.ai/leaderboard) | kling | video | #4 on LMArena text-to-video, rating 1505 (1,366 votes) | 2026-11-30 | [LMArena](https://lmarena.ai/leaderboard/text-to-video) |
-| 13 | [Grok Imagine Video 1.5](https://lmarena.ai/leaderboard) | xai | video | #5 on LMArena text-to-video, rating 1487 (1,248 votes) | 2026-11-30 | [LMArena](https://lmarena.ai/leaderboard/text-to-video) |
-| 14 | [GPT-Image-2.5 Sunburst](https://lmarena.ai/leaderboard) | openai | image | #1 on LMArena text-to-image, rating 1430 (83,564 votes) | 2026-11-29 | [LMArena](https://lmarena.ai/leaderboard/text-to-image) |
-| 15 | [GPT-Image-2.6 Sunburst (Medium)](https://lmarena.ai/leaderboard) | openai | image | #2 on LMArena text-to-image, rating 1414 (17,768 votes) | 2026-11-29 | [LMArena](https://lmarena.ai/leaderboard/text-to-image) |
-| 16 | [GPT-Image-2.5 Flare](https://lmarena.ai/leaderboard) | openai | image | #3 on LMArena text-to-image, rating 1397 (82,475 votes) | 2026-11-29 | [LMArena](https://lmarena.ai/leaderboard/text-to-image) |
-| 17 | [GPT-Image-2 (Medium)](https://lmarena.ai/leaderboard) | openai | image | #4 on LMArena text-to-image, rating 1382 (117,586 votes) | 2026-11-29 | [LMArena](https://lmarena.ai/leaderboard/text-to-image) |
-| 18 | [MAI-Image-2.7](https://lmarena.ai/leaderboard) | microsoft-ai | image | #5 on LMArena text-to-image, rating 1378 (8,358 votes) | 2026-11-29 | [LMArena](https://lmarena.ai/leaderboard/text-to-image) |
-| 19 | [Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) | Wan-AI | video | Trending on Hugging Face (text-to-video) · 1,123 likes · apache-2.0 | created 18 Jul 11:35 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 20 | [SulphurAI/Sulphur-2-base](https://huggingface.co/SulphurAI/Sulphur-2-base) | SulphurAI | video | Trending on Hugging Face (text-to-video) · 2,223 likes · licence not stated | created 3 May 02:33 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 21 | [Lightricks/LTX-2.5-Diffusers](https://huggingface.co/Lightricks/LTX-2.5-Diffusers) | Lightricks | video | Trending on Hugging Face (text-to-video) · 173 likes · other | created 26 Jul 08:42 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 22 | [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | Lightricks | video | Trending on Hugging Face (image-to-video) · 14,527 likes · other | created 23 Jul 09:55 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 23 | [Ashmotv/H3-Style-Transfer-LoRA](https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA) | Ashmotv | video | Trending on Hugging Face (image-to-video) · 330 likes · other | created 25 Nov 16:44 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 24 | [OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-Tri…](https://huggingface.co/OliviaRossi/Minimax-H3-Sulphur3-10Erosmax-SingularityV2-TriPrism-TurboFusion) | OliviaRossi | video | Trending on Hugging Face (image-to-video) · 224 likes · other | created 24 Nov 19:03 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 25 | [nvidia/Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) | nvidia | image | Trending on Hugging Face (text-to-image) · 588 likes · other | created 24 Sep 23:13 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 26 | [inclusionAI/Ming-Image-0.2-Design](https://huggingface.co/inclusionAI/Ming-Image-0.2-Design) | inclusionAI | image | Trending on Hugging Face (text-to-image) · 462 likes · mit | created 25 Nov 05:02 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 27 | [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized) | chatrlabs | image | Trending on Hugging Face (text-to-image) · 1,111 likes · other | created 3 Nov 17:13 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 28 | [Ekam/Libra-TTS](https://huggingface.co/Ekam/Libra-TTS) | Ekam | voice | Trending on Hugging Face (text-to-speech) · 304 likes · apache-2.0 | created 19 Nov 09:32 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 29 | [hexgrad/Kokoro-82M](https://huggingface.co/hexgrad/Kokoro-82M) | hexgrad | voice | Trending on Hugging Face (text-to-speech) · 7,432 likes · apache-2.0 | created 26 Dec 01:20 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 30 | [lion-ai/wilga](https://huggingface.co/lion-ai/wilga) | lion-ai | voice | Trending on Hugging Face (text-to-speech) · 33 likes · cc-by-nc-4.0 | created 24 Nov 19:12 | [Hugging Face](https://huggingface.co/models?sort=trending) |
+| 11 | [Black Forest Labs FLUNG: Image Tech Meets Language Models](https://news.google.com/rss/articles/CBMieEFVX3lxTE1FZzlielhRRXctWEl0bHF5S2NuNFp1eE5ROURGNldUZF9ZeHVWdjJMRWtNeVA1QlpBUHBnNExZTEw5Z2xob0RRcmY5Tm1MSFEwYkUtSVk2TGtnMFJrMHhMUENLN01RSnlzekd1SVdQV0Q0ZGF4UEdaUg?oc=5) | Black Forest Labs (FLUX) | image | Headline · www.trendingtopics.eu | 7 Dec 09:05 | [Google News](https://news.google.com/search?q=%22Black+Forest+Labs%22+OR+FLUX+image+model+OR+ElevenLabs+OR+Suno&hl=en-US&gl=US&ceid=US%3Aen) |
+| 12 | [ElevenLabs earns Spain’s highest government security certification to support…](https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain) | ElevenLabs | voice, audio | Headline · ElevenLabs blog | 4 Dec 13:00 | [ElevenLabs blog](https://elevenlabs.io/blog/rss.xml) |
+| 13 | [Gemini Omni 1.2 Flash](https://lmarena.ai/leaderboard) | google | video | #1 on LMArena text-to-video, rating 1541 (32,626 votes) | 2026-11-30 | [LMArena](https://lmarena.ai/leaderboard/text-to-video) |
+| 14 | [Gemini Omni 1.1 Flash](https://lmarena.ai/leaderboard) | google | video | #2 on LMArena text-to-video, rating 1514 (1,786 votes) | 2026-11-30 | [LMArena](https://lmarena.ai/leaderboard/text-to-video) |
+| 15 | [gemini-omni-flash](https://lmarena.ai/leaderboard) | google | video | #3 on LMArena text-to-video, rating 1511 (57,873 votes) | 2026-11-30 | [LMArena](https://lmarena.ai/leaderboard/text-to-video) |
+| 16 | [kling-4.0-20261103](https://lmarena.ai/leaderboard) | kling | video | #4 on LMArena text-to-video, rating 1505 (1,366 votes) | 2026-11-30 | [LMArena](https://lmarena.ai/leaderboard/text-to-video) |
+| 17 | [Grok Imagine Video 1.5](https://lmarena.ai/leaderboard) | xai | video | #5 on LMArena text-to-video, rating 1487 (1,248 votes) | 2026-11-30 | [LMArena](https://lmarena.ai/leaderboard/text-to-video) |
+| 18 | [GPT-Image-2.5 Sunburst](https://lmarena.ai/leaderboard) | openai | image | #1 on LMArena text-to-image, rating 1430 (83,564 votes) | 2026-11-29 | [LMArena](https://lmarena.ai/leaderboard/text-to-image) |
+| 19 | [GPT-Image-2.6 Sunburst (Medium)](https://lmarena.ai/leaderboard) | openai | image | #2 on LMArena text-to-image, rating 1414 (17,768 votes) | 2026-11-29 | [LMArena](https://lmarena.ai/leaderboard/text-to-image) |
+| 20 | [GPT-Image-2.5 Flare](https://lmarena.ai/leaderboard) | openai | image | #3 on LMArena text-to-image, rating 1397 (82,475 votes) | 2026-11-29 | [LMArena](https://lmarena.ai/leaderboard/text-to-image) |
+| 21 | [GPT-Image-2 (Medium)](https://lmarena.ai/leaderboard) | openai | image | #4 on LMArena text-to-image, rating 1382 (117,586 votes) | 2026-11-29 | [LMArena](https://lmarena.ai/leaderboard/text-to-image) |
+| 22 | [MAI-Image-2.7](https://lmarena.ai/leaderboard) | microsoft-ai | image | #5 on LMArena text-to-image, rating 1378 (8,358 votes) | 2026-11-29 | [LMArena](https://lmarena.ai/leaderboard/text-to-image) |
+| 23 | [Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) | Wan-AI | video | Trending on Hugging Face (text-to-video) · 1,135 likes · apache-2.0 | created 18 Jul 11:35 | [Hugging Face](https://huggingface.co/models?sort=trending) |
+| 24 | [Relic-Studios/DWD-UltraFrame](https://huggingface.co/Relic-Studios/DWD-UltraFrame) | Relic-Studios | video | Trending on Hugging Face (text-to-video) · 25 likes · agpl-3.0 | created 6 Dec 22:17 | [Hugging Face](https://huggingface.co/models?sort=trending) |
+| 25 | [SulphurAI/Sulphur-2-base](https://huggingface.co/SulphurAI/Sulphur-2-base) | SulphurAI | video | Trending on Hugging Face (text-to-video) · 2,227 likes · licence not stated | created 3 May 02:33 | [Hugging Face](https://huggingface.co/models?sort=trending) |
+| 26 | [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) | Lightricks | video | Trending on Hugging Face (image-to-video) · 14,670 likes · other | created 23 Jul 09:55 | [Hugging Face](https://huggingface.co/models?sort=trending) |
+| 27 | [GensPI/Vidu-S3](https://huggingface.co/GensPI/Vidu-S3) | GensPI | video | Trending on Hugging Face (image-to-video) · 167 likes · other | created 2 Dec 07:08 | [Hugging Face](https://huggingface.co/models?sort=trending) |
+| 28 | [Ashmotv/H3-Style-Transfer-LoRA](https://huggingface.co/Ashmotv/H3-Style-Transfer-LoRA) | Ashmotv | video | Trending on Hugging Face (image-to-video) · 372 likes · other | created 25 Nov 16:44 | [Hugging Face](https://huggingface.co/models?sort=trending) |
+| 29 | [chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized](https://huggingface.co/chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized) | chatrlabs | image | Trending on Hugging Face (text-to-image) · 1,193 likes · other | created 3 Nov 17:13 | [Hugging Face](https://huggingface.co/models?sort=trending) |
+| 30 | [nvidia/Nemotron-Labs-Image-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B) | nvidia | image | Trending on Hugging Face (text-to-image) · 627 likes · other | created 24 Sep 23:13 | [Hugging Face](https://huggingface.co/models?sort=trending) |
 
 </details>
 
@@ -323,30 +323,30 @@ One row per industry. **Top item** is its highest-scoring item today. An item ca
 
 | Industry | Items | Top item | Strongest signal | Score | File |
 | --- | --- | --- | --- | --- | --- |
-| [AI & LLMs](#ind-ai-llms) | **503** <sub>71 sources</sub> | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 54.8k stars · +1,170 today · +2.2% | 60 | [open](industries/ai-llms.md) |
-| [AI agents & MCP](#ind-ai-agents) | **123** <sub>32 sources</sub> | [Infisical/infisical](https://github.com/Infisical/infisical) | 32.7k stars · +702 today · +2.2% | 60 | [open](industries/ai-agents.md) |
-| [AI media: video, image, audio & voice](#ind-ai-media) | **75** <sub>7 sources</sub> | [CodeV: Taming Video Generation via Agentic Coding](https://huggingface.co/papers/2612.07890) | 31 upvotes | 53 | [open](industries/ai-media.md) |
-| [Developer tools](#ind-devtools) | **132** <sub>22 sources</sub> | [Infisical/infisical](https://github.com/Infisical/infisical) | 32.7k stars · +702 today · +2.2% | 60 | [open](industries/devtools.md) |
-| [Cloud & DevOps](#ind-cloud-devops) | **63** <sub>20 sources</sub> | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 54.8k stars · +1,170 today · +2.2% | 60 | [open](industries/cloud-devops.md) |
-| [Cybersecurity](#ind-cybersecurity) | **109** <sub>34 sources</sub> | [Infisical/infisical](https://github.com/Infisical/infisical) | 32.7k stars · +702 today · +2.2% | 60 | [open](industries/cybersecurity.md) |
-| [Data & analytics](#ind-data-analytics) | **27** <sub>11 sources</sub> | [Infisical/infisical](https://github.com/Infisical/infisical) | 32.7k stars · +702 today · +2.2% | 60 | [open](industries/data-analytics.md) |
-| [Web & frontend](#ind-web-frontend) | **32** <sub>7 sources</sub> | [swiper](https://www.jsdelivr.com/package/npm/swiper) | 4.6B hits/week · -4.1% w/w | 60 | [open](industries/web-frontend.md) |
-| [Mobile](#ind-mobile) | **31** <sub>15 sources</sub> | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | 29.1k stars · +128 today · +0.4% | 55 | [open](industries/mobile.md) |
-| [Markets & economy](#ind-markets-economy) | **152** <sub>34 sources</sub> | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | 339 stars · created 6 Oct | 51 | [open](industries/markets-economy.md) |
-| [Fintech & payments](#ind-fintech) | **59** <sub>19 sources</sub> | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | 339 stars · created 6 Oct | 51 | [open](industries/fintech.md) |
-| [Crypto & web3](#ind-crypto-web3) | **62** <sub>18 sources</sub> | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 91.9k stars · +276 today · +0.3% | 55 | [open](industries/crypto-web3.md) |
-| [Health & biotech](#ind-health-biotech) | **56** <sub>18 sources</sub> | [heise3/ExtremaRank](https://github.com/heise3/ExtremaRank) | 288 stars · created 3 Oct | 49 | [open](industries/health-biotech.md) |
-| [Robotics & hardware](#ind-robotics-hardware) | **46** <sub>16 sources</sub> | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 54.8k stars · +1,170 today · +2.2% | 60 | [open](industries/robotics-hardware.md) |
-| [Semiconductors & chips](#ind-semiconductors) | **66** <sub>26 sources</sub> | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 54.8k stars · +1,170 today · +2.2% | 60 | [open](industries/semiconductors.md) |
-| [Climate & energy](#ind-climate-energy) | **41** <sub>18 sources</sub> | [APICK YouTube Data](https://github.com/lead788/apick-mcp-servers) | v1.0.0 · 7 Dec 07:36 | 15 | [open](industries/climate-energy.md) |
-| [E-commerce & retail](#ind-ecommerce-retail) | **35** <sub>15 sources</sub> | [EasySwitch: Flexible Reference Switching for…](https://huggingface.co/papers/2612.05000) | 19 upvotes | 28 | [open](industries/ecommerce-retail.md) |
-| [Gaming & XR](#ind-gaming-xr) | **20** <sub>5 sources</sub> | ["They're making entertainment in a factory, not a…](https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model) | GamesIndustry.biz · 4 Dec 18:05 | 15 | [open](industries/gaming-xr.md) |
-| [Enterprise SaaS & productivity](#ind-enterprise-saas) | **16** <sub>9 sources</sub> | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | 2,682 likes · 144.3k dl/30d | 60 | [open](industries/enterprise-saas.md) |
-| [Education](#ind-education) | **25** <sub>12 sources</sub> | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) | 601 pts · 180 comments · 19 pts/h | 54 | [open](industries/education.md) |
-| [Media & creator economy](#ind-media-creator) | **53** <sub>27 sources</sub> | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | 6.2k stars · +480 today · +8.5% | 60 | [open](industries/media-creator.md) |
-| [Space & mobility](#ind-space-mobility) | **44** <sub>17 sources</sub> | [TechCrunch Mobility: Motional CEO on Zoox, AI, and…](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/) | TechCrunch · 6 Dec 18:05 | 42 | [open](industries/space-mobility.md) |
-| [Policy & regulation](#ind-policy-regulation) | **56** <sub>27 sources</sub> | [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) | 492 pts · 78 comments · 33 pts/h | 48 | [open](industries/policy-regulation.md) |
-| [Other](#ind-other) | **102** <sub>15 sources</sub> | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 21.6k stars · +427 today · +2.0% | 60 | [open](industries/other.md) |
+| [AI & LLMs](#ind-ai-llms) | **538** <sub>69 sources</sub> | [thesysdev/openui](https://github.com/thesysdev/openui) | 20.9k stars · +1,306 today · +6.6% | 60 | [open](industries/ai-llms.md) |
+| [AI agents & MCP](#ind-ai-agents) | **122** <sub>26 sources</sub> | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 9.3k stars · +1,293 today · +16.2% | 60 | [open](industries/ai-agents.md) |
+| [AI media: video, image, audio & voice](#ind-ai-media) | **83** <sub>9 sources</sub> | [Seoul Drive Model: Turning Real-World Streets into…](https://huggingface.co/papers/2612.11222) | 60 upvotes | 56 | [open](industries/ai-media.md) |
+| [Developer tools](#ind-devtools) | **146** <sub>23 sources</sub> | [thesysdev/openui](https://github.com/thesysdev/openui) | 20.9k stars · +1,306 today · +6.6% | 60 | [open](industries/devtools.md) |
+| [Cloud & DevOps](#ind-cloud-devops) | **74** <sub>25 sources</sub> | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 56.8k stars · +2,852 today · +5.3% | 56 | [open](industries/cloud-devops.md) |
+| [Cybersecurity](#ind-cybersecurity) | **113** <sub>34 sources</sub> | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | 2,768 likes · 146.4k dl/30d | 60 | [open](industries/cybersecurity.md) |
+| [Data & analytics](#ind-data-analytics) | **30** <sub>13 sources</sub> | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | 2,768 likes · 146.4k dl/30d | 60 | [open](industries/data-analytics.md) |
+| [Web & frontend](#ind-web-frontend) | **37** <sub>10 sources</sub> | [thesysdev/openui](https://github.com/thesysdev/openui) | 20.9k stars · +1,306 today · +6.6% | 60 | [open](industries/web-frontend.md) |
+| [Mobile](#ind-mobile) | **26** <sub>8 sources</sub> | [flectar/mail](https://github.com/flectar/mail) | 3.3k stars · +270 today · +9.0% | 52 | [open](industries/mobile.md) |
+| [Markets & economy](#ind-markets-economy) | **158** <sub>33 sources</sub> | [Levels of Embodied Intelligence: A Vision and Roadmap…](https://huggingface.co/papers/2612.05701) | 48 upvotes | 52 | [open](industries/markets-economy.md) |
+| [Fintech & payments](#ind-fintech) | **54** <sub>23 sources</sub> | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | 339 stars · created 6 Oct | 51 | [open](industries/fintech.md) |
+| [Crypto & web3](#ind-crypto-web3) | **49** <sub>15 sources</sub> | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | 92.1k stars · +573 today · +0.6% | 52 | [open](industries/crypto-web3.md) |
+| [Health & biotech](#ind-health-biotech) | **51** <sub>15 sources</sub> | [heise3/ExtremaRank](https://github.com/heise3/ExtremaRank) | 288 stars · created 3 Oct | 49 | [open](industries/health-biotech.md) |
+| [Robotics & hardware](#ind-robotics-hardware) | **40** <sub>11 sources</sub> | [KingKongRobotics/jumper](https://github.com/KingKongRobotics/jumper) | 3.3k stars · created 28 Sep | 60 | [open](industries/robotics-hardware.md) |
+| [Semiconductors & chips](#ind-semiconductors) | **73** <sub>24 sources</sub> | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 12.2k stars · +1,026 today · +9.2% | 60 | [open](industries/semiconductors.md) |
+| [Climate & energy](#ind-climate-energy) | **36** <sub>14 sources</sub> | [Natural Gas Generation Set Summer Record As…](https://cleantechnica.com/2026/12/07/natural-gas-generation-set-summer-record-as-renewables-gained-market-share/) | CleanTechnica · 8 Dec 01:40 | 28 | [open](industries/climate-energy.md) |
+| [E-commerce & retail](#ind-ecommerce-retail) | **45** <sub>19 sources</sub> | [sandbox.co](https://github.com/Sandbox-VC-Studio/sandbox-mcp) | v0.2.0 · 8 Dec 06:59 | 15 | [open](industries/ecommerce-retail.md) |
+| [Gaming & XR](#ind-gaming-xr) | **25** <sub>10 sources</sub> | [Vidu S3: Real-Time Interaction, Editing, and…](https://huggingface.co/papers/2612.05429) | 123 upvotes | 60 | [open](industries/gaming-xr.md) |
+| [Enterprise SaaS & productivity](#ind-enterprise-saas) | **17** <sub>9 sources</sub> | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | 2,768 likes · 146.4k dl/30d | 60 | [open](industries/enterprise-saas.md) |
+| [Education](#ind-education) | **17** <sub>9 sources</sub> | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | 102 stars · created 21 Oct | 39 | [open](industries/education.md) |
+| [Media & creator economy](#ind-media-creator) | **45** <sub>25 sources</sub> | [Ramayana (2026 film)](https://en.wikipedia.org/wiki/Ramayana_%282026_film%29) | 146k views | 52 | [open](industries/media-creator.md) |
+| [Space & mobility](#ind-space-mobility) | **55** <sub>20 sources</sub> | [Tesla and SpaceX end talks over merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2) | 342 pts · 566 comments · 18 pts/h | 42 | [open](industries/space-mobility.md) |
+| [Policy & regulation](#ind-policy-regulation) | **67** <sub>29 sources</sub> | [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) | 4.9k stars · +95 today · +2.0% | 22 | [open](industries/policy-regulation.md) |
+| [Other](#ind-other) | **118** <sub>19 sources</sub> | [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) | 875 pts · 94 comments · 70 pts/h | 60 | [open](industries/other.md) |
 
 <a id="industries"></a>
 
@@ -358,30 +358,30 @@ Top 3 per industry, highest score first (more behind "Show more"). The same colu
 
 ### AI & LLMs
 
-Foundation models, inference, ML research and the labs behind them. **503 items** · [full list →](industries/ai-llms.md)
+Foundation models, inference, ML research and the labs behind them. **538 items** · [full list →](industries/ai-llms.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Repositories | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 54.8k stars · +1,170 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 32.7k stars · +702 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | Repositories | programmatic video rendering framework that is actually fast | 6.2k stars · +480 today | 1 | 60 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 1 | [thesysdev/openui](https://github.com/thesysdev/openui) | Repositories | The Open Standard for Generative UI | 20.9k stars · +1,306 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Repositories | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs… | 12.2k stars · +1,026 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Models | image-text-to-text · transformers | 6,599 likes · 133.4k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/models?sort=trending) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | Discussions | Link to gist.github.com | 896 pts · 298 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/) |
-| 5 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | Models | image-text-to-text · transformers | 6,003 likes · 102.8k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 6 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 2,682 likes · 144.3k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 7 | [ollama/ollama](https://github.com/ollama/ollama) | Repositories | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 189.4k stars · +146 today | **2** <sub>GitHub, GitHub releases</sub> | 57 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 8 | [Amazon-FMR/Ergo](https://huggingface.co/Amazon-FMR/Ergo) | Models | text-generation · transformers | 2,572 likes · 22.5k dl/30d | 1 | 56 | [Hugging Face](https://huggingface.co/models?sort=trending) |
-| 9 | [kandinskylab/Kandinsky-ImageSR-2.0-Demo](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo) | Demos (Spaces) | One-step image enhancement and super-resolution | 334 likes | 1 | 56 | [Hugging Face](https://huggingface.co/spaces?sort=trending) |
-| 10 | [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | Datasets | Physical-Engineering’s Last Exam (Dev Set) Physical-Engineering’s Last Exam (PLE) is a… | 445 likes · 804.2k dl/30d | 1 | 55 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 4 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 2,768 likes · 146.4k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 5 | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429) | Papers | We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. | 123 upvotes | 1 | 60 | [Hugging Face](https://huggingface.co/papers) |
+| 6 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Repositories | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 56.8k stars · +2,852 today | 1 | 56 | [GitHub trending](https://github.com/trending?since=daily) |
+| 7 | [unsloth/Qwen4-35B-A3B-GGUF](https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF) | Models | image-text-to-text | 2,534 likes · 14.4M dl/30d | 1 | 56 | [Hugging Face](https://huggingface.co/models?sort=trending) |
+| 8 | [Seoul Drive Model: Turning Real-World Streets into Programmable…](https://huggingface.co/papers/2612.11222) | Papers | For world models of real cities, grounding has so far covered only appearance, by conditioning video… | 60 upvotes | 1 | 56 | [Hugging Face](https://huggingface.co/papers) |
+| 9 | [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | Datasets | Physical-Engineering’s Last Exam (Dev Set) Physical-Engineering’s Last Exam (PLE) is a… | 511 likes · 816.8k dl/30d | 1 | 55 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 10 | [Sans AI reads fine to AI. It doesn't read at all to me](https://xogium.me/sans-ai-reads-fine-to-ai) | Posts | #a11y | 49 score · 25 comments | 1 | 55 | [Lobsters](https://lobste.rs/) |
 
 </details>
 
-<sub>493 more in [AI & LLMs](industries/ai-llms.md).</sub>
+<sub>528 more in [AI & LLMs](industries/ai-llms.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -389,12 +389,12 @@ Foundation models, inference, ML research and the labs behind them. **503 items*
 
 ### AI agents & MCP
 
-Agent frameworks, skills, tool use and Model Context Protocol servers. **123 items** · [full list →](industries/ai-agents.md)
+Agent frameworks, skills, tool use and Model Context Protocol servers. **122 items** · [full list →](industries/ai-agents.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 32.7k stars · +702 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | Repositories | programmatic video rendering framework that is actually fast | 6.2k stars · +480 today | 1 | 60 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 1 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | Repositories | Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent… | 9.3k stars · +1,293 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [thesysdev/openui](https://github.com/thesysdev/openui) | Repositories | The Open Standard for Generative UI | 20.9k stars · +1,306 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
 | 3 | [Brave Search](https://registry.smithery.ai/servers/brave) | MCP servers | Search the web with Brave's independent index — web, news, images, and videos. | 87,579 uses | 1 | 60 | [Smithery](https://smithery.ai/) |
 
 <details>
@@ -403,16 +403,16 @@ Agent frameworks, skills, tool use and Model Context Protocol servers. **123 ite
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 4 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | Packages | Model Context Protocol implementation for TypeScript | 99.2M dl/week | 1 | 60 | [npm](https://www.npmjs.com/) |
-| 5 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Packages | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | 50.7M dl/week | 1 | 57 | [npm](https://www.npmjs.com/) |
-| 6 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Repositories | Chrome DevTools for coding agents | 61.5k stars · +405 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
-| 7 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) | Discussions | Link to hatchery.build | 601 pts · 180 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/) |
+| 5 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Packages | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | 51.1M dl/week | 1 | 57 | [npm](https://www.npmjs.com/) |
+| 6 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 33.2k stars · +582 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
+| 7 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Repositories | Local UI to run and train LLMs and diffusion models. | 82.2k stars · +483 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
 | 8 | [uk-due-diligence](https://registry.smithery.ai/servers/bouch/uk-due-diligence) | MCP servers | Tools across five UK public registers. | 60,881 uses | 1 | 54 | [Smithery](https://smithery.ai/) |
-| 9 | [ai](https://www.npmjs.com/package/ai) | Packages | AI SDK by Vercel - build apps like ChatGPT, Claude, Gemini, and more with a single interface for any model… | 49.1M dl/week | 1 | 54 | [npm](https://www.npmjs.com/) |
-| 10 | [robosimstudio/robosimstudio](https://github.com/robosimstudio/robosimstudio) | Repositories | An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks | 755 stars · created 12 Oct | 1 | 54 | [GitHub](https://github.com/topics/robotics) |
+| 9 | [ai](https://www.npmjs.com/package/ai) | Packages | AI SDK by Vercel - build apps like ChatGPT, Claude, Gemini, and more with a single interface for any model… | 49.6M dl/week | 1 | 54 | [npm](https://www.npmjs.com/) |
+| 10 | [robosimstudio/robosimstudio](https://github.com/robosimstudio/robosimstudio) | Repositories | An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks | 757 stars · created 12 Oct | 1 | 54 | [GitHub](https://github.com/topics/robotics) |
 
 </details>
 
-<sub>113 more in [AI agents & MCP](industries/ai-agents.md).</sub>
+<sub>112 more in [AI agents & MCP](industries/ai-agents.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -420,30 +420,30 @@ Agent frameworks, skills, tool use and Model Context Protocol servers. **123 ite
 
 ### AI media: video, image, audio & voice
 
-Generative video, image, music, speech and voice models and the companies that make them. **75 items** · [full list →](industries/ai-media.md)
+Generative video, image, music, speech and voice models and the companies that make them. **83 items** · [full list →](industries/ai-media.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [CodeV: Taming Video Generation via Agentic Coding](https://huggingface.co/papers/2612.07890) | Papers | Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward… | 31 upvotes | 1 | 53 | [Hugging Face](https://huggingface.co/papers) |
-| 2 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Repositories | Local UI to run and train LLMs and diffusion models. | 81.8k stars · +476 today | 1 | 42 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [Inverse VFX: Recovering Executable Effect Trees from Text and Video](https://huggingface.co/papers/2612.03822) | Papers | Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX)… | 22 upvotes | 1 | 35 | [Hugging Face](https://huggingface.co/papers) |
+| 1 | [Seoul Drive Model: Turning Real-World Streets into Programmable…](https://huggingface.co/papers/2612.11222) | Papers | For world models of real cities, grounding has so far covered only appearance, by conditioning video… | 60 upvotes | 1 | 56 | [Hugging Face](https://huggingface.co/papers) |
+| 2 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Repositories | Local UI to run and train LLMs and diffusion models. | 82.2k stars · +483 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [upscayl/upscayl](https://github.com/upscayl/upscayl) | Repositories |  Upscayl - #1 Free and Open Source AI Image Upscaler for Linux, MacOS and Windows. | 54k stars · +145 today | 1 | 36 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [MiniMaxAI/minimax-h3-image](https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image) | Demos (Spaces) | Text-to-image and multi-image editing in 6 steps | 511 likes | 1 | 33 | [Hugging Face](https://huggingface.co/spaces?sort=trending) |
-| 5 | [rdata92/LTX-2.3-10Eros](https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros) | Demos (Spaces) | ltx 2.3 improved image-to-video with 10eros & native audio | 397 likes | 1 | 28 | [Hugging Face](https://huggingface.co/spaces?sort=trending) |
-| 6 | [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) | Datasets | LibriVox Character Voices 3,713 voices, ready to clone. | 152 likes · 2k dl/30d | 1 | 25 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 7 | [APICK YouTube Data](https://github.com/lead788/apick-mcp-servers) | MCP servers | YouTube search, channels, playlists, comments, subtitles, metadata and thumbnails | v1.0.0 · 7 Dec 07:36 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 8 | [What's new in Flows: video editing, voice design, smarter setup and…](https://elevenlabs.io/blog/whats-new-in-flows) | Headlines | What's new in Flows December 2026 update. | ElevenLabs blog · 7 Dec 13:00 | 1 | 15 | [ElevenLabs blog](https://elevenlabs.io/blog/rss.xml) |
-| 9 | [Introducing Audio Effects in ElevenCreative](https://elevenlabs.io/blog/introducing-audio-effects) | Headlines | Choose where the voice is, what it's coming through and what's happening around it, then generate. | ElevenLabs blog · 7 Dec 13:00 | 1 | 15 | [ElevenLabs blog](https://elevenlabs.io/blog/rss.xml) |
-| 10 | [AI in fintech: How voice agents handle calls across the customer…](https://elevenlabs.io/blog/ai-in-fintech) | Headlines | Learn how AI in fintech works across onboarding, servicing, growth, and repayment, and how voice agents… | ElevenLabs blog · 4 Dec 13:00 | 1 | 15 | [ElevenLabs blog](https://elevenlabs.io/blog/rss.xml) |
+| 4 | [MiniMaxAI/minimax-h3-image](https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image) | Demos (Spaces) | Text-to-image and multi-image editing in 6 steps | 536 likes | 1 | 34 | [Hugging Face](https://huggingface.co/spaces?sort=trending) |
+| 5 | [trymirai/uzu](https://github.com/trymirai/uzu) | Repositories | A high-performance inference engine for AI models | 3.6k stars · +24 today | 1 | 30 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 6 | [Decide Motion Before Pixels: Planning Object Motion for…](https://huggingface.co/papers/2612.10531) | Papers | Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. | 15 upvotes | 1 | 28 | [Hugging Face](https://huggingface.co/papers) |
+| 7 | [rdata92/LTX-2.3-10Eros](https://huggingface.co/spaces/rdata92/LTX-2.3-10Eros) | Demos (Spaces) | ltx 2.3 improved image-to-video with 10eros & native audio | 416 likes | 1 | 26 | [Hugging Face](https://huggingface.co/spaces?sort=trending) |
+| 8 | [RPGForgeAI/librivox-character-voices](https://huggingface.co/datasets/RPGForgeAI/librivox-character-voices) | Datasets | LibriVox Character Voices 3,713 voices, ready to clone. | 190 likes · 2.5k dl/30d | 1 | 20 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 9 | [A High-Order Compact ADI--IMEX Penalty Method for American Put…](https://arxiv.org/abs/2612.10106) | Papers | We develop a high-order compact ADI-IMEX penalty method for pricing American put options under the Bates… | q-fin.PR · new | 1 | 15 | [arXiv](https://arxiv.org/) |
+| 10 | [NPPU – AI Image & Video Tools](https://github.com/nppu-prog/nppu-mcp) | MCP servers | Pay-per-use AI image and video tools: generate, edit, upscale, subtitles, translation, lip sync. | v1.1.4 · 8 Dec 07:21 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
 
 </details>
 
-<sub>65 more in [AI media: video, image, audio & voice](industries/ai-media.md).</sub>
+<sub>73 more in [AI media: video, image, audio & voice](industries/ai-media.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -451,30 +451,30 @@ Generative video, image, music, speech and voice models and the companies that m
 
 ### Developer tools
 
-Languages, editors, CLIs, package ecosystems and the software toolchain. **132 items** · [full list →](industries/devtools.md)
+Languages, editors, CLIs, package ecosystems and the software toolchain. **146 items** · [full list →](industries/devtools.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 32.7k stars · +702 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | Packages | Model Context Protocol implementation for TypeScript | 99.2M dl/week | 1 | 60 | [npm](https://www.npmjs.com/) |
-| 3 | [ollama/ollama](https://github.com/ollama/ollama) | Repositories | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | 189.4k stars · +146 today | **2** <sub>GitHub, GitHub releases</sub> | 57 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 1 | [thesysdev/openui](https://github.com/thesysdev/openui) | Repositories | The Open Standard for Generative UI | 20.9k stars · +1,306 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Repositories | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs… | 12.2k stars · +1,026 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | Repositories | A curated list of awesome Go frameworks, libraries and software | 198.3k stars · +219 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Making open-source models reliable research assistants for…](https://hy.tencent.ai/research/hymath?langVersion=en) | Discussions | Link to hy.tencent.ai | 862 pts · 305 comments | 1 | 57 | [Hacker News](https://news.ycombinator.com/) |
-| 5 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Packages | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | 50.7M dl/week | 1 | 57 | [npm](https://www.npmjs.com/) |
-| 6 | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | Repositories | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. | 29.1k stars · +128 today | 1 | 55 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 7 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Repositories | Chrome DevTools for coding agents | 61.5k stars · +405 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
-| 8 | [ai](https://www.npmjs.com/package/ai) | Packages | AI SDK by Vercel - build apps like ChatGPT, Claude, Gemini, and more with a single interface for any model… | 49.1M dl/week | 1 | 54 | [npm](https://www.npmjs.com/) |
-| 9 | [@modelcontextprotocol/server](https://www.npmjs.com/package/@modelcontextprotocol/server) | Packages | Model Context Protocol implementation for TypeScript - Server package | 38.5M dl/week | 1 | 51 | [npm](https://www.npmjs.com/) |
-| 10 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Repositories | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 339 stars · created 6 Oct | 1 | 51 | [GitHub](https://github.com/topics/fintech) |
+| 4 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | Packages | Model Context Protocol implementation for TypeScript | 99.2M dl/week | 1 | 60 | [npm](https://www.npmjs.com/) |
+| 5 | [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/) | Posts | #programming | 23 score · 21 comments | 1 | 59 | [Lobsters](https://lobste.rs/) |
+| 6 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Packages | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | 51.1M dl/week | 1 | 57 | [npm](https://www.npmjs.com/) |
+| 7 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 33.2k stars · +582 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
+| 8 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Repositories | Local UI to run and train LLMs and diffusion models. | 82.2k stars · +483 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
+| 9 | [ai](https://www.npmjs.com/package/ai) | Packages | AI SDK by Vercel - build apps like ChatGPT, Claude, Gemini, and more with a single interface for any model… | 49.6M dl/week | 1 | 54 | [npm](https://www.npmjs.com/) |
+| 10 | [The latent heat of developer tools](https://blog.mlh.com/the-latent-heat-of-developer-tools-529b) | Posts | #devtools, #devrel, #productivity | 26 reactions · 1 comments | 1 | 54 | [Dev.to](https://dev.to/top/day) |
 
 </details>
 
-<sub>122 more in [Developer tools](industries/devtools.md).</sub>
+<sub>136 more in [Developer tools](industries/devtools.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -482,30 +482,30 @@ Languages, editors, CLIs, package ecosystems and the software toolchain. **132 i
 
 ### Cloud & DevOps
 
-Infrastructure, containers, CI/CD, self-hosting, outages and operations. **63 items** · [full list →](industries/cloud-devops.md)
+Infrastructure, containers, CI/CD, self-hosting, outages and operations. **74 items** · [full list →](industries/cloud-devops.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Repositories | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 54.8k stars · +1,170 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 32.7k stars · +702 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [Intel Xe3 vs Apple M2 bfloat16 gap](https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/) | Posts | #ai, #hardware, #linux | 21 score · 5 comments | 1 | 52 | [Lobsters](https://lobste.rs/) |
+| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Repositories | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 56.8k stars · +2,852 today | 1 | 56 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 33.2k stars · +582 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Repositories | Local UI to run and train LLMs and diffusion models. | 82.2k stars · +483 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Repositories | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 339 stars · created 6 Oct | 1 | 51 | [GitHub](https://github.com/topics/fintech) |
-| 5 | [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | Repositories | Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a… | 9.8k stars · +20 today | 1 | 49 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 6 | [Show HN: Opsh – A terminal AI assistant for Linux servers over SSH](https://opsh.dev/) | Discussions | Link to opsh.dev | 30 pts · 17 comments | 1 | 48 | [Hacker News](https://news.ycombinator.com/show) |
-| 7 | [unslothai/unsloth](https://github.com/unslothai/unsloth) | Repositories | Local UI to run and train LLMs and diffusion models. | 81.8k stars · +476 today | 1 | 42 | [GitHub trending](https://github.com/trending?since=daily) |
-| 8 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Repositories | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code… | 3.7k stars · +357 today | 1 | 42 | [GitHub trending](https://github.com/trending?since=daily) |
-| 9 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | Repositories | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 stars · created 21 Oct | 1 | 39 | [GitHub](https://github.com/topics/bioinformatics) |
-| 10 | [henrygd/beszel](https://github.com/henrygd/beszel) | Repositories | Lightweight server monitoring with historical data, docker stats, and alerts. | 27.9k stars · +21 today | 1 | 38 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 4 | [k3s-io/k3s](https://github.com/k3s-io/k3s) | Repositories | Lightweight Kubernetes | 34.7k stars · +25 today | 1 | 54 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 5 | [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) | Discussions | Link to openwall.com | 552 pts · 127 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/) |
+| 6 | [flectar/mail](https://github.com/flectar/mail) | Repositories | Built from the ground up for speed. | 3.3k stars · +270 today | 1 | 52 | [GitHub trending](https://github.com/trending?since=daily) |
+| 7 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Repositories | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 339 stars · created 6 Oct | 1 | 51 | [GitHub](https://github.com/topics/fintech) |
+| 8 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | Repositories | The cross-harness, self-improving memory layer for AI agents. | 4.2k stars · +68 today | 1 | 48 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 9 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | Repositories | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP… | 651 stars · +40 today | 1 | 45 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 10 | [techschool/simplebank](https://github.com/techschool/simplebank) | Repositories | Backend master class: build a simple bank service in Go | 6.9k stars · +23 today | 1 | 42 | [GitHub trending](https://github.com/trending/go?since=daily) |
 
 </details>
 
-<sub>53 more in [Cloud & DevOps](industries/cloud-devops.md).</sub>
+<sub>64 more in [Cloud & DevOps](industries/cloud-devops.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -513,30 +513,30 @@ Infrastructure, containers, CI/CD, self-hosting, outages and operations. **63 it
 
 ### Cybersecurity
 
-Exploited and new vulnerabilities, attacks, defence and security tooling. **109 items** · [full list →](industries/cybersecurity.md)
+Exploited and new vulnerabilities, attacks, defence and security tooling. **113 items** · [full list →](industries/cybersecurity.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 32.7k stars · +702 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 2,682 likes · 144.3k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 3 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Repositories | Bitcoin Core integration/staging tree | 91.9k stars · +276 today | 1 | 55 | [GitHub trending](https://github.com/trending?since=daily) |
+| 1 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 2,768 likes · 146.4k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 2 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 33.2k stars · +582 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/) | Discussions | #security | 147 pts · 20 comments | **2** <sub>Hacker News, Lobsters</sub> | 52 | [Hacker News](https://news.ycombinator.com/) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | Repositories | Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a… | 9.8k stars · +20 today | 1 | 49 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 5 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Repositories | Autonomous Hacking Agent for Red Team | 8k stars · +73 today | 1 | 36 | [GitHub trending](https://github.com/trending?since=daily) |
-| 6 | [Armur-Ai/Pentest-Swarm-AI](https://github.com/Armur-Ai/Pentest-Swarm-AI) | Repositories | Open-source autonomous AI pentester (the open-source XBOW alternative). | 3.4k stars · +35 today | 1 | 33 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 7 | [My second-hand 5G router came with a Tailscale backdoor named after me](https://blog.euhe.eu/posts/second-hand-router-backdoor/) | Posts | #security | 118 score · 39 comments | 1 | 32 | [Lobsters](https://lobste.rs/) |
-| 8 | [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) | Discussions | Link to reuters.com | 272 pts · 265 comments | 1 | 30 | [Hacker News](https://news.ycombinator.com/) |
-| 9 | [Minisign 2 is here](https://00f.net/2026/12/04/minisign2/) | Posts | #cryptography | 72 score · 9 comments | 1 | 28 | [Lobsters](https://lobste.rs/) |
-| 10 | [new cyberpunk game 2027 launch](https://trends.google.com/trending?geo=US&q=new%20cyberpunk%20game%202027%20launch) | Searches | New ‘Cyberpunk 2077’ Game Officially Confirmed for 2027 | 500+ searches (US) | 1 | 26 | [Google Trends](https://trends.google.com/trending) |
+| 4 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Repositories | Bitcoin Core integration/staging tree | 92.1k stars · +573 today | 1 | 52 | [GitHub trending](https://github.com/trending?since=daily) |
+| 5 | [Critical Vulnerability Chain in TeamViewer Clients](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/) | Discussions | Link to teamviewer.com | 546 pts · 148 comments | 1 | 51 | [Hacker News](https://news.ycombinator.com/) |
+| 6 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | Repositories | The cross-harness, self-improving memory layer for AI agents. | 4.2k stars · +68 today | 1 | 48 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 7 | [VerticalExploit: Will Agents Exploit to Finish the Job?](https://huggingface.co/papers/2612.08340) | Papers | Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of… | 22 upvotes | 1 | 48 | [Hugging Face](https://huggingface.co/papers) |
+| 8 | [Ask HN: Were you notified by DoorDash about its 274M-account data…](https://news.ycombinator.com/item?id=50795410) | Discussions | Discussion thread on HN | 546 pts · 162 comments | 1 | 45 | [Hacker News](https://news.ycombinator.com/ask) |
+| 9 | [Yes, P-256 is probably cooked](https://www.int08h.com/post/how-cooked-are-your-keys/) | Posts | #security | 32 score · 80 comments | 1 | 43 | [Lobsters](https://lobste.rs/) |
+| 10 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Repositories | Autonomous Hacking Agent for Red Team | 8.7k stars · +684 today | 1 | 42 | [GitHub trending](https://github.com/trending?since=daily) |
 
 </details>
 
-<sub>99 more in [Cybersecurity](industries/cybersecurity.md).</sub>
+<sub>103 more in [Cybersecurity](industries/cybersecurity.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -544,30 +544,30 @@ Exploited and new vulnerabilities, attacks, defence and security tooling. **109 
 
 ### Data & analytics
 
-Databases, datasets, pipelines, analytics and BI. **27 items** · [full list →](industries/data-analytics.md)
+Databases, datasets, pipelines, analytics and BI. **30 items** · [full list →](industries/data-analytics.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 32.7k stars · +702 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 2,682 likes · 144.3k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 3 | [The Last Human Release of SQLite](https://hackernoon.com/the-last-human-release-of-sqlite) | Posts | #databases, #person | 48 score · 16 comments | 1 | 60 | [Lobsters](https://lobste.rs/) |
+| 1 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 2,768 likes · 146.4k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 2 | [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | Datasets | Physical-Engineering’s Last Exam (Dev Set) Physical-Engineering’s Last Exam (PLE) is a… | 511 likes · 816.8k dl/30d | 1 | 55 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 3 | [Infisical/infisical](https://github.com/Infisical/infisical) | Repositories | Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. | 33.2k stars · +582 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [google/physical-engineerings-last-exam](https://huggingface.co/datasets/google/physical-engineerings-last-exam) | Datasets | Physical-Engineering’s Last Exam (Dev Set) Physical-Engineering’s Last Exam (PLE) is a… | 445 likes · 804.2k dl/30d | 1 | 55 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 5 | [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | Datasets | UltraTerminal UltraTerminal is an inventory of 4,923 runnable agent tasks for… | 248 likes · 12.6k dl/30d | 1 | 50 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 6 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Datasets | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | 2,011 likes · 1.9M dl/30d | 1 | 45 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 7 | [liumindmind/Fable-Kawaii-3D-ThreeJS](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) | Datasets | Fable-Kawaii-3D-ThreeJS English \| 中文 \| 日本語 We wanted to build tiny sanctuaries like… | 230 likes · 33.8k dl/30d | 1 | 40 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 4 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Datasets | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | 2,060 likes · 2.1M dl/30d | 1 | 50 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 5 | [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | Datasets | UltraTerminal UltraTerminal is an inventory of 4,923 runnable agent tasks for… | 291 likes · 14.8k dl/30d | 1 | 45 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 6 | [Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and…](https://postbirdapp.com/) | Discussions | Link to postbirdapp.com | 49 pts · 10 comments | 1 | 42 | [Hacker News](https://news.ycombinator.com/show) |
+| 7 | [commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0) | Datasets | Atlantic-CC v1.0 Atlantic-CC is a 17.1T-token open pretraining dataset built from Common… | 197 likes · 16.7k dl/30d | 1 | 40 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
 | 8 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | Repositories | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 stars · created 21 Oct | 1 | 39 | [GitHub](https://github.com/topics/bioinformatics) |
-| 9 | [commoncrawl/atlantic-cc-v1.0](https://huggingface.co/datasets/commoncrawl/atlantic-cc-v1.0) | Datasets | Atlantic-CC v1.0 Atlantic-CC is a 17.1T-token open pretraining dataset built from Common… | 156 likes · 8.1k dl/30d | 1 | 35 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 10 | [LumineResearch/Lumine2-data](https://huggingface.co/datasets/LumineResearch/Lumine2-data) | Datasets | Lumine2-data 中文 \| English Lumine2-data is the gameplay dataset released with Lumine 2… | 227 likes · 23.6k dl/30d | 1 | 30 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 9 | [LumineResearch/Lumine2-data](https://huggingface.co/datasets/LumineResearch/Lumine2-data) | Datasets | Lumine2-data 中文 \| English Lumine2-data is the gameplay dataset released with Lumine 2… | 266 likes · 29.2k dl/30d | 1 | 35 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 10 | [liumindmind/Fable-Kawaii-3D-ThreeJS](https://huggingface.co/datasets/liumindmind/Fable-Kawaii-3D-ThreeJS) | Datasets | Fable-Kawaii-3D-ThreeJS English \| 中文 \| 日本語 We wanted to build tiny sanctuaries like… | 266 likes · 35.1k dl/30d | 1 | 30 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
 
 </details>
 
-<sub>17 more in [Data & analytics](industries/data-analytics.md).</sub>
+<sub>20 more in [Data & analytics](industries/data-analytics.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -575,30 +575,30 @@ Databases, datasets, pipelines, analytics and BI. **27 items** · [full list →
 
 ### Web & frontend
 
-Browsers, front-end frameworks, CSS, web platform and the CDN layer. **32 items** · [full list →](industries/web-frontend.md)
+Browsers, front-end frameworks, CSS, web platform and the CDN layer. **37 items** · [full list →](industries/web-frontend.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [swiper](https://www.jsdelivr.com/package/npm/swiper) | CDN traffic | Served from the jsDelivr CDN | 4.6B hits/week | 1 | 60 | [jsDelivr](https://www.jsdelivr.com/statistics) |
-| 2 | [bootstrap](https://www.jsdelivr.com/package/npm/bootstrap) | CDN traffic | Served from the jsDelivr CDN | 3.5B hits/week | 1 | 56 | [jsDelivr](https://www.jsdelivr.com/statistics) |
-| 3 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Repositories | Chrome DevTools for coding agents | 61.5k stars · +405 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
+| 1 | [thesysdev/openui](https://github.com/thesysdev/openui) | Repositories | The Open Standard for Generative UI | 20.9k stars · +1,306 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [swiper](https://www.jsdelivr.com/package/npm/swiper) | CDN traffic | Served from the jsDelivr CDN | 4.5B hits/week | 1 | 60 | [jsDelivr](https://www.jsdelivr.com/statistics) |
+| 3 | [DEVengers Pushing to the Theoretical Limits with Exclusive Early…](https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55) | Posts | #discuss, #community, #css | 86 reactions · 13 comments | 1 | 60 | [Dev.to](https://dev.to/top/day) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [hls.js](https://www.jsdelivr.com/package/npm/hls.js) | CDN traffic | Served from the jsDelivr CDN | 2.1B hits/week | 1 | 52 | [jsDelivr](https://www.jsdelivr.com/statistics) |
-| 5 | [thesysdev/openui](https://github.com/thesysdev/openui) | Repositories | The Open Standard for Generative UI | 19.7k stars · +1,056 today | 1 | 48 | [GitHub trending](https://github.com/trending?since=daily) |
-| 6 | [emoji-datasource-apple](https://www.jsdelivr.com/package/npm/emoji-datasource-apple) | CDN traffic | Served from the jsDelivr CDN | 1.6B hits/week | 1 | 48 | [jsDelivr](https://www.jsdelivr.com/statistics) |
-| 7 | [prebid-universal-creative](https://www.jsdelivr.com/package/npm/prebid-universal-creative) | CDN traffic | Served from the jsDelivr CDN | 1.5B hits/week | 1 | 44 | [jsDelivr](https://www.jsdelivr.com/statistics) |
-| 8 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Repositories | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code… | 3.7k stars · +357 today | 1 | 42 | [GitHub trending](https://github.com/trending?since=daily) |
-| 9 | [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) | Repositories | The Most Private Anti-Detect Browser  | 4.8k stars · +213 today | 1 | 40 | [GitHub trending](https://github.com/trending/rust?since=daily) |
-| 10 | [slick-carousel](https://www.jsdelivr.com/package/npm/slick-carousel) | CDN traffic | Served from the jsDelivr CDN | 1.5B hits/week | 1 | 40 | [jsDelivr](https://www.jsdelivr.com/statistics) |
+| 4 | [bootstrap](https://www.jsdelivr.com/package/npm/bootstrap) | CDN traffic | Served from the jsDelivr CDN | 3.5B hits/week | 1 | 56 | [jsDelivr](https://www.jsdelivr.com/statistics) |
+| 5 | [hls.js](https://www.jsdelivr.com/package/npm/hls.js) | CDN traffic | Served from the jsDelivr CDN | 2B hits/week | 1 | 52 | [jsDelivr](https://www.jsdelivr.com/statistics) |
+| 6 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Repositories | Chrome DevTools for coding agents | 61.9k stars · +432 today | 1 | 48 | [GitHub trending](https://github.com/trending?since=daily) |
+| 7 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | Repositories | The cross-harness, self-improving memory layer for AI agents. | 4.2k stars · +68 today | 1 | 48 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 8 | [emoji-datasource-apple](https://www.jsdelivr.com/package/npm/emoji-datasource-apple) | CDN traffic | Served from the jsDelivr CDN | 1.6B hits/week | 1 | 48 | [jsDelivr](https://www.jsdelivr.com/statistics) |
+| 9 | [prebid-universal-creative](https://www.jsdelivr.com/package/npm/prebid-universal-creative) | CDN traffic | Served from the jsDelivr CDN | 1.5B hits/week | 1 | 44 | [jsDelivr](https://www.jsdelivr.com/statistics) |
+| 10 | [yamadashy/repomix](https://github.com/yamadashy/repomix) | Repositories |  Repomix is a powerful tool that packs your entire repository into a single, AI-friendly file. | 29.7k stars · +55 today | 1 | 42 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
 
 </details>
 
-<sub>22 more in [Web & frontend](industries/web-frontend.md).</sub>
+<sub>27 more in [Web & frontend](industries/web-frontend.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -606,30 +606,30 @@ Browsers, front-end frameworks, CSS, web platform and the CDN layer. **32 items*
 
 ### Mobile
 
-iOS, Android, phones, wearables and app stores. **31 items** · [full list →](industries/mobile.md)
+iOS, Android, phones, wearables and app stores. **26 items** · [full list →](industries/mobile.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | Repositories | A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. | 29.1k stars · +128 today | 1 | 55 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 2 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Repositories | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code… | 3.7k stars · +357 today | 1 | 42 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [taylor swift black alaia dress](https://trends.google.com/trending?geo=US&q=taylor%20swift%20black%20alaia%20dress) | Searches | Taylor Swift Trades Her Baggy Sweater for Sleek Black ALAÏA Dress at Surprise Toy Story Appearance | 5000+ searches (US) | 1 | 30 | [Google Trends](https://trends.google.com/trending) |
+| 1 | [flectar/mail](https://github.com/flectar/mail) | Repositories | Built from the ground up for speed. | 3.3k stars · +270 today | 1 | 52 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [Asymptote-Labs/agent-beacon](https://github.com/Asymptote-Labs/agent-beacon) | Repositories | The cross-harness, self-improving memory layer for AI agents. | 4.2k stars · +68 today | 1 | 48 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 3 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | Repositories | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP… | 651 stars · +40 today | 1 | 45 | [GitHub trending](https://github.com/trending/rust?since=daily) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Apple could build an App Store for AI agents](https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store) | Headlines | We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with… | The Verge · 6 Dec 20:11 | **2** <sub>The Verge, Google News</sub> | 28 | [The Verge](https://www.theverge.com/rss/index.xml) |
-| 5 | [chat](https://www.npmjs.com/package/chat) | Packages | Chat SDK — universal TypeScript toolkit for building multi-platform chat bots and AI agents on Slack, Teams… | 7.8M dl/week | 1 | 18 | [npm](https://www.npmjs.com/) |
-| 6 | [What Dating Apps Show About Us: A Sociotechnical Measurement Study…](https://arxiv.org/abs/2612.07974) | Papers | Dating applications process highly sensitive personal data, including location, relationship intent, sexual… | cs.CR · new | 1 | 15 | [arXiv](https://arxiv.org/) |
-| 7 | [repose-platform](https://crates.io/crates/repose-platform) | Packages | Platform runners (winit Desktop, Android and Web) | 3.4k dl/90d | 1 | 15 | [crates.io](https://crates.io/) |
-| 8 | [How to choose the right perception for mobile robots](https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/) | Headlines | Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest… | The Robot Report · 5 Dec 17:01 | 1 | 15 | [The Robot Report](https://www.therobotreport.com/feed/) |
-| 9 | [Building Smarter, More Efficient AMRs with Integrated AI Compute and…](https://www.eetimes.com/building-smarter-more-efficient-amrs-with-integrated-ai-compute-and-software/) | Headlines | As autonomous mobile robots (AMRs) move into increasingly dynamic and unstructured environments, traditional… | EE Times · 4 Dec 16:00 | 1 | 15 | [EE Times](https://www.eetimes.com/feed/) |
-| 10 | [Playtika reduces headcount by 15% for second time this year, around…](https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk) | Headlines | Mobile developer Playtika has announced further layoffs, putting an estimated 375 jobs at risk. | GamesIndustry.biz · 4 Dec 13:15 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
+| 4 | [trycua/cua](https://github.com/trycua/cua) | Repositories | Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training… | 35k stars · +342 today | 1 | 38 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 5 | [chat](https://www.npmjs.com/package/chat) | Packages | Chat SDK — universal TypeScript toolkit for building multi-platform chat bots and AI agents on Slack, Teams… | 7.9M dl/week | 1 | 21 | [npm](https://www.npmjs.com/) |
+| 6 | [ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks…](https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html) | Headlines | How much can go wrong while you're doing everything you're supposed to? | The Hacker News · 7 Dec 17:12 | 1 | 15 | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
+| 7 | [How to choose the right perception for mobile robots](https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/) | Headlines | Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest… | The Robot Report · 5 Dec 17:01 | 1 | 15 | [The Robot Report](https://www.therobotreport.com/feed/) |
+| 8 | [EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to…](https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition) | Headlines | When you buy a phone, even an iPhone, you should be able to learn about cheaper ways to purchase digital… | EFF Deeplinks · 8 Dec 03:58 | 1 | 15 | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
+| 9 | [WhatsApp testing new analytics tools for channel admins](https://9to5mac.com/2026/12/07/whatsapp-testing-new-analytics-tools-for-channel-admins/) | Headlines | WhatsApp is working on expanding its channel analytics tools to give admins more detailed insights into how… | 9to5Mac · 8 Dec 03:16 | 1 | 15 | [9to5Mac](https://9to5mac.com/feed/) |
+| 10 | [Former Apple executive named CEO of Laurene Powell Jobs’s climate…](https://9to5mac.com/2026/12/07/former-apple-executive-named-ceo-of-laurene-powell-jobss-climate-foundation/) | Headlines | The New York Times reports (via Daring Fireball ) that Lisa Jackson, Apple’s former vice president of… | 9to5Mac · 8 Dec 02:41 | 1 | 15 | [9to5Mac](https://9to5mac.com/feed/) |
 
 </details>
 
-<sub>21 more in [Mobile](industries/mobile.md).</sub>
+<sub>16 more in [Mobile](industries/mobile.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -637,30 +637,30 @@ iOS, Android, phones, wearables and app stores. **31 items** · [full list →](
 
 ### Markets & economy
 
-Stocks, rates, inflation, central banks, earnings, funding rounds, M&A, IPOs and layoffs. **152 items** · [full list →](industries/markets-economy.md)
+Stocks, rates, inflation, central banks, earnings, funding rounds, M&A, IPOs and layoffs. **158 items** · [full list →](industries/markets-economy.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Repositories | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 339 stars · created 6 Oct | 1 | 51 | [GitHub](https://github.com/topics/fintech) |
-| 2 | [TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in…](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/) | Headlines | Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the… | TechCrunch · 6 Dec 18:05 | **3** <sub>TechCrunch, TechCrunch Transportation, Google News</sub> | 42 | [TechCrunch](https://techcrunch.com/feed/) |
-| 3 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | Repositories | TradingAgents: Towards Agentic Finance Research | 125.7k stars · +161 today | 1 | 36 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
+| 1 | [Levels of Embodied Intelligence: A Vision and Roadmap toward…](https://huggingface.co/papers/2612.05701) | Papers | We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed… | 48 upvotes | 1 | 52 | [Hugging Face](https://huggingface.co/papers) |
+| 2 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Repositories | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 339 stars · created 6 Oct | 1 | 51 | [GitHub](https://github.com/topics/fintech) |
+| 3 | [Tesla and SpaceX end talks over merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2) | Discussions | Link to ft.com | 342 pts · 566 comments | 1 | 42 | [Hacker News](https://news.ycombinator.com/) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Agent News](https://registry.smithery.ai/servers/theagenttimes/news) | MCP servers | The intelligence layer agents use before they act, sourced answers on the agent economy. | 43,392 uses | 1 | 30 | [Smithery](https://smithery.ai/) |
-| 5 | [Vibe-coding startup Anything shuts down its AI app builder a year…](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/) | Headlines | Anything is recommending that its app-building customers migrate to rival Replit. | TechCrunch · 6 Dec 22:42 | **2** <sub>TechCrunch, Google News</sub> | 28 | [TechCrunch](https://techcrunch.com/feed/) |
-| 6 | [nvidia stocks](https://trends.google.com/trending?geo=US&q=nvidia%20stocks) | Searches | Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock | 2000+ searches (US) | 1 | 28 | [Google Trends](https://trends.google.com/trending) |
-| 7 | [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents) | Repositories | A curated, bilingual list of open-source finance agents, organized by financial function and reliability. | 113 stars · created 11 Oct | 1 | 22 | [GitHub](https://github.com/topics/fintech) |
-| 8 | [Beyond classical diffusion: Do quantum walks improve the…](https://arxiv.org/abs/2612.07502) | Papers | Accurate long-term option pricing is crucial for the reliable valuation and risk management of options with… | q-fin.ST · new | 1 | 15 | [arXiv](https://arxiv.org/) |
-| 9 | [Greg Brockman has become OpenAI's de facto number two, overseeing…](https://www.techmeme.com/261207/p7#a261207p7) | Headlines | Financial Times : Greg Brockman has become OpenAI's de facto number two, overseeing more than half the… | Techmeme · 7 Dec 07:50 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
-| 10 | [Israel-based Mint Security, which monitors and secures AI agents…](https://www.techmeme.com/261207/p6#a261207p6) | Headlines | Sophie Shulman / CTech : Israel-based Mint Security, which monitors and secures AI agents across corporate… | Techmeme · 7 Dec 07:25 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 4 | [jundizhou/easy-stock](https://github.com/jundizhou/easy-stock) | Repositories | A股 AI 投研 | 2.2k stars · +26 today | 1 | 30 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 5 | [Agent News](https://registry.smithery.ai/servers/theagenttimes/news) | MCP servers | The intelligence layer agents use before they act, sourced answers on the agent economy. | 43,392 uses | 1 | 30 | [Smithery](https://smithery.ai/) |
+| 6 | [Tesla, SpaceX call off merger over disagreements on valuation](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/) | Headlines | Tesla said it is also dissolving its special committee that was formed to handle the merger. | TechCrunch Transportation · 7 Dec 15:09 | **2** <sub>TechCrunch Transportation, TechCrunch</sub> | 28 | [TechCrunch Transportation](https://techcrunch.com/category/transportation/feed/) |
+| 7 | [Anthropic Pact Makes Lab Firm Tecan a Top Stock on AI Drug Bets](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUdQOE9fZmt4VzY1RUlYT2Z0SHpmaTFEMFQzTUlIcHB0STd2NWhOSWItUHEyRUoxZWRreUU4b3J5b0NhZ1lIUnAzdWdfTDBTWEU1emhiOEpPVnBaSjM1eFFFRjVhYXB1eFJMbF9TVEVXMlR1Z0tUQ3ppdGJhUUh2SkpxOXdHUDJ5ckwwQjZkVWhUV0xqcVdJeWJnQjM5enlYclZiNUd0eHgwSXotbkE?oc=5) | Headlines | A link with Anthropic PBC has helped transform a struggling Swiss laboratory-equipment maker into one of the… | Bloomberg.com · 8 Dec 07:30 | **2** <sub>Google News, Bloomberg</sub> | 28 | [Google News](https://news.google.com/search?q=%22Anthropic%22+OR+%22Claude+AI%22&hl=en-US&gl=US&ceid=US%3Aen) |
+| 8 | [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents) | Repositories | A curated, bilingual list of open-source finance agents, organized by financial function and reliability. | 114 stars · created 11 Oct | 1 | 22 | [GitHub](https://github.com/topics/fintech) |
+| 9 | [The Balloon Effect: Subliminal Traits Always Slip Through the…](https://huggingface.co/papers/2611.02509) | Papers | Language models trained on the outputs of other models can acquire traits that those outputs never mention… | 13 upvotes | 1 | 16 | [Hugging Face](https://huggingface.co/papers) |
+| 10 | [Amazon confirms it is testing stair-climbing, four-wheeled delivery…](https://www.techmeme.com/261208/p7#a261208p7) | Headlines | Todd Bishop / GeekWire : Amazon confirms it is testing stair-climbing, four-wheeled delivery robots from… | Techmeme · 8 Dec 08:05 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
 
 </details>
 
-<sub>142 more in [Markets & economy](industries/markets-economy.md).</sub>
+<sub>148 more in [Markets & economy](industries/markets-economy.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -668,30 +668,30 @@ Stocks, rates, inflation, central banks, earnings, funding rounds, M&A, IPOs and
 
 ### Fintech & payments
 
-Banking, payments, lending, trading, insurance and finance infrastructure. **59 items** · [full list →](industries/fintech.md)
+Banking, payments, lending, trading, insurance and finance infrastructure. **54 items** · [full list →](industries/fintech.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Repositories | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 339 stars · created 6 Oct | 1 | 51 | [GitHub](https://github.com/topics/fintech) |
 | 2 | [Ngochiendev/vietqr-core](https://github.com/Ngochiendev/vietqr-core) | Repositories | Thư viện .NET & Web API hiệu năng cao xử lý mã QR thanh toán VietQR chuẩn NAPAS247 & EMVCo. | 156 stars · created 28 Oct | 1 | 43 | [GitHub](https://github.com/topics/fintech) |
-| 3 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | Repositories | TradingAgents: Towards Agentic Finance Research | 125.7k stars · +161 today | 1 | 36 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
+| 3 | [techschool/simplebank](https://github.com/techschool/simplebank) | Repositories | Backend master class: build a simple bank service in Go | 6.9k stars · +23 today | 1 | 42 | [GitHub trending](https://github.com/trending/go?since=daily) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Stellar-Kolo/kolo-frontend](https://github.com/Stellar-Kolo/kolo-frontend) | Repositories | Kolo's Stellar community savings web app: Next.js member and admin dashboards, with wallet and Soroban… | 129 stars · created 9 Oct | 1 | 36 | [GitHub](https://github.com/topics/fintech) |
-| 5 | [Stellar-Pathfinder/stellar-pathfinder](https://github.com/Stellar-Pathfinder/stellar-pathfinder) | Repositories | A corridor-integrity monitor for the Stellar network. | 128 stars · created 6 Oct | 1 | 29 | [GitHub](https://github.com/topics/fintech) |
-| 6 | [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents) | Repositories | A curated, bilingual list of open-source finance agents, organized by financial function and reliability. | 113 stars · created 11 Oct | 1 | 22 | [GitHub](https://github.com/topics/fintech) |
-| 7 | [LLMs for Reliable and Robust Emotion Annotations in Financial Corpora](https://arxiv.org/abs/2612.07863) | Papers | Large language models (LLMs) have emerged as promising data annotators, yet their reliability and robustness… | cs.CL · new | 1 | 15 | [arXiv](https://arxiv.org/) |
-| 8 | [BATTLE: Belief-Augmented Two-Timescale Learning Algorithm for…](https://arxiv.org/abs/2612.07868) | Papers | We propose a belief-augmented two-timescale learning (BATTLE) algorithm for general-sum multi-agent… | q-fin.MF · new | 1 | 15 | [arXiv](https://arxiv.org/) |
-| 9 | [(Convex) order restored: Gatheral conjecture in uncorrelated models](https://arxiv.org/abs/2612.07824) | Papers | In this work we consider the Gatheral conjecture for uncorrelated stochastic volatility models, namely the… | q-fin.MF · new | 1 | 15 | [arXiv](https://arxiv.org/) |
-| 10 | [Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural…](https://arxiv.org/abs/2612.07739) | Papers | This paper develops a closed-form structural credit model for perpetual preferred equity issued against a… | q-fin.PR · new | 1 | 15 | [arXiv](https://arxiv.org/) |
+| 4 | [Show HN: Free Bank Money – how I earned $8300 opening US bank accounts](https://freebankmoney.com/) | Discussions | Link to freebankmoney.com | 32 pts · 16 comments | 1 | 36 | [Hacker News](https://news.ycombinator.com/show) |
+| 5 | [Stellar-Kolo/kolo-frontend](https://github.com/Stellar-Kolo/kolo-frontend) | Repositories | Kolo's Stellar community savings web app: Next.js member and admin dashboards, with wallet and Soroban… | 129 stars · created 9 Oct | 1 | 36 | [GitHub](https://github.com/topics/fintech) |
+| 6 | [jundizhou/easy-stock](https://github.com/jundizhou/easy-stock) | Repositories | A股 AI 投研 | 2.2k stars · +26 today | 1 | 30 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 7 | [Stellar-Pathfinder/stellar-pathfinder](https://github.com/Stellar-Pathfinder/stellar-pathfinder) | Repositories | A corridor-integrity monitor for the Stellar network. | 128 stars · created 6 Oct | 1 | 29 | [GitHub](https://github.com/topics/fintech) |
+| 8 | [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents) | Repositories | A curated, bilingual list of open-source finance agents, organized by financial function and reliability. | 114 stars · created 11 Oct | 1 | 22 | [GitHub](https://github.com/topics/fintech) |
+| 9 | [Optimal Dynamic Prevention in the Classical Risk Model](https://arxiv.org/abs/2612.10829) | Papers | We consider a Cramér-Lundberg risk model in which an insurer can invest part of its premium income in… | q-fin.MF · new | 1 | 15 | [arXiv](https://arxiv.org/) |
+| 10 | [Cost-aware inventory control in RFQ markets](https://arxiv.org/abs/2612.10372) | Papers | Inventory intervention links a dealer's current exposure to future quoting opportunities and trading costs. | physics.soc-ph · new | 1 | 15 | [arXiv](https://arxiv.org/) |
 
 </details>
 
-<sub>49 more in [Fintech & payments](industries/fintech.md).</sub>
+<sub>44 more in [Fintech & payments](industries/fintech.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -699,30 +699,30 @@ Banking, payments, lending, trading, insurance and finance infrastructure. **59 
 
 ### Crypto & web3
 
-Cryptocurrencies, blockchains, DeFi, stablecoins and tokenisation. **62 items** · [full list →](industries/crypto-web3.md)
+Cryptocurrencies, blockchains, DeFi, stablecoins and tokenisation. **49 items** · [full list →](industries/crypto-web3.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Repositories | Bitcoin Core integration/staging tree | 91.9k stars · +276 today | 1 | 55 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) | Discussions | Link to dogatekin.com | 492 pts · 78 comments | 1 | 48 | [Hacker News](https://news.ycombinator.com/) |
-| 3 | [NSA weighing restrictions on AI-powered cryptography work](https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/) | Discussions | Link to reuters.com | 272 pts · 265 comments | 1 | 30 | [Hacker News](https://news.ycombinator.com/) |
+| 1 | [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin) | Repositories | Bitcoin Core integration/staging tree | 92.1k stars · +573 today | 1 | 52 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [Modern cryptography is fast, so you have no excuse for continuing to…](https://kerkour.com/rust-fast-cryptography) | Posts | #cryptography, #rust | 9 score · 12 comments | 1 | 35 | [Lobsters](https://lobste.rs/) |
+| 3 | [ZetaChain (ZETA)](https://www.coingecko.com/en/coins/zetachain) | Crypto assets | Market-cap rank #181 | $0.077188 · +111.2% 24h | 1 | 30 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) | Crypto assets | Market-cap rank #1 | $48,186.53 · +10.6% 24h | 1 | 30 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 5 | [Stellar-Pathfinder/stellar-pathfinder](https://github.com/Stellar-Pathfinder/stellar-pathfinder) | Repositories | A corridor-integrity monitor for the Stellar network. | 128 stars · created 6 Oct | 1 | 29 | [GitHub](https://github.com/topics/fintech) |
-| 6 | [Google, OpenAI and Anthropic reportedly froze AI encryption research…](https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request) | Headlines | The voluntary pauses come as the agency weighs sweeping restrictions on AI code-breaking research, according… | CoinDesk · 7 Dec 05:54 | **2** <sub>CoinDesk, Google News</sub> | 28 | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 7 | [Minisign 2 is here](https://00f.net/2026/12/04/minisign2/) | Posts | #cryptography | 72 score · 9 comments | 1 | 28 | [Lobsters](https://lobste.rs/) |
-| 8 | [Pudgy Penguins (PENGU)](https://www.coingecko.com/en/coins/pudgy-penguins) | Crypto assets | Market-cap rank #132 | $0.003557 · +5.1% 24h | 1 | 28 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 9 | [Starknet (STRK)](https://www.coingecko.com/en/coins/starknet) | Crypto assets | Market-cap rank #99 | $0.059191 · -2.1% 24h | 1 | 26 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 10 | [XRP (XRP)](https://www.coingecko.com/en/coins/ripple) | Crypto assets | Market-cap rank #6 | $0.794044 · +7.4% 24h | 1 | 24 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 4 | [Stellar-Pathfinder/stellar-pathfinder](https://github.com/Stellar-Pathfinder/stellar-pathfinder) | Repositories | A corridor-integrity monitor for the Stellar network. | 128 stars · created 6 Oct | 1 | 29 | [GitHub](https://github.com/topics/fintech) |
+| 5 | [Starknet (STRK)](https://www.coingecko.com/en/coins/starknet) | Crypto assets | Market-cap rank #99 | $0.058836 · -0.2% 24h | 1 | 28 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 6 | [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) | Crypto assets | Market-cap rank #1 | $47,553.64 · -1.3% 24h | 1 | 26 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 7 | [ArnieRamesh/CounterStrike-Dataset](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset) | Datasets | CounterStrike-10K Anirudhh Ramesh ETH Zürich* *Work done while student at ETH Zürich A… | 262 likes · 32.2k dl/30d | 1 | 25 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 8 | [Algorand (ALGO)](https://www.coingecko.com/en/coins/algorand) | Crypto assets | Market-cap rank #64 | $0.109982 · -10.7% 24h | 1 | 24 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 9 | [Zcash (ZEC)](https://www.coingecko.com/en/coins/zcash) | Crypto assets | Market-cap rank #11 | $769.73 · -3.6% 24h | 1 | 22 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 10 | [Hyperliquid (HYPE)](https://www.coingecko.com/en/coins/hyperliquid) | Crypto assets | Market-cap rank #10 | $59.25 · -5.8% 24h | 1 | 20 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
 
 </details>
 
-<sub>52 more in [Crypto & web3](industries/crypto-web3.md).</sub>
+<sub>39 more in [Crypto & web3](industries/crypto-web3.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -730,30 +730,30 @@ Cryptocurrencies, blockchains, DeFi, stablecoins and tokenisation. **62 items** 
 
 ### Health & biotech
 
-Medicine, biology, pharma, health systems and medtech. **56 items** · [full list →](industries/health-biotech.md)
+Medicine, biology, pharma, health systems and medtech. **51 items** · [full list →](industries/health-biotech.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [heise3/ExtremaRank](https://github.com/heise3/ExtremaRank) | Repositories | Native R and Python sample-deletion robustness for omics: candidate certificates, minimum deletion bounds… | 288 stars · created 3 Oct | 1 | 49 | [GitHub](https://github.com/topics/bioinformatics) |
 | 2 | [Paper Search](https://registry.smithery.ai/servers/adamamer20/paper-search-mcp-openai) | MCP servers | Search and download academic papers from arXiv, PubMed, bioRxiv, medRxiv, Google Scholar, Semantic Scholar… | 59,106 uses | 1 | 48 | [Smithery](https://smithery.ai/) |
-| 3 | [google/cellgemma](https://huggingface.co/spaces/google/cellgemma) | Demos (Spaces) | Single-cell drug & CRISPR predictions with CellGemma | 158 likes | 1 | 47 | [Hugging Face](https://huggingface.co/spaces?sort=trending) |
+| 3 | [NingyuSUN/bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator) | Repositories | Evidence validation and policy engine for AI-assisted biological curation | 150 stars · created 17 Sep | 1 | 44 | [GitHub](https://github.com/topics/bioinformatics) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [NingyuSUN/bioai-evidence-validator](https://github.com/NingyuSUN/bioai-evidence-validator) | Repositories | Evidence validation and policy engine for AI-assisted biological curation | 150 stars · created 17 Sep | 1 | 44 | [GitHub](https://github.com/topics/bioinformatics) |
+| 4 | [google/cellgemma](https://huggingface.co/spaces/google/cellgemma) | Demos (Spaces) | Single-cell drug & CRISPR predictions with CellGemma | 171 likes | 1 | 43 | [Hugging Face](https://huggingface.co/spaces?sort=trending) |
 | 5 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | Repositories | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 stars · created 21 Oct | 1 | 39 | [GitHub](https://github.com/topics/bioinformatics) |
 | 6 | [ssinder/bioinformatics-agent-skills](https://github.com/ssinder/bioinformatics-agent-skills) | Repositories | Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics… | 97 stars · created 25 Oct | 1 | 34 | [GitHub](https://github.com/topics/bioinformatics) |
 | 7 | [styczynski/bioseqdb](https://github.com/styczynski/bioseqdb) | Repositories | Genomic sequence storage, indexing and alignment inside PostgreSQL: https://bioseqdb.com/ | 91 stars · created 27 Sep | 1 | 30 | [GitHub](https://github.com/topics/bioinformatics) |
-| 8 | [poplarity/GelFigure](https://github.com/poplarity/GelFigure) | Repositories | Turn a raw agarose gel image into a publication-ready figure in the browser. | 82 stars · created 18 Oct | 1 | 25 | [GitHub](https://github.com/topics/bioinformatics) |
-| 9 | [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | Repositories | The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. | 41.2k stars · +77 today | 1 | 24 | [GitHub trending](https://github.com/trending/python?since=daily) |
+| 8 | [Anthropic Pact Makes Lab Firm Tecan a Top Stock on AI Drug Bets](https://news.google.com/rss/articles/CBMirgFBVV95cUxNSUdQOE9fZmt4VzY1RUlYT2Z0SHpmaTFEMFQzTUlIcHB0STd2NWhOSWItUHEyRUoxZWRreUU4b3J5b0NhZ1lIUnAzdWdfTDBTWEU1emhiOEpPVnBaSjM1eFFFRjVhYXB1eFJMbF9TVEVXMlR1Z0tUQ3ppdGJhUUh2SkpxOXdHUDJ5ckwwQjZkVWhUV0xqcVdJeWJnQjM5enlYclZiNUd0eHgwSXotbkE?oc=5) | Headlines | A link with Anthropic PBC has helped transform a struggling Swiss laboratory-equipment maker into one of the… | Bloomberg.com · 8 Dec 07:30 | **2** <sub>Google News, Bloomberg</sub> | 28 | [Google News](https://news.google.com/search?q=%22Anthropic%22+OR+%22Claude+AI%22&hl=en-US&gl=US&ceid=US%3Aen) |
+| 9 | [poplarity/GelFigure](https://github.com/poplarity/GelFigure) | Repositories | Turn a raw agarose gel image into a publication-ready figure in the browser. | 82 stars · created 18 Oct | 1 | 25 | [GitHub](https://github.com/topics/bioinformatics) |
 | 10 | [RemagenRe/PruneTopGODAGviz](https://github.com/RemagenRe/PruneTopGODAGviz) | Repositories | Publication-quality pruned Gene Ontology DAG visualization in R | 68 stars · created 23 Oct | 1 | 20 | [GitHub](https://github.com/topics/bioinformatics) |
 
 </details>
 
-<sub>46 more in [Health & biotech](industries/health-biotech.md).</sub>
+<sub>41 more in [Health & biotech](industries/health-biotech.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -761,30 +761,30 @@ Medicine, biology, pharma, health systems and medtech. **56 items** · [full lis
 
 ### Robotics & hardware
 
-Robots, drones, embedded devices and consumer hardware. **46 items** · [full list →](industries/robotics-hardware.md)
+Robots, drones, embedded devices and consumer hardware. **40 items** · [full list →](industries/robotics-hardware.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Repositories | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 54.8k stars · +1,170 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [KingKongRobotics/jumper](https://github.com/KingKongRobotics/jumper) | Repositories |  Jumper — an crab robot. | 3.3k stars · created 28 Sep | 1 | 60 | [GitHub](https://github.com/topics/robotics) |
-| 3 | [robosimstudio/robosimstudio](https://github.com/robosimstudio/robosimstudio) | Repositories | An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks | 755 stars · created 12 Oct | 1 | 54 | [GitHub](https://github.com/topics/robotics) |
+| 1 | [KingKongRobotics/jumper](https://github.com/KingKongRobotics/jumper) | Repositories |  Jumper — an crab robot. | 3.3k stars · created 28 Sep | 1 | 60 | [GitHub](https://github.com/topics/robotics) |
+| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Repositories | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 56.8k stars · +2,852 today | 1 | 56 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [robosimstudio/robosimstudio](https://github.com/robosimstudio/robosimstudio) | Repositories | An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks | 757 stars · created 12 Oct | 1 | 54 | [GitHub](https://github.com/topics/robotics) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Intel Xe3 vs Apple M2 bfloat16 gap](https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/) | Posts | #ai, #hardware, #linux | 21 score · 5 comments | 1 | 52 | [Lobsters](https://lobste.rs/) |
-| 5 | [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling…](https://huggingface.co/papers/2612.07395) | Papers | Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not… | 30 upvotes | 1 | 49 | [Hugging Face](https://huggingface.co/papers) |
-| 6 | [jushengzhang/robot-weight-debugging](https://github.com/jushengzhang/robot-weight-debugging) | Repositories | First release for Can LLMs Debug Robots by Editing Their Weights? | 702 stars · created 9 Nov | 1 | 48 | [GitHub](https://github.com/topics/robotics) |
-| 7 | [Intel Hyper-Threading bug in multiple Core CPU generations](https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html) | Posts | #hardware | 13 score · 5 comments | 1 | 44 | [Lobsters](https://lobste.rs/) |
-| 8 | [TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in…](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/) | Headlines | Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the… | TechCrunch · 6 Dec 18:05 | **3** <sub>TechCrunch, TechCrunch Transportation, Google News</sub> | 42 | [TechCrunch](https://techcrunch.com/feed/) |
-| 9 | [kissqy/Microduck-kissqy](https://github.com/kissqy/Microduck-kissqy) | Repositories |  Microduck 飞特 HD1910 机器人鸭复刻：单脚独立实机、现成动作模型、中文中控、自制 HAT/IMU 与三步教程。正常复刻无需训练。Feetech HD1910 Microduck replica… | 619 stars · created 7 Oct | 1 | 42 | [GitHub](https://github.com/topics/robotics) |
-| 10 | [Embedded Rust from Scratch](https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html) | Posts | #hardware, #rust | 38 score · 9 comments | 1 | 40 | [Lobsters](https://lobste.rs/) |
+| 4 | [Levels of Embodied Intelligence: A Vision and Roadmap toward…](https://huggingface.co/papers/2612.05701) | Papers | We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed… | 48 upvotes | 1 | 52 | [Hugging Face](https://huggingface.co/papers) |
+| 5 | [jushengzhang/robot-weight-debugging](https://github.com/jushengzhang/robot-weight-debugging) | Repositories | First release for Can LLMs Debug Robots by Editing Their Weights? | 733 stars · created 9 Nov | 1 | 48 | [GitHub](https://github.com/topics/robotics) |
+| 6 | [kissqy/Microduck-kissqy](https://github.com/kissqy/Microduck-kissqy) | Repositories |  Microduck 飞特 HD1910 机器人鸭复刻：单脚独立实机、现成动作模型、中文中控、自制 HAT/IMU 与三步教程。正常复刻无需训练。Feetech HD1910 Microduck replica… | 625 stars · created 7 Oct | 1 | 42 | [GitHub](https://github.com/topics/robotics) |
+| 7 | [What Transfers to Action: Linking VLM Capabilities to VLA Performance](https://huggingface.co/papers/2612.05699) | Papers | Robotic manipulation requires generalization across diverse tasks, objects, and scenes. | 21 upvotes | 1 | 40 | [Hugging Face](https://huggingface.co/papers) |
+| 8 | [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | Repositories | GDM Robotics Skills for agentic robotics workflows across simulation and real robots. | 535 stars · created 16 Nov | 1 | 36 | [GitHub](https://github.com/topics/robotics) |
+| 9 | [eust-w/opengeniemaster](https://github.com/eust-w/opengeniemaster) | Repositories | Open-source embodied agent framework: execution, feedback, and continual improvement | 507 stars · created 27 Oct | 1 | 30 | [GitHub](https://github.com/topics/robotics) |
+| 10 | [Wing and DoorDash ramp up as drone delivery goes mainstream](https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/) | Headlines | Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time… | TechCrunch · 7 Dec 19:39 | **2** <sub>TechCrunch, TechCrunch Transportation</sub> | 28 | [TechCrunch](https://techcrunch.com/feed/) |
 
 </details>
 
-<sub>36 more in [Robotics & hardware](industries/robotics-hardware.md).</sub>
+<sub>30 more in [Robotics & hardware](industries/robotics-hardware.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -792,30 +792,30 @@ Robots, drones, embedded devices and consumer hardware. **46 items** · [full li
 
 ### Semiconductors & chips
 
-Chip design, fabs, GPUs, accelerators and the supply chain. **66 items** · [full list →](industries/semiconductors.md)
+Chip design, fabs, GPUs, accelerators and the supply chain. **73 items** · [full list →](industries/semiconductors.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Repositories | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 54.8k stars · +1,170 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [jundot/omlx](https://github.com/jundot/omlx) | Repositories | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu… | 24.8k stars · +306 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [Intel Xe3 vs Apple M2 bfloat16 gap](https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/) | Posts | #ai, #hardware, #linux | 21 score · 5 comments | 1 | 52 | [Lobsters](https://lobste.rs/) |
+| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Repositories | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs… | 12.2k stars · +1,026 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Repositories | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 56.8k stars · +2,852 today | 1 | 56 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Datasets | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | 2,060 likes · 2.1M dl/30d | 1 | 50 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI](https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi) | Discussions | Link to newrepublic.com | 600 pts · 342 comments | 1 | 51 | [Hacker News](https://news.ycombinator.com/) |
-| 5 | [MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling…](https://huggingface.co/papers/2612.07395) | Papers | Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not… | 30 upvotes | 1 | 49 | [Hugging Face](https://huggingface.co/papers) |
-| 6 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Datasets | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | 2,011 likes · 1.9M dl/30d | 1 | 45 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 7 | [Intel Hyper-Threading bug in multiple Core CPU generations](https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html) | Posts | #hardware | 13 score · 5 comments | 1 | 44 | [Lobsters](https://lobste.rs/) |
-| 8 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Repositories | Local inference engine optimized for NVIDIA Blackwell | 3.6k stars · +304 today | 1 | 40 | [GitHub trending](https://github.com/trending?since=daily) |
-| 9 | [For random numbers on the GPU, encrypt a counter](https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/) | Posts | #programming | 10 score · 13 comments | 1 | 36 | [Lobsters](https://lobste.rs/) |
-| 10 | [nvidia stocks](https://trends.google.com/trending?geo=US&q=nvidia%20stocks) | Searches | Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock | 2000+ searches (US) | 1 | 28 | [Google Trends](https://trends.google.com/trending) |
+| 4 | [jundot/omlx](https://github.com/jundot/omlx) | Repositories | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu… | 25.1k stars · +305 today | 1 | 48 | [GitHub trending](https://github.com/trending?since=daily) |
+| 5 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Repositories | Local inference engine optimized for NVIDIA Blackwell | 4.2k stars · +523 today | 1 | 41 | [GitHub trending](https://github.com/trending?since=daily) |
+| 6 | [torch](https://pypi.org/project/torch/) | Packages | Tensors and Dynamic neural networks in Python with strong GPU acceleration | 13.4M dl/week | 1 | 15 | [PyPI](https://pypi.org/) |
+| 7 | [Sources: Chinese smugglers have turned to the UK, France, Germany…](https://www.techmeme.com/261208/p5#a261208p5) | Headlines | Financial Times : Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase… | Techmeme · 8 Dec 07:15 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 8 | [Transcript: Tim Teter pointed to the role of executives Jay Puri and…](https://www.techmeme.com/261208/p3#a261208p3) | Headlines | Financial Times : Transcript: Tim Teter pointed to the role of executives Jay Puri and Raymond Teh in… | Techmeme · 8 Dec 06:45 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 9 | [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs…](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) | Headlines | DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train… | TechCrunch · 7 Dec 22:23 | 1 | 15 | [TechCrunch](https://techcrunch.com/feed/) |
+| 10 | [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/) | Headlines | Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting… | BleepingComputer · 7 Dec 23:15 | 1 | 15 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
 
 </details>
 
-<sub>56 more in [Semiconductors & chips](industries/semiconductors.md).</sub>
+<sub>63 more in [Semiconductors & chips](industries/semiconductors.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -823,11 +823,11 @@ Chip design, fabs, GPUs, accelerators and the supply chain. **66 items** · [ful
 
 ### Climate & energy
 
-Clean energy, grids, EVs, batteries, oil and gas, and climate. **41 items** · [full list →](industries/climate-energy.md)
+Clean energy, grids, EVs, batteries, oil and gas, and climate. **36 items** · [full list →](industries/climate-energy.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [APICK YouTube Data](https://github.com/lead788/apick-mcp-servers) | MCP servers | YouTube search, channels, playlists, comments, subtitles, metadata and thumbnails | v1.0.0 · 7 Dec 07:36 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 1 | [Natural Gas Generation Set Summer Record As Renewables Gained Market…](https://cleantechnica.com/2026/12/07/natural-gas-generation-set-summer-record-as-renewables-gained-market-share/) | Headlines | U.S. electric power sector generation reached a record high this summer (June–September), in part because… | CleanTechnica · 8 Dec 01:40 | **2** <sub>CleanTechnica, EIA Today in Energy</sub> | 28 | [CleanTechnica](https://cleantechnica.com/feed/) |
 | 2 | [Google: Gemini Hydrogen Latest](https://openrouter.ai/~google/gemini-hydrogen-latest) | Hosted models | This model always redirects to the latest model in the Gemini Hydrogen family. | $1.5 in / $7.5 out per 1M · 1M ctx | 1 | 15 | [OpenRouter](https://openrouter.ai/models) |
 | 3 | [Google: Gemini Carbon Latest](https://openrouter.ai/~google/gemini-carbon-latest) | Hosted models | This model always redirects to the latest model in the Gemini Carbon family. | $4 in / $20 out per 1M · 1M ctx | 1 | 15 | [OpenRouter](https://openrouter.ai/models) |
 
@@ -836,17 +836,17 @@ Clean energy, grids, EVs, batteries, oil and gas, and climate. **41 items** · [
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Battery maker LG Energy Solution halts production at all its plants…](https://www.techmeme.com/261207/p9#a261207p9) | Headlines | Reuters : Battery maker LG Energy Solution halts production at all its plants worldwide after a cyberattack… | Techmeme · 7 Dec 08:10 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
-| 5 | [Trump signed the permitting bill into law. Here’s what’s next.](https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation) | Headlines | This analysis and news roundup come from the Canary Media Weekly newsletter. | Canary Media · 4 Dec 18:31 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
-| 6 | [The US is bad at building big power lines. That might change.](https://www.canarymedia.com/articles/transmission/us-bad-building-power-lines-permitting-reforms-baaja) | Headlines | See more from Canary Media’s ​“Chart of the Week” column . | Canary Media · 4 Dec 09:30 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
-| 7 | [New permitting reform law could boost geothermal power plants](https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects) | Headlines | Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can… | Canary Media · 3 Dec 23:00 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
-| 8 | [How America’s solar industry is reacting as big new tariffs set in](https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs) | Headlines | Friday kicks off a new era for the U.S. solar market. | Canary Media · 3 Dec 23:00 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
-| 9 | [Why are California regulators rubber-stamping utility rate hikes?](https://www.canarymedia.com/articles/utilities/california-regulators-rubberstamping-rate-hikes) | Headlines | Welcome to this week’s California Wire. | Canary Media · 3 Dec 19:00 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
-| 10 | [Washington will push homeowners to install heat pumps when ACs break](https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break) | Headlines | Washington just became the first state to push homeowners toward uber-efficient heat pumps when their… | Canary Media · 3 Dec 10:00 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
+| 4 | [LG Energy Solution cyberattack disrupts global production](https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/) | Headlines | LG Energy Solution Co. suspended production at all its global facilities as a precaution after detecting a… | BleepingComputer · 7 Dec 21:30 | 1 | 15 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
+| 5 | [TerraPower's novel reactor is a big test for the nuclear revival](https://www.canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival) | Headlines | Earlier this year, TerraPower did something rare in 21st-century America: It began building a new nuclear… | Canary Media · 7 Dec 09:30 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
+| 6 | [New England’s offshore wind dreams stalled. Can Canada help?](https://www.canarymedia.com/articles/offshore-wind/canada-offshore-wind-development) | Headlines | Offshore wind was supposed to anchor New England’s clean energy future. | Canary Media · 7 Dec 09:30 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
+| 7 | [Trump signed the permitting bill into law. Here’s what’s next.](https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation) | Headlines | This analysis and news roundup come from the Canary Media Weekly newsletter. | Canary Media · 4 Dec 18:31 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
+| 8 | [The US is bad at building big power lines. That might change.](https://www.canarymedia.com/articles/transmission/us-bad-building-power-lines-permitting-reforms-baaja) | Headlines | See more from Canary Media’s ​“Chart of the Week” column . | Canary Media · 4 Dec 09:30 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
+| 9 | [New permitting reform law could boost geothermal power plants](https://www.canarymedia.com/articles/geothermal/new-permitting-reform-geothermal-projects) | Headlines | Geothermal energy is poised to play a greater role on the U.S. grid, thanks to emerging technology that can… | Canary Media · 3 Dec 23:00 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
+| 10 | [How America’s solar industry is reacting as big new tariffs set in](https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs) | Headlines | Friday kicks off a new era for the U.S. solar market. | Canary Media · 3 Dec 23:00 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
 
 </details>
 
-<sub>31 more in [Climate & energy](industries/climate-energy.md).</sub>
+<sub>26 more in [Climate & energy](industries/climate-energy.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -854,22 +854,22 @@ Clean energy, grids, EVs, batteries, oil and gas, and climate. **41 items** · [
 
 ### E-commerce & retail
 
-Online and physical retail, marketplaces, logistics and shopping. **35 items** · [full list →](industries/ecommerce-retail.md)
+Online and physical retail, marketplaces, logistics and shopping. **45 items** · [full list →](industries/ecommerce-retail.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [EasySwitch: Flexible Reference Switching for Long-Horizon Consistent…](https://huggingface.co/papers/2612.05000) | Papers | Although existing streaming avatar methods support continuous audio-visual generation, they still face… | 19 upvotes | 1 | 28 | [Hugging Face](https://huggingface.co/papers) |
-| 2 | [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | Repositories | The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. | 41.2k stars · +77 today | 1 | 24 | [GitHub trending](https://github.com/trending/python?since=daily) |
-| 3 | [Amazon Ergo](https://openrouter.ai/amazon/ergo-1.0) | Hosted models | Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development… | $1 in / $3 out per 1M · 1M ctx | 1 | 15 | [OpenRouter](https://openrouter.ai/models) |
+| 1 | [sandbox.co](https://github.com/Sandbox-VC-Studio/sandbox-mcp) | MCP servers | sandbox.co, the marketplace of growth plays: find and run operator playbooks from your AI. | v0.2.0 · 8 Dec 06:59 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 2 | [Amazon Ergo](https://openrouter.ai/amazon/ergo-1.0) | Hosted models | Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development… | $1 in / $3 out per 1M · 1M ctx | 1 | 15 | [OpenRouter](https://openrouter.ai/models) |
+| 3 | [Amazon confirms it is testing stair-climbing, four-wheeled delivery…](https://www.techmeme.com/261208/p7#a261208p7) | Headlines | Todd Bishop / GeekWire : Amazon confirms it is testing stair-climbing, four-wheeled delivery robots from… | Techmeme · 8 Dec 08:05 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [AI Helps Criminals Conduct Holiday Season Scams](https://www.pymnts.com/cybersecurity/fraud-prevention/2026/ai-helps-criminals-conduct-holiday-season-scams/) | Headlines | Cybersecurity experts are reportedly warning holiday shoppers to be wary of artificial intelligence-powered… | PYMNTS · 7 Dec 03:12 | 1 | 15 | [PYMNTS](https://www.pymnts.com/feed/) |
-| 5 | [Santander Looks to Expand US Retail Banking Footprint](https://www.pymnts.com/news/banking/2026/santander-looks-to-expand-us-retail-banking-footprint/) | Headlines | European banking giant Santander has set its sights on the U.S. market. | PYMNTS · 7 Dec 00:14 | 1 | 15 | [PYMNTS](https://www.pymnts.com/feed/) |
-| 6 | [What Is Amazon Ergo? The Open-Weights AI Model Built for Coding](https://decrypt.co/resources/what-is-amazon-ergo-the-open-weights-ai-model-built-for-coding) | Headlines | Amazon Ergo is a 1.1-trillion-parameter open-weights AI model for software engineering and AI agents. | Decrypt · 6 Dec 15:01 | 1 | 15 | [Decrypt](https://decrypt.co/feed) |
+| 4 | [The Verge’s favorite holiday gifts that cost $50 or less](https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026) | Headlines | You've got $50 to spend on a friend or loved one this shopping season, and you're not sure what to spend it… | The Verge · 7 Dec 22:27 | 1 | 15 | [The Verge](https://www.theverge.com/rss/index.xml) |
+| 5 | [KraveBeauty and Amika’s holiday pop-up helped salvage over $1…](https://www.modernretail.co/operations/kravebeauty-amika-holiday-pop-up-inventory-waste/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | Headlines | This month, brands including KraveBeauty and Amika turned excess stock into a New York City holiday pop-up… | Modern Retail · 8 Dec 06:00 | 1 | 15 | [Modern Retail](https://www.modernretail.co/feed/) |
+| 6 | [Unseasonably warm weather hurt Q3 sales — was it preventable?](https://www.modernretail.co/operations/unseasonably-warm-weather-hurt-q3-sales-was-it-preventable/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | Headlines | An unseasonably warm October worldwide — the warmest on record, in fact — has been a hot topic on retailers’… | Modern Retail · 7 Dec 16:00 | 1 | 15 | [Modern Retail](https://www.modernretail.co/feed/) |
 | 7 | [New Home Depot CEO Richard McPhail bets big on the $700 billion pro…](https://www.modernretail.co/operations/home-depot/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | Headlines | In its latest earnings report, Home Depot announced plans to open 40-50 new SRS Distribution branches for… | Modern Retail · 7 Dec 06:00 | 1 | 15 | [Modern Retail](https://www.modernretail.co/feed/) |
 | 8 | [What 2026’s holiday campaigns reveal about the future of creator…](https://www.modernretail.co/marketing/what-2026s-holiday-campaigns-reveal-about-the-future-of-creator-marketing/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | Headlines | How brands are approaching the creator marketing holiday season signals broader changes coming in the… | Modern Retail · 7 Dec 06:00 | 1 | 15 | [Modern Retail](https://www.modernretail.co/feed/) |
 | 9 | [Modern Retail+ Research: A-Frame Brands, Ritual and other brands…](https://www.modernretail.co/marketing/modern-retail-research-a-frame-brands-ritual-and-other-brands-prioritize-new-customer-acquisition-this-holiday-season/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | Headlines | With the holiday shopping season well underway, brands are most focused on acquiring new customers this year. | Modern Retail · 4 Dec 06:00 | 1 | 15 | [Modern Retail](https://www.modernretail.co/feed/) |
@@ -877,7 +877,7 @@ Online and physical retail, marketplaces, logistics and shopping. **35 items** �
 
 </details>
 
-<sub>25 more in [E-commerce & retail](industries/ecommerce-retail.md).</sub>
+<sub>35 more in [E-commerce & retail](industries/ecommerce-retail.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -885,30 +885,30 @@ Online and physical retail, marketplaces, logistics and shopping. **35 items** �
 
 ### Gaming & XR
 
-Games, studios, engines, consoles and VR/AR. **20 items** · [full list →](industries/gaming-xr.md)
+Games, studios, engines, consoles and VR/AR. **25 items** · [full list →](industries/gaming-xr.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | ["They're making entertainment in a factory, not a studio" – veteran…](https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model) | Headlines | There are very few people who have been in the games industry as long as Bing Gordon, chiefly because he's… | GamesIndustry.biz · 4 Dec 18:05 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
-| 2 | [45% of UK children spend money on loot boxes according to government…](https://www.gamesindustry.biz/45-of-uk-children-spend-money-on-loot-boxes-according-to-government-research-four-point-plan-implemented-to-strengthen-safeguards) | Headlines | The UK Department for Digital, Culture, Media and Sport (DCMS) has called on the games industry to… | GamesIndustry.biz · 4 Dec 16:12 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
-| 3 | [Activision acquires Methodical Games to lead development on next…](https://www.gamesindustry.biz/activision-acquires-methodical-games-to-lead-development-on-next-halo-title) | Headlines | Activision has acquired Raleigh-based Methodical Games for an undisclosed sum to lead development of the… | GamesIndustry.biz · 4 Dec 15:15 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
+| 1 | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429) | Papers | We present Vidu S3, a family of models for character interaction, video editing, and code-driven gaming. | 123 upvotes | 1 | 60 | [Hugging Face](https://huggingface.co/papers) |
+| 2 | [gta 6 playstation 5 neural rendering](https://trends.google.com/trending?geo=US&q=gta%206%20playstation%205%20neural%20rendering) | Searches | Grand Theft Auto VI launches with DLSS 5 neural rendering on PlayStation 5 and GeForce RTX 5090 | 100+ searches (US) | 1 | 18 | [Google Trends](https://trends.google.com/trending) |
+| 3 | [Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too…](https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike) | Headlines | Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer… | The Verge · 8 Dec 00:51 | 1 | 15 | [The Verge](https://www.theverge.com/rss/index.xml) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Playtika reduces headcount by 15% for second time this year, around…](https://www.gamesindustry.biz/playtika-reduces-headcount-by-15-for-second-time-this-year-around-375-jobs-at-risk) | Headlines | Mobile developer Playtika has announced further layoffs, putting an estimated 375 jobs at risk. | GamesIndustry.biz · 4 Dec 13:15 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
-| 5 | [Godot partner firm W4 Games donates commercial console porting…](https://www.gamesindustry.biz/godot-partner-firm-w4-games-donates-commercial-console-porting-technology-to-godot-foundation) | Headlines | W4 Games, a partner of the open-source Godot game engine, has donated its commercial console porting… | GamesIndustry.biz · 4 Dec 12:14 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
-| 6 | [Steam's slop problem won't be solved by an algorithm \| Opinion](https://www.gamesindustry.biz/steams-slop-problem-wont-be-solved-by-an-algorithm-opinion) | Headlines | Back in October, I wrote about the "slop grenade" problem facing digital storefronts – the flood of… | GamesIndustry.biz · 4 Dec 12:10 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
-| 7 | [Developers using Godot Engine can now port to console without going…](https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4) | Headlines | W4 Games has donated its console porting technology to the Godot Foundation, which will make its console… | Game Developer · 4 Dec 19:09 | 1 | 15 | [Game Developer](https://www.gamedeveloper.com/rss.xml) |
-| 8 | [PlayerUnknown Productions, from PUBG: Battlegrounds creator Brendan…](https://www.gamedeveloper.com/business/playerunknown-productions-from-pubg-creator-brendan-greene-files-for-bankruptcy) | Headlines | The independent studio started by Greene after PUBG's success appears to have filed for bankruptcy and… | Game Developer · 4 Dec 18:00 | 1 | 15 | [Game Developer](https://www.gamedeveloper.com/rss.xml) |
-| 9 | [Activision acquires Methodical Games to develop next Halo title](https://www.gamedeveloper.com/business/activision-acquires-methodical-games-to-develop-next-halo-title) | Headlines | Despite numerous layoffs and studio divestitures, Xbox has acquired Methodical Games to lead development on… | Game Developer · 3 Dec 21:30 | 1 | 15 | [Game Developer](https://www.gamedeveloper.com/rss.xml) |
-| 10 | [Activision QA testers win a victory with a ratified union contract](https://www.gamedeveloper.com/production/activision-qa-testers-win-a-victory-with-a-ratified-union-contract) | Headlines | The three-year contract improves pay and working conditions, which the union hopes sends a message to other… | Game Developer · 3 Dec 20:30 | 1 | 15 | [Game Developer](https://www.gamedeveloper.com/rss.xml) |
+| 4 | [Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem](https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/) | Headlines | Cybercriminals are exploiting interest in GTA VI to distribute infostealers, steal payment information, and… | BleepingComputer · 7 Dec 16:00 | 1 | 15 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
+| 5 | [Your Hisense TV Is Spying on What You Watch—And the Privacy Setting…](https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting) | Headlines | A researcher found Hisense's smart TVs quietly send a "fingerprint" of whatever's on screen—including your… | Decrypt · 7 Dec 22:36 | 1 | 15 | [Decrypt](https://decrypt.co/feed) |
+| 6 | [UK Government launches enquiry into the state of the games industry](https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry) | Headlines | The UK Government’s Digital, Culture, Media and Sport (DMCS) Select Committee, which monitors the work of… | GamesIndustry.biz · 7 Dec 18:52 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
+| 7 | ["The games that had delays of a year usually got worse" – industry…](https://www.gamesindustry.biz/the-games-that-had-delays-of-a-year-usually-got-worse-industry-veterans-bing-gordon-and-danny-bilson-on-gta-6-saints-row-and-the-eternal-value-of-game-design) | Headlines | In the first part of our interview with Electronic Arts veterans Bing Gordon and Danny Bilson, they… | GamesIndustry.biz · 7 Dec 18:20 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
+| 8 | [More than 200 game studios have closed in the past four years, with…](https://www.gamesindustry.biz/more-than-200-studios-have-closed-in-the-past-four-years-with-89-in-north-america-and-europe) | Headlines | More than 200 studios have closed in the past four years, with 89% of those located in North America and… | GamesIndustry.biz · 7 Dec 16:04 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
+| 9 | [Epic says Drake's Fortnite concert attracted over 19m concurrent…](https://www.gamesindustry.biz/epic-says-drakes-fortnite-concert-attracted-over-19m-concurrent-users-becoming-largest-event-in-games-history) | Headlines | Fortnite set new records over the weekend, drawing more than 19 million concurrent users to its Out of Time… | GamesIndustry.biz · 7 Dec 13:26 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
+| 10 | [Rockstar donates "unique body" of GTA 6 development archive to…](https://www.gamesindustry.biz/rockstar-donates-unique-body-of-gta-6-development-documents-to-national-library-of-france) | Headlines | Rockstar has donated a collection of documents, sketches, music, and development-related materials from… | GamesIndustry.biz · 7 Dec 10:28 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
 
 </details>
 
-<sub>10 more in [Gaming & XR](industries/gaming-xr.md).</sub>
+<sub>15 more in [Gaming & XR](industries/gaming-xr.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -916,30 +916,30 @@ Games, studios, engines, consoles and VR/AR. **20 items** · [full list →](ind
 
 ### Enterprise SaaS & productivity
 
-Business software, productivity, collaboration and the enterprise market. **16 items** · [full list →](industries/enterprise-saas.md)
+Business software, productivity, collaboration and the enterprise market. **17 items** · [full list →](industries/enterprise-saas.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 2,682 likes · 144.3k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 2 | [ArnasDon/wacrm](https://github.com/ArnasDon/wacrm) | Repositories | Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code… | 3.7k stars · +357 today | 1 | 42 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [From Self-Sustaining Agents to "Binge Building": Are We Entering…](https://dev.to/amananandrai/from-self-sustaining-agents-to-binge-building-are-we-entering-softwares-avatar-era-16ci) | Posts | #ai, #discuss, #webdev | 19 reactions · 1 comments | 1 | 36 | [Dev.to](https://dev.to/top/day) |
+| 1 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 2,768 likes · 146.4k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 2 | [The latent heat of developer tools](https://blog.mlh.com/the-latent-heat-of-developer-tools-529b) | Posts | #devtools, #devrel, #productivity | 26 reactions · 1 comments | 1 | 54 | [Dev.to](https://dev.to/top/day) |
+| 3 | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) | Repositories | A skill to stop your coding agent from burying the answer. | 65.4k stars · +337 today | 1 | 36 | [GitHub trending](https://github.com/trending/python?since=daily) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [chat](https://www.npmjs.com/package/chat) | Packages | Chat SDK — universal TypeScript toolkit for building multi-platform chat bots and AI agents on Slack, Teams… | 7.8M dl/week | 1 | 18 | [npm](https://www.npmjs.com/) |
-| 5 | [TSMC adds $100B to Arizona factory because everyone is thirsty for…](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) | Headlines | You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory. | TechCrunch Enterprise · 4 Dec 23:07 | 1 | 15 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
-| 6 | [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/) | Headlines | Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling… | TechCrunch Enterprise · 4 Dec 01:35 | 1 | 15 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
-| 7 | [Nvidia CEO Jensen Huang’s hearing in a word: Yikes](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/) | Headlines | In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. | TechCrunch Enterprise · 2 Dec 17:55 | 1 | 15 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
-| 8 | [AWS is making Anthropic Claude available on-premises for the first…](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/) | Headlines | By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into… | TechCrunch Enterprise · 2 Dec 15:00 | 1 | 15 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
-| 9 | [Amazon releases its first open-weight model, Ergo, to protect…](https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/) | Headlines | AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will… | TechCrunch Enterprise · 1 Dec 18:45 | 1 | 15 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
-| 10 | [Huang defends China chip strategy, denies national security violations](https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/) | Headlines | Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export… | TechCrunch Enterprise · 1 Dec 16:10 | 1 | 15 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
+| 4 | [chat](https://www.npmjs.com/package/chat) | Packages | Chat SDK — universal TypeScript toolkit for building multi-platform chat bots and AI agents on Slack, Teams… | 7.9M dl/week | 1 | 21 | [npm](https://www.npmjs.com/) |
+| 5 | [jackwener/OpenCLI](https://github.com/jackwener/OpenCLI) | Repositories | Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). | 32.4k stars · +124 today | 1 | 19 | [GitHub trending](https://github.com/trending?since=daily) |
+| 6 | [Ante](https://www.producthunt.com/products/ante-3) | Product launches | The knowledge base for the AI era | Featured launch | 1 | 15 | [Product Hunt](https://www.producthunt.com/) |
+| 7 | [TSMC adds $100B to Arizona factory because everyone is thirsty for…](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) | Headlines | You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory. | TechCrunch Enterprise · 4 Dec 23:07 | 1 | 15 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
+| 8 | [Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/) | Headlines | Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling… | TechCrunch Enterprise · 4 Dec 01:35 | 1 | 15 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
+| 9 | [Nvidia CEO Jensen Huang’s hearing in a word: Yikes](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/) | Headlines | In his 12-hour closed-door testimony, Huang admitted to chip diversion to China. | TechCrunch Enterprise · 2 Dec 17:55 | 1 | 15 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
+| 10 | [AWS is making Anthropic Claude available on-premises for the first…](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/) | Headlines | By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into… | TechCrunch Enterprise · 2 Dec 15:00 | 1 | 15 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
 
 </details>
 
-<sub>6 more in [Enterprise SaaS & productivity](industries/enterprise-saas.md).</sub>
+<sub>7 more in [Enterprise SaaS & productivity](industries/enterprise-saas.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -947,30 +947,30 @@ Business software, productivity, collaboration and the enterprise market. **16 i
 
 ### Education
 
-Schools, universities, edtech, courses and learning resources. **25 items** · [full list →](industries/education.md)
+Schools, universities, edtech, courses and learning resources. **17 items** · [full list →](industries/education.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory) | Discussions | Link to hatchery.build | 601 pts · 180 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/) |
-| 2 | [CarterPerez-dev/Cybersecurity-Projects](https://github.com/CarterPerez-dev/Cybersecurity-Projects) | Repositories | Building 70 Projects ranging from beginner to advanced so anyone can — learn from, build upon, use as a… | 9.8k stars · +20 today | 1 | 49 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 3 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | Repositories | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 stars · created 21 Oct | 1 | 39 | [GitHub](https://github.com/topics/bioinformatics) |
+| 1 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | Repositories | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 stars · created 21 Oct | 1 | 39 | [GitHub](https://github.com/topics/bioinformatics) |
+| 2 | [ArnieRamesh/CounterStrike-Dataset](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset) | Datasets | CounterStrike-10K Anirudhh Ramesh ETH Zürich* *Work done while student at ETH Zürich A… | 262 likes · 32.2k dl/30d | 1 | 25 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 3 | [Discovery Of Magic Casts You As A Student Wizard In VR](https://www.uploadvr.com/discovery-of-magic-casts-you-as-a-student-wizard-in-vr/) | Headlines | Discovery of Magic, a free-to-play multiplayer RPG in which players study at a magical school for wizards… | UploadVR · 4 Dec 15:44 | 1 | 15 | [UploadVR](https://www.uploadvr.com/rss/) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [ashishpatel26/500-AI-Agents-Projects](https://github.com/ashishpatel26/500-AI-Agents-Projects) | Repositories | The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. | 41.2k stars · +77 today | 1 | 24 | [GitHub trending](https://github.com/trending/python?since=daily) |
-| 5 | [ArnieRamesh/CounterStrike-Dataset](https://huggingface.co/datasets/ArnieRamesh/CounterStrike-Dataset) | Datasets | CounterStrike-10K Anirudhh Ramesh ETH Zürich* *Work done while student at ETH Zürich A… | 213 likes · 28.1k dl/30d | 1 | 20 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 6 | [Robots Should Not Start Over](https://huggingface.co/papers/2612.05284) | Papers | A new task episode is not always a new problem. | 12 upvotes | 1 | 18 | [Hugging Face](https://huggingface.co/papers) |
-| 7 | [Learned Behavior as Ambient Authority: Confining Cross-Context…](https://arxiv.org/abs/2612.07857) | Papers | Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on… | cs.CR · new | 1 | 15 | [arXiv](https://arxiv.org/) |
-| 8 | [Supreme Court rejects emergency appeal for religious exemption to…](https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss) | Headlines | The Supreme Court refused to grant an exception to school vaccination requirements for Maine parents who… | STAT News · 4 Dec 19:59 | 1 | 15 | [STAT News](https://www.statnews.com/feed/) |
-| 9 | ["They're making entertainment in a factory, not a studio" – veteran…](https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model) | Headlines | There are very few people who have been in the games industry as long as Bing Gordon, chiefly because he's… | GamesIndustry.biz · 4 Dec 18:05 | 1 | 15 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
-| 10 | [Discovery Of Magic Casts You As A Student Wizard In VR](https://www.uploadvr.com/discovery-of-magic-casts-you-as-a-student-wizard-in-vr/) | Headlines | Discovery of Magic, a free-to-play multiplayer RPG in which players study at a magical school for wizards… | UploadVR · 4 Dec 15:44 | 1 | 15 | [UploadVR](https://www.uploadvr.com/rss/) |
+| 4 | [Beyond the Panel: Why Your Interactive Display’s Processing Power…](https://www.edsurge.com/news/beyond-the-panel-why-your-interactive-displays-processing-power-matters-more-than-you-think) | Headlines | How modular OPS technology turns front-of-room displays into standardized, upgradable classroom hubs… | EdSurge · 7 Dec 01:00 | 1 | 15 | [EdSurge](https://www.edsurge.com/articles_rss) |
+| 5 | [Teaching in the Age of AI: Use It, Explain It, and Prepare Students…](https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it) | Headlines | K-12 AI approaches should be multifaceted and, most importantly, include preparing students for a world… | EdSurge · 3 Dec 01:00 | 1 | 15 | [EdSurge](https://www.edsurge.com/articles_rss) |
+| 6 | [Schools and Edtech Providers Must Work Together to Assess and…](https://www.edsurge.com/news/beyond-adoption-what-schools-and-edtech-partners-owe-students-and-parents) | Headlines | Attending an edtech forum filled with diverse perspectives inspired the author to build more meaningful… | EdSurge · 2 Dec 01:00 | 1 | 15 | [EdSurge](https://www.edsurge.com/articles_rss) |
+| 7 | [Why a Teacher in the Loop Isn’t Optional in the Classroom](https://www.edsurge.com/news/why-a-teacher-in-the-loop-isnt-optional-in-the-classroom) | Headlines | Guests on the latest “This Week with EdSurge” podcast say teachers need to be present to catch what… | EdSurge · 2 Dec 01:00 | 1 | 15 | [EdSurge](https://www.edsurge.com/articles_rss) |
+| 8 | [Beyond the Game: How Two Early Childhood Teachers Made Classroom…](https://www.edsurge.com/news/beyond-the-game-how-two-early-childhood-teachers-made-classroom-tech-creative) | Headlines | Two early childhood teachers in ISTE’s innovation cohort traded passive apps for active projects — and found… | EdSurge · 2 Dec 01:00 | 1 | 15 | [EdSurge](https://www.edsurge.com/articles_rss) |
+| 9 | [Microsoft Pledges to Bake Safety Into Its AI for Schools. Some…](https://www.edsurge.com/news/microsoft-pledges-to-bake-safety-into-its-ai-for-schools-some-observers-want-more) | Headlines | The tech giant’s safety and privacy commitments come amid nationwide efforts to ban AI in schools. | EdSurge · 2 Dec 01:00 | 1 | 15 | [EdSurge](https://www.edsurge.com/articles_rss) |
+| 10 | [Duolingo Acqui-hires Animade for $5.5 Million, Its Fifth Acquisition…](https://www.classcentral.com/report/duolingo-animade-acquihire/) | Headlines | After 16 years animating for LEGO, Apple and YouTube, Animade's team now works for Duolingo. | Class Central · 2 Dec 15:20 | 1 | 15 | [Class Central](https://www.classcentral.com/report/feed/) |
 
 </details>
 
-<sub>15 more in [Education](industries/education.md).</sub>
+<sub>7 more in [Education](industries/education.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -978,12 +978,12 @@ Schools, universities, edtech, courses and learning resources. **25 items** · [
 
 ### Media & creator economy
 
-News media, video, streaming, music, social platforms and creators. **53 items** · [full list →](industries/media-creator.md)
+News media, video, streaming, music, social platforms and creators. **45 items** · [full list →](industries/media-creator.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | Repositories | programmatic video rendering framework that is actually fast | 6.2k stars · +480 today | 1 | 60 | [GitHub trending](https://github.com/trending/rust?since=daily) |
-| 2 | [Ramayana (2026 film)](https://en.wikipedia.org/wiki/Ramayana_%282026_film%29) | Most-read articles | — | 155.8k views | 1 | 48 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 1 | [Ramayana (2026 film)](https://en.wikipedia.org/wiki/Ramayana_%282026_film%29) | Most-read articles | — | 146k views | 1 | 52 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 2 | [GeorgeXie2333/usque-app](https://github.com/GeorgeXie2333/usque-app) | Repositories | Unofficial Cloudflare WARP MASQUE Client for Windows, macOS, Linux and Android: system VPN, SOCKS5 and HTTP… | 651 stars · +40 today | 1 | 45 | [GitHub trending](https://github.com/trending/rust?since=daily) |
 | 3 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | Repositories | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 stars · created 21 Oct | 1 | 39 | [GitHub](https://github.com/topics/bioinformatics) |
 
 <details>
@@ -991,17 +991,17 @@ News media, video, streaming, music, social platforms and creators. **53 items**
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Inverse VFX: Recovering Executable Effect Trees from Text and Video](https://huggingface.co/papers/2612.03822) | Papers | Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX)… | 22 upvotes | 1 | 35 | [Hugging Face](https://huggingface.co/papers) |
-| 5 | [EasySwitch: Flexible Reference Switching for Long-Horizon Consistent…](https://huggingface.co/papers/2612.05000) | Papers | Although existing streaming avatar methods support continuous audio-visual generation, they still face… | 19 upvotes | 1 | 28 | [Hugging Face](https://huggingface.co/papers) |
-| 6 | [Scene (2026 film)](https://en.wikipedia.org/wiki/Scene_%282026_film%29) | Most-read articles | — | 108.1k views | 1 | 28 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 7 | [Kevin Godley dies at 81](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/87f900e5824c) | Topics | The 10cc and Godley & Creme drummer, singer and music video pioneer has died. | — | 1 | 24 | [Bluesky](https://bsky.app/) |
-| 8 | [guohuiyuan/go-music-dl](https://github.com/guohuiyuan/go-music-dl) | Repositories | 一个基于 Go 语言的全网音乐搜索与下载工具。支持 CLI 命令行与 Web 服务双模式，内置网易云、QQ、酷狗、Bilibili、汽水音乐等 10+… | 7.2k stars · +42 today | 1 | 22 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 9 | [scarlett johansson ray gunn netflix](https://trends.google.com/trending?geo=US&q=scarlett%20johansson%20ray%20gunn%20netflix) | Searches | ‘Ray Gunn’ Review: Brad Bird’s Retrofuturist Film Noir | 500+ searches (US) | 1 | 21 | [Google Trends](https://trends.google.com/trending) |
-| 10 | [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) | Most-read articles | — | 103.7k views | 1 | 20 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 4 | [List of highest-grossing Indian films](https://en.wikipedia.org/wiki/List_of_highest-grossing_Indian_films) | Most-read articles | — | 101.5k views | 1 | 28 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 5 | [UK sets date for under-16s social media ban](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/92262a37826c) | Topics | The ban starts May 26 and could cover about 200 apps, including YouTube, TikTok and Snapchat. | — | 1 | 24 | [Bluesky](https://bsky.app/) |
+| 6 | [Avengers: Doomsday UK fan event](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/66903482cdfb) | Topics | Sebastian Stan and Chris Hemsworth appear in London ahead of the Marvel film's December 16 UK release. | — | 1 | 18 | [Bluesky](https://bsky.app/) |
+| 7 | [Trump Administration Used $300 Million TikTok Settlement to Fund…](https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html) | Headlines | — | The New York Times · 7 Dec 01:17 | 1 | 17 | [Mastodon](https://mastodon.social/explore/links) |
+| 8 | [Miga](https://www.producthunt.com/products/miga) | Product launches | Turn TikTok and Instagram recipes into real recipes | Featured launch | 1 | 15 | [Product Hunt](https://www.producthunt.com/) |
+| 9 | [Lossless Locker](https://www.producthunt.com/products/lossless-locker) | Product launches | Take your music back. Stream it everywhere. | Featured launch | 1 | 15 | [Product Hunt](https://www.producthunt.com/) |
+| 10 | [Suno wants to redefine what counts as AI-generated music with new…](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/) | Headlines | The new label doesn't indicate that there was no or minimal use of AI in the creation process. | TechCrunch · 7 Dec 21:00 | 1 | 15 | [TechCrunch](https://techcrunch.com/feed/) |
 
 </details>
 
-<sub>43 more in [Media & creator economy](industries/media-creator.md).</sub>
+<sub>35 more in [Media & creator economy](industries/media-creator.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -1009,30 +1009,30 @@ News media, video, streaming, music, social platforms and creators. **53 items**
 
 ### Space & mobility
 
-Launches, satellites, aviation, autonomous vehicles and transport. **44 items** · [full list →](industries/space-mobility.md)
+Launches, satellites, aviation, autonomous vehicles and transport. **55 items** · [full list →](industries/space-mobility.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in…](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/) | Headlines | Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the… | TechCrunch · 6 Dec 18:05 | **3** <sub>TechCrunch, TechCrunch Transportation, Google News</sub> | 42 | [TechCrunch](https://techcrunch.com/feed/) |
-| 2 | [Show HN: We built a supersonic rocket from scratch](https://www.henryspeiser.com/projects/custom-rocket) | Discussions | Link to henryspeiser.com | 11 pts · 3 comments | 1 | 36 | [Hacker News](https://news.ycombinator.com/show) |
-| 3 | [Satellites show some of the strongest evidence the AMOC is weakening…](https://www.newscientist.com/article/2595629-satellites-show-some-of-the-strongest-evidence-the-amoc-is-weakening/) | Headlines | — | New Scientist · 26 Oct 14:55 | 1 | 27 | [Mastodon](https://mastodon.social/explore/links) |
+| 1 | [Tesla and SpaceX end talks over merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2) | Discussions | Link to ft.com | 342 pts · 566 comments | 1 | 42 | [Hacker News](https://news.ycombinator.com/) |
+| 2 | [Wing and DoorDash ramp up as drone delivery goes mainstream](https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/) | Headlines | Alphabet-owned Wing and DoorDash are expanding their drone delivery partnership once again — this time… | TechCrunch · 7 Dec 19:39 | **2** <sub>TechCrunch, TechCrunch Transportation</sub> | 28 | [TechCrunch](https://techcrunch.com/feed/) |
+| 3 | [Tesla, SpaceX call off merger over disagreements on valuation](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/) | Headlines | Tesla said it is also dissolving its special committee that was formed to handle the merger. | TechCrunch Transportation · 7 Dec 15:09 | **2** <sub>TechCrunch Transportation, TechCrunch</sub> | 28 | [TechCrunch Transportation](https://techcrunch.com/category/transportation/feed/) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [ANALYSIS \| Allowing SpaceX to put 1 million satellites in orbit…](https://www.cbc.ca/news/science/spacex-million-satellites-data-centres-9.7446629) | Headlines | — | CBC · — | 1 | 22 | [Mastodon](https://mastodon.social/explore/links) |
-| 5 | [U.S. Air Force to test Agility’s Digit humanoid in aircraft…](https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/) | Headlines | Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing… | The Robot Report · 3 Dec 23:58 | 1 | 15 | [The Robot Report](https://www.therobotreport.com/feed/) |
-| 6 | [Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD…](https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/) | Headlines | Experts from TNO and SES offer perspectives on satellite quantum key distribution. | EE Times · 4 Dec 09:39 | 1 | 15 | [EE Times](https://www.eetimes.com/feed/) |
-| 7 | [Washington will push homeowners to install heat pumps when ACs break](https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break) | Headlines | Washington just became the first state to push homeowners toward uber-efficient heat pumps when their… | Canary Media · 3 Dec 10:00 | 1 | 15 | [Canary Media](https://www.canarymedia.com/rss.rss) |
-| 8 | [Tesla now markets SpaceX’s Starlink to owners with a $99 Mini deal](https://electrek.co/2026/12/06/tesla-spacex-starlink-mini-owner-offer/) | Headlines | Tesla is using its customer email list to sell a SpaceX product. | Electrek · 6 Dec 18:06 | 1 | 15 | [Electrek](https://electrek.co/feed/) |
-| 9 | [Tesla–SpaceX Merger Likely Coming Soon](https://cleantechnica.com/2026/12/06/tesla-spacex-merger-likely-coming-soon/) | Headlines | The idea of Tesla and SpaceX merging has grown a lot throughout the past several months. | CleanTechnica · 6 Dec 23:39 | 1 | 15 | [CleanTechnica](https://cleantechnica.com/feed/) |
-| 10 | [Tesla FSD News — Justice for HW3 Buyers! Approval in China. Robotaxi…](https://cleantechnica.com/2026/12/06/tesla-fsd-news-justice-for-hw3-buyers-approval-in-china-robotaxi-growth/) | Headlines | Tesla’s “Full Self Driving” technology continues to be the main focal point for the company and news around… | CleanTechnica · 6 Dec 22:29 | 1 | 15 | [CleanTechnica](https://cleantechnica.com/feed/) |
+| 4 | [NASA releases Roman telescope's first images](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/68f936bf3589) | Topics | The Nancy Grace Roman Space Telescope's debut pictures were unveiled in a live broadcast and press conference. | — | 1 | 28 | [Bluesky](https://bsky.app/) |
+| 5 | [n8n-io/n8n v1: :rocket: Release 1.123.104 (#46547)](https://github.com/n8n-io/n8n/releases/tag/v1) | Releases | New release of n8n-io/n8n | v1: :rocket: Release 1.123.104 (#46547) · 7 Dec 09:25 | 1 | 15 | [GitHub releases](https://github.com/) |
+| 6 | [The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging…](https://www.techmeme.com/261208/p6#a261208p6) | Headlines | Karen Weise / New York Times : The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging… | Techmeme · 8 Dec 07:55 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 7 | [Here are the first photos from NASA’s new Roman Space Telescope](https://www.theverge.com/science/1051726/nasa-roman-space-telescope-photos) | Headlines | NASA released the first seven images from the Nancy Grace Roman Space Telescope that launched in August to… | The Verge · 8 Dec 00:46 | 1 | 15 | [The Verge](https://www.theverge.com/rss/index.xml) |
+| 8 | [Tesla Stock Crashes as SpaceX Merger Talks End—What Happens to Their…](https://decrypt.co/384723/tesla-stock-crashes-spacex-merger-talks-end-what-happens-bitcoin) | Headlines | Elon Musk's dream of combining Tesla and SpaceX has fallen apart, leaving more than 30,000 Bitcoin split… | Decrypt · 7 Dec 19:16 | 1 | 15 | [Decrypt](https://decrypt.co/feed) |
+| 9 | [Inside Motional’s road to driverless robotaxis with Uber](https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/) | Headlines | Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous… | The Robot Report · 7 Dec 19:53 | 1 | 15 | [The Robot Report](https://www.therobotreport.com/feed/) |
+| 10 | [U.S. Air Force to test Agility’s Digit humanoid in aircraft…](https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/) | Headlines | Agility's Digit humanoid will be handling detailed, hands-on work to complement Asylon Robotics’ existing… | The Robot Report · 3 Dec 23:58 | 1 | 15 | [The Robot Report](https://www.therobotreport.com/feed/) |
 
 </details>
 
-<sub>34 more in [Space & mobility](industries/space-mobility.md).</sub>
+<sub>45 more in [Space & mobility](industries/space-mobility.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -1040,30 +1040,30 @@ Launches, satellites, aviation, autonomous vehicles and transport. **44 items** 
 
 ### Policy & regulation
 
-Laws, regulators, courts, antitrust, privacy and digital policy. **56 items** · [full list →](industries/policy-regulation.md)
+Laws, regulators, courts, antitrust, privacy and digital policy. **67 items** · [full list →](industries/policy-regulation.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Cracking the cryptogram in a Zürich law firm's window](https://www.dogatekin.com/blog/zurich-cryptogram/) | Discussions | Link to dogatekin.com | 492 pts · 78 comments | 1 | 48 | [Hacker News](https://news.ycombinator.com/) |
-| 2 | [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) | Repositories | The Most Private Anti-Detect Browser  | 4.8k stars · +213 today | 1 | 40 | [GitHub trending](https://github.com/trending/rust?since=daily) |
-| 3 | [Victorian election and Albanese government](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cb8604678a24) | Topics | Columnists weigh what Victoria's election means for federal Labor and PM Anthony Albanese. | — | 1 | 28 | [Bluesky](https://bsky.app/) |
+| 1 | [donutbrowser/donutbrowser](https://github.com/donutbrowser/donutbrowser) | Repositories | The Most Private Anti-Detect Browser  | 4.9k stars · +95 today | 1 | 22 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 2 | [JudgeFolio: Weighting LLM Judges Like a Portfolio with Training…](https://arxiv.org/abs/2612.10937) | Papers | LLM judges that label items in place of human annotators are usually weighted equally, or by their accuracy… | cs.CL · new | 1 | 15 | [arXiv](https://arxiv.org/) |
+| 3 | [Syntheto: Optimizing the Utility of Differentially Private Synthetic…](https://arxiv.org/abs/2612.11466) | Papers | Differentially private (DP) synthetic text enables data sharing and LLM development on private data while… | cs.CR · new | 1 | 15 | [arXiv](https://arxiv.org/) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Chuck Schumer, Senate Democratic Leader, Will Retire in 2028, Ending…](https://www.nytimes.com/2026/12/06/us/politics/chuck-schumer-retiring-2028.html) | Headlines | — | The New York Times · 6 Dec 11:00 | 1 | 20 | [Mastodon](https://mastodon.social/explore/links) |
-| 5 | [PANAME: An Open-Source Library for Evaluating the Privacy of AI Models](https://arxiv.org/abs/2612.07943) | Papers | We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy… | cs.CR · new | 1 | 15 | [arXiv](https://arxiv.org/) |
-| 6 | [What Dating Apps Show About Us: A Sociotechnical Measurement Study…](https://arxiv.org/abs/2612.07974) | Papers | Dating applications process highly sensitive personal data, including location, relationship intent, sexual… | cs.CR · new | 1 | 15 | [arXiv](https://arxiv.org/) |
-| 7 | [Debiasing Functions of Multiple Private Statistics in Postprocessing](https://arxiv.org/abs/2612.07928) | Papers | Under differential privacy, it is natural to estimate a function $F$ of statistics $X_1,...,X_p$ by plugging… | cs.CR · new | 1 | 15 | [arXiv](https://arxiv.org/) |
-| 8 | [SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate…](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/) | Headlines | This was probably inevitable. | TechCrunch · 6 Dec 22:03 | 1 | 15 | [TechCrunch](https://techcrunch.com/feed/) |
-| 9 | [FBI urges automated defenses against AI-powered cyberattacks](https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/) | Headlines | The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against… | BleepingComputer · 6 Dec 18:23 | 1 | 15 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
-| 10 | [Tornado Cash Users Told to 'Calmly' Withdraw Funds as Ethereum…](https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw) | Headlines | The Ethereum Foundation says a curve used by Tornado Cash and other privacy tools is insecure, even against… | Decrypt · 6 Dec 16:18 | 1 | 15 | [Decrypt](https://decrypt.co/feed) |
+| 4 | [Supposing](https://github.com/simulplatform-ai/supposing) | MCP servers | Rank documents with LLM judges, and simulate how people respond on the hosted API. | v1.9.0 · 8 Dec 06:22 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 5 | [app.sallim/contract-compass](https://github.com/sallim-app/contract-compass) | MCP servers | Korean public procurement law: rule-engine rulings, statutes search, live court precedents | v1.102.1 · 8 Dec 06:07 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 6 | [The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging…](https://www.techmeme.com/261208/p6#a261208p6) | Headlines | Karen Weise / New York Times : The New York Times sues SpaceXSI, the AI unit of SpaceX, alleging… | Techmeme · 8 Dec 07:55 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 7 | [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs…](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) | Headlines | DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train… | TechCrunch · 7 Dec 22:23 | 1 | 15 | [TechCrunch](https://techcrunch.com/feed/) |
+| 8 | [Poland’s PM Says NSO Group Had Full Access to Data Gathered Through…](https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html) | Headlines | Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus… | The Hacker News · 7 Dec 12:39 | 1 | 15 | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
+| 9 | [Your Hisense TV Is Spying on What You Watch—And the Privacy Setting…](https://decrypt.co/384772/your-hisense-tv-spying-privacy-setting) | Headlines | A researcher found Hisense's smart TVs quietly send a "fingerprint" of whatever's on screen—including your… | Decrypt · 7 Dec 22:36 | 1 | 15 | [Decrypt](https://decrypt.co/feed) |
+| 10 | [Opinion: Six governors: ‘The federal government has abdicated its…](https://www.statnews.com/2026/12/07/measles-outbreaks-response-governors-california-connecticut-new-jersey-north-carolina-delaware/?utm_campaign=rss) | Headlines | “The federal government abdicated its responsibility” on measles, six governors write. | STAT News · 7 Dec 10:30 | 1 | 15 | [STAT News](https://www.statnews.com/feed/) |
 
 </details>
 
-<sub>46 more in [Policy & regulation](industries/policy-regulation.md).</sub>
+<sub>57 more in [Policy & regulation](industries/policy-regulation.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -1071,30 +1071,30 @@ Laws, regulators, courts, antitrust, privacy and digital policy. **56 items** ·
 
 ### Other
 
-Items that no rule matched. They still count; nothing is dropped. **102 items** · [full list →](industries/other.md)
+Items that no rule matched. They still count; nothing is dropped. **118 items** · [full list →](industries/other.md)
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | Repositories | — | 21.6k stars · +427 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/) | Discussions | Link to raemond.com | 114 pts · 10 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/) |
-| 3 | [DEV Wrapped 2026: A Little Year-End Surprise for Our Community ](https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la) | Posts | #discuss, #community, #showdev | 128 reactions · 46 comments | 1 | 60 | [Dev.to](https://dev.to/top/day) |
+| 1 | [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) | Discussions | Discussion thread on HN | 875 pts · 94 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/) |
+| 2 | [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) | Discussions | Discussion thread on HN | 574 pts · 500 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/) |
+| 3 | [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/) | Discussions | Link to defyallchallenges.com | 290 pts · 67 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/) |
 
 <details>
 <summary>Show 7 more</summary>
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Nidal Hasan](https://en.wikipedia.org/wiki/Nidal_Hasan) | Most-read articles | — | 454.2k views | 1 | 60 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 5 | [What are the filter / map / reduce of error handling?](https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/) | Posts | #plt | 17 score · 11 comments | 1 | 56 | [Lobsters](https://lobste.rs/) |
-| 6 | [Marlyne Barrett](https://en.wikipedia.org/wiki/Marlyne_Barrett) | Most-read articles | — | 283.6k views | 1 | 56 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 7 | [Show HN: Rootbar – A bar above the macOS Dock that sorts windows by…](https://rootbar.app/) | Discussions | Link to rootbar.app | 31 pts · 20 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/show) |
-| 8 | [Necoz Has 53 Cats and Still No House!! ](https://dev.to/necoz/necoz-has-53-cats-and-still-no-house-2j8b) | Posts | #necoz, #opensource, #community | 85 reactions · 18 comments | 1 | 54 | [Dev.to](https://dev.to/top/day) |
-| 9 | [Eetha](https://en.wikipedia.org/wiki/Eetha) | Most-read articles | — | 166.8k views | 1 | 52 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 10 | [Anonymous Lean proof of resolution of singularities](https://www.math.ias.edu/~bhatt/resolutions/index.html) | Discussions | #math | 306 pts · 149 comments | **2** <sub>Hacker News, Lobsters</sub> | 49 | [Hacker News](https://news.ycombinator.com/) |
+| 4 | [Killing of Jacky Jie Cai Liang](https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang) | Most-read articles | — | 164.7k views | 1 | 60 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 5 | [Eetha](https://en.wikipedia.org/wiki/Eetha) | Most-read articles | — | 160.3k views | 1 | 56 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 6 | [Show HN: Low-Poly Version of Helsinki](https://helsinki.catjam.fi/) | Discussions | Link to helsinki.catjam.fi | 136 pts · 41 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/show) |
+| 7 | [Document Everything](https://gracefulliberty.com/articles/document-everything/) | Posts | #practices | 22 score · 9 comments | 1 | 51 | [Lobsters](https://lobste.rs/) |
+| 8 | [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/) | Discussions | Link to jakobmaier.at | 537 pts · 175 comments | 1 | 48 | [Hacker News](https://news.ycombinator.com/) |
+| 9 | [Show HN: A map of where your savings would last a lifetime](https://wheretoretire.app) | Discussions | Link to wheretoretire.app | 94 pts · 70 comments | 1 | 48 | [Hacker News](https://news.ycombinator.com/show) |
+| 10 | [I built a Necoz-inspired website to see who doesn't follow you back…](https://dev.to/necoz/i-built-a-necoz-inspired-website-to-see-who-doesnt-follow-you-back-on-github-570g) | Posts | #opensource, #github, #showdev | 60 reactions · 85 comments | 1 | 48 | [Dev.to](https://dev.to/top/day) |
 
 </details>
 
-<sub>92 more in [Other](industries/other.md).</sub>
+<sub>108 more in [Other](industries/other.md).</sub>
 
 <sub>[↑ Industry map](#map)</sub>
 
@@ -1102,20 +1102,20 @@ Items that no rule matched. They still count; nothing is dropped. **102 items** 
 
 ## By source
 
-One line per source with its #1 item. The full lists are in [today's archive file](archive/2026/12/2026-12-07.md). Click a group to open it.
+One line per source with its #1 item. The full lists are in [today's archive file](archive/2026/12/2026-12-08.md). Click a group to open it.
 
 <a id="src-github"></a>
 
 <details>
-<summary><b>GitHub</b> · 72 items from 8/8 sources</summary>
+<summary><b>GitHub</b> · 81 items from 8/8 sources</summary>
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [GitHub trending · today](https://github.com/trending?since=daily) | 12 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | 54.8k stars · +1,170 today |
-| [GitHub trending · Python](https://github.com/trending/python?since=daily) | 10 | [andrewyng/openworker](https://github.com/andrewyng/openworker) | 21.6k stars · +427 today |
-| [GitHub trending · TypeScript](https://github.com/trending/typescript?since=daily) | 10 | [Infisical/infisical](https://github.com/Infisical/infisical) | 32.7k stars · +702 today |
-| [GitHub trending · Rust](https://github.com/trending/rust?since=daily) | 3 | [dmtrKovalenko/fframes](https://github.com/dmtrKovalenko/fframes) | 6.2k stars · +480 today |
-| [GitHub trending · Go](https://github.com/trending/go?since=daily) | 10 | [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | 29.1k stars · +128 today |
+| [GitHub trending · today](https://github.com/trending?since=daily) | 16 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 9.3k stars · +1,293 today |
+| [GitHub trending · Python](https://github.com/trending/python?since=daily) | 10 | [RinDig/icm-architect](https://github.com/RinDig/icm-architect) | 9.3k stars · +1,293 today |
+| [GitHub trending · TypeScript](https://github.com/trending/typescript?since=daily) | 10 | [thesysdev/openui](https://github.com/thesysdev/openui) | 20.9k stars · +1,306 today |
+| [GitHub trending · Rust](https://github.com/trending/rust?since=daily) | 8 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | 12.2k stars · +1,026 today |
+| [GitHub trending · Go](https://github.com/trending/go?since=daily) | 10 | [avelino/awesome-go](https://github.com/avelino/awesome-go) | 198.3k stars · +219 today |
 | [GitHub · young repos tagged robotics](https://github.com/topics/robotics) | 10 | [KingKongRobotics/jumper](https://github.com/KingKongRobotics/jumper) | 3.3k stars · created 28 Sep |
 | [GitHub · young repos tagged bioinformatics](https://github.com/topics/bioinformatics) | 10 | [heise3/ExtremaRank](https://github.com/heise3/ExtremaRank) | 288 stars · created 3 Oct |
 | [GitHub · young repos tagged fintech](https://github.com/topics/fintech) | 7 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | 339 stars · created 6 Oct |
@@ -1129,9 +1129,9 @@ One line per source with its #1 item. The full lists are in [today's archive fil
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [Hacker News · front page](https://news.ycombinator.com/) | 20 | [LLM UI smells and how to avoid them](https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb) | 896 pts · 298 comments |
-| [Hacker News · Show HN (last 24 h)](https://news.ycombinator.com/show) | 10 | [Show HN: German Enigma Machine Walkthrough](https://raemond.com/enigma/) | 114 pts · 10 comments |
-| [Hacker News · Ask HN (last 24 h)](https://news.ycombinator.com/ask) | 8 | [If SaaS is dead, what's next?](https://news.ycombinator.com/item?id=50789145) | 2 pts · 8 comments |
+| [Hacker News · front page](https://news.ycombinator.com/) | 20 | [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) | 875 pts · 94 comments |
+| [Hacker News · Show HN (last 24 h)](https://news.ycombinator.com/show) | 10 | [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/) | 290 pts · 67 comments |
+| [Hacker News · Ask HN (last 24 h)](https://news.ycombinator.com/ask) | 8 | [Ask HN: Is learning a waste of time?](https://news.ycombinator.com/item?id=50797973) | 575 pts · 500 comments |
 
 </details>
 
@@ -1142,51 +1142,51 @@ One line per source with its #1 item. The full lists are in [today's archive fil
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [Hugging Face · trending models](https://huggingface.co/models?sort=trending) | 15 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 6,003 likes · 102.8k dl/30d |
+| [Hugging Face · trending models](https://huggingface.co/models?sort=trending) | 15 | [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) | 6,599 likes · 133.4k dl/30d |
 | [OpenRouter · newest models](https://openrouter.ai/models) | 10 | [Tinsel Alpha](https://openrouter.ai/stealth/tinsel-alpha) | $0 in / $0 out per 1M · 1M ctx |
-| [Hugging Face · trending Spaces](https://huggingface.co/spaces?sort=trending) | 12 | [kandinskylab/Kandinsky-ImageSR-2.0-Demo](https://huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo) | 334 likes |
-| [Hugging Face · trending datasets](https://huggingface.co/datasets?sort=trending) | 12 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | 2,682 likes · 144.3k dl/30d |
+| [Hugging Face · trending Spaces](https://huggingface.co/spaces?sort=trending) | 12 | [baidu/Unlimited-SVG](https://huggingface.co/spaces/baidu/Unlimited-SVG) | 203 likes |
+| [Hugging Face · trending datasets](https://huggingface.co/datasets?sort=trending) | 12 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | 2,768 likes · 146.4k dl/30d |
 | [OpenAI News](https://openai.com/news/rss.xml) | 4 | [Joint statement from OpenAI and Anthropic on recent advances in…](https://openai.com/index/joint-statement-recent-advances-cryptography) | OpenAI News · 5 Dec 10:00 |
-| [Google AI blog](https://blog.google/technology/ai/rss/) | 4 | [Introducing mid-conversation instructions in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/) | Google AI blog · 3 Dec 19:00 |
+| [Google AI blog](https://blog.google/technology/ai/rss/) | 4 | [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) | Google AI blog · 7 Dec 19:00 |
 | [Google DeepMind blog](https://deepmind.google/blog/rss.xml) | 2 | [CellGemma: Predicting cell responses to help accelerate cancer…](https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/) | Google DeepMind blog · 1 Dec 18:01 |
-| [Hugging Face blog](https://huggingface.co/blog/feed.xml) | 4 | [Ash: a leading Physical AI model built for the edge](https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model) | Hugging Face blog · 4 Dec 16:30 |
+| [Hugging Face blog](https://huggingface.co/blog/feed.xml) | 4 | [Harness Adapters for All, Now!](https://huggingface.co/blog/harness-adapters-for-all) | Hugging Face blog · 7 Dec 01:00 |
 
 </details>
 
 <a id="src-labs"></a>
 
 <details>
-<summary><b>AI labs & big players</b> · 214 items from 26/28 sources</summary>
+<summary><b>AI labs & big players</b> · 243 items from 28/28 sources</summary>
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
 | [Anthropic · newsroom (public sitemap)](https://www.anthropic.com/news) | 8 | [Anthropic announces closing of initial public offering](https://www.anthropic.com/news/ipo-close) | Anthropic · 6 Dec 14:34 |
-| [Google · Gemini blog](https://blog.google/products/gemini/rss/) | 5 | [The latest AI news we announced in November 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/) | Google · 3 Dec 18:00 |
+| [Google · Gemini blog](https://blog.google/products/gemini/rss/) | 5 | [Join Google and Kaggle’s new AI Evaluation Intensive](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/) | Google · 7 Dec 19:00 |
 | [Microsoft Source · AI](https://news.microsoft.com/source/topics/ai/feed/) | 2 | [A philosopher’s take on AI: Responsibility must rest in human hands](https://news.microsoft.com/source/emea/features/a-philosophers-take-on-ai-responsibility-must-rest-in-human-hands/) | Microsoft Source · 3 Dec 19:08 |
-| [NVIDIA blog](https://blogs.nvidia.com/feed/) | 5 | [NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into…](https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/) | NVIDIA blog · 4 Dec 00:53 |
-| [AWS Machine Learning blog](https://aws.amazon.com/blogs/machine-learning/feed/) | skipped | — | IncompleteRead: IncompleteRead(580344 bytes read) |
-| [Apple Machine Learning Research](https://machinelearning.apple.com/rss.xml) | skipped | — | RemoteDisconnected: Remote end closed connection without… |
+| [NVIDIA blog](https://blogs.nvidia.com/feed/) | 5 | [American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/) | NVIDIA blog · 8 Dec 00:05 |
+| [AWS Machine Learning blog](https://aws.amazon.com/blogs/machine-learning/feed/) | 5 | [Introducing training, model deployment, and observability…](https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/) | AWS Machine Learning blog · 7 Dec 22:20 |
+| [Apple Machine Learning Research](https://machinelearning.apple.com/rss.xml) | 5 | [Rubrics as Privileged Information for Open-Ended Generation](https://machinelearning.apple.com/research/rubrics-privileged-information) | Apple Machine Learning Research · 7 Dec 01:00 |
 | [OpenRouter · models added by the big labs (last 60 days)](https://openrouter.ai/models) | 26 | [Qwen: Qwen4 35B A3B](https://openrouter.ai/qwen/qwen4-35b-a3b) | $0.06 in / $0.36 out per 1M · 1M ctx |
-| [Hugging Face · newest open-weight models from the big labs (last 30 days)](https://huggingface.co/models?sort=created) | 26 | [microsoft/Sico-GUI-9B](https://huggingface.co/microsoft/Sico-GUI-9B) | 12 likes · 294 dl/30d |
-| [GitHub releases · AI lab SDKs and tools (last 14 days)](https://github.com/) | 20 | [openai/codex 0.176.0-alpha.31](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31) | 0.176.0-alpha.31 · 7 Dec 08:11 |
+| [Hugging Face · newest open-weight models from the big labs (last 30 days)](https://huggingface.co/models?sort=created) | 30 | [facebook/memor](https://huggingface.co/facebook/memor) | 0 likes · 0 dl/30d |
+| [GitHub releases · AI lab SDKs and tools (last 14 days)](https://github.com/) | 20 | [openai/codex rust-v0.176.0-alpha.40](https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.40) | rust-v0.176.0-alpha.40 · 8 Dec 07:44 |
 | [LMArena · text leaderboard](https://lmarena.ai/leaderboard/text) | 15 | [Gemini 4 Carbon (High)](https://lmarena.ai/leaderboard) | rating 1539 · 4,255 votes |
-| [Google News · Anthropic](https://news.google.com/search?q=%22Anthropic%22+OR+%22Claude+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Anthropic pays Bloomsbury £7.2 mln in first legal settlement payment](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdlpGMGJaemw5aDdTcFpyV3hzR2RZbHZpV1Z5c3RGMFhlRnh1UVpHenlweHg2YVQwUEFIaHdkaURaUDMycERHQ1lmZlUzSUlGSF8zYmZLdnlRNzZzMnZIZjY2WDRSVzJnd0tuUnVGamZhLXNQdGp0YXJ2bmxLclhfdWl6MDdEVzNCQUZwZ3k4UTY5WlVkYlp3V1RuYTlld3M2M1JsS2o4aHNXcUQxNFlyczd5VUFyRDVJUEFaUE1EUlc?oc=5) | Investing.com · 7 Dec 08:08 |
-| [Google News · OpenAI](https://news.google.com/search?q=%22OpenAI%22&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [OpenAI shuts off GPT-5 and o3 in its API on Dec. 11: what replaces…](https://news.google.com/rss/articles/CBMilAFBVV95cUxNTTdWYS1FQkRoT0NIZ3Q3alp0UExXQ1VjZzNjNUxZQ3dxN29CUl9oYXpfM0xBTXg0UXpubU1uYldNbHIyZFpraVpDWEptVUlQbmY5aXV6R29OOVJVam16TzVEUFVhbzBHU2t0UlhXQk1SRHZOS1dMd0dHeE5UYUV4MkNLWGVMdGhVY1VibUdTZTB4dl9w?oc=5) | MLQ.ai · 7 Dec 08:02 |
-| [Google News · Google DeepMind & Gemini](https://news.google.com/search?q=%22Google+DeepMind%22+OR+%22Gemini%22+Google+AI&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Google Bans Accounts as Chinese Labs Target Gemini 4: Report](https://news.google.com/rss/articles/CBMikAFBVV95cUxPaDFwT2ZsWFR4alI5dDg4M0Z2dlFBdlAtOF9waDBkM1liWkxQU3AtX25MUVFJRkRZdm03TnJLNHVLWkxHcTRSUnI4RUdnY1NlOEZVRFVmLVBycFpBVUI2UGxJOE9jd05OS0JNY0xPSjRESk1VUmxES0ZTbGVKdVIyM0lSTXZVcnB4bTBzRHg5VlU?oc=5) | FourWeekMBA · 7 Dec 07:47 |
-| [Google News · Meta AI](https://news.google.com/search?q=%22Meta+AI%22+OR+%22Meta+Superintelligence%22+OR+%22Llama%22+Meta&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Meta Ray-Ban Wayfarer Smart AI Glasses dips to $344.99](https://news.google.com/rss/articles/CBMijgFBVV95cUxNSm9BV2VxVDZvTG4wMU9Yb1p0UzN2dk1Bc0w0bXJ6Ty1YdXp1T0w3eGVtTUJrbTZ2aWhuVEhTVjlINURmSHJlNDVVNG9keFNJSEtQVFNaMndmaU80djRXS0o3VVA4R1VINUcxUU5WSVc0b2JzWmluY3duMlhxQW5QLTJ1eDFnc2V0dzZ6dExR?oc=5) | Technobezz · 7 Dec 04:44 |
-| [Google News · Microsoft AI](https://news.google.com/search?q=%22Microsoft+AI%22+OR+%22Microsoft+Copilot%22&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Microsoft Copilot Limits: Weekly Usage Caps for Premium and Pro…](https://news.google.com/rss/articles/CBMilwFBVV95cUxOSk5IS0pJYjJLUm9GZlM4V29GSE5pMV9vZmVJT09oYWNyb0JTUmRoak00b1dRcjNzVklXNlhrUElmQlRaT0NZX09fYm5pYlVubU53cXZyNFVZX2h4THpMN012MjZDTVIyS09uVkkyMHljcXpkelJjRnRMZDRQOFZaVGlmbWU4OWkyVmFqTzMyMHY0RTktMFow?oc=5) | theopenpress.in · 7 Dec 07:15 |
-| [Google News · xAI](https://news.google.com/search?q=%22xAI%22+Musk+AI&hl=en-US&gl=US&ceid=US%3Aen) | 7 | [Musk Says AI Has Entered Recursive Self-Improvement Phase](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9YTWE0LWJuVmtoSng4ckQtRDRJeXh0TG1TMXdFZG82dVRKLWl2TlFZRG5scjd0a2lnQ3dRazFyN2pJcWtESDVlZjVLcUp4VG5OOW1CekF3dHdubFk?oc=5) | www.tokenpost.com · 7 Dec 04:37 |
-| [Google News · Mistral AI](https://news.google.com/search?q=%22Mistral+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | 6 | [Mistral Crash Dynamics (Crashtral): physics foundation model](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NczhzZS0zN1YwdGJfSXkwVGZ1bmVKWmd1c3FNOUhpYTNxVkpkVm1oY2hVaXdzdWx3TEJ1Z2NKc1Frb1RsM2xFXzdxT0VKTUdDRmVzazlVOGpVMHc?oc=5) | mistral.ai · 7 Dec 04:22 |
-| [Google News · Cohere](https://news.google.com/search?q=%22Cohere%22+AI&hl=en-US&gl=US&ceid=US%3Aen) | 0 | — | nothing in the window today |
-| [Google News · NVIDIA](https://news.google.com/search?q=Nvidia+AI&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Taiwan reviews chip export controls after Nvidia scandal](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRWJ2RUZpWTUtUTl2ZUE0T2cybFVTdXJSV284eG82R09zWHNkYWxqdG9Vak10NGtSbHd5RUJFemNYQzA4WUp3b1RpXzhuRVZsVlByWHR3QW15NE1td3MyeVdSTm1QcU02ejdicWtWTkh3ZWRqaWdfUDJRakh4bV9NMDdSQTZtaGwycmhXUDItMzJyNFUtRFF4MkxIT2hjTkJBM2RJS0pnSU1HZEHSAbgBQVVfeXFMUHNRLWZWSTZiUmZwWFJxSXVWU0hQbnpfRk1ETk1UVUlzR1ZnSUdMdGZialN1SDVQZFNob2RxQWhTSVh1V19rbG1GcnZyakt4NEFZa3RsRF9FSFVObDk5YkcwM0NOb2dDSmpLU255eV9KWU1uRWVMQXpraUUybWdwYm9DZG9lT2gyTlVXU2NEZXZabVZzSFVRVzI3Y3AyalItRFZPU3EtV1hMOTJfcnRXSXM2RzBNTjJIVw?oc=5) | The New Indian Express · 7 Dec 07:49 |
-| [Google News · Amazon & AWS](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Qlik Strengthens Enterprise Data Modernisation on AWS](https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVZDaFZXLVIzU1FtOUc3LWc4VG9zY2RwUlJ3LWl4a2RSWE03ZXUwUG9JaTZTT0VOd2FCVWtMRlJKaFBfUmdQX3NYZlBBRDhxRGxBNl9MWkIzQ082YVdPcExzMXo2QmJqZVBOb0MtWU55U3htOF9iMERRTkx6ZjgtVU1mQ3FjNUlsM2tEV2E5VXVNNVQ4Rnk0emJ4alo?oc=5) | SMEStreet · 7 Dec 06:51 |
-| [Google News · Apple](https://news.google.com/search?q=%22Apple+Intelligence%22+OR+%22Apple+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Apple explores App Store for AI agents as it looks to rethink iOS…](https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFqZVhNbjhKaldqS1V4OGVlaVN0U3Z4c1liRUdLd0Nnbi1NcGRSTnNRZDdVdnhPNzVUVjY3UGhBOEE2cUVkNEg1WDR1eXVQWjAyYkc1N0dFSmF4Q28zeFBHVkRybGdINUZod1M5eVZMeGllYkRfRnVqLVRXUmFXaEZQX0UyQ2h2SHFJNG51QURad9IBlwFBVV95cUxNYUN6WmtXRXo5NFZRR21XY1NsaERUSFhOdHBjc1B3aWJsZ2xXWnRIRHR3aVNjaWIwaWU5dGw4Y0F5Ul9PVmpoMmQySTM2QmdFTlZ4b3ZiUWFNa05tamhwUlpSUzh1T0NfRktGNmNoYjllYzg1ZVN1MHlhZENTRFdiOHE3aVFhaHdjdkt1bUdEUzhTTEJETEtB?oc=5) | FoneArena.com · 7 Dec 06:32 |
-| [Google News · DeepSeek](https://news.google.com/search?q=DeepSeek&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Australia's Agentaus 1 AI model shows signs of a DeepSeek base, ASPI…](https://news.google.com/rss/articles/CBMimAFBVV95cUxQVTUzbGo2M0IzVi1IbDMzOEZja2k4TG1lQWVOSjdfaHpQTGw3X2tSeGkyRWdmUTcwS1Q1THRRQ0RKblAtZE1tWUt3Q0t2dEdmeVJYeGsxdHFUSUM3aXpWU0xUWmpQTWdEYzA0S3NidmNxY1h4Z240bDZtTnczaW84SEVKX1JRNTNEb01CcjBMR0xpaHEzc25CNA?oc=5) | MLQ.ai · 7 Dec 06:15 |
-| [Google News · Qwen & Alibaba](https://news.google.com/search?q=Qwen+OR+%22Alibaba%22+AI+model&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Qwen 4 Matches Opus 5.5 on Accuracy but Runs Slower](https://news.google.com/rss/articles/CBMiekFVX3lxTE4yRVluMmpGWmZEdm00Qi1SZGd6SWRyZFJhWlVta1RJZ1NqSmcxSEVRanZaOVZMbGNkRG40S2t0Ty04WFpiTDdpSkpDSnNEb3ZIbG0yMHlaOFdmLWdLQ1JaMlVreVIwTGgyTnBaa0NFQnQyUGdEYTVKcjZn?oc=5) | Wisevoter · 7 Dec 02:34 |
-| [Google News · Moonshot AI (Kimi)](https://news.google.com/search?q=%22Moonshot+AI%22+OR+Kimi+AI&hl=en-US&gl=US&ceid=US%3Aen) | 2 | [DeepSeek, MiniMax, Kimi Rush to Enter the Market: Why Are All LLM…](https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wbUM0UjVLSkw5ZVoyOF9td2Q5YzB3Qy1mOE5OOWZnMU1jQnZfM0xwbUV3Y2ZDSjd1dDJUMFdOa19TLWhVUWdURkRnMDB2YVdHM05J?oc=5) | 36Kr · 7 Dec 02:32 |
-| [Google News · Zhipu (Z.ai, GLM)](https://news.google.com/search?q=Zhipu+OR+%22Z.ai%22+GLM&hl=en-US&gl=US&ceid=US%3Aen) | 2 | [Mistral Cloud serves GLM-5.4 with two endpoints and only one is…](https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTFYMVo5aVcycXdKU3FpVk52MF9pNnhLcDBKRTZLX3h1Q2NOenF2SjVsS3hidXd5VEx3U3Z4TWxZcmt2eDBsSDlXQ0JGX05vVjQtei16UVJIZy1GWE5tZm1BUmo2NTN0aFRDWkhvVEttSEpZWU5Ia1p3MThzaWlseHVxUEwwb3h1ZUxBRnU5cm9LNk9CbnJ1SGJUVWwxcEo1ampSeDZIOU9GX0Vt?oc=5) | Foro3D · 6 Dec 15:38 |
-| [Google News · Perplexity](https://news.google.com/search?q=%22Perplexity+AI%22+OR+%22Perplexity%22+Comet&hl=en-US&gl=US&ceid=US%3Aen) | 2 | [Perplexity launches health platform with Apple Health… Your smart…](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcXJqRWxkdFUtRHRBRXpDOWJkS0V3SndmLVozR01LalltYXRGeXB5cHRZM2dEeG1yTnVBNzJ3V2phTTNVQi1IZ0Y0OUJoV19sUmVMSWZaWXFWRmg1SjhCbjhCX0FRM3hHZkxXUVFMcDRGWkc2NkYtdWVpbG92WE1PbWRwMGg4OTBhckpiWnZfUjBrZzB0ci1LTHRQZzhrN0h0UU9PRFlqbGN1M25ZNUd2U2ptZ2JON3BaSWQ5ckhIRkZJYVg4dDlCeGp4bUZNRHJvOS1TdkJNQm1icGFz?oc=5) | آي-فون إسلام · 6 Dec 09:52 |
-| [Google News · Hugging Face](https://news.google.com/search?q=%22Hugging+Face%22&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Hugging Face CEO calls Jensen Huang scandal ‘trial by headlines, not…](https://news.google.com/rss/articles/CBMijAFBVV95cUxOekJRdDRKd2E4OUhkRTRHYnAwZFFKZS0xUUlZRFpvODJaMWMyeEcxeGNXUzlieHh0czFIblpLRzhya0JXMzhDZWp1YUMtcXdiWWI2NmdSQ2t0VWJoMXR3eUhhb1NJMDJmLUpaY0k0eVc2ZHc4RG92RG5qYnJ2YTNZWE8xWFBycW9XVURzMNIBkgFBVV95cUxNXzRXVzdLeFh6LUxmakRoYWRkVUZ2b0drS3hGaTF3bmRUcVdJQWtBc1pIUXpZVjlCdGx6VkFrdnFtV2xsSVpkWTNIZFFoNmlDUWdwNXNhX3B3TUo4a3U5b05vNm04Yi0tZ3RUcFYzb19iWTU4T0V4RnBzVUIzVld1dUgyTGtwT2VobkpKODhfeUxVQQ?oc=5) | The Hill · 7 Dec 04:53 |
+| [Google News · Anthropic](https://news.google.com/search?q=%22Anthropic%22+OR+%22Claude+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Anthropic Mathematician Claims Claude-Aided Proofs](https://news.google.com/rss/articles/CBMijAFBVV95cUxPdUh2ZW5GcGxRMGVwYi10aGZaZmJEU29KclJiSWtuRzlJN1hDRk8wLXdMUEFoZEtGMnVfVjYxUW12emxXaUxCYXpCRXBDdjNGX2JDRnVVUHdTTFMwczRrVzYyZHNLVy1wdk9qWmxEUElJOGgyNWY5TzdGUWZZQXFPVWoxa2VrRWlRSUVScQ?oc=5) | The Defiant · 8 Dec 08:11 |
+| [Google News · OpenAI](https://news.google.com/search?q=%22OpenAI%22&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [OpenAI and Anthropic unveil AI speedometers but no brakes](https://news.google.com/rss/articles/CBMipwFBVV95cUxNZURkZS02TnlaOEJoNUtMLUtOSG5ZMHZDN203MGNnZXZYNjdLWHY2QUN5Vmc2MmoySG5MWDQ5cmh6NENDS0hpRnBaZHY0dHctc2txWGJLZWRkWkwyZXN0VlBZZ0k5cllsNC1LWl9FcWQ4b2w1LWVOYzNRR1hNNm9tTDQxcTlTc3ZENmFTczZBYk5fSnd0YmlvQVBYTm1zdERQaXpsMWpQVQ?oc=5) | France 24 · 8 Dec 08:05 |
+| [Google News · Google DeepMind & Gemini](https://news.google.com/search?q=%22Google+DeepMind%22+OR+%22Gemini%22+Google+AI&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [I tested Google Drive’s AI cleanup tool on 14 years of clutter…](https://news.google.com/rss/articles/CBMidEFVX3lxTFBhVzNyWE9MMWF0TkNlRndRTmtwMGJQeEN4TmZFUjNoQ2VYdkRScmNhZG9MQUFEQXMwb29pN2s2ckg5dUpFVzJHZFZXUWRucE40bDVhblBTN2xzQ09mb2NLOE9RWFBvUjlGUTNFQVo5OWFiYlQ5?oc=5) | ZDNET · 8 Dec 08:13 |
+| [Google News · Meta AI](https://news.google.com/search?q=%22Meta+AI%22+OR+%22Meta+Superintelligence%22+OR+%22Llama%22+Meta&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Prisjakt Partners With Meta's AI Agent Muse](https://news.google.com/rss/articles/CBMiswFBVV95cUxPOS00eWlLckpyX29FSk1uY3Z1NVE3bkNPY3FWSnV1WGVLUFBSYVBLNHlEYnRSOEdreGRZMWRzSmxtYWNzU0hYRzd0aDlQbmZEcjhNMUFNVzhOMERKdWk4MU94NXFpSHVOYjBqTGlPVkVDZm8taDVMbllqZ0I3N0dHU2hlNnlBZDVYcVFxYkxfUWswdmFka2lmSThmR20xYmNnb1RBaE9BUVQ2ZE9fdmxWUHA4Zw?oc=5) | TradingView · 8 Dec 07:35 |
+| [Google News · Microsoft AI](https://news.google.com/search?q=%22Microsoft+AI%22+OR+%22Microsoft+Copilot%22&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Microsoft AI Chief Says Trailing OpenAI and Anthropic by Two to…](https://news.google.com/rss/articles/CBMidkFVX3lxTE54NW5aVUNKeEhpRzNzMUV5bzd5ckQ0RjFwWEVqaVI0alRXLXhuZUZfRmF2WTg0U1ZoMkZtbGRZS3BxS1NlcXhCWlJMSlNIUkYyamlUNmdVRWhfQ3EyWmtxYzgxNGNobXJob1VTR2c0UGw5V21pQ1E?oc=5) | BigGo Finance · 8 Dec 06:55 |
+| [Google News · xAI](https://news.google.com/search?q=%22xAI%22+Musk+AI&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Tesla stock registers biggest monthly loss of 10% as Elon Musk…](https://news.google.com/rss/articles/CBMijAJBVV95cUxOemxrdzlqR2NielhhdDNiVDgzQXBOSjRBOEVQUzYxRDA4YktybUIzR1VpTFIyTXBycXk3ZU9VaWw1VUREMFNUR3JKNjdIOTFOWmRLMF9fZVlPOUxOUkZSQ1NqaUxGclZqSWFWeGxfZVR3UklmV0NUNE5ZNHNEeW05cWxDTkZ0N0RDeXU2UVdxOEkxdy1CajBMV2w2RXRMZXM5VHZGN3BabXozLUl5aHNqMF9BMWlKM1JRWlJJanVMZE9JQWx0VG5aWGhWQkpGUWFtOE15T0dUT0xZdFBKamdUYUxMdzhYMkl4UDNxdjRlWVFsRVBtNWNGbnpPOThBSF9jTjgyVTRLRDBicHhY0gGSAkFVX3lxTE5jdWtzajVMUEVKdUJkRlc2NzFrcmRzajdDcngxMlJnZnZveXI4bjJPZXJ0NWZjeGpZd0czOGJvN053Xy1iS2NwVGFDSzRPNjAtc1duQkQwYWpGd1ZHRUdka1kzbDE2WmFzZThlcnpqeVZOdmIxRTN3YjZuMDRHUzdUc09wYmsyZDkxZ0pnQ0pwRmQteWJNd3pVdlBOT0JPZ1pfVFp1TUc5eGJUS2JmN2FqakN1eEJTUWdkVDJkNE9CZHA3ejdJZVlnN3JvWmtsWjBwWVpndnNtT1ZaWVE0Tk5vZzcyZ1liR3ZURFdxMWd6VFRydEVMYWtMY1NKXzhPcktDdncwcElKbU1kYmpjUHB5alE?oc=5) | Livemint · 8 Dec 04:14 |
+| [Google News · Mistral AI](https://news.google.com/search?q=%22Mistral+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [TCS selected as first systems integrator for Mistral's Crash…](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPX0dSY2tEOHBTTkh3RHJwcHczMUt1S2l4X1RpUUNwNzdaR1k4Yk5ieHZSYVBXdU1LN3pURUNzWDlRRG4xQVRFc3UxSm1hLWNaLVVabTA0ZEFsTnVhWWpxTEZXTUM2Zm1BQXMwZko5ZUM2dzBHSm1va01EelZVd195VTZyN3N5V0pJZEpNNTNqb09ZTEF1b1F1MFlUbjJPR0JydkFCakwwSzBOQVN5WU1mVThrWS15VkpQQ25meGFJMjhMY09zckNYdTZJS2RvRHVvNV82YkNjOVR6ZEZX0gHiAUFVX3lxTE9DNlBmWVJCYmQ1em5HZ3ZGS2NScHhGR1M3WGV6TzFEc0hLMDcydDdWb3BuYmJJLTNSZmZSOHdsUHROREl6dFhOLTlEOUdCTlJuVkxVTDJFYmNZalN4RTlCZWRoaUhvYUtPcjFBbGp3MUM0a2dmSnRNa2hMWTJqaDNKMm1ISFVNSDFPeEhHOXhRSzg4Y3NKT0NPbUpES3c1VlpBTG1GUDA5QUdaZWtHdkRaM2dFZlRaSU5BelRVajUtMFFmUjE2NmhIRFlIQ1ZzS0ktNTRCTk41SDBRQ0EzLTRpM3c?oc=5) | Business Standard · 8 Dec 07:57 |
+| [Google News · Cohere](https://news.google.com/search?q=%22Cohere%22+AI&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Cohere Releases Open-Weight Transcribe 2 Speech Models](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR1hOSWlpUlVGbnI3QWtJYXpRbXVoMDF1eWE5bEdFSkk2dVV1M0lGSE01RDZMTlJTOHVDV0JVaWNhZDBFYXQ0dFFPR1NhRV95TWFHVVNGYnZEWnk4NTNZY25LUWc0M3Fwc0NEaWJNa1lLX3V1WExoVFJxZ1FKSG1KeTdFNEtHYjNsTl9NV3lzYTFRYktCZ0twNlh5YjRmMmt0UGp5UE5OZE0wWjRISUxHbGVtMy1NS3FKNjRMVzZZelNIbk1xaXlDQS14N0pPYWdY?oc=5) | UrduPoint · 8 Dec 06:10 |
+| [Google News · NVIDIA](https://news.google.com/search?q=Nvidia+AI&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Nvidia lawyer says Megaspeed raised no 'red flags' during customer…](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5) | Reuters · 8 Dec 07:51 |
+| [Google News · Amazon & AWS](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [CelcomDigi to offer Amazon’s Quick AI assistant to 20m customers](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRVYyWHRIRnR6VXpyYTVjUmN0ZWxXM0JZc3BoLVYtNG9BTzdqeU1zRV9lN1dleTlFU3hBTlRITWpuNnVfQ1BWeXhFWnowZXhKSjNvRGIxRl9JcFhOS3FmbjF6cUJDLXNVTmxwSkh1NVVLcnBYU3UzeG9wOEFLYTlqMWFQNW8tZDU1SlU5VGtlNk5PS3BTVlRSRU5aYlNoSHlnaUNVNE1hQl9NWDQ?oc=5) | The Malaysian Reserve · 8 Dec 06:51 |
+| [Google News · Apple](https://news.google.com/search?q=%22Apple+Intelligence%22+OR+%22Apple+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Apple Releases iOS 27.3 RC With 26 New Features, Including Major…](https://news.google.com/rss/articles/CBMia0FVX3lxTE5IemxUX0M0QUFsbTZmeW04SDVuSm5QVVdIa0c4MG1wWFZLTmN6Z3FTcF9kb1ZnZjR4a29BbXhVRjVIdUY0dGV0WEZrakpVcjJfY1VIZDJmVlV1bWxiY0VvS1VXblJCQW1HZ2Vj?oc=5) | WinCentral · 8 Dec 07:34 |
+| [Google News · DeepSeek](https://news.google.com/search?q=DeepSeek&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [DeepSeek's Fourth Embodied AI Investment: Who Is the Recipient?](https://news.google.com/rss/articles/CBMivwFBVV95cUxPOXZ5c3gwV3hrSXlaSTh2V0xsSmdKTVRKV3gtcEdSMkkyZmF3WkJzdUxJNjJqcVd6WEUwYTV5WUJLb2JGRGpyYzBGMGRjVEFuNTdlY18zamJ1OGNPNE5xc1RfWmJTTWpPSXFyWm1XYzlaQmVYWmJ3Rnc0TzRjRDZGUFprTU9xV1o1NkVmblI1OGtqU2hvTnl3ZlVnRXA1WGtxS1NGanVDT2V6T0t5S3M3YURRejdYWWJNVzFWbm9mdw?oc=5) | Gasgoo · 8 Dec 07:18 |
+| [Google News · Qwen & Alibaba](https://news.google.com/search?q=Qwen+OR+%22Alibaba%22+AI+model&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Emaar signs Alibaba Cloud deal to speed AI and cloud overhaul](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNajdTQ0I5d1NreWxkeWMtZWFmdFlmajlNQm5FSFVFb1QtV3JVejJyRk9XREdKRkVHWS1VYllyNl9scHd1My1oSmhrbFVVQldPUUJkdW1YNVc3MWZaSEZTbl9udUVIR3RBRGpxSWFYVUdxSDYyelk5V01NczY5TFF1azdOQzhSa2FBNFV5d0d1NHdSMDYtU0dSQkNjdmV1SWotMEJNdHJKalk?oc=5) | Construction Week Online · 8 Dec 07:37 |
+| [Google News · Moonshot AI (Kimi)](https://news.google.com/search?q=%22Moonshot+AI%22+OR+Kimi+AI&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [Kimi K3.1 Pro Review: 47 on the New Index, 1.56 TB](https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zdldmNGRsZnZQblBLTllXZGpxQVhrOW8wTjg0VnpIYjV6VEtTdk5BM2tDT0lZZTlYM2JFa0lzbWdJYktIdzVxVDVsQ2VHeC1MR3dGSlY2M3I3d25nLWRlSg?oc=5) | OrcaRouter · 8 Dec 07:04 |
+| [Google News · Zhipu (Z.ai, GLM)](https://news.google.com/search?q=Zhipu+OR+%22Z.ai%22+GLM&hl=en-US&gl=US&ceid=US%3Aen) | 1 | [DeepSeek and Zhipu Models Complied More With Harmful Requests](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QVndZTFlfRHpIeXZ5Ykt2OGxvWmZQM1ZlS2xwWW5rUjh6M3ZqNkI3b00yYnNhRWczMVRrdks1QWkxVV9lczNDZ2pvLVRxQ0RsQ3U0QkwyaFpWaDg?oc=5) | TOKENPOST · 7 Dec 20:46 |
+| [Google News · Perplexity](https://news.google.com/search?q=%22Perplexity+AI%22+OR+%22Perplexity%22+Comet&hl=en-US&gl=US&ceid=US%3Aen) | 1 | [Perplexity launches health platform with Apple Health… Your smart…](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcXJqRWxkdFUtRHRBRXpDOWJkS0V3SndmLVozR01LalltYXRGeXB5cHRZM2dEeG1yTnVBNzJ3V2phTTNVQi1IZ0Y0OUJoV19sUmVMSWZaWXFWRmg1SjhCbjhCX0FRM3hHZkxXUVFMcDRGWkc2NkYtdWVpbG92WE1PbWRwMGg4OTBhckpiWnZfUjBrZzB0ci1LTHRQZzhrN0h0UU9PRFlqbGN1M25ZNUd2U2ptZ2JON3BaSWQ5ckhIRkZJYVg4dDlCeGp4bUZNRHJvOS1TdkJNQm1icGFz?oc=5) | آي-فون إسلام · 6 Dec 09:52 |
+| [Google News · Hugging Face](https://news.google.com/search?q=%22Hugging+Face%22&hl=en-US&gl=US&ceid=US%3Aen) | 8 | [GitHub’s Copilot CLI ties for first on Hugging Face’s Harness…](https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVXRhTEc5b1RvNG5JVzQzYXdGOVNTclNvTHZ1OGNoeUJWVW9hYWp0MklmZ0Y2azV3dlk4Sl8zb0tuZFlNaGZuY0JtZmZSLTQxaGFPY05CRDhSdGQyWUxWU2JpYzlvcm1ENEpJdWVRRlJoMGE5Y3JTel92cWkxZjBNOVRFM2hIMjdMcmdZ?oc=5) | Crypto Briefing · 8 Dec 02:22 |
 | [Google News · Stability AI](https://news.google.com/search?q=%22Stability+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | 0 | — | nothing in the window today |
 
 </details>
@@ -1194,19 +1194,19 @@ One line per source with its #1 item. The full lists are in [today's archive fil
 <a id="src-media"></a>
 
 <details>
-<summary><b>AI media</b> · 81 items from 9/9 sources</summary>
+<summary><b>AI media</b> · 82 items from 9/9 sources</summary>
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [Hugging Face · trending video, image and audio models](https://huggingface.co/models?sort=trending) | 30 | [Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) | 1,123 likes · 20k dl/30d |
+| [Hugging Face · trending video, image and audio models](https://huggingface.co/models?sort=trending) | 30 | [Wan-AI/Wan2.2-TI2V-5B](https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B) | 1,135 likes · 20.3k dl/30d |
 | [LMArena · text-to-video leaderboard](https://lmarena.ai/leaderboard/text-to-video) | 10 | [Gemini Omni 1.2 Flash](https://lmarena.ai/leaderboard) | rating 1541 · 32,626 votes |
 | [LMArena · text-to-image leaderboard](https://lmarena.ai/leaderboard/text-to-image) | 10 | [GPT-Image-2.5 Sunburst](https://lmarena.ai/leaderboard) | rating 1430 · 83,564 votes |
-| [ElevenLabs blog](https://elevenlabs.io/blog/rss.xml) | 5 | [What's new in Flows: video editing, voice design, smarter setup and…](https://elevenlabs.io/blog/whats-new-in-flows) | ElevenLabs blog · 7 Dec 13:00 |
-| [Google News · AI media (Sora, Veo, Runway)](https://news.google.com/search?q=Sora+OpenAI+video+OR+%22Google+Veo%22+OR+%22Runway%22+AI+video&hl=en-US&gl=US&ceid=US%3Aen) | 1 | [Best Unlimited AI Video Generators in 2026: Who Actually Lets You…](https://news.google.com/rss/articles/CBMisAFBVV95cUxQenhoR0pXSVRyTmpwS2oyN3ViN1dmVC1zRU1TUU5vNXNsejZxNE9oQXVqT1ByeElFVWMzWDNQOVc5X2h0NDJrTzgzV0h4TlJxV0lKNWJDZldJWmNKQjJYZWlBWTRtUUJFQlAxUXBUVkF0b3dVelQ5OUtWbmFGYlRsa0ZvRmk1MjNQZGNuTmxEaHI3MlBqbU5ITDV5QWIxcUNBR3paLUZ0LUVaZDFIR085RA?oc=5) | Nerdbot · 4 Dec 11:26 |
-| [Google News · AI media (Luma, Pika, Kling)](https://news.google.com/search?q=%22Luma+AI%22+OR+%22Pika%22+AI+video+OR+%22Kling%22+AI&hl=en-US&gl=US&ceid=US%3Aen) | 2 | [11 Best Music Video Generator Tools in 2026](https://news.google.com/rss/articles/CBMimAFBVV95cUxPcHQ4X3dpSWZXTnhYUkp4OTRwa1AzYmk2cG5RME5LcDV2SGhlNVdpTlJTYnE2SXk1UGVIYmF1NGhNRzV1cm1FQkhMMlNPcWtpdHRHb0hjVGVWX05aMGNmcG9wQ0RKajRKa19aM0FnUENpdXNCRWFKMDdVT2RZd1pod2FIVVZWLWl2TGp6VjkzN3M4UHJMazBwUg?oc=5) | www.techguide.com.au · 5 Dec 02:24 |
-| [Google News · AI media (Hailuo, Higgsfield, Midjourney)](https://news.google.com/search?q=Hailuo+OR+MiniMax+video+OR+Higgsfield+OR+Midjourney&hl=en-US&gl=US&ceid=US%3Aen) | 10 | [MiniMax Wants to Put More Compute Into Reinforcement Learning](https://news.google.com/rss/articles/CBMib0FVX3lxTFBYa0dpZERPMmRoWmYwVVZsYzlwR0twSzVmbUd0NS14dUVpUFBoUzhFZUdrQlM2Snd0cEVGVGFBWGVFbWZMN1duMi1Zd1l0bElMY2tjYkxjbGRfSGNGOW1ZOXZEOTc2dmdpTXoyN2VmQQ?oc=5) | Kingy AI · 7 Dec 07:55 |
-| [Google News · AI media (FLUX, ElevenLabs, Suno)](https://news.google.com/search?q=%22Black+Forest+Labs%22+OR+FLUX+image+model+OR+ElevenLabs+OR+Suno&hl=en-US&gl=US&ceid=US%3Aen) | 7 | [MiniMax M4 costs $0.80 in and $3.10 out per million tokens. Is it…](https://news.google.com/rss/articles/CBMid0FVX3lxTE0xM2NYXzcwcWVVdXpIcEFUbDN3bGExUnp1NFpjYmQ1eUZZdndFUURsaXlfdXd4ZXNwUldwQ0hXLTZQLVdFOWpSR0p3dWh4c0t5ZFpERVV2bmVGT3dfMnpYMWN6RHZwc3k1NWZJS0RXNHVlS3F5ellR?oc=5) | OpenTools · 6 Dec 17:44 |
-| [Google News · AI media (Udio, HeyGen, Synthesia)](https://news.google.com/search?q=Udio+OR+HeyGen+OR+Synthesia+OR+%22Nano+Banana%22&hl=en-US&gl=US&ceid=US%3Aen) | 6 | [China’s Migu Music launches MGC Music AI model to rival Suno](https://news.google.com/rss/articles/CBMikgFBVV95cUxNS25zb3p2Y3BfNG5OdWwzUU8zR0s0SFV6ZFFZc2Rja1k4SktlUG8xcndlQ2ZaOVdSdFR1ek9IQ3oyaTRMb2dMN2dlRlhSblhzNlNRNEJhMi1ZakcyUzRZUHgtMzJIZThkQm5INDJLOElWSFk1VFlvT2M2WVZIUHJIWTMtUlpRWk56TE1rUDJLOTVQZw?oc=5) | RouteNote · 7 Dec 00:36 |
+| [ElevenLabs blog](https://elevenlabs.io/blog/rss.xml) | 5 | [AI in payments: How voice agents support the merchant lifecycle](https://elevenlabs.io/blog/ai-in-payments) | ElevenLabs blog · 7 Dec 13:00 |
+| [Google News · AI media (Sora, Veo, Runway)](https://news.google.com/search?q=Sora+OpenAI+video+OR+%22Google+Veo%22+OR+%22Runway%22+AI+video&hl=en-US&gl=US&ceid=US%3Aen) | 1 | [Camera and Code: An AM.CO.ZA Study of How AI Video and Traditional…](https://news.google.com/rss/articles/CBMi-AFBVV95cUxOTWMtOWRPY2Q4cEY5bnVqMmc3VWh6emZjWEJOSUUtNW9Qdl9VamU1VkpISWp5SWJaajE3VkpGNFpJWUVOeVdJQlNDMGdlZmpmSkVoZnNwYlNTTTBaMXBzTmNrZEV4anFhMDhmYUp2VmgyeDVNLVR1NXNWMk12SUd2R1M3eTV5Ync2dk5fNDE5WUQ0bnBfVGNkNnJ0aGZYQ0lGbk0xRnNCMWJJVTQzNlpvcDduYVZvQ1NzTW5PSkpHbGM5dFRxWlg3Y2tJeTc2cE15NlJOTk9nYl8wTl9KYW1kbW56cE1oV0M3UVVtOHIwS0ZpVGFBemRFbg?oc=5) | newsday.co.za · 7 Dec 13:32 |
+| [Google News · AI media (Luma, Pika, Kling)](https://news.google.com/search?q=%22Luma+AI%22+OR+%22Pika%22+AI+video+OR+%22Kling%22+AI&hl=en-US&gl=US&ceid=US%3Aen) | 2 | [Creality Pika Review: Solid 3D Scanning For Smaller Projects](https://news.google.com/rss/articles/CBMijAFBVV95cUxQS0hzY3g5bExCWWgxcmJQVi04SGNrZWUwZE9EVk41azRSaDByenAteEdTU0VBV0tTQ3hWVjltTlFHdWtfaDNUT3FhQnJ5QWZYclVyeDllUDFKYTh4cFdlR2d4czh6aVZGb0l4ckdTNkVTT0RHYVVVckx5bFlkVTNmRUtKUDZaSFFUWWVUNw?oc=5) | Yahoo Tech · 7 Dec 20:57 |
+| [Google News · AI media (Hailuo, Higgsfield, Midjourney)](https://news.google.com/search?q=Hailuo+OR+MiniMax+video+OR+Higgsfield+OR+Midjourney&hl=en-US&gl=US&ceid=US%3Aen) | 10 | [MiniMax open-sources MFlashKV, shifting AI inference cache from HBM…](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMWktZTMyWUE4MjJQX05VdEh4ZGxMVjl4bmN0WlRGWUd5TGFkWUJvbkg3QXpHeGpyWXN0Q2tLTDRKVE1jRndiczNGQWxDUl9SNzhBRUtvS2c4N2xZV2h0QUtORm12OW92ZkRoeVJmUUp5SWlaY29hQXFmeGstUW1neUVtbWV2cVR1cnV3Z0NoaUFVaTkwSHRmb3Q3c0g3M0JZNmwtelhFRU5oLTA?oc=5) | TechNode · 8 Dec 07:15 |
+| [Google News · AI media (FLUX, ElevenLabs, Suno)](https://news.google.com/search?q=%22Black+Forest+Labs%22+OR+FLUX+image+model+OR+ElevenLabs+OR+Suno&hl=en-US&gl=US&ceid=US%3Aen) | 5 | [fal Launches Alibaba's HappyWan AI Video Model](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUU1sdnRqWkJuTDdXN0FUX0ROdHRfcjFubndrbVF2dkhxZHNuSmFOS3paZmhzZmw5OHpwVHpvM2MtdnNwbmQ2X0FQWjJPUjVwQTlucHlIQ3dFdHgzbGhoYWNnR2V2V3ZaN3dIdl84dVVOb3lJTnZzX0lkMXMweGFsNndsQ1NGcGtiWDZ6NkFmQlJaTE5ReS1tY05faktUUFBWZVJr?oc=5) | PR Newswire · 7 Dec 20:47 |
+| [Google News · AI media (Udio, HeyGen, Synthesia)](https://news.google.com/search?q=Udio+OR+HeyGen+OR+Synthesia+OR+%22Nano+Banana%22&hl=en-US&gl=US&ceid=US%3Aen) | 9 | [Google's Next Nano Banana AI Model Could Be a Huge Upgrade for…](https://news.google.com/rss/articles/CBMid0FVX3lxTE5zLWdhVVU2WS1FeGRiLVNVZWhjQzNIMy10ZXRvWlFpYVV3YTByRkZzWXBIeDBQOTI1aVRwMVk1WWZHVWtJTUlza0k1Sm8wTzhkaUFNOWN6UHJibmNwYnQyRHlkR2lwaDVlWDVITmRjTnRKZ01CWGhB?oc=5) | nokiapoweruser.com · 8 Dec 05:47 |
 
 </details>
 
@@ -1218,15 +1218,15 @@ One line per source with its #1 item. The full lists are in [today's archive fil
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
 | [The Decoder](https://the-decoder.com/feed/) | skipped | — | network error ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF… |
-| [TechCrunch · AI](https://techcrunch.com/category/artificial-intelligence/feed/) | 6 | [Vibe-coding startup Anything shuts down its AI app builder a year…](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/) | TechCrunch · 6 Dec 22:42 |
-| [MIT Technology Review · AI](https://www.technologyreview.com/topic/artificial-intelligence/feed) | 6 | [Rethinking governance for AI at scale](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/) | MIT Technology Review · 3 Dec 15:00 |
-| [Import AI](https://importai.substack.com/feed) | 1 | [Import AI 483: Google's self-healing datacenter; autonomous…](https://importai.substack.com/p/import-ai-483-googles-self-healing) | Import AI · 30 Nov 14:31 |
-| [Latent Space](https://www.latent.space/feed) | 6 | [The Case for AI Systems Engineering](https://latent.space/p/aisys/) | Latent Space · 6 Dec 22:52 |
+| [TechCrunch · AI](https://techcrunch.com/category/artificial-intelligence/feed/) | 6 | [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/) | TechCrunch · 8 Dec 00:21 |
+| [MIT Technology Review · AI](https://www.technologyreview.com/topic/artificial-intelligence/feed) | 6 | [AI’s cryptography scare exposed a communication problem that isn’t…](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/) | MIT Technology Review · 7 Dec 19:28 |
+| [Import AI](https://importai.substack.com/feed) | 1 | [Import AI 484: Semi-autonomous AI research; Google's cell LLM; and a…](https://importai.substack.com/p/import-ai-484-semi-autonomous-ai) | Import AI · 7 Dec 15:02 |
+| [Latent Space](https://www.latent.space/feed) | 6 | [\[AINews\] Top 100 Papers of 2026 and NeurIPS 2026 field report](https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/) | Latent Space · 8 Dec 05:26 |
 | [Ben's Bites](https://www.bensbites.com/feed) | 1 | [How do you know what to ask AI](https://www.bensbites.com/p/how-do-you-know-what-to-ask-ai) | Ben's Bites · 1 Dec 15:03 |
 | [Last Week in AI](https://lastweekin.ai/feed) | 1 | [Last Week in AI #349 - Jensen’s Back, AI solves Maths, Market Swings](https://lastweekin.ai/p/last-week-in-ai-349-jensens-back) | Last Week in AI · 1 Dec 10:59 |
-| [TLDR AI](https://tldr.tech/api/rss/ai) | 4 | [Qwen 4 , Cognition hits $78B , Anthropic’s honeytokens ](https://tldr.tech/ai/2026-12-04) | TLDR AI · 4 Dec 01:00 |
-| [The Rundown AI](https://www.therundown.ai/feed) | 6 | [Banks have a dirty little data-sharing secret](https://www.therundown.ai/articles/banks-have-a-dirty-little-data-sharing-secret) | The Rundown AI · 4 Dec 16:30 |
-| [Interconnects](https://www.interconnects.ai/feed) | 2 | [Podcast #21: Amazon's Ergo Open Model, US-China Gap Check-In…](https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model) | Interconnects · 2 Dec 20:56 |
+| [TLDR AI](https://tldr.tech/api/rss/ai) | 4 | [Gemini growth , Anthropic OpenAI cryptography , harness bitter…](https://tldr.tech/ai/2026-12-07) | TLDR AI · 7 Dec 01:00 |
+| [The Rundown AI](https://www.therundown.ai/feed) | 6 | [The NSA's quiet brake on frontier AI](https://www.therundown.ai/articles/the-nsa-quiet-brake-on-frontier-ai) | The Rundown AI · 7 Dec 12:00 |
+| [Interconnects](https://www.interconnects.ai/feed) | 2 | [RSI's human factors](https://www.interconnects.ai/p/rsis-human-factors) | Interconnects · 7 Dec 23:01 |
 
 </details>
 
@@ -1237,9 +1237,9 @@ One line per source with its #1 item. The full lists are in [today's archive fil
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [Hugging Face · daily papers](https://huggingface.co/papers) | 15 | [CodeV: Taming Video Generation via Agentic Coding](https://huggingface.co/papers/2612.07890) | 31 upvotes |
-| [arXiv · newest by category](https://arxiv.org/) | 45 | [AOPSI: Assisted On-Policy Self-Improvement for World Action Models](https://arxiv.org/abs/2612.07980) | cs.RO · new |
-| [bioRxiv and medRxiv · newest preprints](https://www.biorxiv.org/) | 16 | [MetaboCensoR: A Shiny Application for Data Filtering in Untargeted…](https://doi.org/10.64898/2026.07.02.735197) | bioRxiv · bioinformatics · new |
+| [Hugging Face · daily papers](https://huggingface.co/papers) | 15 | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429) | 123 upvotes |
+| [arXiv · newest by category](https://arxiv.org/) | 45 | [EvoSVA: Evolutionary SVA Generation via Skill Learning from…](https://arxiv.org/abs/2612.10971) | cs.AI · new |
+| [bioRxiv and medRxiv · newest preprints](https://www.biorxiv.org/) | 16 | [Sterically Accommodated Asynchronous Co-Translocation Enables…](https://doi.org/10.64898/2026.12.05.771024) | bioRxiv · molecular biology · new |
 
 </details>
 
@@ -1250,7 +1250,7 @@ One line per source with its #1 item. The full lists are in [today's archive fil
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [MCP Registry · new and updated servers (24 h)](https://registry.modelcontextprotocol.io/) | 12 | [APICK YouTube Data](https://github.com/lead788/apick-mcp-servers) | v1.0.0 · 7 Dec 07:36 |
+| [MCP Registry · new and updated servers (24 h)](https://registry.modelcontextprotocol.io/) | 12 | [NPPU – AI Image & Video Tools](https://github.com/nppu-prog/nppu-mcp) | v1.1.4 · 8 Dec 07:21 |
 | [Smithery · most-used MCP servers](https://smithery.ai/) | 10 | [Brave Search](https://registry.smithery.ai/servers/brave) | 87,579 uses |
 
 </details>
@@ -1258,16 +1258,16 @@ One line per source with its #1 item. The full lists are in [today's archive fil
 <a id="src-packages"></a>
 
 <details>
-<summary><b>Packages & releases</b> · 102 items from 6/6 sources</summary>
+<summary><b>Packages & releases</b> · 105 items from 6/6 sources</summary>
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [GitHub releases · major projects (last 72 h)](https://github.com/) | 17 | [ggml-org/llama.cpp b13044: chat : fix empty string parameter in…](https://github.com/ggml-org/llama.cpp/releases/tag/b13044) | b13044: chat : fix empty string… · 7 Dec 07:53 |
+| [GitHub releases · major projects (last 72 h)](https://github.com/) | 20 | [pytorch/pytorch v2.16.0-rc3](https://github.com/pytorch/pytorch/releases/tag/v2.16.0-rc3) | v2.16.0-rc3 · 8 Dec 02:02 |
 | [npm · top packages for MCP, AI agents and LLMs](https://www.npmjs.com/) | 20 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | 99.2M dl/week |
-| [PyPI · latest releases of key AI and Python packages](https://pypi.org/) | 14 | [fastapi](https://pypi.org/project/fastapi/) | 136.6M dl/week |
+| [PyPI · latest releases of key AI and Python packages](https://pypi.org/) | 14 | [litellm](https://pypi.org/project/litellm/) | 30.3M dl/week |
 | [crates.io · most downloaded recently](https://crates.io/) | 24 | [syn](https://crates.io/crates/syn) | 1.1B dl/90d |
-| [jsDelivr · top npm packages by CDN hits this week](https://www.jsdelivr.com/statistics) | 15 | [swiper](https://www.jsdelivr.com/package/npm/swiper) | 4.6B hits/week |
-| [Docker Hub · official images updated in the last 48 h](https://hub.docker.com/search?badges=official) | 12 | [memcached](https://hub.docker.com/_/memcached) | 13.5B pulls |
+| [jsDelivr · top npm packages by CDN hits this week](https://www.jsdelivr.com/statistics) | 15 | [swiper](https://www.jsdelivr.com/package/npm/swiper) | 4.5B hits/week |
+| [Docker Hub · official images updated in the last 48 h](https://hub.docker.com/search?badges=official) | 12 | [postgres](https://hub.docker.com/_/postgres) | 13.1B pulls |
 
 </details>
 
@@ -1278,42 +1278,42 @@ One line per source with its #1 item. The full lists are in [today's archive fil
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [CISA KEV · known exploited vulnerabilities (last 14 days)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | 20 | [CVE-2026-139934](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) | CVSS not scored · exploited |
-| [NVD · critical CVEs published in the last 48 h](https://nvd.nist.gov/vuln/search) | 15 | [CVE-2026-145672](https://nvd.nist.gov/vuln/detail/CVE-2026-145672) | CVSS 10.0 |
-| [ENISA EUVD · latest vulnerabilities](https://euvd.enisa.europa.eu/) | 8 | [EUVD-2025-198650](https://euvd.enisa.europa.eu/vulnerability/EUVD-2025-198650) | CVSS 8.7 |
+| [CISA KEV · known exploited vulnerabilities (last 14 days)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | 20 | [CVE-2026-145693](https://nvd.nist.gov/vuln/detail/CVE-2026-145693) | CVSS not scored · exploited |
+| [NVD · critical CVEs published in the last 48 h](https://nvd.nist.gov/vuln/search) | 15 | [CVE-2026-120164](https://nvd.nist.gov/vuln/detail/CVE-2026-120164) | CVSS 10.0 |
+| [ENISA EUVD · latest vulnerabilities](https://euvd.enisa.europa.eu/) | 8 | [EUVD-2026-146562](https://euvd.enisa.europa.eu/vulnerability/EUVD-2026-146562) | CVSS 8.7 |
 
 </details>
 
 <a id="src-econ"></a>
 
 <details>
-<summary><b>Markets & economy</b> · 142 items from 22/23 sources</summary>
+<summary><b>Markets & economy</b> · 145 items from 23/23 sources</summary>
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [FRED · US markets and rates (St. Louis Fed)](https://fred.stlouisfed.org/) | 6 | [S&P 500](https://fred.stlouisfed.org/series/SP500) | 7405.98 (2026-12-03) |
-| [ECB · euro reference rate (USD)](https://data.ecb.europa.eu/data/datasets/EXR) | 1 | [EUR/USD (ECB reference rate)](https://data.ecb.europa.eu/data/datasets/EXR) | 1.0801 (2026-12-04) |
-| [CNBC · top news](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114) | 8 | [China has the world’s highest carbon emissions. It’s also the…](https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html) | CNBC · 7 Dec 07:47 |
-| [CNBC · markets](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258) | 2 | [China’s $3 trillion succession-planning test for Beijing’s ‘common…](https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html) | CNBC · 7 Dec 01:52 |
-| [CNBC · technology](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910) | 8 | [China has the world’s highest carbon emissions. It’s also the…](https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html) | CNBC · 7 Dec 07:47 |
-| [MarketWatch · top stories](https://feeds.content.dowjones.io/public/rss/mw_topstories) | 8 | [Micron’s stock set to fall as Bernstein warns its memory-chip…](https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories) | MarketWatch · 7 Dec 03:37 |
-| [Bloomberg · markets](https://feeds.bloomberg.com/markets/news.rss) | 8 | [FTSE 100 Live: UK Stocks Poised to Join Equity Drop on AI Worries](https://www.bloomberg.com/news/live-blog/2026-12-07/ftse-100-live-updates-us-trading-hours-ai-stocks-standard-chart-what-s-moving-uk-markets-right-now-markets-today-mxcx01ns) | Bloomberg · 7 Dec 07:54 |
-| [Bloomberg · technology](https://feeds.bloomberg.com/technology/news.rss) | 8 | [Transnet Restarting Durban Port Operations After Cyberattack](https://www.bloomberg.com/news/articles/2026-12-07/transnet-restarting-durban-port-operations-after-cyberattack) | Bloomberg · 7 Dec 07:54 |
-| [Bloomberg · economics](https://feeds.bloomberg.com/economics/news.rss) | 7 | [China Repeats Vow to Support Stocks, Pledges to Steady Jobs](https://www.bloomberg.com/news/articles/2026-12-07/china-affirms-monetary-fiscal-policy-stances-stock-market-stabilization-mechanism-politburo) | Bloomberg · 7 Dec 07:13 |
-| [Financial Times · home](https://www.ft.com/rss/home) | 8 | [Wall Street begins 23-hour trading](https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651?syn-25a6b1a6=1) | Financial Times · 7 Dec 08:01 |
-| [Financial Times · technology](https://www.ft.com/technology?format=rss) | 8 | [AI in Practice](https://www.ft.com/reports/AI-in-practice?syn-25a6b1a6=1) | Financial Times · 7 Dec 06:28 |
-| [New York Times · business](https://rss.nytimes.com/services/xml/rss/nyt/Business.xml) | 8 | [Saudi Arabia Battles for Its Economy as Houthis Hit Oil and…](https://www.nytimes.com/2026/12/03/business/saudi-arabia-war-economy.html) | New York Times · 7 Dec 03:07 |
-| [New York Times · technology](https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml) | 2 | [James Russell Has Died. He Created the Technology Behind Compact…](https://www.nytimes.com/2026/12/06/science/james-russell-dead.html) | New York Times · 6 Dec 17:24 |
-| [BBC · business](https://feeds.bbci.co.uk/news/business/rss.xml) | 8 | [I save £10k a year in childcare by crossing the border](https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss) | BBC · 7 Dec 07:19 |
-| [The Guardian · business](https://www.theguardian.com/uk/business/rss) | 8 | [I was stranded in Paris so Booking.com offered a ‘cosy’ alternative…](https://www.theguardian.com/money/2026/dec/07/i-was-stranded-in-paris-so-bookingcom-offered-a-cosy-alternative-in-italy) | The Guardian · 7 Dec 08:00 |
-| [The Economist · finance and economics](https://www.economist.com/finance-and-economics/rss.xml) | 6 | [The stock market has become impossible to value](https://www.economist.com/finance-and-economics/2026/12/06/the-stock-market-has-become-impossible-to-value) | The Economist · 6 Dec 19:19 |
-| [The Information](https://www.theinformation.com/feed) | 8 | [Permitting Reform Helps AI Buildout, Even With Tech Playing the…](https://www.theinformation.com/articles/permitting-reform-helps-ai-buildout-tech-playing-villain) | The Information · 7 Dec 02:01 |
-| [Crunchbase News](https://news.crunchbase.com/feed/) | 3 | [The Week’s 10 Biggest Funding Rounds: Pair Of $3B AI Megadeals Lead…](https://news.crunchbase.com/venture/biggest-startup-rounds-cognition-baseten/) | Crunchbase News · 4 Dec 19:40 |
-| [TechCrunch · venture](https://techcrunch.com/category/venture/feed/) | 1 | [India gives global startup investors a clearer tax playbook after…](https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/) | TechCrunch · 4 Dec 21:51 |
+| [FRED · US markets and rates (St. Louis Fed)](https://fred.stlouisfed.org/) | 6 | [S&P 500](https://fred.stlouisfed.org/series/SP500) | 7222.54 (2026-12-07) |
+| [ECB · euro reference rate (USD)](https://data.ecb.europa.eu/data/datasets/EXR) | 1 | [EUR/USD (ECB reference rate)](https://data.ecb.europa.eu/data/datasets/EXR) | 1.0865 (2026-12-07) |
+| [CNBC · top news](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114) | 8 | [Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche…](https://www.cnbc.com/2026/12/08/bitcoin-quantum-security-etf-outflows.html) | CNBC · 8 Dec 08:14 |
+| [CNBC · markets](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258) | 1 | [China’s $3 trillion succession-planning test for Beijing’s ‘common…](https://www.cnbc.com/2026/12/07/china-wealth-succession-common-prosperity.html) | CNBC · 7 Dec 01:52 |
+| [CNBC · technology](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910) | 8 | [U.S. State Department payment system hacked, shut down: NBC](https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html) | CNBC · 8 Dec 03:33 |
+| [MarketWatch · top stories](https://feeds.content.dowjones.io/public/rss/mw_topstories) | 8 | [How Apple’s stock earned the title of ‘super’ staple within your…](https://www.marketwatch.com/story/how-apples-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst-2c027125?mod=mw_rss_topstories) | MarketWatch · 8 Dec 01:38 |
+| [Bloomberg · markets](https://feeds.bloomberg.com/markets/news.rss) | 8 | [Oil Supertankers Bound for Fujairah U-Turn After Recent Attacks](https://www.bloomberg.com/news/articles/2026-12-08/oil-supertankers-bound-for-fujairah-u-turn-after-recent-attacks) | Bloomberg · 8 Dec 08:04 |
+| [Bloomberg · technology](https://feeds.bloomberg.com/technology/news.rss) | 8 | [Anthropic Pact Makes Lab Firm Tecan a Top Stock on AI Drug Bets](https://www.bloomberg.com/news/articles/2026-12-08/anthropic-pact-makes-lab-firm-tecan-top-stock-ai-drug-bets) | Bloomberg · 8 Dec 07:30 |
+| [Bloomberg · economics](https://feeds.bloomberg.com/economics/news.rss) | 8 | [RBA Holds Key Rate to Gauge Impact of Earlier Tightening](https://www.bloomberg.com/news/articles/2026-12-08/rba-holds-key-rate-to-gauge-impact-of-earlier-aggressive-hikes) | Bloomberg · 8 Dec 04:31 |
+| [Financial Times · home](https://www.ft.com/rss/home) | 8 | [Who killed the teen Saturday job?](https://www.ft.com/content/87ce7010-d126-48df-bd78-0b6156237396?syn-25a6b1a6=1) | Financial Times · 8 Dec 06:00 |
+| [Financial Times · technology](https://www.ft.com/technology?format=rss) | 8 | [The book industry is riven with Pangram angst](https://www.ft.com/content/9fdd10ca-c93a-4065-829b-ee0460829aaa?syn-25a6b1a6=1) | Financial Times · 8 Dec 06:00 |
+| [New York Times · business](https://rss.nytimes.com/services/xml/rss/nyt/Business.xml) | 8 | [Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?](https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html) | New York Times · 8 Dec 07:54 |
+| [New York Times · technology](https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml) | 8 | [The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement](https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html) | New York Times · 8 Dec 07:32 |
+| [BBC · business](https://feeds.bbci.co.uk/news/business/rss.xml) | 8 | [Retail giant Woolworths websites down after new suspected cyberattack](https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss) | BBC · 8 Dec 07:52 |
+| [The Guardian · business](https://www.theguardian.com/uk/business/rss) | 8 | [Booking a trip via Trustly meant I was left out of pocket when Norse…](https://www.theguardian.com/money/2026/dec/08/booking-a-trip-via-trustly-meant-i-was-left-out-of-pocket-when-norse-cancelled-my-flight) | The Guardian · 8 Dec 08:00 |
+| [The Economist · finance and economics](https://www.economist.com/finance-and-economics/rss.xml) | 6 | [Stock markets are tuning out Trump on tariffs](https://www.economist.com/finance-and-economics/2026/12/07/stock-markets-are-tuning-out-trump-on-tariffs) | The Economist · 7 Dec 22:49 |
+| [The Information](https://www.theinformation.com/feed) | 8 | [Nvidia CEO, General Counsel Diverge On Chip Export Compliance Details](https://www.theinformation.com/briefings/nvidia-ceo-general-counsel-diverge-chip-export-compliance-details) | The Information · 8 Dec 03:44 |
+| [Crunchbase News](https://news.crunchbase.com/feed/) | 0 | — | nothing in the window today |
+| [TechCrunch · venture](https://techcrunch.com/category/venture/feed/) | 0 | — | nothing in the window today |
 | [European Central Bank · press](https://www.ecb.europa.eu/rss/press.html) | 6 | [Philip R. Lane: The next decade of the EU’s economic governance…](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf) | European Central Bank · 4 Dec 14:00 |
-| [Federal Reserve · press releases](https://www.federalreserve.gov/feeds/press_all.xml) | skipped | — | HTTP 404 |
-| [Google News · funding rounds and acquisitions](https://news.google.com/search?q=startup+raises+funding+round+OR+tech+acquisition+acquires&hl=en-US&gl=US&ceid=US%3Aen) | 10 | [Cochin Shipyard Signs ₹14.47 Crore Investment Agreements With Three…](https://news.google.com/rss/articles/CBMixgFBVV95cUxPVDFJMlhRbC1tbGRkNjB4cm1uc3A4X09MenNWbjBKTHhhVF9QWXBoeWloOENNeDZkUWRGY0dIbk5uUlowU3NUazUwUXM5T0xGNzJyNnlTMVlZXzNONFdieGdJS09Haktwd0VzSG5KQWF3aHU4MktrcVJHRVJyZFJ3cElYa29OX1gtOVB6Qjl0MktIN1BmVjB0RlcxcUFIa0xxSkJrdnpIaC1qS2dZS2JfaElzZFpkOHdmS0h2QldYUTd3LUVRNWc?oc=5) | CXO Digitalpulse · 7 Dec 07:23 |
-| [Google News · IPOs and layoffs](https://news.google.com/search?q=tech+IPO+shares+debut+OR+tech+layoffs+job+cuts&hl=en-US&gl=US&ceid=US%3Aen) | 10 | [7th December 2026: Best stocks to buy or sell ft. Raja Venkatraman](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWE5zaDRsWkZxTzFoQ0JGOXVaM2RnaVpPUnJwRjVLQkRFbGZfRTFHNVF0TEhkbmZZbFRJOFBOLVc0dXBNNklCRlgtcmRoQUJTX3hxS0NmSUc0Uk5nZnp5TTRuTE0zTUpzMHRCRWpYeXhaTlV2LW83UnVXNmlRZXhyeTdMUktTeDdLd0R0bGtSQjR6S2N5Wk02Q1NSQXJrSjRfY1h3MGdsTGhZSVFiVlMtWExlc0tFSEk?oc=5) | Livemint · 7 Dec 05:27 |
+| [Federal Reserve · press releases](https://www.federalreserve.gov/feeds/press_all.xml) | 2 | [Federal Reserve Board announces approval of application by First…](https://www.federalreserve.gov/newsevents/pressreleases/orders20261204a.htm) | Federal Reserve · 4 Dec 22:30 |
+| [Google News · funding rounds and acquisitions](https://news.google.com/search?q=startup+raises+funding+round+OR+tech+acquisition+acquires&hl=en-US&gl=US&ceid=US%3Aen) | 10 | [Paris-based Dotfile raises €11.04 million to scale AI-powered…](https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmlpZS1JVEFMUjdWcU5iV0w4YVh6SHBCMnpFY1dkZ2FTamVDWEJTVlBXQTJqSERGVGVUdGZ0aHpqdXlpQy1XeFFnanBVRUJZUHRYeXFoLVc2Z3J4Y2tFb1otRkNaNUtwT3ZxbXhMSzhQQW5odlo2Nm5NT0RiVTZGc25EMVlZenNTR2piOWpVaGlPcFg1TlBBdUZjMWN2bGx1bWtHLUN6eVMwS3FuTVJ1ZGtHeHpjbTVaQ2ZCeWJybkI1SkJJUm9lS2s4Vko?oc=5) | EU-Startups · 8 Dec 08:00 |
+| [Google News · IPOs and layoffs](https://news.google.com/search?q=tech+IPO+shares+debut+OR+tech+layoffs+job+cuts&hl=en-US&gl=US&ceid=US%3Aen) | 9 | [Procter & Gamble (PG) Breaks to a New Annual High at $176.77](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTFRoRzZlVWk4UkVTUEQ1VVdBdzRoOVJEWUY5Nk9wNlU4d3ZrWEhQMU50R3p3bEFFTWtMU21uY0JBZ25acU56czdGRWZ5eFBWcGJGTGZmVlZ5alpXQnVEMERtY1dKNVFtRzBRYlpmb0oybDR1R3V1UGZTaC16a2p6WFRLNER2Nmw2?oc=5) | 24/7 Wall St. · 8 Dec 04:39 |
 
 </details>
 
@@ -1324,9 +1324,9 @@ One line per source with its #1 item. The full lists are in [today's archive fil
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [CoinGecko · trending coins (searches, 24 h)](https://www.coingecko.com/en/highlights/trending-crypto) | 15 | [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) | $48,186.53 · +10.6% 24h |
-| [CoinGecko · top 15 by market cap](https://www.coingecko.com/) | 15 | [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) | $48,174.00 · +10.9% 24h |
-| [Launch Library 2 · next orbital launches](https://thespacedevs.com/llapi) | 10 | [Falcon 9 Block 5 \| OneWeb 21](https://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/) | NET 7 Dec 16:50 · Go |
+| [CoinGecko · trending coins (searches, 24 h)](https://www.coingecko.com/en/highlights/trending-crypto) | 15 | [ZetaChain (ZETA)](https://www.coingecko.com/en/coins/zetachain) | $0.077188 · +111.2% 24h |
+| [CoinGecko · top 15 by market cap](https://www.coingecko.com/) | 15 | [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) | $47,435.00 · -1.4% 24h |
+| [Launch Library 2 · next orbital launches](https://thespacedevs.com/llapi) | 10 | [Falcon 9 Block 5 \| OneWeb 21](https://ll.thespacedevs.com/2.2.0/launch/b0dc988c-ea4a-423f-81b6-6b0fbe7cc17c/) | NET 7 Dec 16:50 · Success |
 
 </details>
 
@@ -1337,73 +1337,73 @@ One line per source with its #1 item. The full lists are in [today's archive fil
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [Lobsters · hottest](https://lobste.rs/) | 15 | [The Last Human Release of SQLite](https://hackernoon.com/the-last-human-release-of-sqlite) | 48 score · 16 comments |
-| [Dev.to · top today](https://dev.to/top/day) | 10 | [DEV Wrapped 2026: A Little Year-End Surprise for Our Community ](https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la) | 128 reactions · 46 comments |
+| [Lobsters · hottest](https://lobste.rs/) | 15 | [The Tech Stack for My First Book](https://refactoringenglish.com/blog/tech-stack-first-book/) | 23 score · 21 comments |
+| [Dev.to · top today](https://dev.to/top/day) | 10 | [DEVengers Pushing to the Theoretical Limits with Exclusive Early…](https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55) | 86 reactions · 13 comments |
 | [Stack Overflow · hot questions](https://stackoverflow.com/questions?tab=Hot) | skipped | — | HTTP 400 |
-| [Product Hunt · newest featured](https://www.producthunt.com/) | 15 | [musicrank](https://www.producthunt.com/products/musicrank) | Featured launch |
+| [Product Hunt · newest featured](https://www.producthunt.com/) | 15 | [Ante](https://www.producthunt.com/products/ante-3) | Featured launch |
 
 </details>
 
 <a id="src-news"></a>
 
 <details>
-<summary><b>Tech news</b> · 32 items from 9/9 sources</summary>
+<summary><b>Tech news</b> · 38 items from 9/9 sources</summary>
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [Techmeme](https://www.techmeme.com/feed.xml) | 6 | [Battery maker LG Energy Solution halts production at all its plants…](https://www.techmeme.com/261207/p9#a261207p9) | Techmeme · 7 Dec 08:10 |
-| [The Verge](https://www.theverge.com/rss/index.xml) | 6 | [Trump reportedly used TikTok settlement to fund DC arch and ballroom…](https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover) | The Verge · 7 Dec 02:05 |
-| [TechCrunch](https://techcrunch.com/feed/) | 6 | [Vibe-coding startup Anything shuts down its AI app builder a year…](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/) | TechCrunch · 6 Dec 22:42 |
+| [Techmeme](https://www.techmeme.com/feed.xml) | 6 | [Leading US data center developers are increasingly turning to…](https://www.techmeme.com/261208/p8#a261208p8) | Techmeme · 8 Dec 08:15 |
+| [The Verge](https://www.theverge.com/rss/index.xml) | 6 | [Lego is beginning to ship 3D-printed parts, like this working clock…](https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox) | The Verge · 8 Dec 01:40 |
+| [TechCrunch](https://techcrunch.com/feed/) | 6 | [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/) | TechCrunch · 8 Dec 00:21 |
 | [Ars Technica](https://feeds.arstechnica.com/arstechnica/technology-lab) | 0 | — | nothing in the window today |
-| [LWN.net](https://lwn.net/headlines/rss) | 2 | [Kernel prepatch 7.4-rc6](https://lwn.net/Articles/1111669/) | LWN.net · 7 Dec 01:22 |
-| [The Hacker News](https://feeds.feedburner.com/TheHackersNews) | 2 | [New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack…](https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html) | The Hacker News · 7 Dec 07:16 |
-| [BleepingComputer](https://www.bleepingcomputer.com/feed/) | 6 | [ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers](https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/) | BleepingComputer · 6 Dec 22:27 |
+| [LWN.net](https://lwn.net/headlines/rss) | 3 | [\[$\] A native API for Linux configuration: varlink + systemd](https://lwn.net/Articles/1107815/) | LWN.net · 7 Dec 18:36 |
+| [The Hacker News](https://feeds.feedburner.com/TheHackersNews) | 6 | [AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000…](https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html) | The Hacker News · 7 Dec 18:50 |
+| [BleepingComputer](https://www.bleepingcomputer.com/feed/) | 6 | [AARP takes systems offline over AI-related security concerns](https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/) | BleepingComputer · 8 Dec 02:25 |
 | [GitHub Changelog](https://github.blog/changelog/feed/) | 0 | — | nothing in the window today |
-| [Simon Willison](https://simonwillison.net/atom/everything/) | 4 | [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) | Simon Willison · 7 Dec 06:33 |
+| [Simon Willison](https://simonwillison.net/atom/everything/) | 5 | [The LLM CLI tool with reasoning, OpenAI endpoints, and integration…](https://simonwillison.net/2026/Dec/7/llm/) | Simon Willison · 8 Dec 00:57 |
 
 </details>
 
 <a id="src-industry-news"></a>
 
 <details>
-<summary><b>Industry outlets</b> · 185 items from 34/34 sources</summary>
+<summary><b>Industry outlets</b> · 183 items from 33/34 sources</summary>
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
 | [Finextra](https://www.finextra.com/rss/headlines.aspx) | 6 | [Closing the Dispute Gap: How Closer Collaboration Can Reduce…](https://www.finextra.com/event-info/646/closing-the-dispute-gap-how-closer-collaboration-can-reduce-chargebacks?utm_medium=rssfinextra&utm_source=finextrafeed) | Finextra · 17 Feb 16:00 |
-| [PYMNTS](https://www.pymnts.com/feed/) | 6 | [AI Helps Criminals Conduct Holiday Season Scams](https://www.pymnts.com/cybersecurity/fraud-prevention/2026/ai-helps-criminals-conduct-holiday-season-scams/) | PYMNTS · 7 Dec 03:12 |
-| [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) | 6 | [Bitcoin jumps 2% after steepest weekly slide since Three Arrows'…](https://www.coindesk.com/markets/2026/12/07/bitcoin-jumps-2-after-steepest-weekly-slide-since-three-arrows-collapse) | CoinDesk · 7 Dec 06:27 |
-| [Decrypt](https://decrypt.co/feed) | 6 | [This a16z-Backed Project Says It Can Shield Bitcoin From Quantum…](https://decrypt.co/384650/a16z-espresso-shield-bitcoin-quantum-attacks) | Decrypt · 6 Dec 17:01 |
-| [STAT News](https://www.statnews.com/feed/) | 6 | [Ebola relief supply workers killed in Congo armed attack, WHO chief…](https://www.statnews.com/2026/12/06/ebola-congo-relief-supply-workers-killed-armed-attack/?utm_campaign=rss) | STAT News · 6 Dec 19:46 |
-| [The Robot Report](https://www.therobotreport.com/feed/) | 6 | [How to choose the right perception for mobile robots](https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/) | The Robot Report · 5 Dec 17:01 |
-| [IEEE Spectrum Robotics](https://spectrum.ieee.org/feeds/topic/robotics.rss) | 1 | [Video Friday: The Robot You’ll Want to Hug](https://spectrum.ieee.org/video-friday-general-purpose-robot) | IEEE Spectrum Robotics · 4 Dec 18:00 |
+| [PYMNTS](https://www.pymnts.com/feed/) | 6 | [Cyberattack Leads Software Firm WHI Holdings to Cancel Planned Tokyo…](https://www.pymnts.com/cybersecurity/2026/cyberattack-leads-software-firm-whi-holdings-to-cancel-planned-tokyo-ipo/) | PYMNTS · 8 Dec 02:59 |
+| [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) | skipped | — | HTTP 429 (rate limited) |
+| [Decrypt](https://decrypt.co/feed) | 6 | [Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as…](https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc) | Decrypt · 7 Dec 23:31 |
+| [STAT News](https://www.statnews.com/feed/) | 6 | [STAT+: Public health leaders approve new definition for…](https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss) | STAT News · 8 Dec 02:10 |
+| [The Robot Report](https://www.therobotreport.com/feed/) | 6 | [AMD acquires robotics simulation developer Robotec.ai](https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/) | The Robot Report · 7 Dec 23:08 |
+| [IEEE Spectrum Robotics](https://spectrum.ieee.org/feeds/topic/robotics.rss) | 2 | [The Ups and Downs of Robot Sounds](https://spectrum.ieee.org/robot-sounds) | IEEE Spectrum Robotics · 5 Dec 15:00 |
 | [IEEE Spectrum Semiconductors](https://spectrum.ieee.org/feeds/topic/semiconductors.rss) | 2 | [The Future of Transistor Wires Is the Topological Conductor](https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors) | IEEE Spectrum Semiconductors · 4 Dec 19:00 |
-| [EE Times](https://www.eetimes.com/feed/) | 6 | [Teaching Robots to Read the Room](https://www.eetimes.com/teaching-robots-to-read-the-room/) | EE Times · 5 Dec 00:00 |
-| [SemiWiki](https://semiwiki.com/feed/) | 5 | [CEO Interview with Cameron Khorsandi of Bucket Labs](https://semiwiki.com/ceo-interviews/376712-ceo-interview-with-cameron-khorsandi-of-bucket-labs/) | SemiWiki · 6 Dec 19:00 |
-| [Canary Media](https://www.canarymedia.com/rss.rss) | 6 | [Trump signed the permitting bill into law. Here’s what’s next.](https://www.canarymedia.com/articles/politics/permitting-bill-baaja-federal-regulation) | Canary Media · 4 Dec 18:31 |
-| [Electrek](https://electrek.co/feed/) | 6 | [New GM patent extends winter range by using brakes to heat the cabin](https://electrek.co/2026/12/06/new-gm-patent-extends-winter-range-by-using-brakes-to-heat-the-cabin/) | Electrek · 7 Dec 01:45 |
-| [CleanTechnica](https://cleantechnica.com/feed/) | 6 | [Trump Throws Coal Miners Under The Bus, Again…Shocker!](https://cleantechnica.com/2026/12/06/coal-jobs-us-mines-closing-baaja-trump-fail/) | CleanTechnica · 7 Dec 05:28 |
-| [EIA Today in Energy](https://www.eia.gov/rss/todayinenergy.xml) | 4 | [Natural gas generation set summer record as renewables gained market…](https://www.eia.gov/todayinenergy/detail.php?id=68564) | EIA Today in Energy · 3 Dec 15:00 |
-| [Modern Retail](https://www.modernretail.co/feed/) | 6 | [New Home Depot CEO Richard McPhail bets big on the $700 billion pro…](https://www.modernretail.co/operations/home-depot/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | Modern Retail · 7 Dec 06:00 |
-| [Retail Dive](https://www.retaildive.com/feeds/news/) | 6 | [Ulta inks multiyear partnership with NFL](https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435/) | Retail Dive · 4 Dec 18:22 |
-| [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) | 3 | [Signet’s redesigned websites outperform stores as bridal softens…](https://www.digitalcommerce360.com/2026/12/04/signet-jewelers-website-redesign/) | Digital Commerce 360 · 4 Dec 20:16 |
-| [GamesIndustry.biz](https://www.gamesindustry.biz/feed) | 6 | ["They're making entertainment in a factory, not a studio" – veteran…](https://www.gamesindustry.biz/theyre-making-entertainment-in-a-factory-not-a-studio-veteran-execs-bing-gordon-and-danny-bilson-on-ai-tools-education-and-the-benefits-of-the-hollywood-model) | GamesIndustry.biz · 4 Dec 18:05 |
+| [EE Times](https://www.eetimes.com/feed/) | 6 | [Efficient, Dense, and Clean Power for AI Data Centers: ADI at…](https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/) | EE Times · 7 Dec 21:30 |
+| [SemiWiki](https://semiwiki.com/feed/) | 5 | [Find Your Path from Silicon to Intelligent Systems at…](https://semiwiki.com/events/377049-find-your-path-from-silicon-to-intelligent-systems-at-microelectronics-us/) | SemiWiki · 7 Dec 19:00 |
+| [Canary Media](https://www.canarymedia.com/rss.rss) | 6 | [TerraPower's novel reactor is a big test for the nuclear revival](https://www.canarymedia.com/articles/nuclear/terrapower-novel-reactor-nuclear-revival) | Canary Media · 7 Dec 09:30 |
+| [Electrek](https://electrek.co/feed/) | 6 | [US solar just hit 300 GW. It could double in five years.](https://electrek.co/2026/12/07/us-solar-just-hit-300-gw-it-could-double-in-five-years/) | Electrek · 8 Dec 06:01 |
+| [CleanTechnica](https://cleantechnica.com/feed/) | 6 | [The Urander CyberCamp Stargazer for the Tesla Cybertruck…](https://cleantechnica.com/2026/12/07/the-urander-cybercamp-stargazer-for-the-tesla-cybertruck-cleantechnica-tested/) | CleanTechnica · 8 Dec 04:00 |
+| [EIA Today in Energy](https://www.eia.gov/rss/todayinenergy.xml) | 4 | [Pacific Northwest refineries supply transportation fuel across the…](https://www.eia.gov/todayinenergy/detail.php?id=68584) | EIA Today in Energy · 7 Dec 15:00 |
+| [Modern Retail](https://www.modernretail.co/feed/) | 6 | [KraveBeauty and Amika’s holiday pop-up helped salvage over $1…](https://www.modernretail.co/operations/kravebeauty-amika-holiday-pop-up-inventory-waste/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | Modern Retail · 8 Dec 06:00 |
+| [Retail Dive](https://www.retaildive.com/feeds/news/) | 6 | [Black Friday and Cyber Monday apparel spending driven by deep…](https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491/) | Retail Dive · 7 Dec 19:40 |
+| [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) | 6 | [Ikea expands stores’ roles in fulfillment with Made4net software…](https://www.digitalcommerce360.com/2026/12/07/ikea-expands-stores-roles-in-fulfillment-with-made4net-software-rollout/) | Digital Commerce 360 · 8 Dec 01:17 |
+| [GamesIndustry.biz](https://www.gamesindustry.biz/feed) | 6 | [UK Government launches enquiry into the state of the games industry](https://www.gamesindustry.biz/uk-government-launches-enquiry-into-the-state-of-the-games-industry) | GamesIndustry.biz · 7 Dec 18:52 |
 | [Game Developer](https://www.gamedeveloper.com/rss.xml) | 6 | [Developers using Godot Engine can now port to console without going…](https://www.gamedeveloper.com/programming/godot-foundation-can-now-do-console-porting-without-going-through-w4) | Game Developer · 4 Dec 19:09 |
-| [UploadVR](https://www.uploadvr.com/rss/) | 6 | [Computer History Museum Explores The Origins & Evolution Of XR](https://www.uploadvr.com/computer-history-museum-explores-the-history-of-xr/) | UploadVR · 4 Dec 20:28 |
+| [UploadVR](https://www.uploadvr.com/rss/) | 6 | [SteamVR Boosts Streamed Visual Quality & Adds Passthrough Chroma Key…](https://www.uploadvr.com/steamvr-boosts-streamed-visual-quality-adds-passthrough-chroma-key-support/) | UploadVR · 7 Dec 23:48 |
 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) | 6 | [TSMC adds $100B to Arizona factory because everyone is thirsty for…](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) | TechCrunch Enterprise · 4 Dec 23:07 |
-| [EdSurge](https://www.edsurge.com/articles_rss) | 5 | [Teaching in the Age of AI: Use It, Explain It, and Prepare Students…](https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it) | EdSurge · 3 Dec 01:00 |
-| [Class Central](https://www.classcentral.com/report/feed/) | 3 | [Duolingo Acqui-hires Animade for $5.5 Million, Its Fifth Acquisition…](https://www.classcentral.com/report/duolingo-animade-acquihire/) | Class Central · 2 Dec 15:20 |
-| [Nieman Lab](https://www.niemanlab.org/feed/) | 6 | [Amid the AI slop, newsrooms will embrace the weird and authentically…](https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/) | Nieman Lab · 3 Dec 21:22 |
-| [Tubefilter](https://www.tubefilter.com/feed/) | 6 | [Have you heard? Salish Matter’s toy line, Roblox’s music library…](https://www.tubefilter.com/2026/12/04/have-you-heard-gta-elf-cosmetics-kane-parsons-2/) | Tubefilter · 5 Dec 02:45 |
+| [EdSurge](https://www.edsurge.com/articles_rss) | 6 | [Beyond the Panel: Why Your Interactive Display’s Processing Power…](https://www.edsurge.com/news/beyond-the-panel-why-your-interactive-displays-processing-power-matters-more-than-you-think) | EdSurge · 7 Dec 01:00 |
+| [Class Central](https://www.classcentral.com/report/feed/) | 2 | [Duolingo Acqui-hires Animade for $5.5 Million, Its Fifth Acquisition…](https://www.classcentral.com/report/duolingo-animade-acquihire/) | Class Central · 2 Dec 15:20 |
+| [Nieman Lab](https://www.niemanlab.org/feed/) | 6 | [We’re going to tackle the proximity paradox](https://www.niemanlab.org/2026/12/were-going-to-tackle-the-proximity-paradox/) | Nieman Lab · 7 Dec 20:14 |
+| [Tubefilter](https://www.tubefilter.com/feed/) | 6 | [Top 50 Most Subscribed YouTube Channels Worldwide • Week Of 12/06/2026](https://www.tubefilter.com/2026/12/07/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-06-2026/) | Tubefilter · 8 Dec 01:01 |
 | [SpaceNews](https://spacenews.com/feed/) | 6 | [Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space…](https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/) | SpaceNews · 3 Dec 19:19 |
-| [NASA news releases](https://www.nasa.gov/news-release/feed/) | 6 | [APOD: 2026 December 7 – Deep Andromeda](https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/) | NASA news releases · 7 Dec 06:05 |
-| [TechCrunch Transportation](https://techcrunch.com/category/transportation/feed/) | 6 | [TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in…](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/) | TechCrunch Transportation · 6 Dec 18:05 |
-| [EFF Deeplinks](https://www.eff.org/rss/updates.xml) | 6 | [Congress Could Put Encrypted Messaging at Risk in Next Week’s…](https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote) | EFF Deeplinks · 5 Dec 01:04 |
-| [European Commission press corner](https://ec.europa.eu/commission/presscorner/api/rss?language=en) | 6 | [Remarks by Commissioner Kubilius at the press conference after the…](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2708) | European Commission press corner · 4 Dec 21:00 |
-| [9to5Mac](https://9to5mac.com/feed/) | 6 | [Apple developing new fake leather material to replace TechWoven…](https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/) | 9to5Mac · 6 Dec 16:21 |
-| [Android Police](https://www.androidpolice.com/feed/) | 6 | [This free, ad-free Android widget app changed how my home screen works](https://www.androidpolice.com/this-free-ad-free-android-widget-app-changed-how-my-home-screen-works/) | Android Police · 7 Dec 01:00 |
-| [Tech.eu](https://tech.eu/feed/) | 6 | [Aikido Security’s valuation quadruples to $4BN, Vilnius takes on…](https://tech.eu/2026/12/04/aikido-security-s-valuation-quadruples-to-4bn-vilnius-takes-on-paris-and-uk-unlock-s-500m-for-defencetech-scaleups/) | Tech.eu · 4 Dec 18:57 |
-| [Sifted](https://sifted.eu/feed) | 6 | [Introducing Sifted Spinouts](https://sifted.eu/articles/introducing-sifted-spinouts/) | Sifted · 7 Dec 06:00 |
+| [NASA news releases](https://www.nasa.gov/news-release/feed/) | 6 | [NASA’s Roman Space Telescope First Images Revealed](https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/) | NASA news releases · 8 Dec 00:12 |
+| [TechCrunch Transportation](https://techcrunch.com/category/transportation/feed/) | 6 | [Wing and DoorDash ramp up as drone delivery goes mainstream](https://techcrunch.com/2026/12/07/wing-and-doordash-ramp-up-as-drone-delivery-goes-mainstream/) | TechCrunch Transportation · 7 Dec 19:39 |
+| [EFF Deeplinks](https://www.eff.org/rss/updates.xml) | 6 | [EFF to Supreme Court: Apple Can’t Evade Court Orders Meant to…](https://www.eff.org/deeplinks/2026/12/eff-supreme-court-apple-cant-evade-court-orders-meant-protect-competition) | EFF Deeplinks · 8 Dec 03:58 |
+| [European Commission press corner](https://ec.europa.eu/commission/presscorner/api/rss?language=en) | 6 | [Statement by Commissioner Lahbib on behalf of the EU and EU Member…](https://ec.europa.eu/commission/presscorner/detail/en/speech_26_2717) | European Commission press corner · 7 Dec 16:58 |
+| [9to5Mac](https://9to5mac.com/feed/) | 6 | [WhatsApp testing new analytics tools for channel admins](https://9to5mac.com/2026/12/07/whatsapp-testing-new-analytics-tools-for-channel-admins/) | 9to5Mac · 8 Dec 03:16 |
+| [Android Police](https://www.androidpolice.com/feed/) | 6 | [The Fitbit Edge's first big update is here, and its side button just…](https://www.androidpolice.com/fitbit-edges-first-big-update-here-side-button-smarter/) | Android Police · 8 Dec 05:24 |
+| [Tech.eu](https://tech.eu/feed/) | 6 | [Donna secures $12M Series A to expand its AI-powered field sales…](https://tech.eu/2026/12/08/donna-secures-12m-series-a-to-expand-its-ai-powered-field-sales-platform-globally/) | Tech.eu · 8 Dec 08:04 |
+| [Sifted](https://sifted.eu/feed) | 6 | [The Sifted Future 50: Istanbul-based Grand Games leads ranking of…](https://sifted.eu/articles/the-sifted-future-50-2026/) | Sifted · 8 Dec 06:00 |
 
 </details>
 
@@ -1414,11 +1414,11 @@ One line per source with its #1 item. The full lists are in [today's archive fil
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [Google Trends · daily searches (US and DE)](https://trends.google.com/trending) | 20 | [taylor swift black alaia dress](https://trends.google.com/trending?geo=US&q=taylor%20swift%20black%20alaia%20dress) | 5000+ searches (US) |
-| [Wikipedia · most read yesterday (English)](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) | 15 | [Nidal Hasan](https://en.wikipedia.org/wiki/Nidal_Hasan) | 454.2k views |
-| [Mastodon · most shared links (mastodon.social)](https://mastodon.social/explore/links) | 12 | [‘Stab in the back’: Sellers close shops on Etsy in key Christmas…](https://www.theguardian.com/money/2026/dec/06/stab-in-the-back-sellers-close-shops-on-etsy-in-key-christmas-period-over-new-ai-policy) | The Guardian · 6 Dec 09:00 |
-| [Mastodon · trending hashtags (mastodon.social)](https://mastodon.social/explore/tags) | 15 | [#SilentSunday](https://mastodon.social/tags/silentsunday) | 923 posts / 2 days |
-| [Bluesky · trending topics](https://bsky.app/) | 15 | ["Met my spouse the traditional way" meme](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3a7cdf226e9f) | — |
+| [Google Trends · daily searches (US and DE)](https://trends.google.com/trending) | 20 | [perijove](https://trends.google.com/trending?geo=US&q=perijove) | 500+ searches (US) |
+| [Wikipedia · most read yesterday (English)](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) | 15 | [Killing of Jacky Jie Cai Liang](https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang) | 164.7k views |
+| [Mastodon · most shared links (mastodon.social)](https://mastodon.social/explore/links) | 12 | [NAZA \| the official documentary](https://www.theguardian.com/film/ng-interactive/2026/dec/07/naza-the-official-documentary) | The Guardian · 7 Dec 14:55 |
+| [Mastodon · trending hashtags (mastodon.social)](https://mastodon.social/explore/tags) | 15 | [#WriteAShakespeareanNote](https://mastodon.social/tags/writeashakespeareannote) | 163 posts / 2 days |
+| [Bluesky · trending topics](https://bsky.app/) | 15 | [Universal's Harry Potter park ad](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/8137c7cde4bf) | — |
 
 </details>
 
@@ -1429,17 +1429,17 @@ One line per source with its #1 item. The full lists are in [today's archive fil
 
 | Source | Items | #1 item | Key metric |
 | --- | --- | --- | --- |
-| [GitHub trending · this week](https://github.com/trending?since=weekly) | 15 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | 2.2k stars · +949 this week |
-| [GitHub · new repos gaining stars (created in the last 7 days)](https://docs.github.com/en/rest/search/search#search-repositories) | 40 | [wrong-nebula/forma](https://github.com/wrong-nebula/forma) | 11.7k stars · created 2 Dec |
-| [Hacker News · best of the week](https://news.ycombinator.com/best) | 10 | [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | 2,777 pts · 1,296 comments |
-| [Dev.to · top this week](https://dev.to/top/week) | 10 | [Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the…](https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8) | 255 reactions · 163 comments |
-| [Hugging Face · papers of the week](https://huggingface.co/papers) | 20 | [CodeV: Taming Video Generation via Agentic Coding](https://huggingface.co/papers/2612.07890) | 31 upvotes |
-| [GitHub trending · this month](https://github.com/trending?since=monthly) | 17 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 36k stars · +30,664 this month |
-| [GitHub · most-starred repos created in the last 30 days](https://docs.github.com/en/rest/search/search#search-repositories) | 25 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 14.8k stars · created 16 Nov |
+| [GitHub trending · this week](https://github.com/trending?since=weekly) | 14 | [anthropics/formal-math](https://github.com/anthropics/formal-math) | 2.3k stars · +1,039 this week |
+| [GitHub · new repos gaining stars (created in the last 7 days)](https://docs.github.com/en/rest/search/search#search-repositories) | 40 | [wrong-nebula/sculta](https://github.com/wrong-nebula/sculta) | 13.1k stars · created 2 Dec |
+| [Hacker News · best of the week](https://news.ycombinator.com/best) | 10 | [NSA advises immediate transition to post-quantum cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) | 2,780 pts · 1,297 comments |
+| [Dev.to · top this week](https://dev.to/top/week) | 10 | [DEV Wrapped 2026: A Little Year-End Surprise for Our Community ](https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la) | 197 reactions · 71 comments |
+| [Hugging Face · papers of the week](https://huggingface.co/papers) | 20 | [Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming](https://huggingface.co/papers/2612.05429) | 119 upvotes |
+| [GitHub trending · this month](https://github.com/trending?since=monthly) | 18 | [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter) | 36.5k stars · +31,033 this month |
+| [GitHub · most-starred repos created in the last 30 days](https://docs.github.com/en/rest/search/search#search-repositories) | 25 | [erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) | 15k stars · created 16 Nov |
 | [Hacker News · best of the last 30 days](https://news.ycombinator.com/best) | 20 | [Jensen Huang resigns](https://apnews.com/article/nvidia-megaspeed-china-singapore-huang-5403f152a601cf82ce939f1d24fffa0f) | 4,060 pts · 3,493 comments |
-| [Dev.to · top this month](https://dev.to/top/month) | 15 | [The mental toll of working in tech](https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k) | 168 reactions · 96 comments |
-| [Hugging Face · papers of the month](https://huggingface.co/papers) | 20 | [Time to Ground: Can GUI Grounding Match Human Efficiency?](https://huggingface.co/papers/2611.41659) | 279 upvotes |
-| [GitHub · most-starred repos created in the last 365 days](https://docs.github.com/en/rest/search/search#search-repositories) | 25 | [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios) | 42.4k stars · created 12 Feb |
+| [Dev.to · top this month](https://dev.to/top/month) | 15 | [DEV Wrapped 2026: A Little Year-End Surprise for Our Community ](https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la) | 197 reactions · 71 comments |
+| [Hugging Face · papers of the month](https://huggingface.co/papers) | 20 | [EmbodiVerse: Benchmarking General Physical Intelligence for…](https://huggingface.co/papers/2612.04362) | 209 upvotes |
+| [GitHub · most-starred repos created in the last 365 days](https://docs.github.com/en/rest/search/search#search-repositories) | 25 | [PrimeIntellect-ai/prime-agent](https://github.com/PrimeIntellect-ai/prime-agent) | 23.1k stars · created 8 May |
 | [Hacker News · best of the last 365 days](https://news.ycombinator.com/best) | 20 | [Don't post generated/AI-edited comments. HN is for conversation…](https://news.ycombinator.com/newsguidelines.html#generated) | 4,229 pts · 1,668 comments |
 | [Dev.to · top this year](https://dev.to/top/year) | 15 | [A New Chapter: DEV is Joining Forces with Major League Hacking (MLH)](https://dev.to/devteam/a-new-chapter-dev-is-joining-forces-with-major-league-hacking-mlh-3kfd) | 455 reactions · 125 comments |
 
@@ -1453,84 +1453,76 @@ Incidents in the last 72 hours on platforms and AI APIs most teams depend on.
 
 ### GitHub status · incidents (last 72 h)
 
-_Nothing in this window today._ <sub>[githubstatus.com](https://www.githubstatus.com) · fetched 08:11 Europe/Berlin</sub>
+<sub>[githubstatus.com](https://www.githubstatus.com) · fetched 08:17 Europe/Berlin · Statuspage public API</sub>
+
+| # | Incident | Service | Components | Impact | Status | Started | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Disruption with GitHub Actions](https://stspg.io/cnznxb68y8n8) | GitHub | Actions, Pages | critical | resolved | 7 Dec 20:29 | 1 | Cloud | [GitHub status](https://www.githubstatus.com) |
 
 ### Cloudflare status · incidents (last 72 h)
 
-<sub>[cloudflarestatus.com](https://www.cloudflarestatus.com) · fetched 08:11 Europe/Berlin · Statuspage public API</sub>
+<sub>[cloudflarestatus.com](https://www.cloudflarestatus.com) · fetched 08:17 Europe/Berlin · Statuspage public API</sub>
 
 | # | Incident | Service | Components | Impact | Status | Started | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Elevated R2 errors in Tel Aviv region](https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi) | Cloudflare | R2 | minor | resolved | 6 Dec 20:09 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 2 | [Elevated R2 errors for buckets in Western North America](https://www.cloudflarestatus.com/incidents/nkg8k3b47m44) | Cloudflare | R2 | minor | resolved | 5 Dec 22:28 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 3 | [Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM](https://www.cloudflarestatus.com/incidents/u03uuo520xhp) | Cloudflare | Pages, Workers Builds, Workflows | minor | resolved | 5 Dec 15:08 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 1 | [Stream Subscription Update Issue](https://www.cloudflarestatus.com/incidents/bo4qdywxb4v1) | Cloudflare | Stream, Subscriptions | minor | resolved | 7 Dec 21:20 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 2 | [Degraded R2 download performance in Western North America](https://www.cloudflarestatus.com/incidents/wwzyc199f9ae) | Cloudflare | R2 | minor | resolved | 7 Dec 19:20 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 3 | [Cloudflare Network Interconnect Performance Issues](https://www.cloudflarestatus.com/incidents/sx0zydi694sa) | Cloudflare | Paris, France - (CDG) | minor | resolved | 7 Dec 17:12 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
 
 <details>
-<summary>Show 6 more</summary>
+<summary>Show 4 more</summary>
 
 | # | Incident | Service | Components | Impact | Status | Started | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Elevated R2 error rates in Dar es Salaam](https://www.cloudflarestatus.com/incidents/hy3lj647bygg) | Cloudflare | Dar es Salaam, Tanzania - (DAR), R2 | minor | resolved | 5 Dec 16:58 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 5 | [Workers for Platforms deploy errors in Wrangler](https://www.cloudflarestatus.com/incidents/8xps7rlanp4j) | Cloudflare | Workers | minor | resolved | 4 Dec 23:39 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 6 | [Network Performance Issues in Helsinki](https://www.cloudflarestatus.com/incidents/2t8v134lo6g8) | Cloudflare | Helsinki, Finland - (HEL) | minor | resolved | 4 Dec 22:07 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 7 | [Elevated R2 latency for North America region](https://www.cloudflarestatus.com/incidents/9g6zesv79jq6) | Cloudflare | R2 | minor | resolved | 4 Dec 16:36 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 8 | [Cloudflare Observability Dashboard / API](https://www.cloudflarestatus.com/incidents/d8gph0w0uzdx) | Cloudflare | Dashboard, API | minor | resolved | 4 Dec 13:52 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
-| 9 | [Network Performance Issues in Western North America](https://www.cloudflarestatus.com/incidents/7a387ufsxmo3) | Cloudflare | Network | minor | resolved | 4 Dec 11:30 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 4 | [Elevated R2 errors in Tel Aviv region](https://www.cloudflarestatus.com/incidents/o8s8o1hjhjmi) | Cloudflare | R2 | minor | resolved | 6 Dec 20:09 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 5 | [Elevated R2 errors for buckets in Western North America](https://www.cloudflarestatus.com/incidents/nkg8k3b47m44) | Cloudflare | R2 | minor | resolved | 5 Dec 22:28 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 6 | [Increased latency and errors for Workflows, Pages, and Workers Builds in WNAM](https://www.cloudflarestatus.com/incidents/u03uuo520xhp) | Cloudflare | Pages, Workers Builds, Workflows | minor | resolved | 5 Dec 15:08 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
+| 7 | [Elevated R2 error rates in Dar es Salaam](https://www.cloudflarestatus.com/incidents/hy3lj647bygg) | Cloudflare | Dar es Salaam, Tanzania - (DAR), R2 | minor | resolved | 5 Dec 16:58 | 1 | Cloud | [Cloudflare status](https://www.cloudflarestatus.com) |
 
 </details>
 
 ### Anthropic status · incidents (last 72 h)
 
-_Nothing in this window today._ <sub>[status.anthropic.com](https://status.anthropic.com) · fetched 08:11 Europe/Berlin</sub>
+<sub>[status.anthropic.com](https://status.anthropic.com) · fetched 08:18 Europe/Berlin · Statuspage public API</sub>
+
+| # | Incident | Service | Components | Impact | Status | Started | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Elevated errors for multiple models](https://stspg.io/cqvbn61lxbwh) | Anthropic | claude.ai, Claude API (api.anthropic.com), Claude Code | critical | resolved | 7 Dec 08:30 | 1 | AI | [Anthropic status](https://status.anthropic.com) |
 
 ### OpenAI status · incidents (last 72 h)
 
-<sub>[status.openai.com](https://status.openai.com) · fetched 08:11 Europe/Berlin · Statuspage public API</sub>
+<sub>[status.openai.com](https://status.openai.com) · fetched 08:18 Europe/Berlin · Statuspage public API</sub>
 
 | # | Incident | Service | Components | Impact | Status | Started | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Elevated errors with ChatGPT conversations](https://status.openai.com) | OpenAI | — | minor | monitoring | 7 Dec 03:58 | 1 | AI | [OpenAI status](https://status.openai.com) |
-| 2 | [Delayed sign-in verification in ChatGPT](https://status.openai.com) | OpenAI | — | minor | resolved | 6 Dec 02:34 | 1 | AI | [OpenAI status](https://status.openai.com) |
-| 3 | [Elevated errors in ChatGPT conversations](https://status.openai.com) | OpenAI | — | minor | resolved | 5 Dec 23:08 | 1 | AI | [OpenAI status](https://status.openai.com) |
+| 1 | [Elevated errors with ChatGPT conversations](https://status.openai.com) | OpenAI | — | minor | resolved | 8 Dec 08:00 | 1 | AI | [OpenAI status](https://status.openai.com) |
+| 2 | [Elevated errors with ChatGPT conversations](https://status.openai.com) | OpenAI | — | minor | resolved | 7 Dec 03:58 | 1 | AI | [OpenAI status](https://status.openai.com) |
+| 3 | [Delayed sign-in verification in ChatGPT](https://status.openai.com) | OpenAI | — | minor | resolved | 6 Dec 02:34 | 1 | AI | [OpenAI status](https://status.openai.com) |
 
 <details>
-<summary>Show 2 more</summary>
+<summary>Show 1 more</summary>
 
 | # | Incident | Service | Components | Impact | Status | Started | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 4 | [Elevated error rates in the Agents API](https://status.openai.com) | OpenAI | — | major | resolved | 4 Dec 23:46 | 1 | AI | [OpenAI status](https://status.openai.com) |
-| 5 | [Intermittent errors starting and resuming Codex Cloud tasks](https://status.openai.com) | OpenAI | — | none | monitoring | 4 Dec 20:10 | 1 | AI | [OpenAI status](https://status.openai.com) |
+| 4 | [Elevated errors in ChatGPT conversations](https://status.openai.com) | OpenAI | — | minor | resolved | 5 Dec 23:08 | 1 | AI | [OpenAI status](https://status.openai.com) |
 
 </details>
 
 ### Mistral AI status · incidents (last 72 h)
 
-<sub>[status.mistral.ai](https://status.mistral.ai) · fetched 08:11 Europe/Berlin · Statuspage public API</sub>
-
-| # | Incident | Service | Components | Impact | Status | Started | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Elevated errors on Workflows API](https://status.mistral.ai/incidents/35a1e285-b1e8-4fff-ad8d-3cfc5ac21ad1) | Mistral AI | — | minor | resolved | 4 Dec 11:17 | 1 | AI | [Mistral AI status](https://status.mistral.ai) |
+_Nothing in this window today._ <sub>[status.mistral.ai](https://status.mistral.ai) · fetched 08:18 Europe/Berlin</sub>
 
 ### Cohere status · incidents (last 72 h)
 
-_Nothing in this window today._ <sub>[status.cohere.com](https://status.cohere.com) · fetched 08:11 Europe/Berlin</sub>
+_Nothing in this window today._ <sub>[status.cohere.com](https://status.cohere.com) · fetched 08:18 Europe/Berlin</sub>
 
 ### Perplexity status · incidents (last 72 h)
 
-<sub>[status.perplexity.com](https://status.perplexity.com) · fetched 08:11 Europe/Berlin · Statuspage public API</sub>
-
-| # | Incident | Service | Components | Impact | Status | Started | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Slack integrations unavailable](https://status.perplexity.com) | Perplexity | — | none | resolved | 4 Dec 18:10 | 1 | AI | [Perplexity status](https://status.perplexity.com) |
-| 2 | [Third-party Computer connectors unavailable](https://status.perplexity.com) | Perplexity | — | none | monitoring | 4 Dec 19:40 | 1 | AI | [Perplexity status](https://status.perplexity.com) |
+_Nothing in this window today._ <sub>[status.perplexity.com](https://status.perplexity.com) · fetched 08:18 Europe/Berlin</sub>
 
 ### ElevenLabs status · incidents (last 72 h)
 
-<sub>[status.elevenlabs.io](https://status.elevenlabs.io) · fetched 08:11 Europe/Berlin · Statuspage public API</sub>
-
-| # | Incident | Service | Components | Impact | Status | Started | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Studio Video Export Failures](https://status.elevenlabs.io) | ElevenLabs | — | major | resolved | 4 Dec 16:21 | 1 | AI media | [ElevenLabs status](https://status.elevenlabs.io) |
+_Nothing in this window today._ <sub>[status.elevenlabs.io](https://status.elevenlabs.io) · fetched 08:18 Europe/Berlin</sub>
 
 <a id="x"></a>
 
@@ -1540,7 +1532,7 @@ Post volume is the `tweet_count` X showed when the lists were captured. A dash m
 
 | # | Trend | Posts | List | Industry | Context |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Bitcoin](https://x.com/search?q=Bitcoin) | 209,923 | Germany | Crypto | — |
+| 1 | [Bitcoin](https://x.com/search?q=Bitcoin) | 170,279 | Germany | Crypto | — |
 
 <a id="maintainer"></a>
 
@@ -1548,7 +1540,7 @@ Post volume is the `tweet_count` X showed when the lists were captured. A dash m
 
 The maintainer's own projects. **This is not a ranking.** They show up in the tables above only when a source listed them on its own.
 
-- [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. (11,370 stars)
+- [mjmirza/app-store-compliance](https://github.com/mjmirza/app-store-compliance) — Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. (11,478 stars)
 - [mjmirza/hetzner-mcp](https://github.com/mjmirza/hetzner-mcp) — Enterprise-grade Model Context Protocol server for the full Hetzner platform. Cloud, Storage Box, and Robot dedicated servers. Cost-guarded, security-hardened, every endpoint live-tested. (24 stars)
 - [mjmirza/patterns](https://github.com/mjmirza/patterns) — Master level software patterns reference. 18 dimensions per entry, every claim cited and verified. (20 stars)
 
@@ -1559,6 +1551,7 @@ The maintainer's own projects. **This is not a ranking.** They show up in the ta
 <details>
 <summary>Every past day</summary>
 
+- [8 December 2026](archive/2026/12/2026-12-08.md)
 - [7 December 2026](archive/2026/12/2026-12-07.md)
 - [6 December 2026](archive/2026/12/2026-12-06.md)
 - [5 December 2026](archive/2026/12/2026-12-05.md)
@@ -1589,189 +1582,189 @@ The maintainer's own projects. **This is not a ranking.** They show up in the ta
 
 ## Sources
 
-Fetched 7 December 2026 at 08:11 Europe/Berlin (UTC+1). Every figure comes from the source in its row. A dash means the source gave no number. Nothing is estimated or invented.
+Fetched 8 December 2026 at 08:17 Europe/Berlin (UTC+1). Every figure comes from the source in its row. A dash means the source gave no number. Nothing is estimated or invented.
 
 | # | Source | Status | Items | Rank use | Fetched | How it is read |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [GitHub trending · today](https://github.com/trending?since=daily) | OK | 12 | ranked | 08:11 | 12 repos in the order GitHub shows them |
-| 2 | [GitHub trending · this week](https://github.com/trending?since=weekly) | OK | 15 | ranked | 08:11 | 15 repos in the order GitHub shows them |
-| 3 | [GitHub trending · Python](https://github.com/trending/python?since=daily) | OK | 10 | ranked | 08:11 | 10 repos in the order GitHub shows them |
-| 4 | [GitHub trending · TypeScript](https://github.com/trending/typescript?since=daily) | OK | 10 | ranked | 08:11 | 10 repos in the order GitHub shows them |
-| 5 | [GitHub trending · Rust](https://github.com/trending/rust?since=daily) | OK | 3 | ranked | 08:11 | 3 repos in the order GitHub shows them |
-| 6 | [GitHub trending · Go](https://github.com/trending/go?since=daily) | OK | 10 | ranked | 08:11 | 10 repos in the order GitHub shows them |
-| 7 | [GitHub · new repos gaining stars (created in the last 7 days)](https://docs.github.com/en/rest/search/search#search-repositories) | OK | 40 | ranked | 08:11 | GitHub search API, sorted by stars; 40 repos that state a licence and a description |
-| 8 | [Maintainer repos (not a ranking)](https://github.com/mjmirza) | OK | 3 | unranked | 08:11 | GitHub search API, repo: qualifiers |
-| 9 | [Hacker News · front page](https://news.ycombinator.com/) | OK | 20 | ranked | 08:11 | Algolia HN API, front_page tag, sorted by points |
-| 10 | [Hacker News · Show HN (last 24 h)](https://news.ycombinator.com/show) | OK | 10 | ranked | 08:11 | Algolia HN API, show_hn posts from the last 24 h, sorted by points |
-| 11 | [Hacker News · Ask HN (last 24 h)](https://news.ycombinator.com/ask) | OK | 8 | ranked | 08:11 | Algolia HN API, ask_hn posts from the last 24 h, sorted by comments |
-| 12 | [Hacker News · best of the week](https://news.ycombinator.com/best) | OK | 10 | ranked | 08:11 | Algolia HN API, stories from the last 7 days with 300+ points |
-| 13 | [Hugging Face · trending models](https://huggingface.co/models?sort=trending) | OK | 15 | ranked | 08:11 | Hub API sort=trendingScore; downloads are the Hub's last-30-days count |
-| 14 | [Hugging Face · trending Spaces](https://huggingface.co/spaces?sort=trending) | OK | 12 | ranked | 08:11 | Hub API sort=trendingScore |
-| 15 | [Hugging Face · trending datasets](https://huggingface.co/datasets?sort=trending) | OK | 12 | ranked | 08:11 | Hub API sort=trendingScore; downloads are the Hub's last-30-days count |
-| 16 | [Hugging Face · daily papers](https://huggingface.co/papers) | OK | 15 | ranked | 08:11 | daily_papers API, sorted by community upvotes |
-| 17 | [arXiv · newest by category](https://arxiv.org/) | OK | 45 | unranked | 08:11 | export API, newest submissions in cs.AI, cs.CL, cs.LG, cs.CV, cs.CR, cs.SE, cs.RO, q-bio.*, q-fin.* |
-| 18 | [MCP Registry · new and updated servers (24 h)](https://registry.modelcontextprotocol.io/) | OK | 12 | unranked | 08:11 | official registry API, 383 distinct servers published or updated in the last 24 h |
-| 19 | [Smithery · most-used MCP servers](https://smithery.ai/) | OK | 10 | ranked | 08:11 | public registry API, first 50 listed servers sorted by use count (20,731 servers listed); links open each server's… |
-| 20 | [OpenRouter · newest models](https://openrouter.ai/models) | OK | 10 | unranked | 08:11 | public models API (464 models listed), newest first; prices in USD per 1M tokens |
-| 21 | [OpenAI News](https://openai.com/news/rss.xml) | OK | 4 | unranked | 08:11 | feed, items from the last 168 h (15 found) |
-| 22 | [Google AI blog](https://blog.google/technology/ai/rss/) | OK | 4 | unranked | 08:11 | feed, items from the last 168 h (5 found) |
-| 23 | [Google DeepMind blog](https://deepmind.google/blog/rss.xml) | OK | 2 | unranked | 08:11 | feed, items from the last 168 h (2 found) |
-| 24 | [Hugging Face blog](https://huggingface.co/blog/feed.xml) | OK | 4 | unranked | 08:11 | feed, items from the last 168 h (11 found) |
-| 25 | [npm · top packages for MCP, AI agents and LLMs](https://www.npmjs.com/) | OK | 20 | ranked | 08:11 | registry search API, keywords mcp, ai-agent and llm; weekly downloads as npm reports them |
-| 26 | [PyPI · latest releases of key AI and Python packages](https://pypi.org/) | OK | 14 | unranked | 08:11 | PyPI JSON API for versions; weekly downloads from pypistats.org |
-| 27 | [crates.io · most downloaded recently](https://crates.io/) | OK | 24 | unranked | 08:11 | summary API; 'recent downloads' is crates.io's 90-day count |
-| 28 | [jsDelivr · top npm packages by CDN hits this week](https://www.jsdelivr.com/statistics) | OK | 15 | ranked | 08:11 | public data API, period=week; change is against the previous week |
-| 29 | [Docker Hub · official images updated in the last 48 h](https://hub.docker.com/search?badges=official) | OK | 12 | unranked | 08:11 | Hub API, library namespace ordered by last update, sorted by total pulls |
-| 30 | [GitHub releases · major projects (last 72 h)](https://github.com/) | OK | 17 | unranked | 08:11 | public releases.atom feeds of 28 projects |
-| 31 | [CISA KEV · known exploited vulnerabilities (last 14 days)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | OK | 20 | unranked | 08:11 | catalog version 2026.12.04, 1,814 entries in total; 24 added in the last 14 days, newest 20 listed |
-| 32 | [NVD · critical CVEs published in the last 48 h](https://nvd.nist.gov/vuln/search) | OK | 15 | unranked | 08:11 | CVE API 2.0, 22 CVEs with a CVSS v3 severity of CRITICAL published in the window |
-| 33 | [ENISA EUVD · latest vulnerabilities](https://euvd.enisa.europa.eu/) | OK | 8 | unranked | 08:11 | EU Vulnerability Database public API, sorted by base score |
-| 34 | [GitHub status · incidents (last 72 h)](https://www.githubstatus.com) | OK | 0 | unranked | 08:11 | Statuspage public API |
-| 35 | [Cloudflare status · incidents (last 72 h)](https://www.cloudflarestatus.com) | OK | 9 | unranked | 08:11 | Statuspage public API |
-| 36 | [Dev.to · top today](https://dev.to/top/day) | OK | 10 | ranked | 08:11 | Forem API top=1 |
-| 37 | [Dev.to · top this week](https://dev.to/top/week) | OK | 10 | ranked | 08:11 | Forem API top=7 |
-| 38 | [Lobsters · hottest](https://lobste.rs/) | OK | 15 | ranked | 08:11 | official hottest.json |
-| 39 | [Stack Overflow · hot questions](https://stackoverflow.com/questions?tab=Hot) | Skipped | 0 | ranked | 08:11 | HTTP 400 |
-| 40 | [Product Hunt · newest featured](https://www.producthunt.com/) | OK | 15 | unranked | 08:11 | public Atom feed (the feed carries no vote counts) |
-| 41 | [Techmeme](https://www.techmeme.com/feed.xml) | OK | 6 | unranked | 08:11 | feed, items from the last 36 h (15 found) |
-| 42 | [The Verge](https://www.theverge.com/rss/index.xml) | OK | 6 | unranked | 08:11 | feed, items from the last 36 h (10 found) |
-| 43 | [TechCrunch](https://techcrunch.com/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 36 h (7 found) |
-| 44 | [Ars Technica](https://feeds.arstechnica.com/arstechnica/technology-lab) | OK | 0 | unranked | 08:11 | feed, items from the last 36 h (0 found) |
-| 45 | [LWN.net](https://lwn.net/headlines/rss) | OK | 2 | unranked | 08:11 | feed, items from the last 36 h (2 found) |
-| 46 | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) | OK | 2 | unranked | 08:11 | feed, items from the last 36 h (2 found) |
-| 47 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 36 h (7 found) |
-| 48 | [GitHub Changelog](https://github.blog/changelog/feed/) | OK | 0 | unranked | 08:11 | feed, items from the last 36 h (0 found) |
-| 49 | [Simon Willison](https://simonwillison.net/atom/everything/) | OK | 4 | unranked | 08:11 | feed, items from the last 36 h (4 found) |
-| 50 | [Google Trends · daily searches (US and DE)](https://trends.google.com/trending) | OK | 20 | ranked | 08:11 | Trending now RSS; search volume is Google's approximate bucket |
-| 51 | [Wikipedia · most read yesterday (English)](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) | OK | 15 | ranked | 08:11 | Wikimedia pageviews API, 6 December 2026 (UTC day), main page and special pages left out |
-| 52 | [Mastodon · trending hashtags (mastodon.social)](https://mastodon.social/explore/tags) | OK | 15 | ranked | 08:11 | instance trends API; uses and accounts summed over the last two days |
-| 53 | [Mastodon · most shared links (mastodon.social)](https://mastodon.social/explore/links) | OK | 12 | ranked | 08:11 | instance trends API; shares summed over the last two days |
-| 54 | [Bluesky · trending topics](https://bsky.app/) | OK | 15 | ranked | 08:11 | public AppView API getTrendingTopics |
-| 55 | [Finextra](https://www.finextra.com/rss/headlines.aspx) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (37 found) |
-| 56 | [PYMNTS](https://www.pymnts.com/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (10 found) |
-| 57 | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (25 found) |
-| 58 | [Decrypt](https://decrypt.co/feed) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (37 found) |
-| 59 | [STAT News](https://www.statnews.com/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (20 found) |
-| 60 | [The Robot Report](https://www.therobotreport.com/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (15 found) |
-| 61 | [IEEE Spectrum Robotics](https://spectrum.ieee.org/feeds/topic/robotics.rss) | OK | 1 | unranked | 08:11 | feed, items from the last 168 h (1 found) |
-| 62 | [IEEE Spectrum Semiconductors](https://spectrum.ieee.org/feeds/topic/semiconductors.rss) | OK | 2 | unranked | 08:11 | feed, items from the last 168 h (2 found) |
-| 63 | [EE Times](https://www.eetimes.com/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (10 found) |
-| 64 | [SemiWiki](https://semiwiki.com/feed/) | OK | 5 | unranked | 08:11 | feed, items from the last 168 h (5 found) |
-| 65 | [Canary Media](https://www.canarymedia.com/rss.rss) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (16 found) |
-| 66 | [Electrek](https://electrek.co/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (71 found) |
-| 67 | [CleanTechnica](https://cleantechnica.com/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (45 found) |
-| 68 | [EIA Today in Energy](https://www.eia.gov/rss/todayinenergy.xml) | OK | 4 | unranked | 08:11 | feed, items from the last 168 h (4 found) |
-| 69 | [Modern Retail](https://www.modernretail.co/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (10 found) |
-| 70 | [Retail Dive](https://www.retaildive.com/feeds/news/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (10 found) |
-| 71 | [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) | OK | 3 | unranked | 08:11 | feed, items from the last 168 h (3 found) |
-| 72 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (37 found) |
-| 73 | [Game Developer](https://www.gamedeveloper.com/rss.xml) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (15 found) |
-| 74 | [UploadVR](https://www.uploadvr.com/rss/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (18 found) |
-| 75 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (7 found) |
-| 76 | [EdSurge](https://www.edsurge.com/articles_rss) | OK | 5 | unranked | 08:11 | feed, items from the last 168 h (5 found) |
-| 77 | [Class Central](https://www.classcentral.com/report/feed/) | OK | 3 | unranked | 08:11 | feed, items from the last 168 h (3 found) |
-| 78 | [Nieman Lab](https://www.niemanlab.org/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (28 found) |
-| 79 | [Tubefilter](https://www.tubefilter.com/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (12 found) |
-| 80 | [SpaceNews](https://spacenews.com/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (8 found) |
-| 81 | [NASA news releases](https://www.nasa.gov/news-release/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (10 found) |
-| 82 | [TechCrunch Transportation](https://techcrunch.com/category/transportation/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (7 found) |
-| 83 | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (10 found) |
-| 84 | [European Commission press corner](https://ec.europa.eu/commission/presscorner/api/rss?language=en) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (10 found) |
-| 85 | [9to5Mac](https://9to5mac.com/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (100 found) |
-| 86 | [Android Police](https://www.androidpolice.com/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (9 found) |
-| 87 | [Tech.eu](https://tech.eu/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (20 found) |
-| 88 | [Sifted](https://sifted.eu/feed) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (24 found) |
-| 89 | [GitHub · young repos tagged robotics](https://github.com/topics/robotics) | OK | 10 | ranked | 08:11 | GitHub search API: topic:robotics, created in the last 90 days, 50+ stars, licence and description stated |
-| 90 | [GitHub · young repos tagged bioinformatics](https://github.com/topics/bioinformatics) | OK | 10 | ranked | 08:11 | GitHub search API: topic:bioinformatics, created in the last 90 days, 50+ stars, licence and description stated |
-| 91 | [GitHub · young repos tagged fintech](https://github.com/topics/fintech) | OK | 7 | ranked | 08:11 | GitHub search API: topic:fintech, created in the last 90 days, 50+ stars, licence and description stated |
-| 92 | [CoinGecko · trending coins (searches, 24 h)](https://www.coingecko.com/en/highlights/trending-crypto) | OK | 15 | ranked | 08:11 | public API search/trending (ranked by CoinGecko search activity) |
-| 93 | [CoinGecko · top 15 by market cap](https://www.coingecko.com/) | OK | 15 | unranked | 08:11 | public API coins/markets, USD |
-| 94 | [bioRxiv and medRxiv · newest preprints](https://www.biorxiv.org/) | OK | 16 | unranked | 08:11 | public details API, first preprints posted 2026-12-05 to 2026-12-06 |
-| 95 | [Launch Library 2 · next orbital launches](https://thespacedevs.com/llapi) | OK | 10 | unranked | 08:11 | Launch Library 2 public API (The Space Devs), next 10 launches |
-| 96 | [Google · Gemini blog](https://blog.google/products/gemini/rss/) | OK | 5 | unranked | 08:11 | feed, items from the last 336 h (12 found) |
-| 97 | [Microsoft Source · AI](https://news.microsoft.com/source/topics/ai/feed/) | OK | 2 | unranked | 08:11 | feed, items from the last 336 h (2 found) |
-| 98 | [NVIDIA blog](https://blogs.nvidia.com/feed/) | OK | 5 | unranked | 08:11 | feed, items from the last 336 h (18 found) |
-| 99 | [AWS Machine Learning blog](https://aws.amazon.com/blogs/machine-learning/feed/) | Skipped | 0 | unranked | 08:11 | IncompleteRead: IncompleteRead(580344 bytes read) |
-| 100 | [Apple Machine Learning Research](https://machinelearning.apple.com/rss.xml) | Skipped | 0 | unranked | 08:11 | RemoteDisconnected: Remote end closed connection without response |
-| 101 | [ElevenLabs blog](https://elevenlabs.io/blog/rss.xml) | OK | 5 | unranked | 08:11 | feed, items from the last 336 h (25 found) |
-| 102 | [Anthropic · newsroom (public sitemap)](https://www.anthropic.com/news) | OK | 8 | unranked | 08:11 | public sitemap.xml, news pages changed in the last 14 days; titles and summaries from each page's own meta tags (8 of… |
-| 103 | [Google News · Anthropic](https://news.google.com/search?q=%22Anthropic%22+OR+%22Claude+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 38 of 40 headlines name the subject |
-| 104 | [Google News · OpenAI](https://news.google.com/search?q=%22OpenAI%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 39 of 40 headlines name the subject |
-| 105 | [Google News · Google DeepMind & Gemini](https://news.google.com/search?q=%22Google+DeepMind%22+OR+%22Gemini%22+Google+AI&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 40 of 40 headlines name the subject |
-| 106 | [Google News · Meta AI](https://news.google.com/search?q=%22Meta+AI%22+OR+%22Meta+Superintelligence%22+OR+%22Llama%22+Meta&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 38 of 40 headlines name the subject |
-| 107 | [Google News · Microsoft AI](https://news.google.com/search?q=%22Microsoft+AI%22+OR+%22Microsoft+Copilot%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 31 of 40 headlines name the subject |
-| 108 | [Google News · xAI](https://news.google.com/search?q=%22xAI%22+Musk+AI&hl=en-US&gl=US&ceid=US%3Aen) | OK | 7 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 7 of 13 headlines name the subject |
-| 109 | [Google News · Mistral AI](https://news.google.com/search?q=%22Mistral+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 6 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 6 of 22 headlines name the subject |
-| 110 | [Google News · Cohere](https://news.google.com/search?q=%22Cohere%22+AI&hl=en-US&gl=US&ceid=US%3Aen) | OK | 0 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 0 of 6 headlines name the subject |
-| 111 | [Google News · NVIDIA](https://news.google.com/search?q=Nvidia+AI&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 29 of 40 headlines name the subject |
-| 112 | [Google News · Amazon & AWS](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 39 of 40 headlines name the subject |
-| 113 | [Google News · Apple](https://news.google.com/search?q=%22Apple+Intelligence%22+OR+%22Apple+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 26 of 40 headlines name the subject |
-| 114 | [Google News · DeepSeek](https://news.google.com/search?q=DeepSeek&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 15 of 40 headlines name the subject |
-| 115 | [Google News · Qwen & Alibaba](https://news.google.com/search?q=Qwen+OR+%22Alibaba%22+AI+model&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 24 of 40 headlines name the subject |
-| 116 | [Google News · Moonshot AI (Kimi)](https://news.google.com/search?q=%22Moonshot+AI%22+OR+Kimi+AI&hl=en-US&gl=US&ceid=US%3Aen) | OK | 2 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 2 of 40 headlines name the subject |
-| 117 | [Google News · Zhipu (Z.ai, GLM)](https://news.google.com/search?q=Zhipu+OR+%22Z.ai%22+GLM&hl=en-US&gl=US&ceid=US%3Aen) | OK | 2 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 2 of 9 headlines name the subject |
-| 118 | [Google News · Perplexity](https://news.google.com/search?q=%22Perplexity+AI%22+OR+%22Perplexity%22+Comet&hl=en-US&gl=US&ceid=US%3Aen) | OK | 2 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 2 of 7 headlines name the subject |
-| 119 | [Google News · Hugging Face](https://news.google.com/search?q=%22Hugging+Face%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 12 of 40 headlines name the subject |
-| 120 | [Google News · Stability AI](https://news.google.com/search?q=%22Stability+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 0 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only); 0 of 8 headlines name the subject |
-| 121 | [Anthropic status · incidents (last 72 h)](https://status.anthropic.com) | OK | 0 | unranked | 08:11 | Statuspage public API |
-| 122 | [OpenAI status · incidents (last 72 h)](https://status.openai.com) | OK | 5 | unranked | 08:11 | Statuspage public API |
-| 123 | [Mistral AI status · incidents (last 72 h)](https://status.mistral.ai) | OK | 1 | unranked | 08:11 | Statuspage public API |
-| 124 | [Cohere status · incidents (last 72 h)](https://status.cohere.com) | OK | 0 | unranked | 08:11 | Statuspage public API |
-| 125 | [Perplexity status · incidents (last 72 h)](https://status.perplexity.com) | OK | 2 | unranked | 08:11 | Statuspage public API |
-| 126 | [ElevenLabs status · incidents (last 72 h)](https://status.elevenlabs.io) | OK | 1 | unranked | 08:11 | Statuspage public API |
-| 127 | [GitHub releases · AI lab SDKs and tools (last 14 days)](https://github.com/) | OK | 20 | unranked | 08:11 | public releases.atom feeds of 16 lab repositories, up to 2 releases each |
-| 128 | [OpenRouter · models added by the big labs (last 60 days)](https://openrouter.ai/models) | OK | 26 | unranked | 08:11 | public models API, models whose id starts with a tracked lab, newest first |
-| 129 | [Hugging Face · newest open-weight models from the big labs (last 30 days)](https://huggingface.co/models?sort=created) | OK | 26 | unranked | 08:11 | Hub API, newest models of 16 lab organisations |
-| 130 | [LMArena · text leaderboard](https://lmarena.ai/leaderboard/text) | OK | 15 | unranked | 08:11 | LMArena leaderboard dataset on Hugging Face (CC BY 4.0), 'text' overall, published 2026-11-22 |
-| 131 | [LMArena · text-to-image leaderboard](https://lmarena.ai/leaderboard/text-to-image) | OK | 10 | unranked | 08:11 | LMArena leaderboard dataset on Hugging Face (CC BY 4.0), 'text_to_image' overall, published 2026-11-29 |
-| 132 | [LMArena · text-to-video leaderboard](https://lmarena.ai/leaderboard/text-to-video) | OK | 10 | unranked | 08:11 | LMArena leaderboard dataset on Hugging Face (CC BY 4.0), 'text_to_video' overall, published 2026-11-30 |
-| 133 | [Google News · AI media (Sora, Veo, Runway)](https://news.google.com/search?q=Sora+OpenAI+video+OR+%22Google+Veo%22+OR+%22Runway%22+AI+video&hl=en-US&gl=US&ceid=US%3Aen) | OK | 1 | unranked | 08:11 | Google News RSS search, last 72 h, newest first (headline and outlet only); 1 of 7 headlines name the subject |
-| 134 | [Google News · AI media (Luma, Pika, Kling)](https://news.google.com/search?q=%22Luma+AI%22+OR+%22Pika%22+AI+video+OR+%22Kling%22+AI&hl=en-US&gl=US&ceid=US%3Aen) | OK | 2 | unranked | 08:11 | Google News RSS search, last 72 h, newest first (headline and outlet only); 2 of 3 headlines name the subject |
-| 135 | [Google News · AI media (Hailuo, Higgsfield, Midjourney)](https://news.google.com/search?q=Hailuo+OR+MiniMax+video+OR+Higgsfield+OR+Midjourney&hl=en-US&gl=US&ceid=US%3Aen) | OK | 10 | unranked | 08:11 | Google News RSS search, last 72 h, newest first (headline and outlet only); 34 of 40 headlines name the subject |
-| 136 | [Google News · AI media (FLUX, ElevenLabs, Suno)](https://news.google.com/search?q=%22Black+Forest+Labs%22+OR+FLUX+image+model+OR+ElevenLabs+OR+Suno&hl=en-US&gl=US&ceid=US%3Aen) | OK | 7 | unranked | 08:11 | Google News RSS search, last 72 h, newest first (headline and outlet only); 7 of 24 headlines name the subject |
-| 137 | [Google News · AI media (Udio, HeyGen, Synthesia)](https://news.google.com/search?q=Udio+OR+HeyGen+OR+Synthesia+OR+%22Nano+Banana%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 6 | unranked | 08:11 | Google News RSS search, last 72 h, newest first (headline and outlet only); 6 of 29 headlines name the subject |
-| 138 | [Hugging Face · trending video, image and audio models](https://huggingface.co/models?sort=trending) | OK | 30 | unranked | 08:11 | Hub API sort=trendingScore, top 6 for each of text-to-video, image-to-video, text-to-image, text-to-speech… |
-| 139 | [The Decoder](https://the-decoder.com/feed/) | Skipped | 0 | unranked | 08:11 | network error ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)) |
-| 140 | [TechCrunch · AI](https://techcrunch.com/category/artificial-intelligence/feed/) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (20 found) |
-| 141 | [MIT Technology Review · AI](https://www.technologyreview.com/topic/artificial-intelligence/feed) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (10 found) |
-| 142 | [Import AI](https://importai.substack.com/feed) | OK | 1 | unranked | 08:11 | feed, items from the last 168 h (1 found) |
-| 143 | [Latent Space](https://www.latent.space/feed) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (14 found) |
-| 144 | [Ben's Bites](https://www.bensbites.com/feed) | OK | 1 | unranked | 08:11 | feed, items from the last 168 h (1 found) |
-| 145 | [Last Week in AI](https://lastweekin.ai/feed) | OK | 1 | unranked | 08:11 | feed, items from the last 168 h (1 found) |
-| 146 | [TLDR AI](https://tldr.tech/api/rss/ai) | OK | 4 | unranked | 08:11 | feed, items from the last 168 h (4 found) |
-| 147 | [The Rundown AI](https://www.therundown.ai/feed) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (9 found) |
-| 148 | [Interconnects](https://www.interconnects.ai/feed) | OK | 2 | unranked | 08:11 | feed, items from the last 168 h (2 found) |
-| 149 | [CNBC · top news](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114) | OK | 8 | unranked | 08:11 | feed, items from the last 36 h (22 found) |
-| 150 | [CNBC · markets](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258) | OK | 2 | unranked | 08:11 | feed, items from the last 36 h (2 found) |
-| 151 | [CNBC · technology](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910) | OK | 8 | unranked | 08:11 | feed, items from the last 36 h (9 found) |
-| 152 | [MarketWatch · top stories](https://feeds.content.dowjones.io/public/rss/mw_topstories) | OK | 8 | unranked | 08:11 | feed, items from the last 36 h (10 found) |
-| 153 | [Bloomberg · markets](https://feeds.bloomberg.com/markets/news.rss) | OK | 8 | unranked | 08:11 | feed, items from the last 36 h (20 found) |
-| 154 | [Bloomberg · technology](https://feeds.bloomberg.com/technology/news.rss) | OK | 8 | unranked | 08:11 | feed, items from the last 36 h (20 found) |
-| 155 | [Bloomberg · economics](https://feeds.bloomberg.com/economics/news.rss) | OK | 7 | unranked | 08:11 | feed, items from the last 36 h (7 found) |
-| 156 | [Financial Times · home](https://www.ft.com/rss/home) | OK | 8 | unranked | 08:11 | feed, items from the last 36 h (9 found) |
-| 157 | [Financial Times · technology](https://www.ft.com/technology?format=rss) | OK | 8 | unranked | 08:11 | feed, items from the last 36 h (16 found) |
-| 158 | [New York Times · business](https://rss.nytimes.com/services/xml/rss/nyt/Business.xml) | OK | 8 | unranked | 08:11 | feed, items from the last 36 h (15 found) |
-| 159 | [New York Times · technology](https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml) | OK | 2 | unranked | 08:11 | feed, items from the last 36 h (2 found) |
-| 160 | [BBC · business](https://feeds.bbci.co.uk/news/business/rss.xml) | OK | 8 | unranked | 08:11 | feed, items from the last 36 h (15 found) |
-| 161 | [The Guardian · business](https://www.theguardian.com/uk/business/rss) | OK | 8 | unranked | 08:11 | feed, items from the last 36 h (19 found) |
-| 162 | [The Economist · finance and economics](https://www.economist.com/finance-and-economics/rss.xml) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (8 found) |
-| 163 | [The Information](https://www.theinformation.com/feed) | OK | 8 | unranked | 08:11 | feed, items from the last 72 h (19 found) |
-| 164 | [Crunchbase News](https://news.crunchbase.com/feed/) | OK | 3 | unranked | 08:11 | feed, items from the last 72 h (3 found) |
-| 165 | [TechCrunch · venture](https://techcrunch.com/category/venture/feed/) | OK | 1 | unranked | 08:11 | feed, items from the last 72 h (1 found) |
-| 166 | [European Central Bank · press](https://www.ecb.europa.eu/rss/press.html) | OK | 6 | unranked | 08:11 | feed, items from the last 168 h (10 found) |
-| 167 | [Federal Reserve · press releases](https://www.federalreserve.gov/feeds/press_all.xml) | Skipped | 0 | unranked | 08:11 | HTTP 404 |
-| 168 | [Google News · funding rounds and acquisitions](https://news.google.com/search?q=startup+raises+funding+round+OR+tech+acquisition+acquires&hl=en-US&gl=US&ceid=US%3Aen) | OK | 10 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only) |
-| 169 | [Google News · IPOs and layoffs](https://news.google.com/search?q=tech+IPO+shares+debut+OR+tech+layoffs+job+cuts&hl=en-US&gl=US&ceid=US%3Aen) | OK | 10 | unranked | 08:11 | Google News RSS search, last 48 h, newest first (headline and outlet only) |
-| 170 | [FRED · US markets and rates (St. Louis Fed)](https://fred.stlouisfed.org/) | OK | 6 | unranked | 08:11 | fredgraph.csv, last two published observations (FRED publishes with a delay of one or more days) |
-| 171 | [ECB · euro reference rate (USD)](https://data.ecb.europa.eu/data/datasets/EXR) | OK | 1 | unranked | 08:11 | ECB Data Portal API, daily euro foreign exchange reference rate |
-| 172 | [GitHub trending · this month](https://github.com/trending?since=monthly) | OK | 17 | ranked | 08:11 | 17 repos in the order GitHub shows them |
-| 173 | [GitHub · most-starred repos created in the last 30 days](https://docs.github.com/en/rest/search/search#search-repositories) | OK | 25 | ranked | 08:11 | GitHub search API, created since 2026-11-07, sorted by stars; 25 repos that state a licence and a description |
-| 174 | [GitHub · most-starred repos created in the last 365 days](https://docs.github.com/en/rest/search/search#search-repositories) | OK | 25 | ranked | 08:11 | GitHub search API, created since 2025-12-07, sorted by stars; 25 repos that state a licence and a description |
-| 175 | [Hacker News · best of the last 30 days](https://news.ycombinator.com/best) | OK | 20 | ranked | 08:11 | Algolia HN API, stories from the last 30 days with 500+ points, sorted by points |
-| 176 | [Hacker News · best of the last 365 days](https://news.ycombinator.com/best) | OK | 20 | ranked | 08:11 | Algolia HN API, stories from the last 365 days with 1,500+ points, sorted by points |
-| 177 | [Dev.to · top this month](https://dev.to/top/month) | OK | 15 | ranked | 08:11 | Forem API top=30 |
-| 178 | [Dev.to · top this year](https://dev.to/top/year) | OK | 15 | ranked | 08:11 | Forem API top=365 |
-| 179 | [Hugging Face · papers of the week](https://huggingface.co/papers) | OK | 20 | ranked | 08:11 | daily_papers API week=2026-W50, sorted by community upvotes |
-| 180 | [Hugging Face · papers of the month](https://huggingface.co/papers) | OK | 20 | ranked | 08:11 | daily_papers API month=2026-12, sorted by community upvotes |
+| 1 | [GitHub trending · today](https://github.com/trending?since=daily) | OK | 16 | ranked | 08:17 | 16 repos in the order GitHub shows them |
+| 2 | [GitHub trending · this week](https://github.com/trending?since=weekly) | OK | 14 | ranked | 08:17 | 14 repos in the order GitHub shows them |
+| 3 | [GitHub trending · Python](https://github.com/trending/python?since=daily) | OK | 10 | ranked | 08:17 | 10 repos in the order GitHub shows them |
+| 4 | [GitHub trending · TypeScript](https://github.com/trending/typescript?since=daily) | OK | 10 | ranked | 08:17 | 10 repos in the order GitHub shows them |
+| 5 | [GitHub trending · Rust](https://github.com/trending/rust?since=daily) | OK | 8 | ranked | 08:17 | 8 repos in the order GitHub shows them |
+| 6 | [GitHub trending · Go](https://github.com/trending/go?since=daily) | OK | 10 | ranked | 08:17 | 10 repos in the order GitHub shows them |
+| 7 | [GitHub · new repos gaining stars (created in the last 7 days)](https://docs.github.com/en/rest/search/search#search-repositories) | OK | 40 | ranked | 08:17 | GitHub search API, sorted by stars; 40 repos that state a licence and a description |
+| 8 | [Maintainer repos (not a ranking)](https://github.com/mjmirza) | OK | 3 | unranked | 08:17 | GitHub search API, repo: qualifiers |
+| 9 | [Hacker News · front page](https://news.ycombinator.com/) | OK | 20 | ranked | 08:17 | Algolia HN API, front_page tag, sorted by points |
+| 10 | [Hacker News · Show HN (last 24 h)](https://news.ycombinator.com/show) | OK | 10 | ranked | 08:17 | Algolia HN API, show_hn posts from the last 24 h, sorted by points |
+| 11 | [Hacker News · Ask HN (last 24 h)](https://news.ycombinator.com/ask) | OK | 8 | ranked | 08:17 | Algolia HN API, ask_hn posts from the last 24 h, sorted by comments |
+| 12 | [Hacker News · best of the week](https://news.ycombinator.com/best) | OK | 10 | ranked | 08:17 | Algolia HN API, stories from the last 7 days with 300+ points |
+| 13 | [Hugging Face · trending models](https://huggingface.co/models?sort=trending) | OK | 15 | ranked | 08:17 | Hub API sort=trendingScore; downloads are the Hub's last-30-days count |
+| 14 | [Hugging Face · trending Spaces](https://huggingface.co/spaces?sort=trending) | OK | 12 | ranked | 08:17 | Hub API sort=trendingScore |
+| 15 | [Hugging Face · trending datasets](https://huggingface.co/datasets?sort=trending) | OK | 12 | ranked | 08:17 | Hub API sort=trendingScore; downloads are the Hub's last-30-days count |
+| 16 | [Hugging Face · daily papers](https://huggingface.co/papers) | OK | 15 | ranked | 08:17 | daily_papers API, sorted by community upvotes |
+| 17 | [arXiv · newest by category](https://arxiv.org/) | OK | 45 | unranked | 08:18 | export API, newest submissions in cs.AI, cs.CL, cs.LG, cs.CV, cs.CR, cs.SE, cs.RO, q-bio.*, q-fin.* |
+| 18 | [MCP Registry · new and updated servers (24 h)](https://registry.modelcontextprotocol.io/) | OK | 12 | unranked | 08:17 | official registry API, 387 distinct servers published or updated in the last 24 h |
+| 19 | [Smithery · most-used MCP servers](https://smithery.ai/) | OK | 10 | ranked | 08:17 | public registry API, first 50 listed servers sorted by use count (20,732 servers listed); links open each server's… |
+| 20 | [OpenRouter · newest models](https://openrouter.ai/models) | OK | 10 | unranked | 08:17 | public models API (471 models listed), newest first; prices in USD per 1M tokens |
+| 21 | [OpenAI News](https://openai.com/news/rss.xml) | OK | 4 | unranked | 08:17 | feed, items from the last 168 h (14 found) |
+| 22 | [Google AI blog](https://blog.google/technology/ai/rss/) | OK | 4 | unranked | 08:17 | feed, items from the last 168 h (4 found) |
+| 23 | [Google DeepMind blog](https://deepmind.google/blog/rss.xml) | OK | 2 | unranked | 08:17 | feed, items from the last 168 h (2 found) |
+| 24 | [Hugging Face blog](https://huggingface.co/blog/feed.xml) | OK | 4 | unranked | 08:17 | feed, items from the last 168 h (8 found) |
+| 25 | [npm · top packages for MCP, AI agents and LLMs](https://www.npmjs.com/) | OK | 20 | ranked | 08:17 | registry search API, keywords mcp, ai-agent and llm; weekly downloads as npm reports them |
+| 26 | [PyPI · latest releases of key AI and Python packages](https://pypi.org/) | OK | 14 | unranked | 08:18 | PyPI JSON API for versions; weekly downloads from pypistats.org |
+| 27 | [crates.io · most downloaded recently](https://crates.io/) | OK | 24 | unranked | 08:17 | summary API; 'recent downloads' is crates.io's 90-day count |
+| 28 | [jsDelivr · top npm packages by CDN hits this week](https://www.jsdelivr.com/statistics) | OK | 15 | ranked | 08:17 | public data API, period=week; change is against the previous week |
+| 29 | [Docker Hub · official images updated in the last 48 h](https://hub.docker.com/search?badges=official) | OK | 12 | unranked | 08:17 | Hub API, library namespace ordered by last update, sorted by total pulls |
+| 30 | [GitHub releases · major projects (last 72 h)](https://github.com/) | OK | 20 | unranked | 08:18 | public releases.atom feeds of 28 projects |
+| 31 | [CISA KEV · known exploited vulnerabilities (last 14 days)](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | OK | 20 | unranked | 08:17 | catalog version 2026.12.07, 1,815 entries in total; 23 added in the last 14 days, newest 20 listed |
+| 32 | [NVD · critical CVEs published in the last 48 h](https://nvd.nist.gov/vuln/search) | OK | 15 | unranked | 08:17 | CVE API 2.0, 20 CVEs with a CVSS v3 severity of CRITICAL published in the window |
+| 33 | [ENISA EUVD · latest vulnerabilities](https://euvd.enisa.europa.eu/) | OK | 8 | unranked | 08:17 | EU Vulnerability Database public API, sorted by base score |
+| 34 | [GitHub status · incidents (last 72 h)](https://www.githubstatus.com) | OK | 1 | unranked | 08:17 | Statuspage public API |
+| 35 | [Cloudflare status · incidents (last 72 h)](https://www.cloudflarestatus.com) | OK | 7 | unranked | 08:17 | Statuspage public API |
+| 36 | [Dev.to · top today](https://dev.to/top/day) | OK | 10 | ranked | 08:17 | Forem API top=1 |
+| 37 | [Dev.to · top this week](https://dev.to/top/week) | OK | 10 | ranked | 08:17 | Forem API top=7 |
+| 38 | [Lobsters · hottest](https://lobste.rs/) | OK | 15 | ranked | 08:17 | official hottest.json |
+| 39 | [Stack Overflow · hot questions](https://stackoverflow.com/questions?tab=Hot) | Skipped | 0 | ranked | 08:17 | HTTP 400 |
+| 40 | [Product Hunt · newest featured](https://www.producthunt.com/) | OK | 15 | unranked | 08:17 | public Atom feed (the feed carries no vote counts) |
+| 41 | [Techmeme](https://www.techmeme.com/feed.xml) | OK | 6 | unranked | 08:17 | feed, items from the last 36 h (15 found) |
+| 42 | [The Verge](https://www.theverge.com/rss/index.xml) | OK | 6 | unranked | 08:17 | feed, items from the last 36 h (10 found) |
+| 43 | [TechCrunch](https://techcrunch.com/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 36 h (20 found) |
+| 44 | [Ars Technica](https://feeds.arstechnica.com/arstechnica/technology-lab) | OK | 0 | unranked | 08:17 | feed, items from the last 36 h (0 found) |
+| 45 | [LWN.net](https://lwn.net/headlines/rss) | OK | 3 | unranked | 08:17 | feed, items from the last 36 h (3 found) |
+| 46 | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) | OK | 6 | unranked | 08:17 | feed, items from the last 36 h (8 found) |
+| 47 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 36 h (13 found) |
+| 48 | [GitHub Changelog](https://github.blog/changelog/feed/) | OK | 0 | unranked | 08:17 | feed, items from the last 36 h (0 found) |
+| 49 | [Simon Willison](https://simonwillison.net/atom/everything/) | OK | 5 | unranked | 08:17 | feed, items from the last 36 h (5 found) |
+| 50 | [Google Trends · daily searches (US and DE)](https://trends.google.com/trending) | OK | 20 | ranked | 08:17 | Trending now RSS; search volume is Google's approximate bucket |
+| 51 | [Wikipedia · most read yesterday (English)](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) | OK | 15 | ranked | 08:17 | Wikimedia pageviews API, 7 December 2026 (UTC day), main page and special pages left out |
+| 52 | [Mastodon · trending hashtags (mastodon.social)](https://mastodon.social/explore/tags) | OK | 15 | ranked | 08:17 | instance trends API; uses and accounts summed over the last two days |
+| 53 | [Mastodon · most shared links (mastodon.social)](https://mastodon.social/explore/links) | OK | 12 | ranked | 08:17 | instance trends API; shares summed over the last two days |
+| 54 | [Bluesky · trending topics](https://bsky.app/) | OK | 15 | ranked | 08:17 | public AppView API getTrendingTopics |
+| 55 | [Finextra](https://www.finextra.com/rss/headlines.aspx) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (37 found) |
+| 56 | [PYMNTS](https://www.pymnts.com/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (10 found) |
+| 57 | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) | Skipped | 0 | unranked | 08:17 | HTTP 429 (rate limited) |
+| 58 | [Decrypt](https://decrypt.co/feed) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (36 found) |
+| 59 | [STAT News](https://www.statnews.com/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (20 found) |
+| 60 | [The Robot Report](https://www.therobotreport.com/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (12 found) |
+| 61 | [IEEE Spectrum Robotics](https://spectrum.ieee.org/feeds/topic/robotics.rss) | OK | 2 | unranked | 08:17 | feed, items from the last 168 h (2 found) |
+| 62 | [IEEE Spectrum Semiconductors](https://spectrum.ieee.org/feeds/topic/semiconductors.rss) | OK | 2 | unranked | 08:17 | feed, items from the last 168 h (2 found) |
+| 63 | [EE Times](https://www.eetimes.com/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (10 found) |
+| 64 | [SemiWiki](https://semiwiki.com/feed/) | OK | 5 | unranked | 08:17 | feed, items from the last 168 h (5 found) |
+| 65 | [Canary Media](https://www.canarymedia.com/rss.rss) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (16 found) |
+| 66 | [Electrek](https://electrek.co/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (72 found) |
+| 67 | [CleanTechnica](https://cleantechnica.com/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (45 found) |
+| 68 | [EIA Today in Energy](https://www.eia.gov/rss/todayinenergy.xml) | OK | 4 | unranked | 08:17 | feed, items from the last 168 h (4 found) |
+| 69 | [Modern Retail](https://www.modernretail.co/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (10 found) |
+| 70 | [Retail Dive](https://www.retaildive.com/feeds/news/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (10 found) |
+| 71 | [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (6 found) |
+| 72 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (36 found) |
+| 73 | [Game Developer](https://www.gamedeveloper.com/rss.xml) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (13 found) |
+| 74 | [UploadVR](https://www.uploadvr.com/rss/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (20 found) |
+| 75 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (6 found) |
+| 76 | [EdSurge](https://www.edsurge.com/articles_rss) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (6 found) |
+| 77 | [Class Central](https://www.classcentral.com/report/feed/) | OK | 2 | unranked | 08:17 | feed, items from the last 168 h (2 found) |
+| 78 | [Nieman Lab](https://www.niemanlab.org/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (30 found) |
+| 79 | [Tubefilter](https://www.tubefilter.com/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (12 found) |
+| 80 | [SpaceNews](https://spacenews.com/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (7 found) |
+| 81 | [NASA news releases](https://www.nasa.gov/news-release/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (10 found) |
+| 82 | [TechCrunch Transportation](https://techcrunch.com/category/transportation/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (9 found) |
+| 83 | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (11 found) |
+| 84 | [European Commission press corner](https://ec.europa.eu/commission/presscorner/api/rss?language=en) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (10 found) |
+| 85 | [9to5Mac](https://9to5mac.com/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (100 found) |
+| 86 | [Android Police](https://www.androidpolice.com/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (10 found) |
+| 87 | [Tech.eu](https://tech.eu/feed/) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (20 found) |
+| 88 | [Sifted](https://sifted.eu/feed) | OK | 6 | unranked | 08:17 | feed, items from the last 168 h (24 found) |
+| 89 | [GitHub · young repos tagged robotics](https://github.com/topics/robotics) | OK | 10 | ranked | 08:18 | GitHub search API: topic:robotics, created in the last 90 days, 50+ stars, licence and description stated |
+| 90 | [GitHub · young repos tagged bioinformatics](https://github.com/topics/bioinformatics) | OK | 10 | ranked | 08:18 | GitHub search API: topic:bioinformatics, created in the last 90 days, 50+ stars, licence and description stated |
+| 91 | [GitHub · young repos tagged fintech](https://github.com/topics/fintech) | OK | 7 | ranked | 08:18 | GitHub search API: topic:fintech, created in the last 90 days, 50+ stars, licence and description stated |
+| 92 | [CoinGecko · trending coins (searches, 24 h)](https://www.coingecko.com/en/highlights/trending-crypto) | OK | 15 | ranked | 08:17 | public API search/trending (ranked by CoinGecko search activity) |
+| 93 | [CoinGecko · top 15 by market cap](https://www.coingecko.com/) | OK | 15 | unranked | 08:17 | public API coins/markets, USD |
+| 94 | [bioRxiv and medRxiv · newest preprints](https://www.biorxiv.org/) | OK | 16 | unranked | 08:18 | public details API, first preprints posted 2026-12-06 to 2026-12-07 |
+| 95 | [Launch Library 2 · next orbital launches](https://thespacedevs.com/llapi) | OK | 10 | unranked | 08:17 | Launch Library 2 public API (The Space Devs), next 10 launches |
+| 96 | [Google · Gemini blog](https://blog.google/products/gemini/rss/) | OK | 5 | unranked | 08:17 | feed, items from the last 336 h (10 found) |
+| 97 | [Microsoft Source · AI](https://news.microsoft.com/source/topics/ai/feed/) | OK | 2 | unranked | 08:17 | feed, items from the last 336 h (2 found) |
+| 98 | [NVIDIA blog](https://blogs.nvidia.com/feed/) | OK | 5 | unranked | 08:17 | feed, items from the last 336 h (18 found) |
+| 99 | [AWS Machine Learning blog](https://aws.amazon.com/blogs/machine-learning/feed/) | OK | 5 | unranked | 08:17 | feed, items from the last 336 h (20 found) |
+| 100 | [Apple Machine Learning Research](https://machinelearning.apple.com/rss.xml) | OK | 5 | unranked | 08:17 | feed, items from the last 336 h (7 found) |
+| 101 | [ElevenLabs blog](https://elevenlabs.io/blog/rss.xml) | OK | 5 | unranked | 08:17 | feed, items from the last 336 h (23 found) |
+| 102 | [Anthropic · newsroom (public sitemap)](https://www.anthropic.com/news) | OK | 8 | unranked | 08:17 | public sitemap.xml, news pages changed in the last 14 days; titles and summaries from each page's own meta tags (8 of… |
+| 103 | [Google News · Anthropic](https://news.google.com/search?q=%22Anthropic%22+OR+%22Claude+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:17 | Google News RSS search, last 48 h, newest first (headline and outlet only); 39 of 40 headlines name the subject |
+| 104 | [Google News · OpenAI](https://news.google.com/search?q=%22OpenAI%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:17 | Google News RSS search, last 48 h, newest first (headline and outlet only); 39 of 40 headlines name the subject |
+| 105 | [Google News · Google DeepMind & Gemini](https://news.google.com/search?q=%22Google+DeepMind%22+OR+%22Gemini%22+Google+AI&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:17 | Google News RSS search, last 48 h, newest first (headline and outlet only); 39 of 40 headlines name the subject |
+| 106 | [Google News · Meta AI](https://news.google.com/search?q=%22Meta+AI%22+OR+%22Meta+Superintelligence%22+OR+%22Llama%22+Meta&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 40 of 40 headlines name the subject |
+| 107 | [Google News · Microsoft AI](https://news.google.com/search?q=%22Microsoft+AI%22+OR+%22Microsoft+Copilot%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 35 of 40 headlines name the subject |
+| 108 | [Google News · xAI](https://news.google.com/search?q=%22xAI%22+Musk+AI&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 19 of 40 headlines name the subject |
+| 109 | [Google News · Mistral AI](https://news.google.com/search?q=%22Mistral+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 13 of 25 headlines name the subject |
+| 110 | [Google News · Cohere](https://news.google.com/search?q=%22Cohere%22+AI&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 33 of 37 headlines name the subject |
+| 111 | [Google News · NVIDIA](https://news.google.com/search?q=Nvidia+AI&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 38 of 40 headlines name the subject |
+| 112 | [Google News · Amazon & AWS](https://news.google.com/search?q=%22Amazon%22+AI+%28Bedrock+OR+Nova+OR+AWS%29&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 37 of 40 headlines name the subject |
+| 113 | [Google News · Apple](https://news.google.com/search?q=%22Apple+Intelligence%22+OR+%22Apple+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 32 of 40 headlines name the subject |
+| 114 | [Google News · DeepSeek](https://news.google.com/search?q=DeepSeek&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 24 of 40 headlines name the subject |
+| 115 | [Google News · Qwen & Alibaba](https://news.google.com/search?q=Qwen+OR+%22Alibaba%22+AI+model&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 33 of 40 headlines name the subject |
+| 116 | [Google News · Moonshot AI (Kimi)](https://news.google.com/search?q=%22Moonshot+AI%22+OR+Kimi+AI&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 10 of 40 headlines name the subject |
+| 117 | [Google News · Zhipu (Z.ai, GLM)](https://news.google.com/search?q=Zhipu+OR+%22Z.ai%22+GLM&hl=en-US&gl=US&ceid=US%3Aen) | OK | 1 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 1 of 10 headlines name the subject |
+| 118 | [Google News · Perplexity](https://news.google.com/search?q=%22Perplexity+AI%22+OR+%22Perplexity%22+Comet&hl=en-US&gl=US&ceid=US%3Aen) | OK | 1 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 1 of 6 headlines name the subject |
+| 119 | [Google News · Hugging Face](https://news.google.com/search?q=%22Hugging+Face%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 8 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 14 of 40 headlines name the subject |
+| 120 | [Google News · Stability AI](https://news.google.com/search?q=%22Stability+AI%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 0 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only); 0 of 7 headlines name the subject |
+| 121 | [Anthropic status · incidents (last 72 h)](https://status.anthropic.com) | OK | 1 | unranked | 08:18 | Statuspage public API |
+| 122 | [OpenAI status · incidents (last 72 h)](https://status.openai.com) | OK | 4 | unranked | 08:18 | Statuspage public API |
+| 123 | [Mistral AI status · incidents (last 72 h)](https://status.mistral.ai) | OK | 0 | unranked | 08:18 | Statuspage public API |
+| 124 | [Cohere status · incidents (last 72 h)](https://status.cohere.com) | OK | 0 | unranked | 08:18 | Statuspage public API |
+| 125 | [Perplexity status · incidents (last 72 h)](https://status.perplexity.com) | OK | 0 | unranked | 08:18 | Statuspage public API |
+| 126 | [ElevenLabs status · incidents (last 72 h)](https://status.elevenlabs.io) | OK | 0 | unranked | 08:18 | Statuspage public API |
+| 127 | [GitHub releases · AI lab SDKs and tools (last 14 days)](https://github.com/) | OK | 20 | unranked | 08:18 | public releases.atom feeds of 16 lab repositories, up to 2 releases each |
+| 128 | [OpenRouter · models added by the big labs (last 60 days)](https://openrouter.ai/models) | OK | 26 | unranked | 08:18 | public models API, models whose id starts with a tracked lab, newest first |
+| 129 | [Hugging Face · newest open-weight models from the big labs (last 30 days)](https://huggingface.co/models?sort=created) | OK | 30 | unranked | 08:18 | Hub API, newest models of 16 lab organisations |
+| 130 | [LMArena · text leaderboard](https://lmarena.ai/leaderboard/text) | OK | 15 | unranked | 08:18 | LMArena leaderboard dataset on Hugging Face (CC BY 4.0), 'text' overall, published 2026-11-22 |
+| 131 | [LMArena · text-to-image leaderboard](https://lmarena.ai/leaderboard/text-to-image) | OK | 10 | unranked | 08:18 | LMArena leaderboard dataset on Hugging Face (CC BY 4.0), 'text_to_image' overall, published 2026-11-29 |
+| 132 | [LMArena · text-to-video leaderboard](https://lmarena.ai/leaderboard/text-to-video) | OK | 10 | unranked | 08:18 | LMArena leaderboard dataset on Hugging Face (CC BY 4.0), 'text_to_video' overall, published 2026-11-30 |
+| 133 | [Google News · AI media (Sora, Veo, Runway)](https://news.google.com/search?q=Sora+OpenAI+video+OR+%22Google+Veo%22+OR+%22Runway%22+AI+video&hl=en-US&gl=US&ceid=US%3Aen) | OK | 1 | unranked | 08:18 | Google News RSS search, last 72 h, newest first (headline and outlet only); 1 of 6 headlines name the subject |
+| 134 | [Google News · AI media (Luma, Pika, Kling)](https://news.google.com/search?q=%22Luma+AI%22+OR+%22Pika%22+AI+video+OR+%22Kling%22+AI&hl=en-US&gl=US&ceid=US%3Aen) | OK | 2 | unranked | 08:18 | Google News RSS search, last 72 h, newest first (headline and outlet only); 2 of 3 headlines name the subject |
+| 135 | [Google News · AI media (Hailuo, Higgsfield, Midjourney)](https://news.google.com/search?q=Hailuo+OR+MiniMax+video+OR+Higgsfield+OR+Midjourney&hl=en-US&gl=US&ceid=US%3Aen) | OK | 10 | unranked | 08:18 | Google News RSS search, last 72 h, newest first (headline and outlet only); 35 of 40 headlines name the subject |
+| 136 | [Google News · AI media (FLUX, ElevenLabs, Suno)](https://news.google.com/search?q=%22Black+Forest+Labs%22+OR+FLUX+image+model+OR+ElevenLabs+OR+Suno&hl=en-US&gl=US&ceid=US%3Aen) | OK | 5 | unranked | 08:18 | Google News RSS search, last 72 h, newest first (headline and outlet only); 5 of 20 headlines name the subject |
+| 137 | [Google News · AI media (Udio, HeyGen, Synthesia)](https://news.google.com/search?q=Udio+OR+HeyGen+OR+Synthesia+OR+%22Nano+Banana%22&hl=en-US&gl=US&ceid=US%3Aen) | OK | 9 | unranked | 08:18 | Google News RSS search, last 72 h, newest first (headline and outlet only); 9 of 25 headlines name the subject |
+| 138 | [Hugging Face · trending video, image and audio models](https://huggingface.co/models?sort=trending) | OK | 30 | unranked | 08:18 | Hub API sort=trendingScore, top 6 for each of text-to-video, image-to-video, text-to-image, text-to-speech… |
+| 139 | [The Decoder](https://the-decoder.com/feed/) | Skipped | 0 | unranked | 08:18 | network error ([SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)) |
+| 140 | [TechCrunch · AI](https://techcrunch.com/category/artificial-intelligence/feed/) | OK | 6 | unranked | 08:18 | feed, items from the last 168 h (20 found) |
+| 141 | [MIT Technology Review · AI](https://www.technologyreview.com/topic/artificial-intelligence/feed) | OK | 6 | unranked | 08:18 | feed, items from the last 168 h (8 found) |
+| 142 | [Import AI](https://importai.substack.com/feed) | OK | 1 | unranked | 08:18 | feed, items from the last 168 h (1 found) |
+| 143 | [Latent Space](https://www.latent.space/feed) | OK | 6 | unranked | 08:18 | feed, items from the last 168 h (13 found) |
+| 144 | [Ben's Bites](https://www.bensbites.com/feed) | OK | 1 | unranked | 08:18 | feed, items from the last 168 h (1 found) |
+| 145 | [Last Week in AI](https://lastweekin.ai/feed) | OK | 1 | unranked | 08:18 | feed, items from the last 168 h (1 found) |
+| 146 | [TLDR AI](https://tldr.tech/api/rss/ai) | OK | 4 | unranked | 08:18 | feed, items from the last 168 h (4 found) |
+| 147 | [The Rundown AI](https://www.therundown.ai/feed) | OK | 6 | unranked | 08:18 | feed, items from the last 168 h (8 found) |
+| 148 | [Interconnects](https://www.interconnects.ai/feed) | OK | 2 | unranked | 08:18 | feed, items from the last 168 h (2 found) |
+| 149 | [CNBC · top news](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114) | OK | 8 | unranked | 08:18 | feed, items from the last 36 h (30 found) |
+| 150 | [CNBC · markets](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258) | OK | 1 | unranked | 08:18 | feed, items from the last 36 h (1 found) |
+| 151 | [CNBC · technology](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910) | OK | 8 | unranked | 08:18 | feed, items from the last 36 h (16 found) |
+| 152 | [MarketWatch · top stories](https://feeds.content.dowjones.io/public/rss/mw_topstories) | OK | 8 | unranked | 08:18 | feed, items from the last 36 h (10 found) |
+| 153 | [Bloomberg · markets](https://feeds.bloomberg.com/markets/news.rss) | OK | 8 | unranked | 08:18 | feed, items from the last 36 h (20 found) |
+| 154 | [Bloomberg · technology](https://feeds.bloomberg.com/technology/news.rss) | OK | 8 | unranked | 08:18 | feed, items from the last 36 h (20 found) |
+| 155 | [Bloomberg · economics](https://feeds.bloomberg.com/economics/news.rss) | OK | 8 | unranked | 08:18 | feed, items from the last 36 h (20 found) |
+| 156 | [Financial Times · home](https://www.ft.com/rss/home) | OK | 8 | unranked | 08:18 | feed, items from the last 36 h (8 found) |
+| 157 | [Financial Times · technology](https://www.ft.com/technology?format=rss) | OK | 8 | unranked | 08:18 | feed, items from the last 36 h (25 found) |
+| 158 | [New York Times · business](https://rss.nytimes.com/services/xml/rss/nyt/Business.xml) | OK | 8 | unranked | 08:18 | feed, items from the last 36 h (22 found) |
+| 159 | [New York Times · technology](https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml) | OK | 8 | unranked | 08:18 | feed, items from the last 36 h (11 found) |
+| 160 | [BBC · business](https://feeds.bbci.co.uk/news/business/rss.xml) | OK | 8 | unranked | 08:18 | feed, items from the last 36 h (20 found) |
+| 161 | [The Guardian · business](https://www.theguardian.com/uk/business/rss) | OK | 8 | unranked | 08:18 | feed, items from the last 36 h (22 found) |
+| 162 | [The Economist · finance and economics](https://www.economist.com/finance-and-economics/rss.xml) | OK | 6 | unranked | 08:18 | feed, items from the last 168 h (8 found) |
+| 163 | [The Information](https://www.theinformation.com/feed) | OK | 8 | unranked | 08:18 | feed, items from the last 72 h (19 found) |
+| 164 | [Crunchbase News](https://news.crunchbase.com/feed/) | OK | 0 | unranked | 08:18 | feed, items from the last 72 h (0 found) |
+| 165 | [TechCrunch · venture](https://techcrunch.com/category/venture/feed/) | OK | 0 | unranked | 08:18 | feed, items from the last 72 h (0 found) |
+| 166 | [European Central Bank · press](https://www.ecb.europa.eu/rss/press.html) | OK | 6 | unranked | 08:18 | feed, items from the last 168 h (8 found) |
+| 167 | [Federal Reserve · press releases](https://www.federalreserve.gov/feeds/press_all.xml) | OK | 2 | unranked | 08:18 | feed, items from the last 168 h (2 found) |
+| 168 | [Google News · funding rounds and acquisitions](https://news.google.com/search?q=startup+raises+funding+round+OR+tech+acquisition+acquires&hl=en-US&gl=US&ceid=US%3Aen) | OK | 10 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only) |
+| 169 | [Google News · IPOs and layoffs](https://news.google.com/search?q=tech+IPO+shares+debut+OR+tech+layoffs+job+cuts&hl=en-US&gl=US&ceid=US%3Aen) | OK | 9 | unranked | 08:18 | Google News RSS search, last 48 h, newest first (headline and outlet only) |
+| 170 | [FRED · US markets and rates (St. Louis Fed)](https://fred.stlouisfed.org/) | OK | 6 | unranked | 08:18 | fredgraph.csv, last two published observations (FRED publishes with a delay of one or more days) |
+| 171 | [ECB · euro reference rate (USD)](https://data.ecb.europa.eu/data/datasets/EXR) | OK | 1 | unranked | 08:18 | ECB Data Portal API, daily euro foreign exchange reference rate |
+| 172 | [GitHub trending · this month](https://github.com/trending?since=monthly) | OK | 18 | ranked | 08:18 | 18 repos in the order GitHub shows them |
+| 173 | [GitHub · most-starred repos created in the last 30 days](https://docs.github.com/en/rest/search/search#search-repositories) | OK | 25 | ranked | 08:18 | GitHub search API, created since 2026-11-08, sorted by stars; 25 repos that state a licence and a description |
+| 174 | [GitHub · most-starred repos created in the last 365 days](https://docs.github.com/en/rest/search/search#search-repositories) | OK | 25 | ranked | 08:18 | GitHub search API, created since 2025-12-08, sorted by stars; 25 repos that state a licence and a description |
+| 175 | [Hacker News · best of the last 30 days](https://news.ycombinator.com/best) | OK | 20 | ranked | 08:18 | Algolia HN API, stories from the last 30 days with 500+ points, sorted by points |
+| 176 | [Hacker News · best of the last 365 days](https://news.ycombinator.com/best) | OK | 20 | ranked | 08:18 | Algolia HN API, stories from the last 365 days with 1,500+ points, sorted by points |
+| 177 | [Dev.to · top this month](https://dev.to/top/month) | OK | 15 | ranked | 08:18 | Forem API top=30 |
+| 178 | [Dev.to · top this year](https://dev.to/top/year) | OK | 15 | ranked | 08:18 | Forem API top=365 |
+| 179 | [Hugging Face · papers of the week](https://huggingface.co/papers) | OK | 20 | ranked | 08:18 | daily_papers API week=2026-W50, sorted by community upvotes |
+| 180 | [Hugging Face · papers of the month](https://huggingface.co/papers) | OK | 20 | ranked | 08:18 | daily_papers API month=2026-12, sorted by community upvotes |
 | — | X trends | OK | — | — | — | reused the X trend tables stored in today's archive (no new X call) |
-| — | Licence, topics and age for trending repos | OK | — | — | — | licence and topics added for 60 of 60 repos via the GitHub search API |
+| — | Licence, topics and age for trending repos | OK | — | — | — | licence and topics added for 69 of 69 repos via the GitHub search API |
