@@ -2,90 +2,100 @@
 
 Chip design, fabs, GPUs, accelerators and the supply chain.
 
-**8 December 2026** · 08:17 Europe/Berlin (UTC+1) · 73 items · daily snapshot, rebuilt every morning.
+**10 December 2026** · 08:06 Europe/Berlin (UTC+1) · 69 items · daily snapshot, rebuilt every morning.
 
 [← Main page](../README.md) · [Industry map](../README.md#map) · [How items get here](../docs/methodology.md#industries) · [Submit a repo](https://github.com/mjmirza/awesome-trending/issues/new?template=submit-repo.yml)
 
-**Sources with items here (24):** BBC, BleepingComputer, Bloomberg, CNBC, Decrypt, EE Times, Financial Times, GitHub, GitHub releases, Google News, Hugging Face, IEEE Spectrum Semiconductors, Last Week in AI, NVIDIA blog, New York Times, OpenRouter, PyPI, SemiWiki, TechCrunch, TechCrunch Enterprise, TechCrunch Transportation, Techmeme, The Information, The Robot Report
+**Sources with items here (26):** BBC, Bloomberg, CNBC, EE Times, Financial Times, GitHub, GitHub releases, Google News, Hacker News, Hugging Face, IEEE Spectrum Semiconductors, MarketWatch, NVIDIA blog, New York Times, OpenRouter, Product Hunt, PyPI, SemiWiki, TechCrunch, TechCrunch Enterprise, Techmeme, The Information, The Robot Report, The Rundown AI, The Verge, crates.io
 
-**By type:** [Headlines](#headlines) (65) · [Repositories](#repositories) (4) · [Datasets](#datasets) (1) · [Packages](#packages) (1) · [Releases](#releases) (1) · [Hosted models](#hosted-models) (1)
+**By type:** [Headlines](#headlines) (61) · [Packages](#packages) (2) · [Repositories](#repositories) (1) · [Datasets](#datasets) (1) · [Discussions](#discussions) (1) · [Product launches](#product-launches) (1) · [Releases](#releases) (1) · [Hosted models](#hosted-models) (1)
 
 ## Top 10
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Repositories | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs… | 12.2k stars · +1,026 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Repositories | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 56.8k stars · +2,852 today | 1 | 56 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Datasets | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | 2,060 likes · 2.1M dl/30d | 1 | 50 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 4 | [jundot/omlx](https://github.com/jundot/omlx) | Repositories | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu… | 25.1k stars · +305 today | 1 | 48 | [GitHub trending](https://github.com/trending?since=daily) |
-| 5 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Repositories | Local inference engine optimized for NVIDIA Blackwell | 4.2k stars · +523 today | 1 | 41 | [GitHub trending](https://github.com/trending?since=daily) |
-| 6 | [torch](https://pypi.org/project/torch/) | Packages | Tensors and Dynamic neural networks in Python with strong GPU acceleration | 13.4M dl/week | 1 | 15 | [PyPI](https://pypi.org/) |
-| 7 | [Sources: Chinese smugglers have turned to the UK, France, Germany…](https://www.techmeme.com/261208/p5#a261208p5) | Headlines | Financial Times : Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase… | Techmeme · 8 Dec 07:15 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
-| 8 | [Transcript: Tim Teter pointed to the role of executives Jay Puri and…](https://www.techmeme.com/261208/p3#a261208p3) | Headlines | Financial Times : Transcript: Tim Teter pointed to the role of executives Jay Puri and Raymond Teh in… | Techmeme · 8 Dec 06:45 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
-| 9 | [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs…](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) | Headlines | DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train… | TechCrunch · 7 Dec 22:23 | 1 | 15 | [TechCrunch](https://techcrunch.com/feed/) |
-| 10 | [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/) | Headlines | Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting… | BleepingComputer · 7 Dec 23:15 | 1 | 15 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
+| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Repositories | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs… | 15.3k stars · +1,598 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Datasets | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | 2,218 likes · 2.4M dl/30d | 1 | 45 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 3 | [Show HN: Qwen4-35B running at 20tps a on phone NPU with a…](https://twitter.com/redp314/status/2130027338125721705) | Discussions | Link to twitter.com | 20 pts · 0 comments | 1 | 37 | [Hacker News](https://news.ycombinator.com/show) |
+| 4 | [What You Can Build in 24 Hours with Small Language Models on a…](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) | Headlines | — | Hugging Face blog · 9 Dec 20:14 | 1 | 15 | [Hugging Face blog](https://huggingface.co/blog/feed.xml) |
+| 5 | [torch](https://pypi.org/project/torch/) | Packages | Tensors and Dynamic neural networks in Python with strong GPU acceleration | 13.4M dl/week | 1 | 15 | [PyPI](https://pypi.org/) |
+| 6 | [boltz-terminal](https://crates.io/crates/boltz-terminal) | Packages | Reusable GPU terminal emulator: alacritty VT core, PTY lifecycle, selection, search and a GPUI view | 90 dl/90d | 1 | 15 | [crates.io](https://crates.io/) |
+| 7 | [Fencer Intel](https://www.producthunt.com/products/fencer-intel) | Product launches | Find exploited vulnerabilities in your dependencies, free | Featured launch | 1 | 15 | [Product Hunt](https://www.producthunt.com/) |
+| 8 | [Nvidia's stock rally after Jensen Huang's reinstatement was driven…](https://www.techmeme.com/261210/p7#a261210p7) | Headlines | Robert Armstrong / Financial Times : Nvidia's stock rally after Jensen Huang's reinstatement was driven by… | Techmeme · 10 Dec 08:05 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 9 | [Some Chinese companies are exploring ways to rent access to Nvidia…](https://www.techmeme.com/261210/p3#a261210p3) | Headlines | Wall Street Journal : Some Chinese companies are exploring ways to rent access to Nvidia AI chips in the US… | Techmeme · 10 Dec 06:50 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 10 | [Just how shady is Trump’s Nvidia stock?](https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia) | Headlines | In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia… | The Verge · 9 Dec 22:00 | 1 | 15 | [The Verge](https://www.theverge.com/rss/index.xml) |
 
 ## Headlines
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to…](https://www.techmeme.com/261208/p5#a261208p5) | Financial Times : Sources: Chinese smugglers have turned to the UK, France, Germany, and Denmark to purchase… | Techmeme | 8 Dec 07:15 | 1 | AI, Fintech +1 | [Techmeme](https://www.techmeme.com/feed.xml) |
-| 2 | [Transcript: Tim Teter pointed to the role of executives Jay Puri and Raymond Teh in…](https://www.techmeme.com/261208/p3#a261208p3) | Financial Times : Transcript: Tim Teter pointed to the role of executives Jay Puri and Raymond Teh in… | Techmeme | 8 Dec 06:45 | 1 | Fintech, Chips | [Techmeme](https://www.techmeme.com/feed.xml) |
-| 3 | [Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/) | DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train… | TechCrunch | 7 Dec 22:23 | 1 | AI, Chips +1 | [TechCrunch](https://techcrunch.com/feed/) |
-| 4 | [Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach](https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/) | Cloud computing company NHN Cloud has confirmed that hackers compromised its infrastructure by exploiting… | BleepingComputer | 7 Dec 23:15 | 1 | Cloud, Security +1 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
-| 5 | [Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return](https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang) | The chipmaker has lost nearly half its value since October, with a shareholder challenging Huang’s… | Decrypt | 7 Dec 20:02 | 1 | Crypto, Chips | [Decrypt](https://decrypt.co/feed) |
-| 6 | [AMD acquires robotics simulation developer Robotec.ai](https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/) | The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. | The Robot Report | 7 Dec 23:08 | 1 | AI, Dev tools +3 | [The Robot Report](https://www.therobotreport.com/feed/) |
-| 7 | [Put the right intelligence in the right place](https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/) | This week's guest, Nagesh Puppala, is GM of Physical AI & Robotics at Intel Corporation, where he leads… | The Robot Report | 5 Dec 00:33 | 1 | AI, Robotics +1 | [The Robot Report](https://www.therobotreport.com/feed/) |
+| 1 | [What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX…](https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx) | — | Hugging Face blog | 9 Dec 20:14 | 1 | AI, Chips | [Hugging Face blog](https://huggingface.co/blog/feed.xml) |
+| 2 | [Nvidia's stock rally after Jensen Huang's reinstatement was driven by Trump's backing…](https://www.techmeme.com/261210/p7#a261210p7) | Robert Armstrong / Financial Times : Nvidia's stock rally after Jensen Huang's reinstatement was driven by… | Techmeme | 10 Dec 08:05 | 1 | Markets, Fintech +1 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 3 | [Some Chinese companies are exploring ways to rent access to Nvidia AI chips in the US to…](https://www.techmeme.com/261210/p3#a261210p3) | Wall Street Journal : Some Chinese companies are exploring ways to rent access to Nvidia AI chips in the US… | Techmeme | 10 Dec 06:50 | 1 | AI, Markets +1 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 4 | [Just how shady is Trump’s Nvidia stock?](https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia) | In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia… | The Verge | 9 Dec 22:00 | 1 | Markets, Chips | [The Verge](https://www.theverge.com/rss/index.xml) |
+| 5 | [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/) | Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from… | TechCrunch | 10 Dec 01:38 | 1 | AI, Chips | [TechCrunch](https://techcrunch.com/feed/) |
+| 6 | [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/) | In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's… | TechCrunch | 9 Dec 22:48 | 1 | AI, Chips | [TechCrunch](https://techcrunch.com/feed/) |
+| 7 | [AMD acquires robotics simulation developer Robotec.ai](https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/) | The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion. | The Robot Report | 7 Dec 23:08 | 1 | AI, Dev tools +3 | [The Robot Report](https://www.therobotreport.com/feed/) |
 | 8 | [The Future of Transistor Wires Is the Topological Conductor](https://spectrum.ieee.org/semiconductor-transistor-interconnects-topological-conductors) | As microchip manufacturers continue packing more computing power in a given area by miniaturizing chip… | IEEE Spectrum Semiconductors | 4 Dec 19:00 | 1 | Chips | [IEEE Spectrum Semiconductors](https://spectrum.ieee.org/feeds/topic/semiconductors.rss) |
-| 9 | [Glenn Zorpette: The Editor Who Went to See for Himself](https://spectrum.ieee.org/glenn-zorpette-retires) | The year 1984 started with a bang if you were into technology. | IEEE Spectrum Semiconductors | 1 Dec 15:00 | 1 | Dev tools, Chips | [IEEE Spectrum Semiconductors](https://spectrum.ieee.org/feeds/topic/semiconductors.rss) |
-| 10 | [Efficient, Dense, and Clean Power for AI Data Centers: ADI at electronica 2026](https://www.eetimes.com/efficient-dense-and-clean-power-for-ai-data-centers-adi-at-electronica-2026/) | See how ADI tackles AI data center power limits with efficient, dense, low-noise Silent Switcher and µModule… | EE Times | 7 Dec 21:30 | 1 | AI, Cloud +1 | [EE Times](https://www.eetimes.com/feed/) |
+| 9 | [Tesla & SpaceX: It Made (Almost) Perfect Sense](https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/) | SpaceX and Tesla called off their merger over valuation. | EE Times | 9 Dec 23:00 | 1 | Markets, Chips +1 | [EE Times](https://www.eetimes.com/feed/) |
+| 10 | [Alpha and Omega Semiconductor’s Silicon Carbide (SiC) MOSFETs and GaN FETs for AI PSU…](https://www.eetimes.com/alpha-and-omega-semiconductors-silicon-carbide-sic-mosfets-and-gan-fets-for-ai-psu-applications/) | Discover AOS SiC MOSFETs and GaN FETs for efficient, high-density AI data center power systems—watch the… | EE Times | 9 Dec 15:59 | 1 | AI, Cloud +1 | [EE Times](https://www.eetimes.com/feed/) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [Silicon 100: 20 AI Accelerator Startups to Watch in 2027](https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/) | Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download… | EE Times | 7 Dec 20:00 | 1 | AI, Cloud +1 | [EE Times](https://www.eetimes.com/feed/) |
-| 12 | [Designing PCBs for Signal and Power Integrity: A Practical Workflow from Stackup to…](https://www.eetimes.com/designing-pcbs-for-signal-and-power-integrity-a-practical-workflow-from-stackup-to-signoff/) | Signal and power integrity problems are expensive when they surface after fabrication, and they often trace… | EE Times | 7 Dec 16:00 | 1 | Chips | [EE Times](https://www.eetimes.com/feed/) |
-| 13 | [Opto-TRIAC Operation and Design Guide](https://www.eetimes.com/opto-triac-operation-and-design-guide/) | Optocouplers using a photosensitive TRIAC as the output device are popularly known as ‘phototriacs’ or… | EE Times | 7 Dec 16:00 | 1 | Chips | [EE Times](https://www.eetimes.com/feed/) |
-| 14 | [2027 Semiconductor Predictions: Complexity, AI, and Human Ingenuity](https://www.eetimes.com/2027-semiconductor-predictions-complexity-ai-and-human-ingenuity/) | Explore five semiconductor predictions for 2027, as Arteris CEO Charles Janac examines AI economics… | EE Times | 7 Dec 15:00 | 1 | AI, Security +1 | [EE Times](https://www.eetimes.com/feed/) |
-| 15 | [More Power, Less Current: Why Automakers Are Exploring 48V Architectures](https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures/) | Automakers are testing 48V systems to cut current, wiring weight, and losses while keeping 12V for smaller… | EE Times | 7 Dec 14:32 | 1 | Chips | [EE Times](https://www.eetimes.com/feed/) |
-| 16 | [Find Your Path from Silicon to Intelligent Systems at Microelectronics US](https://semiwiki.com/events/377049-find-your-path-from-silicon-to-intelligent-systems-at-microelectronics-us/) | It’s clear that chip design is now a critical part of system design. | SemiWiki | 7 Dec 19:00 | 1 | AI, Chips | [SemiWiki](https://semiwiki.com/feed/) |
-| 17 | [CEO Interview with Cameron Khorsandi of Bucket Labs](https://semiwiki.com/ceo-interviews/376712-ceo-interview-with-cameron-khorsandi-of-bucket-labs/) | Cameron Khorsandi is Co-Founder and CEO of Bucket Labs, which builds AI for single crystal growth, the first… | SemiWiki | 6 Dec 19:00 | 1 | AI, Chips | [SemiWiki](https://semiwiki.com/feed/) |
-| 18 | [Intel Claims a Foundry First With Its Nine-Reticle AI Chip Package](https://semiwiki.com/semiconductor-manufacturers/intel/377167-intel-claims-a-foundry-first-with-its-nine-reticle-ai-chip-package/) | Intel Foundry says it has begun initial production of a 120 × 120 mm chip package in the nine-reticle class… | SemiWiki | 6 Dec 17:00 | 1 | AI, Chips | [SemiWiki](https://semiwiki.com/feed/) |
-| 19 | [CEO Interview with Niroj Sri of Helppli](https://semiwiki.com/ceo-interviews/376916-ceo-interview-with-niroj-sri-of-helppli/) | Niroj Sri is the Founder & CEO of Helppli and HelppliX, which ranked number 23 on the AFR’s 2026 Fast… | SemiWiki | 6 Dec 15:00 | 1 | Chips | [SemiWiki](https://semiwiki.com/feed/) |
-| 20 | [The Transformation of Advanced Packaging: Are Intel, TSMC and Samsung Converging or…](https://semiwiki.com/semiconductor-manufacturers/tsmc/377120-the-transformation-of-advanced-packaging-are-intel-tsmc-and-samsung-converging-or-diverging/) | For decades, semiconductor innovation was primarily associated with transistor scaling. | SemiWiki | 4 Dec 19:00 | 1 | Chips | [SemiWiki](https://semiwiki.com/feed/) |
+| 11 | [Your AI Inference Architecture Is Probably Built for the Wrong Workload](https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/) | Audit latency-sensitive AI workloads before buying GPUs; memory placement can drive faster, cheaper inference. | EE Times | 9 Dec 14:43 | 1 | AI, Chips | [EE Times](https://www.eetimes.com/feed/) |
+| 12 | [Ambiq’s Fumihide Esaka: Building Edge AI Around Energy Efficiency](https://www.eetimes.com/ambiqs-fumihide-esaka-building-edge-ai-around-energy-efficiency/) | Fumihide Esaka’s career in the semiconductor industry has taken him through International Rectifier, Nihon… | EE Times | 9 Dec 09:55 | 1 | AI, Chips +1 | [EE Times](https://www.eetimes.com/feed/) |
+| 13 | [BMO Demonstrates Quantum Utility in Machine Learning Feature Selection](https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/) | BMO Financial Group reports quantum utility in machine learning, requiring up to 100× fewer samples than… | EE Times | 9 Dec 09:40 | 1 | AI, Fintech +1 | [EE Times](https://www.eetimes.com/feed/) |
+| 14 | [OptiCore Rebrands as Ceres, Raises $65M for Photonic Compute Chips](https://www.eetimes.com/opticore-rebrands-as-ceres-raises-65m-for-photonic-compute-chips/) | The photonic compute startup claims technical advantages over earlier approaches. | EE Times | 8 Dec 20:00 | 1 | Chips | [EE Times](https://www.eetimes.com/feed/) |
+| 15 | [FeFET-based time-domain in-memory computing achieves 1,887 TOPS/W in 28nm CMOS](https://semiwiki.com/semiconductor-manufacturers/globalfoundries/376989-fefet-based-time-domain-in-memory-computing-achieves-1887-tops-w-in-28nm-cmos/) | Researchers from the Technion–Israel Institute of Technology and GlobalFoundries have demonstrated a… | SemiWiki | 9 Dec 19:00 | 1 | Chips | [SemiWiki](https://semiwiki.com/feed/) |
+| 16 | [CTO Interview with Said Akar of PDF Solutions](https://semiwiki.com/eda/pdf-solutions/377112-cto-interview-with-said-akar-of-pdf-solutions/) | Said Akar, joined the PDF Solutions executive management team in 2003 when his company, IDS Software Systems… | SemiWiki | 9 Dec 17:00 | 1 | Markets, Chips | [SemiWiki](https://semiwiki.com/feed/) |
+| 17 | [Nanometer Precision at Production Speed](https://semiwiki.com/semiconductor-manufacturers/377171-nanometer-precision-at-production-speed/) | By Dev Gulati. Editorial note: This article is technology-focused and brand-agnostic. Numerical examples are… | SemiWiki | 9 Dec 15:00 | 1 | Chips | [SemiWiki](https://semiwiki.com/feed/) |
+| 18 | [PQShield Opens Early Access to PQInsight for Post-Quantum Migration](https://semiwiki.com/security/pqshield/377187-pqshield-opens-early-access-to-pqinsight-for-post-quantum-migration/) | PQShield has opened early access to PQInsight, an enterprise platform that assesses where organizations rely… | SemiWiki | 8 Dec 19:00 | 1 | Security, Crypto +1 | [SemiWiki](https://semiwiki.com/feed/) |
+| 19 | [WEBINAR: Can an Organic Interposer Pass 32 GT/s UCIe?](https://semiwiki.com/eda/keysight-eda/377053-webinar-can-an-organic-interposer-pass-32-gt-s-ucie/) | Choosing the wrong approach to integrating chiplets in a package can unnecessarily drive up costs through… | SemiWiki | 8 Dec 15:00 | 1 | Chips | [SemiWiki](https://semiwiki.com/feed/) |
+| 20 | [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) | You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory. | TechCrunch Enterprise | 4 Dec 23:07 | 1 | Chips, SaaS | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
 
 </details>
 
-<sub>45 more in today's archive.</sub>
-
-## Repositories
-
-| # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs… | 12,153 | +1,026 today | +9.2% | Rust | Apache-2.0 | 1 | AI, Dev tools +1 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [Niko1221/Strata](https://github.com/Niko1221/Strata) | Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. | 56,795 | +2,852 today | +5.3% | C++ | MIT | 1 | AI, Cloud +2 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [jundot/omlx](https://github.com/jundot/omlx) | LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu… | 25,066 | +305 today | +1.2% | Python | Apache-2.0 | 1 | AI, Chips | [GitHub trending](https://github.com/trending?since=daily) |
-| 4 | [jesdga95/basalt](https://github.com/jesdga95/basalt) | Local inference engine optimized for NVIDIA Blackwell | 4,231 | +523 today | +14.1% | C++ | MIT | 1 | AI, Chips | [GitHub trending](https://github.com/trending?since=daily) |
-
-## Datasets
-
-| # | Dataset | Why it matters | Task | Likes | Downloads 30 d | Licence | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | — | 2,060 | 2.1M | cc-by-4.0 | 1 | AI, Dev tools +2 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+<sub>41 more in today's archive.</sub>
 
 ## Packages
 
 | # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [torch](https://pypi.org/project/torch/) | Tensors and Dynamic neural networks in Python with strong GPU acceleration | PyPI | `2.15.0` | 13.4M dl/week | 28 Oct | Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND Zlib · stable | 1 | AI, Dev tools +1 | [PyPI](https://pypi.org/) |
+| 2 | [boltz-terminal](https://crates.io/crates/boltz-terminal) | Reusable GPU terminal emulator: alacritty VT core, PTY lifecycle, selection, search and a GPUI view | crates.io | `0.3.3` | 90 dl/90d | 10 Dec | pre-1.0 | 1 | Dev tools, Chips | [crates.io](https://crates.io/) |
+
+## Repositories
+
+| # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) | Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs… | 15,307 | +1,598 today | +11.7% | Rust | Apache-2.0 | 1 | AI, Dev tools +1 | [GitHub trending](https://github.com/trending?since=daily) |
+
+## Datasets
+
+| # | Dataset | Why it matters | Task | Likes | Downloads 30 d | Licence | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | — | 2,218 | 2.4M | cc-by-4.0 | 1 | AI, Dev tools +2 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+
+## Discussions
+
+| # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Show HN: Qwen4-35B running at 20tps a on phone NPU with a from-scratch C engine](https://twitter.com/redp314/status/2130027338125721705) | Link to twitter.com | 20 | 0 | 1 pts/h | [open](https://news.ycombinator.com/item?id=50820622) | 1 | Chips | [Hacker News](https://news.ycombinator.com/show) |
+
+## Product launches
+
+| # | Product | Why it matters | Posted by | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Fencer Intel](https://www.producthunt.com/products/fencer-intel) | Find exploited vulnerabilities in your dependencies, free | Tim Olshansky | 1 | Security, Chips | [Product Hunt](https://www.producthunt.com/) |
 
 ## Releases
 
 | # | Project | Release | Stage | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [v1.4.0rc5](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc5) | pre-release | 2 Dec 04:12 | 1 | AI, Chips | [GitHub releases](https://github.com/) |
+| 1 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [v1.4.0rc6](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc6) | pre-release | 9 Dec 16:19 | 1 | AI, Chips | [GitHub releases](https://github.com/) |
 
 ## Hosted models
 
@@ -93,4 +103,4 @@ Chip design, fabs, GPUs, accelerators and the supply chain.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [NVIDIA: Nemotron 3.5 Super VL](https://openrouter.ai/nvidia/nemotron-3.5-super-vl) | NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active… | 0.15 | 0.47 | 1M | 15 Oct | 1 | AI, Chips | [OpenRouter](https://openrouter.ai/models) |
 
-<sub>Every figure comes from the linked source, fetched 08:17 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+<sub>Every figure comes from the linked source, fetched 08:06 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
