@@ -2,58 +2,57 @@
 
 Items that no rule matched. They still count; nothing is dropped.
 
-**10 December 2026** · 08:06 Europe/Berlin (UTC+1) · 95 items · daily snapshot, rebuilt every morning.
+**11 December 2026** · 07:56 Europe/Berlin (UTC+1) · 99 items · daily snapshot, rebuilt every morning.
 
 [← Main page](../README.md) · [Industry map](../README.md#map) · [How items get here](../docs/methodology.md#industries) · [Submit a repo](https://github.com/mjmirza/awesome-trending/issues/new?template=submit-repo.yml)
 
-**Sources with items here (15):** Ars Technica, Bluesky, GitHub, GitHub releases, Google Trends, Hacker News, Lobsters, Mastodon, New York Times, Product Hunt, Sifted, TechCrunch, The Verge, Wikipedia, arXiv
+**Sources with items here (20):** Ars Technica, Bluesky, Dev.to, Financial Times, GitHub, GitHub releases, Google Trends, Hacker News, Lobsters, Mastodon, New York Times, Product Hunt, Sifted, Tech.eu, TechCrunch, Techmeme, The Information, The Verge, Wikipedia, arXiv
 
-**By type:** [Searches](#searches) (19) · [Discussions](#discussions) (16) · [Hashtags](#hashtags) (15) · [Most-read articles](#most-read-articles) (13) · [Headlines](#headlines) (13) · [Topics](#topics) (7) · [Product launches](#product-launches) (4) · [Posts](#posts) (3) · [Papers](#papers) (2) · [Releases](#releases) (2) · [Repositories](#repositories) (1)
+**By type:** [Searches](#searches) (18) · [Discussions](#discussions) (15) · [Hashtags](#hashtags) (15) · [Headlines](#headlines) (15) · [Most-read articles](#most-read-articles) (14) · [Topics](#topics) (8) · [Posts](#posts) (7) · [Papers](#papers) (3) · [Releases](#releases) (2) · [Repositories](#repositories) (1) · [Product launches](#product-launches) (1)
 
 ## Top 10
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) | Discussions | Link to soghoian.net | 956 pts · 372 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/) |
-| 2 | [Primitive accumulation](https://en.wikipedia.org/wiki/Primitive_accumulation) | Most-read articles | — | 329.4k views | 1 | 60 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 3 | [Frank Miller](https://en.wikipedia.org/wiki/Frank_Miller) | Most-read articles | — | 233.4k views | 1 | 56 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 4 | [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868) | Discussions | Discussion thread on HN | 337 pts · 218 comments | 1 | 52 | [Hacker News](https://news.ycombinator.com/) |
-| 5 | [Killing of Jacky Jie Cai Liang](https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang) | Most-read articles | — | 185.8k views | 1 | 52 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 6 | [Backblaze customer found a tracking pixel that sent user file names…](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/) | Discussions | Backblaze accidentally added a Facebook pixel to some website pages in 2021, too. | 261 pts · 65 comments | **2** <sub>Hacker News, Ars Technica</sub> | 49 | [Hacker News](https://news.ycombinator.com/) |
-| 7 | [LibreOffice downloads and donations surge as Europe grows wary of US…](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394) | Discussions | Link to theregister.com | 510 pts · 192 comments | 1 | 48 | [Hacker News](https://news.ycombinator.com/) |
-| 8 | [Lobsters NYC Meetup on the 11th of December](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december) | Posts | #event | 16 score · 4 comments | 1 | 48 | [Lobsters](https://lobste.rs/) |
-| 9 | [Alexandria Ocasio-Cortez](https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez) | Most-read articles | — | 182.3k views | 1 | 48 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 10 | [Show HN: NearAuth – Your phone being next to your laptop is the…](https://nearauth.ai/continuous-authentication) | Discussions | Link to nearauth.ai | 35 pts · 44 comments | 1 | 47 | [Hacker News](https://news.ycombinator.com/show) |
+| 1 | [Eamonn Holmes](https://en.wikipedia.org/wiki/Eamonn_Holmes) | Most-read articles | — | 490.7k views | 1 | 60 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 2 | [Worst Car Rental Ever](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html) | Discussions | Link to blog.rongarret.info | 637 pts · 366 comments | 1 | 57 | [Hacker News](https://news.ycombinator.com/) |
+| 3 | [A 10x faster Hebrew Date algorithm](https://www.benjoffe.com/fast-hebrew-date) | Posts | #c++, #performance | 23 score · 3 comments | 1 | 56 | [Lobsters](https://lobste.rs/) |
+| 4 | [Gadi Eisenkot](https://en.wikipedia.org/wiki/Gadi_Eisenkot) | Most-read articles | — | 263.6k views | 1 | 56 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 5 | [Evangelion UI](https://www.ff.bio/ui/evangelion) | Discussions | Link to ff.bio | 557 pts · 111 comments | 1 | 54 | [Hacker News](https://news.ycombinator.com/) |
+| 6 | [Don McLean](https://en.wikipedia.org/wiki/Don_McLean) | Most-read articles | — | 192k views | 1 | 52 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 7 | [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care) | Discussions | Link to berkeleyside.org | 509 pts · 367 comments | 1 | 48 | [Hacker News](https://news.ycombinator.com/) |
+| 8 | [Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that…](https://muscle.fyi/) | Discussions | Link to muscle.fyi | 43 pts · 11 comments | 1 | 48 | [Hacker News](https://news.ycombinator.com/show) |
+| 9 | [Killing of Jacky Jie Cai Liang](https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang) | Most-read articles | — | 175k views | 1 | 48 | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 10 | [You're a real Technical Writer only if...](https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k) | Posts | #technicalwriting, #discuss, #watercooler | 68 reactions · 25 comments | 1 | 46 | [Dev.to](https://dev.to/top/day) |
 
 ## Searches
 
 | # | Search | Country | Searches | Top story | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [ryan garcia](https://trends.google.com/trending?geo=US&q=ryan%20garcia) | US | 1000+ | [Ryan Garcia, Teofimo Lopez to meet in showdown of welterweight…](https://www.espn.com/boxing/story/_/id/50735674/de-la-hoya-ryan-garcia-teofimo-lopez-bout-set-feb-6) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 2 | [travel](https://trends.google.com/trending?geo=US&q=travel) | US | 1000+ | [Nearly 121.5 Million Americans Expected to Travel for Year-End…](https://newsroom.aaa.com/2026/12/aaa-year-end-holiday-travel-forecast-2/) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 3 | [eileen gu](https://trends.google.com/trending?geo=US&q=eileen%20gu) | US | 200+ | [Eileen Gu provides injury update after dislocating shoulder ahead of…](https://www.olympics.com/en/news/eileen-gu-injury-update-shoulder-freestyle-skiing-world-cup-season-back-soon) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 4 | [amy poehler](https://trends.google.com/trending?geo=US&q=amy%20poehler) | US | 200+ | [‘Dig’ Pilot to Get Special Airing on NBC](https://variety.com/2026/tv/news/dig-pilot-airing-on-nbc-1236968847/) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 5 | [anime pixel legends codes](https://trends.google.com/trending?geo=US&q=anime%20pixel%20legends%20codes) | US | 200+ | [Hero Tier List](https://www.ign.com/wikis/anime-pixel-legends-roblox/Hero_Tier_List) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 6 | [andrew scott](https://trends.google.com/trending?geo=US&q=andrew%20scott) | US | 200+ | [Why Andrew Scott Spits in Leo Reich’s Face in ‘It Gets Worse’](https://www.yahoo.com/news/videos/why-andrew-scott-spits-leo-090000120.html) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 7 | [zoe saldana](https://trends.google.com/trending?geo=US&q=zoe%20saldana) | US | 100+ | [Zoe Saldana Headlines 72 Magazine Winter 2026 Covers](https://demokratis.co.id/en/zoe-saldana-winter-covers) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 8 | [claudia sheinbaum](https://trends.google.com/trending?geo=US&q=claudia%20sheinbaum) | US | 100+ | [Sheinbaum pide a gobernadores preparar policías para relevo de…](https://es-us.noticias.yahoo.com/sheinbaum-pide-gobernadores-preparar-polic%C3%ADas-215825333.html) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 9 | [tesla model 3](https://trends.google.com/trending?geo=US&q=tesla%20model%203) | US | 100+ | [Tesla 2026 Holiday Update (2026.44.25) Lands With FSD v15 and Grok…](https://www.basenor.com/blogs/news/tesla-update-2026-44-25) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 10 | [lars klingbeil](https://trends.google.com/trending?geo=DE&q=lars%20klingbeil) | DE | 1000+ | [Steuerreform blockiert: Weniger Netto und 860 Millionen Euro Kosten](https://www.bild.de/politik/inland/steuerreform-blockiert-weniger-netto-und-860-millionen-euro-kosten-6b16d3255f60270cb3821e2e) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 1 | [lakers](https://trends.google.com/trending?geo=US&q=lakers) | US | 20000+ | [Jazz 120-119 Lakers (Dec 10, 2026) Game Recap](https://www.espn.com/nba/recap?gameId=401937115) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 2 | [timberwolves vs sacramento kings](https://trends.google.com/trending?geo=US&q=timberwolves%20vs%20sacramento%20kings) | US | 2000+ | [Pacers 138-110 Heat (Dec 7, 2026) Box Score](https://www.espn.com/nba/boxscore/_/gameId/401937103) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 3 | [colin farrell](https://trends.google.com/trending?geo=US&q=colin%20farrell) | US | 500+ | [Colin Farrell To Headline ‘We Begin At The End’ Drama Series At…](https://deadline.com/2026/12/colin-farrell-we-begin-at-the-end-drama-series-prime-video-1237247016/) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 4 | [thunderbolts](https://trends.google.com/trending?geo=US&q=thunderbolts) | US | 200+ | [Florence Pugh's 127-Minute Sci-Fi Action Is a Global Streaming Hit 8…](https://www.cbr.com/thunderbotls-action-disney-plus-success-december-2026/) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 5 | [rui hachimura](https://trends.google.com/trending?geo=US&q=rui%20hachimura) | US | 200+ | [Ex-Zag Rui Hachimura in midst of career year with the Clippers: ‘I…](https://www.spokesman.com/stories/2026/dec/10/ex-zag-rui-hachimura-in-midst-of-career-year-with-/) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 6 | [reed sheppard](https://trends.google.com/trending?geo=US&q=reed%20sheppard) | US | 200+ | [The three NBA lives of Reed Sheppard](https://www.thedreamshake.com/rockets-analysis/42903/the-three-nba-lives-of-reed-sheppard-houston-rockets) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 7 | [lakers standings](https://trends.google.com/trending?geo=US&q=lakers%20standings) | US | 200+ | [The NBA impact if Chris Paul had joined the Lakers, 15 years later](https://www.espn.com/nba/story/_/id/50710083/chris-paul-lakers-trade-kobe-bryant) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 8 | [darryn peterson](https://trends.google.com/trending?geo=US&q=darryn%20peterson) | US | 200+ | [Darryn Peterson is already putting it together](https://www.slcdunk.com/jazz-analysis/71046/darryn-peterson-is-already-putting-it-together) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 9 | [lakers game today](https://trends.google.com/trending?geo=US&q=lakers%20game%20today) | US | 200+ | [NBA Power Rankings: Where all 30 teams rank this week](https://www.espn.com/nba/story/_/id/50725768/nba-power-rankings-all-30-nba-cup-lessons) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 10 | [polizeistation bad wildungen](https://trends.google.com/trending?geo=DE&q=polizeistation%20bad%20wildungen) | DE | 200+ | [POL-NH: Polizei sucht vermisste Katarzyna O. (44) aus Bad Wildungen…](https://www.presseportal.de/blaulicht/pm/44143/6408096) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
 
 <details>
-<summary>Show 9 more</summary>
+<summary>Show 8 more</summary>
 
 | # | Search | Country | Searches | Top story | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [darts wm 2026](https://trends.google.com/trending?geo=DE&q=darts%20wm%202026) | DE | 1000+ | [Drei Hessen mit dabei: Drei Hessen dabei: In London startet die…](https://www.sportschau.de/regional/hr/hr-drei-hessen-dabei-in-london-startet-die-darts-wm-der-superlative-100.html) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 12 | [wein](https://trends.google.com/trending?geo=DE&q=wein) | DE | 200+ | [Weinüberwachung 2025: Ahr-Winzer verkaufte 16.800 Liter Wein mit…](https://ga.de/region/ahr-und-rhein/altenahr/ahrtal-24000-liter-zugekaufter-wein-unzulaessig-etikettiert_aid-159308047) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 13 | [rudolf sailer](https://trends.google.com/trending?geo=DE&q=rudolf%20sailer) | DE | 200+ | [Bruder von Ski-Legende Toni Sailer ist tot](https://www.t-online.de/sport/wintersport/id_101570100/rudolf-sailer-bruder-von-oesterreichs-ski-legende-toni-sailer-ist-tot.html) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 14 | [tesla model 3](https://trends.google.com/trending?geo=DE&q=tesla%20model%203) | DE | 100+ | [Tesla 2026 Holiday Update (2026.44.25) Lands With FSD v15 and Grok…](https://www.basenor.com/blogs/news/tesla-update-2026-44-25) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 15 | [wesel](https://trends.google.com/trending?geo=DE&q=wesel) | DE | 100+ | [Polizei in Wesel hofft auf Zeugen: E-Scooter-Fahrerin stürzt nach…](https://rp-online.de/nrw/staedte/wesel/wesel-e-scooter-fahrerin-verletzt-sich-nach-ausweichmanoever_aid-159769653) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 16 | [autonomes fahren](https://trends.google.com/trending?geo=DE&q=autonomes%20fahren) | DE | 100+ | [Autonomes Fahren: Verkehrsminister zieht ernüchternde Bilanz und…](https://www.automobilwoche.de/technologie/amw-autonomes-fahren-verkehrsminister-zieht-ernuechternde-bilanz/) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 17 | [ahlen](https://trends.google.com/trending?geo=DE&q=ahlen) | DE | 100+ | ["Mein Traum: Deutschland zu dienen"](https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-geloebnis-in-ahlen-zur-bundeswehr-zu-gehen-war-immer-mein-traum-100.html) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 18 | [tierwohl](https://trends.google.com/trending?geo=DE&q=tierwohl) | DE | 100+ | [Vom Fuhrunternehmen zum Vorbild für Tierwohl – der bemerkenswerte…](https://www.suedkurier.de/hochrhein/tierwohl-in-lottstetten-wie-funktioniert-das-aussergewoehnliche-konzept-des-hofs-russ-2-115663495) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
-| 19 | [matt reeves](https://trends.google.com/trending?geo=DE&q=matt%20reeves) | DE | 100+ | [‘The Batman’ Filmmaker Matt Reeves Signs Multiyear First-Look Deal…](https://www.hollywoodreporter.com/movies/movie-news/matt-reeves-warner-bros-first-look-1236772344/) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 11 | [nachtcafé nachtcafé](https://trends.google.com/trending?geo=DE&q=nachtcaf%C3%A9%20nachtcaf%C3%A9) | DE | 200+ | [Tatort Familie](https://www.ardmediathek.de/video/nachtcafe/tatort-familie/swr/Y3JpZDovL3N3ci5kZS9hZXgvbzIzNjk0ODc) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 12 | [11](https://trends.google.com/trending?geo=DE&q=11) | DE | 200+ | [Go Just Part Way in](https://www.nytimes.com/2026/12/10/crosswords/daily-puzzle-2026-12-11.html) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 13 | [sternstunden spenden](https://trends.google.com/trending?geo=DE&q=sternstunden%20spenden) | DE | 100+ | [Heute ist Sternstunden-Tag im BR: Gemeinsam Kindern helfen](https://www.br.de/nachrichten/bayern/heute-ist-sternstunden-tag-im-br-gemeinsam-kindern-helfen,VdP1PAj) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 14 | [deontay wilder](https://trends.google.com/trending?geo=DE&q=deontay%20wilder) | DE | 100+ | [A love letter to Deontay Wilder: The cruel support act to Fury vs…](https://www.dazn.com/en-US/news/boxing/deontay-wilder-love-letter-support-fury-joshua-tribute-analysis-opinion/1kz00vd7y40kv1wvwlehj8oa9z) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 15 | [malte pieper](https://trends.google.com/trending?geo=DE&q=malte%20pieper) | DE | 100+ | [Folge 2004: Alle gegen Siggi (mit Malte Pieper)](https://plus.rtl.de/apokalypse-filterkaffee-p_17957/audio/alle-gegen-siggi-mit-malte-pieper-c_2244163) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 16 | [dylan rourke](https://trends.google.com/trending?geo=DE&q=dylan%20rourke) | DE | 100+ | [‘GTA 6’: Jason and Lucia Actors Manni Perez, Dylan Rourke Sign With…](https://variety.com/2026/gaming/news/gta-6-jason-lucia-actors-uta-manni-perez-dylan-rourke-1236967857/) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 17 | [hamburg wetter](https://trends.google.com/trending?geo=DE&q=hamburg%20wetter) | DE | 100+ | [Schnee zum 3. Advent?: „Einen so intensiven El Niño haben wir noch…](https://www.tagesspiegel.de/wissen/schnee-zum-3-advent-einen-so-intensiven-el-nino-haben-wir-noch-nie-gesehen-16356125.html) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
+| 18 | [jens stage](https://trends.google.com/trending?geo=DE&q=jens%20stage) | DE | 100+ | [Wann spielt Jens Stage wieder für Werder?](https://www.nwzonline.de/sport/regional/fussball-jens-stage-arbeitet-bei-werder-am-comeback-KH7M4UOATJBIJERQCD7Y4CMHUY.html) | 1 | Other | [Google Trends](https://trends.google.com/trending) |
 
 </details>
 
@@ -61,28 +60,27 @@ Items that no rule matched. They still count; nothing is dropped.
 
 | # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [The internet needs new locks. Don't let NSA pick them](https://soghoian.net/blog/internet-needs-new-locks/) | Link to soghoian.net | 956 | 372 | 74 pts/h | [open](https://news.ycombinator.com/item?id=50826306) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
-| 2 | [Ask HN: What are the best resources/examples for writing well?](https://news.ycombinator.com/item?id=50820868) | Discussion thread on HN | 337 | 218 | 16 pts/h | [open](https://news.ycombinator.com/item?id=50820868) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
-| 3 | [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/) | Link to arstechnica.com | 261 | 65 | 26 pts/h | [open](https://news.ycombinator.com/item?id=50828924) | **2** <sub>Hacker News, Ars Technica</sub> | Other | [Hacker News](https://news.ycombinator.com/) |
-| 4 | [LibreOffice downloads and donations surge as Europe grows wary of US tech](https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394) | Link to theregister.com | 510 | 192 | 46 pts/h | [open](https://news.ycombinator.com/item?id=50827884) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
-| 5 | [Show HN: NearAuth – Your phone being next to your laptop is the second factor](https://nearauth.ai/continuous-authentication) | Link to nearauth.ai | 35 | 44 | 4 pts/h | [open](https://news.ycombinator.com/item?id=50829555) | 1 | Other | [Hacker News](https://news.ycombinator.com/show) |
-| 6 | [Show HN: Canaryfile. Post-quantum E2EE file sending](https://canaryfile.com) | Link to canaryfile.com | 28 | 7 | 5 pts/h | [open](https://news.ycombinator.com/item?id=50831784) | 1 | Other | [Hacker News](https://news.ycombinator.com/show) |
-| 7 | [GPUI Has Its Own Repository](https://zed.dev/blog/gpui-own-repository) | Link to zed.dev | 209 | 60 | 17 pts/h | [open](https://news.ycombinator.com/item?id=50827147) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
-| 8 | [Show HN: The Sticker Kitchen – Turn one photo into fun, physical, vinyl stickers](https://thestickerkitchen.com) | Link to thestickerkitchen.com | 17 | 20 | 1 pts/h | [open](https://news.ycombinator.com/item?id=50823019) | 1 | Other | [Hacker News](https://news.ycombinator.com/show) |
-| 9 | [SwiftCrossUI](https://swiftcrossui.dev) | Link to swiftcrossui.dev | 204 | 73 | 12 pts/h | [open](https://news.ycombinator.com/item?id=50822639) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
-| 10 | [Ask HN: What problems could be solved with $1.5M?](https://news.ycombinator.com/item?id=50823711) | Discussion thread on HN | 1 | 6 | 0 pts/h | [open](https://news.ycombinator.com/item?id=50823711) | 1 | Other | [Hacker News](https://news.ycombinator.com/ask) |
+| 1 | [Worst Car Rental Ever](http://blog.rongarret.info/2026/12/worst-car-rental-ever.html) | Link to blog.rongarret.info | 637 | 366 | 57 pts/h | [open](https://news.ycombinator.com/item?id=50843242) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
+| 2 | [Evangelion UI](https://www.ff.bio/ui/evangelion) | Link to ff.bio | 557 | 111 | 45 pts/h | [open](https://news.ycombinator.com/item?id=50842081) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
+| 3 | [Private equity is making pet care worse, vets and owners say](https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care) | Link to berkeleyside.org | 509 | 367 | 41 pts/h | [open](https://news.ycombinator.com/item?id=50842022) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
+| 4 | [Show HN: Muscle.fyi – a 3D atlas of muscles and the exercises that work them](https://muscle.fyi/) | Link to muscle.fyi | 43 | 11 | 2 pts/h | [open](https://news.ycombinator.com/item?id=50837739) | 1 | Other | [Hacker News](https://news.ycombinator.com/show) |
+| 5 | [Attention really is all you need](https://nickalexander.org/attention-really-is-all-you-need.html) | Link to nickalexander.org | 495 | 175 | 45 pts/h | [open](https://news.ycombinator.com/item?id=50843521) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
+| 6 | [GitHub Issues, Again](https://news.ycombinator.com/item?id=50840975) | Discussion thread on HN | 55 | 36 | 4 pts/h | [open](https://news.ycombinator.com/item?id=50840975) | 1 | Other | [Hacker News](https://news.ycombinator.com/ask) |
+| 7 | [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/) | Link to jetgirl.art | 328 | 343 | 32 pts/h | [open](https://news.ycombinator.com/item?id=50844197) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
+| 8 | [Show HN: I built a desktop app for creating and exporting color systems](https://colorschemer.com/app) | Link to colorschemer.com | 9 | 2 | 1 pts/h | [open](https://news.ycombinator.com/item?id=50846278) | 1 | Other | [Hacker News](https://news.ycombinator.com/show) |
+| 9 | [Visualizing code helps a lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot) | Link to robimoller.com | 214 | 85 | 20 pts/h | [open](https://news.ycombinator.com/item?id=50843876) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
+| 10 | [Show HN: I built a retro game console for my kids](https://simedw.com/2026/12/10/skiva-retro-console/) | Link to simedw.com | 8 | 3 | 0 pts/h | [open](https://news.ycombinator.com/item?id=50838363) | 1 | Other | [Hacker News](https://news.ycombinator.com/show) |
 
 <details>
-<summary>Show 6 more</summary>
+<summary>Show 5 more</summary>
 
 | # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [Show HN: Ultra-wideband pt. 1 – how it works](https://awill.co/uwb-pt1) | Link to awill.co | 15 | 6 | 9 pts/h | [open](https://news.ycombinator.com/item?id=50833907) | 1 | Other | [Hacker News](https://news.ycombinator.com/show) |
-| 12 | [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce) | Link to radar.cloudflare.com | 192 | 78 | 19 pts/h | [open](https://news.ycombinator.com/item?id=50828804) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
-| 13 | [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain) | Link to github.com | 177 | 96 | 40 pts/h | [open](https://news.ycombinator.com/item?id=50832741) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
-| 14 | [Looks like the intelligence explosion will happen in 2027 after all](https://www.lesswrong.com/posts/f9PajMLmBYzmWzyDv/q3-5-timelines-update-looks-like-the-intelligence-explosion) | Link to lesswrong.com | 158 | 209 | 9 pts/h | [open](https://news.ycombinator.com/item?id=50822139) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
-| 15 | [Show HN: Trunk Dynamic CI – Only run the jobs you need](https://trunk.io/dynamic-ci) | Link to trunk.io | 11 | 2 | 1 pts/h | [open](https://news.ycombinator.com/item?id=50823127) | 1 | Other | [Hacker News](https://news.ycombinator.com/show) |
-| 16 | [Ask HN: How do you organise your knowledge?](https://news.ycombinator.com/item?id=50831517) | Discussion thread on HN | 2 | 4 | 0 pts/h | [open](https://news.ycombinator.com/item?id=50831517) | 1 | Other | [Hacker News](https://news.ycombinator.com/ask) |
+| 11 | [I Did Sales at Cursor, MongoDB, Rubrik – AMA](https://news.ycombinator.com/item?id=50840629) | Discussion thread on HN | 1 | 12 | 0 pts/h | [open](https://news.ycombinator.com/item?id=50840629) | 1 | Other | [Hacker News](https://news.ycombinator.com/ask) |
+| 12 | [German restaurant serves up the full grandma experience](https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9) | Link to apnews.com | 137 | 64 | 13 pts/h | [open](https://news.ycombinator.com/item?id=50843600) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
+| 13 | [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/) | Link to alignment.anthropic.com | 125 | 99 | 24 pts/h | [open](https://news.ycombinator.com/item?id=50847451) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
+| 14 | [Show HN: Fenshot, a chess PDF reader where every diagram becomes a board](https://fenshot.com/read/) | Link to fenshot.com | 6 | 1 | 0 pts/h | [open](https://news.ycombinator.com/item?id=50837604) | 1 | Other | [Hacker News](https://news.ycombinator.com/show) |
+| 15 | [Art is best seen in person](https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste/) | Link to tourreilles.com | 108 | 56 | 10 pts/h | [open](https://news.ycombinator.com/item?id=50843169) | 1 | Other | [Hacker News](https://news.ycombinator.com/) |
 
 </details>
 
@@ -90,53 +88,27 @@ Items that no rule matched. They still count; nothing is dropped.
 
 | # | Hashtag | Posts (2 d) | Accounts (2 d) | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [#wrapstodon2026](https://mastodon.social/tags/wrapstodon2026) | 954 | 929 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 2 | [#SleepProverbsOrQuotes](https://mastodon.social/tags/sleepproverbsorquotes) | 232 | 58 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 3 | [#TimeTravelingMovies](https://mastodon.social/tags/timetravelingmovies) | 397 | 91 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 4 | [#MeerMittwoch](https://mastodon.social/tags/meermittwoch) | 92 | 81 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 5 | [#spaceballs](https://mastodon.social/tags/spaceballs) | 60 | 58 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 6 | [#organspende](https://mastodon.social/tags/organspende) | 66 | 54 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 7 | [#wrapstodon](https://mastodon.social/tags/wrapstodon) | 43 | 37 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 8 | [#SeaWednesday](https://mastodon.social/tags/seawednesday) | 45 | 35 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 9 | [#MusicWomenWednesday](https://mastodon.social/tags/musicwomenwednesday) | 39 | 36 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 10 | [#WIPWednesday](https://mastodon.social/tags/wipwednesday) | 28 | 28 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 1 | [#wrapstodon2026](https://mastodon.social/tags/wrapstodon2026) | 3,331 | 3,236 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 2 | [#wrapstodon](https://mastodon.social/tags/wrapstodon) | 234 | 212 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 3 | [#AwardsSongOrPoems](https://mastodon.social/tags/awardssongorpoems) | 236 | 56 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 4 | [#SleepProverbsOrQuotes](https://mastodon.social/tags/sleepproverbsorquotes) | 254 | 69 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 5 | [#DoorsDay](https://mastodon.social/tags/doorsday) | 63 | 58 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 6 | [#donmclean](https://mastodon.social/tags/donmclean) | 115 | 97 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 7 | [#musiquinta](https://mastodon.social/tags/musiquinta) | 252 | 88 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 8 | [#JukeboxFridayNight](https://mastodon.social/tags/jukeboxfridaynight) | 75 | 18 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 9 | [#ThrowbackThursday](https://mastodon.social/tags/throwbackthursday) | 87 | 73 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 10 | [#wpmoychallenge](https://mastodon.social/tags/wpmoychallenge) | 70 | 33 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
 
 <details>
 <summary>Show 5 more</summary>
 
 | # | Hashtag | Posts (2 d) | Accounts (2 d) | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [#見た人は無言で好きなリアクション3つ晒す](https://mastodon.social/tags/%E8%A6%8B%E3%81%9F%E4%BA%BA%E3%81%AF%E7%84%A1%E8%A8%80%E3%81%A7%E5%A5%BD%E3%81%8D%E3%81%AA%E3%83%AA%E3%82%A2%E3%82%AF%E3%82%B7%E3%83%A7%E3%83%B33%E3%81%A4%E6%99%92%E3%81%99) | 17 | 16 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 12 | [#WhiskersWednesday](https://mastodon.social/tags/whiskerswednesday) | 43 | 39 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 13 | [#widerspruchslosung](https://mastodon.social/tags/widerspruchslosung) | 34 | 29 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 14 | [#quartacapa](https://mastodon.social/tags/quartacapa) | 22 | 22 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-| 15 | [#FediTree](https://mastodon.social/tags/feditree) | 206 | 179 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
-
-</details>
-
-## Most-read articles
-
-| # | Article | Views | Rank | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Primitive accumulation](https://en.wikipedia.org/wiki/Primitive_accumulation) | 329,428 | 4 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 2 | [Frank Miller](https://en.wikipedia.org/wiki/Frank_Miller) | 233,380 | 5 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 3 | [Killing of Jacky Jie Cai Liang](https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang) | 185,803 | 6 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 4 | [Alexandria Ocasio-Cortez](https://en.wikipedia.org/wiki/Alexandria_Ocasio-Cortez) | 182,299 | 7 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 5 | [.xxx](https://en.wikipedia.org/wiki/.xxx) | 174,320 | 8 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 6 | [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) | 146,353 | 9 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 7 | [Eetha](https://en.wikipedia.org/wiki/Eetha) | 119,595 | 11 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 8 | [Jeff Bezos](https://en.wikipedia.org/wiki/Jeff_Bezos) | 86,166 | 14 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 9 | [Presley Gerber](https://en.wikipedia.org/wiki/Presley_Gerber) | 83,732 | 16 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 10 | [Ulrich Siegmund](https://en.wikipedia.org/wiki/Ulrich_Siegmund) | 74,056 | 17 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-
-<details>
-<summary>Show 3 more</summary>
-
-| # | Article | Views | Rank | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- |
-| 11 | [.xyz](https://en.wikipedia.org/wiki/.xyz) | 70,221 | 18 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 12 | [Michael Caine](https://en.wikipedia.org/wiki/Michael_Caine) | 69,508 | 19 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
-| 13 | [Ansel Adams](https://en.wikipedia.org/wiki/Ansel_Adams) | 68,964 | 20 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 11 | [#WindowFriday](https://mastodon.social/tags/windowfriday) | 16 | 15 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 12 | [#AntennaPodEcho](https://mastodon.social/tags/antennapodecho) | 57 | 57 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 13 | [#ThursdayFiveList](https://mastodon.social/tags/thursdayfivelist) | 40 | 34 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 14 | [#fediversewrapped](https://mastodon.social/tags/fediversewrapped) | 432 | 31 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
+| 15 | [#humanrightsday](https://mastodon.social/tags/humanrightsday) | 74 | 63 | 1 | Other | [Mastodon](https://mastodon.social/explore/tags) |
 
 </details>
 
@@ -144,25 +116,54 @@ Items that no rule matched. They still count; nothing is dropped.
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Kodak brings back microfilm as organizations seek nondigital ways of record-keeping](https://www.nbcnews.com/tech/security/kodak-brings-back-microfilm-organizations-seek-nondigital-ways-record-rcna613564) | — | NBC News | 8 Dec 22:02 | 1 | Other | [Mastodon](https://mastodon.social/explore/links) |
-| 2 | [The Verge’s 2026 gift guide for dads](https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026) | Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a… | The Verge | 9 Dec 21:30 | 1 | Other | [The Verge](https://www.theverge.com/rss/index.xml) |
-| 3 | [Oura faces U.S. patent setback in smart ring battle with Ultrahuman](https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/) | A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the… | TechCrunch | 9 Dec 22:43 | 1 | Other | [TechCrunch](https://techcrunch.com/feed/) |
-| 4 | [These Documents Are Missing From the Epstein Files](https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html) | — | The New York Times | 9 Dec 11:03 | 1 | Other | [Mastodon](https://mastodon.social/explore/links) |
-| 5 | [State of US investing in Europe 2026](https://sifted.eu/articles/state-of-us-investing-in-europe-2026/) | — | Sifted | 10 Dec 06:00 | 1 | Other | [Sifted](https://sifted.eu/feed) |
-| 6 | [Revolut-backer Bullhound Capital closes €320m for new fund – here’s what it’s after](https://sifted.eu/articles/bullhound-capital-e320m-fund/) | — | Sifted | 10 Dec 06:00 | 1 | Other | [Sifted](https://sifted.eu/feed) |
-| 7 | [Forget the US. European founders should scale in Brazil](https://sifted.eu/articles/forget-the-us-scale-in-brazil/) | — | Sifted | 10 Dec 06:00 | 1 | Other | [Sifted](https://sifted.eu/feed) |
-| 8 | [Conception X founder Riam Kanso on how VCs can win spinout deals](https://sifted.eu/articles/riam-kanso-conception-x-podcast/) | — | Sifted | 9 Dec 15:58 | 1 | Other | [Sifted](https://sifted.eu/feed) |
-| 9 | [How optimised cash management can switch our perception of CFOs](https://sifted.eu/articles/optimised-cash-management-perception-of-cfos-brnd/) | — | Sifted | 9 Dec 14:17 | 1 | Other | [Sifted](https://sifted.eu/feed) |
-| 10 | [Introducing The Sifties: awards for lesser-spotted achievements in 2026](https://sifted.eu/articles/the-sifties-awards-2026/) | — | Sifted | 9 Dec 11:40 | 1 | Other | [Sifted](https://sifted.eu/feed) |
+| 1 | [TIME's Person of the Year Is a Piracy Kingpin](https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/) | — | 404 Media | 10 Dec 19:56 | 1 | Other | [Mastodon](https://mastodon.social/explore/links) |
+| 2 | [Why Germany’s past makes this AfD breakthrough a shocking moment](https://www.theguardian.com/commentisfree/2026/dec/08/germany-afd-nazi-past-far-right-party-europe) | — | The Guardian | 8 Dec 18:26 | 1 | Other | [Mastodon](https://mastodon.social/explore/links) |
+| 3 | [Letter: Indian officials back away from requiring messaging apps to adopt SIM binding…](https://www.techmeme.com/261210/p56#a261210p56) | Reuters : Letter: Indian officials back away from requiring messaging apps to adopt SIM binding, urging them… | Techmeme | 11 Dec 04:40 | 1 | Other | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 4 | [The next BioShock is a new shooter called Memento Mori](https://www.theverge.com/games/1054313/bioshock-memento-mori-remake) | BioShock is back in a big way. | The Verge | 11 Dec 02:29 | 1 | Other | [The Verge](https://www.theverge.com/rss/index.xml) |
+| 5 | [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/) | Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still… | TechCrunch | 11 Dec 07:13 | 1 | Other | [TechCrunch](https://techcrunch.com/feed/) |
+| 6 | [Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman](https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/) | This was a preemptive round that came together in under a week, according to Runlayer. | TechCrunch | 10 Dec 23:26 | 1 | Other | [TechCrunch](https://techcrunch.com/feed/) |
+| 7 | [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/) | Backblaze accidentally added a Facebook pixel to some website pages in 2021, too. | Ars Technica | 9 Dec 20:24 | 1 | Other | [Ars Technica](https://feeds.arstechnica.com/arstechnica/technology-lab) |
+| 8 | [Bullhound Capital raises €320M for new fund](https://tech.eu/2026/12/10/bullhound-capital-raises-320m-for-new-fund/) | Revolut backer Bullhound Capital says it has raised €320 million for a new fund, marking its largest-ever… | Tech.eu | 10 Dec 14:26 | 1 | Other | [Tech.eu](https://tech.eu/feed/) |
+| 9 | [Nik Storonsky’s QuantumLight targets $1bn for new growth fund, reports say](https://sifted.eu/articles/quantumlight-targets-1bn/) | — | Sifted | 10 Dec 17:15 | 1 | Other | [Sifted](https://sifted.eu/feed) |
+| 10 | [State of US investing in Europe 2026](https://sifted.eu/articles/state-of-us-investing-in-europe-2026/) | — | Sifted | 10 Dec 06:00 | 1 | Other | [Sifted](https://sifted.eu/feed) |
 
 <details>
-<summary>Show 3 more</summary>
+<summary>Show 5 more</summary>
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [This Was the Year A.I. in Documentaries Became (Worryingly) Widespread](https://www.nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html) | The altered images can be distracting or puzzling but never seem essential. | New York Times | 10 Dec 06:56 | 1 | Other | [New York Times](https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml) |
-| 12 | [There is growing evidence that the AMOC is already weakening \| New Scientist](https://www.newscientist.com/article/2596817-there-is-growing-evidence-that-the-amoc-is-already-weakening/) | — | New Scientist | 9 Dec 08:00 | 1 | Other | [Mastodon](https://mastodon.social/explore/links) |
-| 13 | [Is Elon Musk the most hated man on Earth? He is certainly the unfunniest](https://www.theguardian.com/commentisfree/picture/2026/dec/09/is-elon-musk-the-most-hated-man-on-earth-he-is-certainly-the-unfunniest) | — | The Guardian | 9 Dec 06:32 | 1 | Other | [Mastodon](https://mastodon.social/explore/links) |
+| 11 | [Air show marks ‘graduation party’ for China’s weapons technology](https://www.ft.com/content/91387004-3f3c-4fff-a47c-ee1016910b9d?syn-25a6b1a6=1) | Event in Zhuhai features more than 3,000 pieces of largely military equipment covering land, sea and air… | Financial Times | 11 Dec 05:48 | 1 | Other | [Financial Times](https://www.ft.com/technology?format=rss) |
+| 12 | [This Was the Year A.I. in Documentaries Became (Worryingly) Widespread](https://www.nytimes.com/2026/12/09/movies/14th-musk-documentaries-ai.html) | The altered images can be distracting or puzzling but never seem essential. | New York Times | 10 Dec 06:56 | 1 | Other | [New York Times](https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml) |
+| 13 | [Lawmaker Calls for Jensen Huang to Step Down After Testimony](https://www.theinformation.com/briefings/lawmaker-calls-jensen-huang-step-testimony) | Members of the House Intelligence Committee emerged from Jensen Huang’s appearance at a classified hearing… | The Information | 11 Dec 04:02 | 1 | Other | [The Information](https://www.theinformation.com/feed) |
+| 14 | [Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding](https://www.bbc.co.uk/news/articles/ckx28y0zd5ero) | — | BBC News | — | 1 | Other | [Mastodon](https://mastodon.social/explore/links) |
+| 15 | [Kodak brings back microfilm as organizations seek nondigital ways of record-keeping](https://www.nbcnews.com/tech/security/kodak-brings-back-microfilm-organizations-seek-nondigital-ways-record-rcna613564) | — | NBC News | 8 Dec 22:02 | 1 | Other | [Mastodon](https://mastodon.social/explore/links) |
+
+</details>
+
+## Most-read articles
+
+| # | Article | Views | Rank | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Eamonn Holmes](https://en.wikipedia.org/wiki/Eamonn_Holmes) | 490,657 | 4 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 2 | [Gadi Eisenkot](https://en.wikipedia.org/wiki/Gadi_Eisenkot) | 263,558 | 5 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 3 | [Don McLean](https://en.wikipedia.org/wiki/Don_McLean) | 192,046 | 6 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 4 | [Killing of Jacky Jie Cai Liang](https://en.wikipedia.org/wiki/Killing_of_Jacky_Jie_Cai_Liang) | 175,043 | 7 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 5 | [Benjamin Netanyahu](https://en.wikipedia.org/wiki/Benjamin_Netanyahu) | 158,409 | 8 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 6 | [.xxx](https://en.wikipedia.org/wiki/.xxx) | 148,961 | 9 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 7 | [Deaths in 2026](https://en.wikipedia.org/wiki/Deaths_in_2026) | 147,983 | 10 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 8 | [Jake Dickert](https://en.wikipedia.org/wiki/Jake_Dickert) | 140,057 | 11 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 9 | [Killing of JonBenét Ramsey](https://en.wikipedia.org/wiki/Killing_of_JonBen%C3%A9t_Ramsey) | 139,972 | 12 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 10 | [Ruth Langsford](https://en.wikipedia.org/wiki/Ruth_Langsford) | 96,010 | 15 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+
+<details>
+<summary>Show 4 more</summary>
+
+| # | Article | Views | Rank | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 11 | [Eetha](https://en.wikipedia.org/wiki/Eetha) | 90,783 | 16 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 12 | [Nicky Hilton](https://en.wikipedia.org/wiki/Nicky_Hilton) | 88,165 | 18 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 13 | [Time Person of the Year](https://en.wikipedia.org/wiki/Time_Person_of_the_Year) | 85,064 | 19 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
+| 14 | [Clear and Present Danger](https://en.wikipedia.org/wiki/Clear_and_Present_Danger) | 83,503 | 20 | 1 | Other | [Wikipedia](https://pageviews.wmcloud.org/topviews/?project=en.wikipedia.org&platform=all-access) |
 
 </details>
 
@@ -170,49 +171,52 @@ Items that no rule matched. They still count; nothing is dropped.
 
 | # | Topic | Context | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Game Awards reveals and rumors](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/87021b3c3acd) | Geoff Keighley confirms a Persona 30th anniversary orchestra show amid Final Fantasy XVII rumors | 1 | Other | [Bluesky](https://bsky.app/) |
-| 2 | [Boreen daily trivia scores](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f) | Users share their mileage from puzzle 016 of the English trivia game that rewards rare answers. | 1 | Other | [Bluesky](https://bsky.app/) |
-| 3 | [Home Christmas tree decorating](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bb38da16a219) | Users share photos of their own decorated trees and holiday lights as the season gets going. | 1 | Other | [Bluesky](https://bsky.app/) |
-| 4 | [Embarrassing work holiday party stories](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/be9db9b3a5ad) | Users share drunken mishaps and awkward moments from office Christmas celebrations. | 1 | Other | [Bluesky](https://bsky.app/) |
-| 5 | [Bird photography](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194) | Users share photos of flickers, redwings, ospreys, and other birds for daily themes. | 1 | Other | [Bluesky](https://bsky.app/) |
-| 6 | [Documents missing from Epstein files](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/88143b379c53) | A New York Times analysis finds absent FBI interviews, a tip about Donald Trump, and Steve Bannon footage. | 1 | Other | [Bluesky](https://bsky.app/) |
-| 7 | [NYPD adds 100 subway officers](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/00ae197bfdbd) | New York police boost subway patrols after the death of chef Jacky Liang, drawing criticism. | 1 | Other | [Bluesky](https://bsky.app/) |
-
-## Product launches
-
-| # | Product | Why it matters | Posted by | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Viktor Jobs](https://www.producthunt.com/products/viktor) | Delegate outcomes, not tasks | fmerian | 1 | Other | [Product Hunt](https://www.producthunt.com/) |
-| 2 | [Lockwave](https://www.producthunt.com/products/lockwave) | Spin a 3D globe, tap a dot, hear live radio | Etien Kumshatskyi | 1 | Other | [Product Hunt](https://www.producthunt.com/) |
-| 3 | [Player Roots](https://www.producthunt.com/products/player-roots) | Footballers' birthplaces and family roots on a 3D globe | Herquiloide Hele | 1 | Other | [Product Hunt](https://www.producthunt.com/) |
-| 4 | [Little Snitch 7](https://www.producthunt.com/products/launchbar-6) | The #1 network monitor and application firewall for Mac | Chris Messina | 1 | Other | [Product Hunt](https://www.producthunt.com/) |
+| 1 | [RAM in your first computer](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a4e6826dee86) | Users answer Eva Chen's viral age quiz with kilobyte-era machines like the Apple II and VIC-20. | 1 | Other | [Bluesky](https://bsky.app/) |
+| 2 | [Don McLean dies](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/b1a7d46a7792) | Users share songs like "Vincent" and "Castles in the Air" to honor the singer-songwriter. | 1 | Other | [Bluesky](https://bsky.app/) |
+| 3 | [Ace Attorney 7 announced](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/2435a17706bc) | A trailer reveals the next mainline entry in Capcom's courtroom game series is now in development. | 1 | Other | [Bluesky](https://bsky.app/) |
+| 4 | [Bird photography](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e91b9e15d194) | Users share photos of flickers, redwings, ospreys, and other birds for daily themes. | 1 | Other | [Bluesky](https://bsky.app/) |
+| 5 | [Boreen daily trivia scores](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6d6ef12d751f) | Users share their mileage from puzzle 016 of the English trivia game that rewards rare answers. | 1 | Other | [Bluesky](https://bsky.app/) |
+| 6 | [Russia's record troop losses in Ukraine](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0752e68b003c) | A Western assessment says nearly 70,000 Russian soldiers were killed or badly injured in November. | 1 | Other | [Bluesky](https://bsky.app/) |
+| 7 | [Tales of the Abyss remake limits play to Luke](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/0a125a2b6603) | Tales of the Abyss Reprise will let players control only Luke, who switches battle styles using fonons. | 1 | Other | [Bluesky](https://bsky.app/) |
+| 8 | [Documents missing from Epstein files](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/88143b379c53) | A New York Times analysis finds absent FBI interviews, a tip about Donald Trump, and Steve Bannon footage. | 1 | Other | [Bluesky](https://bsky.app/) |
 
 ## Posts
 
 | # | Post | Tags | Engagement | Author | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Lobsters NYC Meetup on the 11th of December](https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december) | #event | 16 score · 4 comments | — | 1 | Other | [Lobsters](https://lobste.rs/) |
-| 2 | [Installing NetBSD 11.1 on a HP Jornada 680 in 2026](https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/) | #netbsd, #retrocomputing | 23 score · 10 comments | — | 1 | Other | [Lobsters](https://lobste.rs/) |
-| 3 | [Systems & Specs](https://people.csail.mit.edu/rachit/post/specs/) | #formalmethods | 8 score · 0 comments | — | 1 | Other | [Lobsters](https://lobste.rs/) |
+| 1 | [A 10x faster Hebrew Date algorithm](https://www.benjoffe.com/fast-hebrew-date) | #c++, #performance | 23 score · 3 comments | — | 1 | Other | [Lobsters](https://lobste.rs/) |
+| 2 | [You're a real Technical Writer only if...](https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k) | #technicalwriting, #discuss, #watercooler | 68 reactions · 25 comments | Klaudia Grzondziel | 1 | Other | [Dev.to](https://dev.to/top/day) |
+| 3 | [Formal Methods Theater](https://buttondown.com/hillelwayne/archive/formal-methods-theater/) | #formalmethods | 15 score · 3 comments | — | 1 | Other | [Lobsters](https://lobste.rs/) |
+| 4 | [nix quiz](https://figsoda.github.io/nix-quiz/) | #nix | 19 score · 7 comments | — | 1 | Other | [Lobsters](https://lobste.rs/) |
+| 5 | [VAGUE Desktop Project](https://vague-desktop.org/) | #unix | 19 score · 2 comments | — | 1 | Other | [Lobsters](https://lobste.rs/) |
+| 6 | [Formal verification of Elixir's set-theoretic types](https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types) | #elixir, #formalmethods | 34 score · 0 comments | — | 1 | Other | [Lobsters](https://lobste.rs/) |
+| 7 | [I'm 13 and I'm building my first C++ app ](https://dev.to/akhourianmolkumar/im-13-and-im-building-my-first-c-app-1pp3) | #cpp, #showdev, #beginners | 57 reactions · 92 comments | Akhouri Anmol Kumar | 1 | Other | [Dev.to](https://dev.to/top/day) |
 
 ## Papers
 
 | # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [VoltEDA: Nonlinear Electrodermal Activity Decomposition Using Volterra-Laguerre Modeling](https://arxiv.org/abs/2612.15453) | Common decomposition methods for electrodermal activity (EDA), which reflects sympathetic sudomotor… | Youngsun Kong, Yongbin Lee +2 | eess.SP · new | preprint | 1 | Other | [arXiv](https://arxiv.org/) |
-| 2 | [Poisson optimal stopping and its high-intensity limit](https://arxiv.org/abs/2612.14872) | We study optimal stopping for a Hunt process when stopping is restricted to the arrival times of an… | Rutger-Jan Lange, Daniel Ralph | math.PR · new | preprint | 1 | Other | [arXiv](https://arxiv.org/) |
+| 1 | [Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans](https://arxiv.org/abs/2612.17326) | Humans are fragile species, we evolved to survive in societies, working together, relying closely on how we… | Nataliya Kosmyna, Eugene Hauptmann +2 | cs.HC · new | preprint | 1 | Other | [arXiv](https://arxiv.org/) |
+| 2 | [Learning Electron Densities for Quantum-Informed Modeling of Biological Systems](https://arxiv.org/abs/2612.17340) | All ground-state properties of a molecular system are encoded in its electron density. | Alejandro J. Garza, Duccio Malinverni +11 | physics.chem-ph · new | preprint | 1 | Other | [arXiv](https://arxiv.org/) |
+| 3 | [Scaling Backward-Differentiable Beam Dynamics Simulations with the Adjoint Method…](https://arxiv.org/abs/2612.17314) | Backward-differentiable beam dynamics simulations compute gradients with respect to many beam and lattice… | Axel Huebl, Chad E. Mitchell | physics.acc-ph · new | preprint | 1 | Other | [arXiv](https://arxiv.org/) |
 
 ## Releases
 
 | # | Project | Release | Stage | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [open-webui/open-webui](https://github.com/open-webui/open-webui) | [v0.14.0](https://github.com/open-webui/open-webui/releases/tag/v0.14.0) | stable | 8 Dec 00:23 | 1 | Other | [GitHub releases](https://github.com/) |
-| 2 | [home-assistant/core](https://github.com/home-assistant/core) | [2026.12.1](https://github.com/home-assistant/core/releases/tag/2026.12.1) | stable | 7 Dec 19:38 | 1 | Other | [GitHub releases](https://github.com/) |
+| 1 | [home-assistant/core](https://github.com/home-assistant/core) | [2026.12.2](https://github.com/home-assistant/core/releases/tag/2026.12.2) | stable | 10 Dec 21:30 | 1 | Other | [GitHub releases](https://github.com/) |
+| 2 | [astral-sh/uv](https://github.com/astral-sh/uv) | [0.13.14](https://github.com/astral-sh/uv/releases/tag/0.13.14) | stable | 10 Dec 16:16 | 1 | Other | [GitHub releases](https://github.com/) |
 
 ## Repositories
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [block/buzz](https://github.com/block/buzz) | A hive mind communication platform | 38,031 | +32 today | +0.1% | Rust | Apache-2.0 | 1 | Other | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 1 | [xai-org/x-algorithm](https://github.com/xai-org/x-algorithm) | Algorithm powering the For You feed on X | 34,729 | +23 today | +0.1% | Rust | Apache-2.0 | 1 | Other | [GitHub trending](https://github.com/trending/rust?since=daily) |
 
-<sub>Every figure comes from the linked source, fetched 08:06 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+## Product launches
+
+| # | Product | Why it matters | Posted by | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Trunk Dynamic CI](https://www.producthunt.com/products/trunk-io) | Only run the jobs you need | Garry Tan | 1 | Other | [Product Hunt](https://www.producthunt.com/) |
+
+<sub>Every figure comes from the linked source, fetched 07:56 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
