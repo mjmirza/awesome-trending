@@ -3742,6 +3742,11 @@ def _num(v, unit: str) -> str:
     return f"{v:,.2f}"
 
 
+def on_markets_strip(it: dict) -> bool:
+    """CoinGecko rows the markets strip keeps: titles that start with Bitcoin or Ethereum."""
+    return (it.get("title") or "").startswith(("Bitcoin", "Ethereum"))
+
+
 def render_markets(results) -> list[str]:
     rows = []
     for k in ("fred", "ecb_fx"):
@@ -3751,7 +3756,7 @@ def render_markets(results) -> list[str]:
             rows.append([md_link(it["title"], it["url"]), _num(it.get("value"), it.get("unit")), chs,
                          f"{it.get('asof')} <sub>vs {it.get('prev_date')}</sub>", md_escape(it.get("outlet"))])
     for it in _ok_items(results, "coingecko_markets"):
-        if it["title"].startswith(("Bitcoin", "Ethereum")):
+        if on_markets_strip(it):
             rows.append([md_link(it["title"], it["url"]), f"${_price(it.get('price'))}", _pct(it.get("change_24h")),
                          f"{fmt_day(results['coingecko_markets'].fetched_at)} <sub>live, 24 h change</sub>", "CoinGecko"])
     if not rows:
@@ -4108,6 +4113,45 @@ def _iso(dt):
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ") if dt else None
 
 
+def _feed_quote(it: dict) -> dict:
+    change = it.get("change")
+    return {
+        "name": it["title"],
+        "value": it.get("value"),
+        "previous": it.get("prev"),
+        "as_of": it.get("asof"),
+        "change": round(change, 4) if change is not None else None,
+        "change_unit": "bp" if it.get("change_kind") == "bp" else "%",
+        "source": it["url"],
+    }
+
+
+def feed_markets(results) -> list[dict]:
+    """JSON for the markets strip, in the same order and with the same rows as the page.
+
+    FRED and the ECB rate publish a previous observation. CoinGecko publishes a live
+    price and a 24-hour change, not a previous level, so those rows leave previous null
+    and stamp as_of with the fetch time.
+    """
+    rows = [_feed_quote(it) for k in ("fred", "ecb_fx") for it in _ok_items(results, k)]
+    cg = results.get("coingecko_markets")
+    as_of = _iso(cg.fetched_at) if cg and cg.ok and cg.fetched_at else None
+    for it in _ok_items(results, "coingecko_markets"):
+        if not on_markets_strip(it):
+            continue
+        change = it.get("change_24h")
+        rows.append({
+            "name": it["title"],
+            "value": it.get("price"),
+            "previous": None,
+            "as_of": as_of,
+            "change": round(change, 4) if change is not None else None,
+            "change_unit": "%",
+            "source": it["url"],
+        })
+    return rows
+
+
 def _ent_json(e) -> dict:
     it = e.item
     return {"title": it["title"], "url": it["url"], "type": ttype(it), "score": e.score, "seen_on": e.families,
@@ -4125,10 +4169,7 @@ def build_feed_json(results, ents, windows, fetched_at, info) -> dict:
         "sources_ok": okn, "sources_total": total,
         "stories": [{"title": s["rep"][1]["title"], "url": s["rep"][1]["url"], "why": s["why"],
                      "outlets": s["outlets"], "industries": s["industries"], "latest": _iso(s["latest"])} for s in stories],
-        "markets": [{"name": it["title"], "value": it.get("value"), "previous": it.get("prev"), "as_of": it.get("asof"),
-                     "change": round(it["change"], 4) if it.get("change") is not None else None,
-                     "change_unit": "bp" if it.get("change_kind") == "bp" else "%", "source": it["url"]}
-                    for k in ("fred", "ecb_fx") for it in _ok_items(results, k)],
+        "markets": feed_markets(results),
         "top_signals": [_ent_json(e) for e in top_signals(ents, 30)],
         "windows": {w: [_ent_json(e) for e in windows[w][0][:15]] for w in windows},
         "labs": {slug: {"name": v["name"], "headlines": len(v["press"]), "official_posts": len(v["official"]),
@@ -4297,6 +4338,9 @@ def render_methodology() -> str:
           '<a id="feeds"></a>', "", "## Feeds", "",
           "`feeds/daily.json` is rewritten every morning with the day's stories, markets strip, top 30 signals, the "
           "top 15 of each window, lab counts and the since-yesterday summary, using the same values as the pages. "
+          "The markets list is that strip: FRED, the ECB euro reference rate, then Bitcoin and Ether from CoinGecko. "
+          "A coin's value is the live USD price and its change is the 24-hour move CoinGecko published; there is no "
+          "previous level, so `previous` is null and `as_of` is the fetch time in UTC. "
           "`feeds/daily.xml` is an RSS 2.0 feed with the top 10 stories and top 15 signals; each item's id includes the "
           "date, so readers show each day as new items.", "",
           "## What is never done", "",
