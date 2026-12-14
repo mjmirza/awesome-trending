@@ -2,116 +2,122 @@
 
 Exploited and new vulnerabilities, attacks, defence and security tooling.
 
-**11 December 2026** · 07:56 Europe/Berlin (UTC+1) · 114 items · daily snapshot, rebuilt every morning.
+**14 December 2026** · 07:49 Europe/Berlin (UTC+1) · 91 items · daily snapshot, rebuilt every morning.
 
 [← Main page](../README.md) · [Industry map](../README.md#map) · [How items get here](../docs/methodology.md#industries) · [Submit a repo](https://github.com/mjmirza/awesome-trending/issues/new?template=submit-repo.yml)
 
-**Sources with items here (33):** 9to5Mac, Anthropic, Ars Technica, BleepingComputer, Bloomberg, Bluesky, CISA KEV, CNBC, CoinDesk, Crunchbase News, Decrypt, EE Times, ENISA EUVD, European Central Bank, GitHub, Google News, Google Trends, Hacker News, Hugging Face, LWN.net, Latent Space, Lobsters, MIT Technology Review, Modern Retail, NVD, New York Times, OpenRouter, PYMNTS, TLDR AI, Tech.eu, The Economist, The Hacker News, arXiv
+**Sources with items here (28):** 9to5Mac, Anthropic, BleepingComputer, Bloomberg, CISA KEV, CoinDesk, Decrypt, EFF Deeplinks, ENISA EUVD, European Central Bank, Financial Times, GitHub, Google News, Hacker News, Hugging Face, Latent Space, Lobsters, MIT Technology Review, NVD, OpenAI News, OpenRouter, Product Hunt, TechCrunch, The Economist, The Hacker News, The Information, UploadVR, arXiv
 
-**By type:** [Headlines](#headlines) (51) · [Vulnerabilities](#vulnerabilities) (42) · [Repositories](#repositories) (4) · [Papers](#papers) (4) · [Hosted models](#hosted-models) (4) · [Discussions](#discussions) (3) · [Posts](#posts) (3) · [Datasets](#datasets) (1) · [Topics](#topics) (1) · [Searches](#searches) (1)
+**By type:** [Vulnerabilities](#vulnerabilities) (41) · [Headlines](#headlines) (27) · [Repositories](#repositories) (10) · [Papers](#papers) (4) · [Hosted models](#hosted-models) (4) · [Datasets](#datasets) (1) · [Discussions](#discussions) (1) · [Product launches](#product-launches) (1) · [Posts](#posts) (1) · [Models](#models) (1)
 
 ## Top 10
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) | Discussions | #security | 556 pts · 304 comments | **2** <sub>Hacker News, Lobsters</sub> | 64 | [Hacker News](https://news.ycombinator.com/) |
-| 2 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Repositories | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts… | 92.5k stars · +239 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 3,081 likes · 147.6k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 4 | [libexpat and Sorona.xyz are not on the same team](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/) | Posts | #security | 62 score · 11 comments | 1 | 52 | [Lobsters](https://lobste.rs/) |
-| 5 | [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/) | Posts | #python, #security | 40 score · 8 comments | 1 | 44 | [Lobsters](https://lobste.rs/) |
-| 6 | [God Mode at the Border: Compromising Global Passport, Visa, and…](https://eaton-works.com/2026/12/10/god-mode-at-the-border/) | Posts | #security | 30 score · 2 comments | 1 | 32 | [Lobsters](https://lobste.rs/) |
-| 7 | [The vulnerability flood is 40 years of technical debt \[pdf\]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf) | Discussions | Link to spaf.cerias.purdue.edu | 288 pts · 195 comments | 1 | 30 | [Hacker News](https://news.ycombinator.com/) |
-| 8 | [Cyberattacks hit Australia](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cea18f73e719) | Topics | Hacks spread from Woolworths and banks to government, and Anthony Albanese plans a national address. | — | 1 | 22 | [Bluesky](https://bsky.app/) |
-| 9 | [goharbor/harbor](https://github.com/goharbor/harbor) | Repositories | Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts… | 30.2k stars · +10 today | 1 | 18 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 10 | [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) | Discussions | Link to trustmebrocertificateauthority.com | 162 pts · 29 comments | 1 | 18 | [Hacker News](https://news.ycombinator.com/) |
-
-## Headlines
-
-| # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Critical Windows vulnerability is under mass exploitation by a hacker free-for-all](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/) | Thousands of organizations have already been hit by NemesIIS exploits. | Ars Technica | 10 Dec 22:02 | 1 | Security | [Ars Technica](https://feeds.arstechnica.com/arstechnica/technology-lab) |
-| 2 | [Security updates for Thursday](https://lwn.net/Articles/1112853/) | Security updates have been issued by AlmaLinux (flatpak, gcc-toolset-16-gcc, glib2, iscsi-initiator-utils… | LWN.net | 10 Dec 15:17 | 1 | Cloud, Security | [LWN.net](https://lwn.net/headlines/rss) |
-| 3 | [Microsoft Releases Emergency Patch for Another Actively Exploited IIS Remote Code…](https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html) | Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet… | The Hacker News | 11 Dec 06:03 | 1 | Security | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
-| 4 | [Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation](https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html) | A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active… | The Hacker News | 10 Dec 19:44 | 1 | Security | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
-| 5 | [Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls](https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html) | Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under… | The Hacker News | 10 Dec 19:18 | 1 | Security | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
-| 6 | [ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18…](https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html) | How much of a cyber attack can happen without anything looking out of place? | The Hacker News | 10 Dec 19:07 | 1 | Cloud, Security +1 | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
-| 7 | [Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws](https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html) | Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and… | The Hacker News | 10 Dec 18:43 | 1 | Dev tools, Security | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
-| 8 | [Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace](https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html) | Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched… | The Hacker News | 10 Dec 17:23 | 1 | Cloud, Security | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
-| 9 | [Exposed ransomware server reveals 238 compromised FortiGate firewalls](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/) | An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate… | BleepingComputer | 11 Dec 00:15 | 1 | Security | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
-| 10 | [New Palo Alto Networks PAN-OS flaw actively targeted in attacks](https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/) | Palo Alto Networks is warning that threat actors are trying to exploit a high-severity vulnerability in its… | BleepingComputer | 10 Dec 23:37 | 1 | Security | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
-
-<details>
-<summary>Show 10 more</summary>
-
-| # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [New TurnTag ICS malware changed settings in attacks on water utilities](https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/) | A new industrial control systems (ICS) malware called TurnTag has been used in attacks targeting the U.S… | BleepingComputer | 10 Dec 22:38 | 1 | Security, Energy | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
-| 12 | [Microsoft releases emergency patch for new IIS zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/) | Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information… | BleepingComputer | 10 Dec 21:18 | 1 | Security | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
-| 13 | [ShinyHunters FBI breach exposed sensitive data of at least 100,000 people](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/) | The FBI informed Congress that the personal information of at least 100,000 people was compromised in a… | BleepingComputer | 10 Dec 20:39 | 1 | Security, Policy | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
-| 14 | [Threat hunting with Wazuh: Finding threats that evade detection](https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/) | Attackers increasingly use stolen credentials, legitimate system tools, and cloud services to evade… | BleepingComputer | 10 Dec 18:28 | 1 | Cloud, Security | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
-| 15 | [Microsoft Rushes Emergency Patch as Attackers Target Windows Web Servers](https://www.pymnts.com/cybersecurity/2026/microsoft-rushes-emergency-patch-as-attackers-target-windows-web-servers/) | Microsoft has announced a security update for Internet Information Systems (IIS) on supported versions of… | PYMNTS | 11 Dec 02:13 | 1 | Security, Fintech | [PYMNTS](https://www.pymnts.com/feed/) |
-| 16 | [Cyberattacks Hit More Than a Dozen State Workforce Agencies](https://www.pymnts.com/cybersecurity/2026/cyberattacks-hit-more-than-a-dozen-state-workforce-agencies/) | More than a dozen state departments of labor have been targeted by cyberattacks, the New Jersey Department… | PYMNTS | 11 Dec 01:45 | 1 | Security, Fintech | [PYMNTS](https://www.pymnts.com/feed/) |
-| 17 | [No one is immune: New Zealand central bank pulls website offline, citing vulnerabilities](https://www.coindesk.com/tech/2026/12/11/no-one-is-immune-new-zealand-central-bank-pulls-website-offline-citing-vulnerabilities) | New Zealand's central bank took its website offline Friday amid a wave of cyberattacks across the Tasman Sea. | CoinDesk | 11 Dec 07:42 | 1 | Security, Markets +2 | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 18 | [A Free AI Tool Let Chinese Hackers Attack 290 Targets Worldwide, Says CrowdStrike](https://decrypt.co/384992/free-ai-tool-china-hackers-artex-crowdstrike) | CrowdStrike says the China-linked group used Artex, a free AI hacking framework, to hit about 290… | Decrypt | 10 Dec 23:16 | 1 | AI, Security +1 | [Decrypt](https://decrypt.co/feed) |
-| 19 | [Connector Selection for Safety and Security Systems](https://www.eetimes.com/connector-selection-for-safety-and-security-systems/) | Safety and security equipment depends on connections that maintain power, communications, and fault… | EE Times | 10 Dec 16:00 | 1 | Security, Chips | [EE Times](https://www.eetimes.com/feed/) |
-| 20 | [Brands Briefing: The biggest BFCM takeaways from Away, Brunt, Thirdlove and more](https://www.modernretail.co/marketing/brands-briefing-the-biggest-bfcm-takeaways-from-away-brunt-thirdlove-and-more/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | Retail brands are crediting limited editions, exclusive products and personalization with helping power… | Modern Retail | 8 Dec 16:00 | 1 | Security, Retail | [Modern Retail](https://www.modernretail.co/feed/) |
-
-</details>
-
-<sub>31 more in today's archive.</sub>
+| 1 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 3,300 likes · 161.9k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 2 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Repositories | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts… | 94.4k stars · +604 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | Repositories | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | 87.3k stars · +820 today | 1 | 50 | [GitHub trending](https://github.com/trending?since=daily) |
+| 4 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Repositories | Shannon is an AI pentester for web applications and APIs. | 53.6k stars · +83 today | 1 | 48 | [GitHub trending](https://github.com/trending?since=daily) |
+| 5 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | Repositories | ARTEX: AI autonomous penetration testing system. | 40.6k stars · +1,170 today | 1 | 44 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 6 | [antoniaci/blackbird](https://github.com/antoniaci/blackbird) | Repositories | An OSINT tool to search for accounts by username and email in social networks. | 11k stars · +67 today | 1 | 42 | [GitHub trending](https://github.com/trending?since=daily) |
+| 7 | [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) | Repositories | The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your… | 10.9k stars · +40 today | 1 | 39 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 8 | [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa…](https://nvd.nist.gov/vuln/detail/cve-2026-146431) | Discussions | Link to nvd.nist.gov | 225 pts · 79 comments | 1 | 24 | [Hacker News](https://news.ycombinator.com/) |
+| 9 | [moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData) | Repositories | Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. | 15k stars · +69 today | 1 | 17 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 10 | [EigenMark : Robust and Undetectable Image Watermarking](https://arxiv.org/abs/2612.19030) | Papers | We study robust and computationally undetectable image watermarking for diffusion models. | cs.CR · new | 1 | 15 | [arXiv](https://arxiv.org/) |
 
 ## Vulnerabilities
 
 | # | ID | Why it matters | Vendor · product | CVSS | Exploited | Ransomware | Date | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [CVE-2026-136858](https://nvd.nist.gov/vuln/detail/CVE-2026-136858) | JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability | JetBrains · TeamCity | — | **yes** (CISA KEV) | Unknown | 2026-12-10 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 2 | [CVE-2026-147577](https://nvd.nist.gov/vuln/detail/CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | Fortinet · FortiAnalyzer and FortiManager | — | **yes** (CISA KEV) | Unknown | 2026-12-10 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 3 | [CVE-2026-0342](https://nvd.nist.gov/vuln/detail/CVE-2026-0342) | Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability | Palo Alto Networks · PAN-OS | — | **yes** (CISA KEV) | Unknown | 2026-12-10 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 4 | [CVE-2026-105519](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) | Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | Microsoft · Windows | — | **yes** (CISA KEV) | Unknown | 2026-12-10 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 5 | [CVE-2026-23871](https://nvd.nist.gov/vuln/detail/CVE-2026-23871) | Meta Platforms WhatsApp Improper Input Validation Vulnerability | Meta Platforms · WhatsApp | — | **yes** (CISA KEV) | Unknown | 2026-12-09 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 6 | [CVE-2026-52910](https://nvd.nist.gov/vuln/detail/CVE-2026-52910) | Linux Kernel BPF Reuseport Race Condition Vulnerability | Linux · Kernel | — | **yes** (CISA KEV) | Unknown | 2026-12-09 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 7 | [CVE-2026-142748](https://nvd.nist.gov/vuln/detail/CVE-2026-142748) | Microsoft .NET Framework Code Injection Vulnerability | Microsoft · .NET Framework | — | **yes** (CISA KEV) | Known | 2026-12-09 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 8 | [CVE-2026-145717](https://nvd.nist.gov/vuln/detail/CVE-2026-145717) | F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval… | F5 · BIG-IP APM | — | **yes** (CISA KEV) | Unknown | 2026-12-09 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 9 | [CVE-2026-144435](https://nvd.nist.gov/vuln/detail/CVE-2026-144435) | F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability | F5 · AI Guardrails and Red Team | — | **yes** (CISA KEV) | Unknown | 2026-12-09 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 10 | [CVE-2026-131530](https://nvd.nist.gov/vuln/detail/CVE-2026-131530) | Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code… | Cisco · Secure Email Gateway | — | **yes** (CISA KEV) | Unknown | 2026-12-09 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 1 | [CVE-2026-140097](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) | Vite Improper Encoding or Escaping of Output Vulnerability | Vite · Vite | — | **yes** (CISA KEV) | Unknown | 2026-12-11 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 2 | [CVE-2026-136858](https://nvd.nist.gov/vuln/detail/CVE-2026-136858) | JetBrains TeamCity Authorization Bypass Through User-Controlled Key Vulnerability | JetBrains · TeamCity | — | **yes** (CISA KEV) | Unknown | 2026-12-10 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 3 | [CVE-2026-147577](https://nvd.nist.gov/vuln/detail/CVE-2026-147577) | Fortinet FortiAnalyzer and FortiManager Improper Authentication Vulnerability | Fortinet · FortiAnalyzer and FortiManager | — | **yes** (CISA KEV) | Unknown | 2026-12-10 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 4 | [CVE-2026-0342](https://nvd.nist.gov/vuln/detail/CVE-2026-0342) | Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability | Palo Alto Networks · PAN-OS | — | **yes** (CISA KEV) | Unknown | 2026-12-10 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 5 | [CVE-2026-105519](https://nvd.nist.gov/vuln/detail/CVE-2026-105519) | Microsoft Windows Improper Resolution of Path Equivalence Vulnerability | Microsoft · Windows | — | **yes** (CISA KEV) | Unknown | 2026-12-10 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 6 | [CVE-2026-23871](https://nvd.nist.gov/vuln/detail/CVE-2026-23871) | Meta Platforms WhatsApp Improper Input Validation Vulnerability | Meta Platforms · WhatsApp | — | **yes** (CISA KEV) | Unknown | 2026-12-09 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 7 | [CVE-2026-52910](https://nvd.nist.gov/vuln/detail/CVE-2026-52910) | Linux Kernel BPF Reuseport Race Condition Vulnerability | Linux · Kernel | — | **yes** (CISA KEV) | Unknown | 2026-12-09 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 8 | [CVE-2026-142748](https://nvd.nist.gov/vuln/detail/CVE-2026-142748) | Microsoft .NET Framework Code Injection Vulnerability | Microsoft · .NET Framework | — | **yes** (CISA KEV) | Known | 2026-12-09 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 9 | [CVE-2026-145717](https://nvd.nist.gov/vuln/detail/CVE-2026-145717) | F5 BIG-IP APM Improper Neutralization of Directives in Dynamically Evaluated Code ('Eval… | F5 · BIG-IP APM | — | **yes** (CISA KEV) | Unknown | 2026-12-09 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 10 | [CVE-2026-144435](https://nvd.nist.gov/vuln/detail/CVE-2026-144435) | F5 AI Guardrails and Red Team Server-Side Request Forgery Vulnerability | F5 · AI Guardrails and Red Team | — | **yes** (CISA KEV) | Unknown | 2026-12-09 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | ID | Why it matters | Vendor · product | CVSS | Exploited | Ransomware | Date | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [CVE-2026-145693](https://nvd.nist.gov/vuln/detail/CVE-2026-145693) | Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site… | Microsoft · Exchange Server | — | **yes** (CISA KEV) | Unknown | 2026-12-07 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 12 | [CVE-2026-139934](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) | Microsoft Azure API Management Incorrect Authorization Vulnerability | Microsoft · Azure API Management (APIM) | — | **yes** (CISA KEV) | Unknown | 2026-12-04 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 13 | [CVE-2026-80325](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) | Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability | Ping Identity · PingIDM | — | **yes** (CISA KEV) | Unknown | 2026-12-04 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 14 | [CVE-2026-80326](https://nvd.nist.gov/vuln/detail/CVE-2026-80326) | Ping Identity PingIDM Improper Preservation of Permissions Vulnerability | Ping Identity · PingIDM | — | **yes** (CISA KEV) | Unknown | 2026-12-04 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 15 | [CVE-2026-87887](https://nvd.nist.gov/vuln/detail/CVE-2026-87887) | Acronis Acronis Backup Incorrect Authorization Vulnerability | Acronis · Acronis Backup | — | **yes** (CISA KEV) | Unknown | 2026-12-03 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 16 | [CVE-2026-125160](https://nvd.nist.gov/vuln/detail/CVE-2026-125160) | TYPO3 CMS Information Disclosure Vulnerability | TYPO3 · TYPO3 CMS | — | **yes** (CISA KEV) | Unknown | 2026-11-30 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 17 | [CVE-2026-61500](https://nvd.nist.gov/vuln/detail/CVE-2026-61500) | Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)… | Rejetto · HTTP File Server (HFS) | — | **yes** (CISA KEV) | Unknown | 2026-11-30 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 18 | [CVE-2026-120705](https://nvd.nist.gov/vuln/detail/CVE-2026-120705) | OSGeo GeoServer XML Injection Vulnerability | OSGeo · GeoServer | — | **yes** (CISA KEV) | Unknown | 2026-11-27 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 19 | [CVE-2026-129243](https://nvd.nist.gov/vuln/detail/CVE-2026-129243) | OSGeo GeoServer Incorrect Authorization Vulnerability | OSGeo · GeoServer | — | **yes** (CISA KEV) | Unknown | 2026-11-27 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
-| 20 | [CVE-2026-136716](https://nvd.nist.gov/vuln/detail/CVE-2026-136716) | Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability | Drupal · Core | — | **yes** (CISA KEV) | Unknown | 2026-11-27 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 11 | [CVE-2026-131530](https://nvd.nist.gov/vuln/detail/CVE-2026-131530) | Cisco Secure Email Gateway Improper Neutralization of Directives in Dynamically Evaluated Code… | Cisco · Secure Email Gateway | — | **yes** (CISA KEV) | Unknown | 2026-12-09 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 12 | [CVE-2026-145693](https://nvd.nist.gov/vuln/detail/CVE-2026-145693) | Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site… | Microsoft · Exchange Server | — | **yes** (CISA KEV) | Unknown | 2026-12-07 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 13 | [CVE-2026-139934](https://nvd.nist.gov/vuln/detail/CVE-2026-139934) | Microsoft Azure API Management Incorrect Authorization Vulnerability | Microsoft · Azure API Management (APIM) | — | **yes** (CISA KEV) | Unknown | 2026-12-04 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 14 | [CVE-2026-80325](https://nvd.nist.gov/vuln/detail/CVE-2026-80325) | Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability | Ping Identity · PingIDM | — | **yes** (CISA KEV) | Unknown | 2026-12-04 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 15 | [CVE-2026-80326](https://nvd.nist.gov/vuln/detail/CVE-2026-80326) | Ping Identity PingIDM Improper Preservation of Permissions Vulnerability | Ping Identity · PingIDM | — | **yes** (CISA KEV) | Unknown | 2026-12-04 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 16 | [CVE-2026-87887](https://nvd.nist.gov/vuln/detail/CVE-2026-87887) | Acronis Acronis Backup Incorrect Authorization Vulnerability | Acronis · Acronis Backup | — | **yes** (CISA KEV) | Unknown | 2026-12-03 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 17 | [CVE-2026-125160](https://nvd.nist.gov/vuln/detail/CVE-2026-125160) | TYPO3 CMS Information Disclosure Vulnerability | TYPO3 · TYPO3 CMS | — | **yes** (CISA KEV) | Unknown | 2026-11-30 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 18 | [CVE-2026-61500](https://nvd.nist.gov/vuln/detail/CVE-2026-61500) | Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG)… | Rejetto · HTTP File Server (HFS) | — | **yes** (CISA KEV) | Unknown | 2026-11-30 | 1 | Security | [CISA KEV](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) |
+| 19 | [CVE-2026-130877](https://nvd.nist.gov/vuln/detail/CVE-2026-130877) | A flaw was found in external-secrets-operator. | reported by redhat.com | 9.9 Critical | not in KEV | — | 12 Dec 20:19 | 1 | Security | [NVD](https://nvd.nist.gov/vuln/search) |
+| 20 | [CVE-2025-8387](https://nvd.nist.gov/vuln/detail/CVE-2025-8387) | The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation… | reported by wordfence.com | 9.8 Critical | not in KEV | — | 12 Dec 11:19 | 1 | Security | [NVD](https://nvd.nist.gov/vuln/search) |
 
 </details>
 
-<sub>22 more in today's archive.</sub>
+<sub>21 more in today's archive.</sub>
+
+## Headlines
+
+| # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](https://openai.com/business/customer-stories/mozilla-firefox-security) | Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. | OpenAI News | 11 Dec 01:00 | 1 | AI, Security +1 | [OpenAI News](https://openai.com/news/rss.xml) |
+| 2 | [China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting…](https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html) | A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods… | The Hacker News | 13 Dec 07:14 | 1 | Security | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
+| 3 | [Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2](https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/) | Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court… | BleepingComputer | 13 Dec 16:26 | 1 | Cloud, Security +1 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
+| 4 | [Bitcoin's 'SHRINCS' quantum plan could actually shrink wallet security, one crypto CEO…](https://www.coindesk.com/tech/2026/12/14/bitcoin-s-shrincs-quantum-plan-could-actually-shrink-wallet-security-one-crypto-ceo-warns) | BitGo CEO Mike Belshe warns that SHRINCS, a leading post-quantum proposal, could weaken Bitcoin by making… | CoinDesk | 14 Dec 06:16 | 1 | Security, Crypto | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
+| 5 | [Bitcoin’s security scare raises a question for Wall Street’s tokenized stocks](https://www.coindesk.com/tokenization/2026/12/13/bitcoin-s-security-scare-raises-a-question-for-wall-street-s-tokenized-stocks) | Advances in AI and quantum computing rattled crypto prices and raised questions about institutional… | CoinDesk | 13 Dec 18:32 | 1 | AI, Security +2 | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
+| 6 | [How AI Is Hunting Bugs in Crypto Code and Cryptography](https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography) | AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help… | Decrypt | 12 Dec 16:01 | 1 | AI, Security +1 | [Decrypt](https://decrypt.co/feed) |
+| 7 | [New Dream Hackers VR Trailers Show Details & Release Window](https://www.uploadvr.com/new-dream-hackers-vr-trailers-show-details-release-window/) | Our most anticipated VR game of 2027 gets a release window and new details this week across two new showcase… | UploadVR | 11 Dec 21:41 | 1 | Security, Gaming | [UploadVR](https://www.uploadvr.com/rss/) |
+| 8 | [Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption](https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption) | Last week we wrote about the changes to the security of popular encryption algorithms and how we were… | EFF Deeplinks | 11 Dec 21:12 | 1 | Security, Policy | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
+| 9 | [Here’s why Apple TV gaming isn’t more prominent, despite the powerful hardware](https://9to5mac.com/2026/12/12/heres-what-holds-back-gaming-on-apple-tv/) | For the past few years, Apple has made a renewed push for gaming across the ecosystem. | 9to5Mac | 12 Dec 21:01 | 1 | Security, Mobile +3 | [9to5Mac](https://9to5mac.com/feed/) |
+| 10 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | Anthropic is an AI safety and research company that's working to build reliable, interpretable, and… | Anthropic | 5 Dec 20:47 | 1 | AI, Security +1 | [Anthropic](https://www.anthropic.com/news) |
+
+<details>
+<summary>Show 10 more</summary>
+
+| # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) | Anthropic is an AI safety and research company that's working to build reliable, interpretable, and… | Anthropic | 4 Dec 00:14 | 1 | AI, Security +1 | [Anthropic](https://www.anthropic.com/news) |
+| 12 | [Redeploying Claude Fable 5](https://www.anthropic.com/news/redeploying-fable-5) | Anthropic is redeploying Claude Fable 5 starting July 1, with updated cyber safeguards and a new jailbreak… | Anthropic | 2 Dec 14:54 | 1 | AI, Security | [Anthropic](https://www.anthropic.com/news) |
+| 13 | [Fable 5's cyber safeguards and our jailbreak framework](https://www.anthropic.com/news/fable-safeguards-jailbreak-framework) | What is and isn't blocked by our cyber classifiers, and a first draft of our jailbreak severity framework | Anthropic | 2 Dec 14:54 | 1 | AI, Security | [Anthropic](https://www.anthropic.com/news) |
+| 14 | [Altman says no evidence OpenAI behind Australia cyberattacks \| Technology News](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaEhuVmU2Qzk5YWJZQlhxWjVFbkFxOTRmYmsxVFpMSFBCTWhBaFZoSWxLT0RDWWpkRVFzbWUwbmJ2cmRVN210ZlRtMkIwVzl6YUtJOE9acHV2Sk8wQlBERDZBaEo0dnlSM1NrUy1PSk1MNHpYZ1pSdllTcnRnNkM4em84ckl1QUxvSXlvaWRvbnlYdXR2V1hETUpaZ1ItdC1MMFZzUDNHcw?oc=5) | Headline via Google News (Yeni Safak English) | Yeni Safak English <sub>en.yenisafak.com · via Google News</sub> | 14 Dec 07:16 | 1 | AI, Security | [Google News](https://news.google.com/search?q=%22OpenAI%22&hl=en-US&gl=US&ceid=US%3Aen) |
+| 15 | [OpenAI chief says no evidence links company’s models to Australian cyberattacks](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcTU5UXA3dlFlSm9mTWpLY2RPb3h6eWNnUG1rLThJNmF6aGh6MDJ3MWtabHdQU3NMRTVOZ1BkMnZHMWp3NzdLcWhPSkZPWWVRVktTRDk4U3VPYWNZNVM4T2RvdEphTzhTMWFOdVNhVWFJWDI1UGZjcFVYWVJvZFRkSUtPX0xxc3hLeDBDdGpGU1hiZmlOWjdxanZQeW0wTXktMHVVQ0V6Z01Pd3JINnByN0U0WUZrUWFPWVJrU293?oc=5) | Headline via Google News (Anadolu Ajansı) | Anadolu Ajansı <sub>aa.com.tr · via Google News</sub> | 14 Dec 07:04 | 1 | AI, Security | [Google News](https://news.google.com/search?q=%22OpenAI%22&hl=en-US&gl=US&ceid=US%3Aen) |
+| 16 | [Fairlawn cybersecurity expert explains why NVIDIA is critical to the global AI race](https://news.google.com/rss/articles/CBMiigJBVV95cUxPQWxIR0RZanItSHlLWjRvNmhTY3h5Rlo1LWRCb2x5clBRM1RWWFVzcmtaS1h5TlJIT3huOTBDbkU5NGFVVlF2VGF2T3BjZ3Z5enNXZUdHa2hfS1FuU2hKVi1UdXR4dDVES2hRWEZYTXNvQmxTR3hjNmlJZFd5UldHd3pkQjdxVE9DSVpnVWs3Y1BoYTJiM2FPeVNqQXFxWlU5OF9JeU1KRkctZGRSdlZtNzhOMWJkMEZ2cHE0dHJna25PYWpEVDM0emZpRkxBNkQyOFVCUnV6TGhJNWhMc1p0cUlRVnphOTVDSjNSeHM3RHhlM21BSUlPeEVnZ1VRQ0dfTjU4UFc5UDZndw?oc=5) | Headline via Google News (WKYC) | WKYC <sub>wkyc.com · via Google News</sub> | 14 Dec 06:34 | 1 | AI, Security +1 | [Google News](https://news.google.com/search?q=Nvidia+AI&hl=en-US&gl=US&ceid=US%3Aen) |
+| 17 | [Northeast Ohio cybersecurity expert weighs in on NVIDIA’s importance to the global AI race](https://news.google.com/rss/articles/CBMi8wFBVV95cUxPR0lYWENXbV9aTFpqaEREWjFYbjZfT3MtZDVPeVNpaGZkMkg0RDNvUUEwNEl6V2NzcDZpbERESFJUcXhXdDliOTg3VGFPdjFQMFZlQ3NXUVZrSDR5a0tvd0JFSl9QSmZETjdmVkRZWnh2eG9FWGhxTkNkRXdEc0xMekRPd3hXYklOdUY4VkRHV3dZLXlodzQ5Ty1TX0ZadHRHd0c2alRnWFYzR1JNM0gxU1plVHZ6Wk8wXzhEeFljdHVGRnlYU1BPRXhJeGpkQmFPbms2OXprM0tyd1pTbGxodC1TQUZjbndiLWhKb2dHSjIzaXc?oc=5) | Headline via Google News (WKYC) | WKYC <sub>wkyc.com · via Google News</sub> | 14 Dec 06:23 | 1 | AI, Security +1 | [Google News](https://news.google.com/search?q=Nvidia+AI&hl=en-US&gl=US&ceid=US%3Aen) |
+| 18 | [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/) | Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks. | TechCrunch | 13 Dec 16:00 | 1 | AI, Security +1 | [TechCrunch](https://techcrunch.com/category/artificial-intelligence/feed/) |
+| 19 | [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/) | This story originally appeared in The Algorithm, our weekly newsletter on AI. | MIT Technology Review | 7 Dec 19:28 | 1 | AI, Security +1 | [MIT Technology Review](https://www.technologyreview.com/topic/artificial-intelligence/feed) |
+| 20 | [Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double](https://latent.space/p/decision-models-security/) | We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without… | Latent Space | 10 Dec 15:00 | 1 | AI, Security | [Latent Space](https://www.latent.space/feed) |
+
+</details>
+
+<sub>7 more in today's archive.</sub>
 
 ## Repositories
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts… | 92,470 | +239 today | +0.3% | TypeScript | AGPL-3.0 | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [goharbor/harbor](https://github.com/goharbor/harbor) | Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts… | 30,155 | +10 today | +0.0% | Go | Apache-2.0 | 1 | Dev tools, Cloud +1 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 3 | [martin-olivier/airgorah](https://github.com/martin-olivier/airgorah) | A WiFi security auditing software | 7,633 | +90 today | +1.2% | Rust | MIT | 1 | Cloud, Security | [GitHub trending](https://github.com/trending/rust?since=daily) |
-| 4 | [trufflesecurity/trufflehog](https://github.com/trufflesecurity/trufflehog) | Find, verify, and analyze leaked credentials | 30,005 | +25 today | +0.1% | Go | AGPL-3.0 | 1 | Security | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 1 | [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts… | 94,423 | +604 today | +0.6% | TypeScript | AGPL-3.0 | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings | 87,257 | +820 today | +0.9% | JavaScript | MIT | 1 | Agents, Security | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [KeygraphHQ/shannon](https://github.com/KeygraphHQ/shannon) | Shannon is an AI pentester for web applications and APIs. | 53,618 | +83 today | +0.2% | TypeScript | AGPL-3.0 | 1 | AI, Security | [GitHub trending](https://github.com/trending?since=daily) |
+| 4 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX: AI autonomous penetration testing system. | 40,646 | +1,170 today | +3.0% | Go | AGPL-3.0 | 1 | AI, Agents +5 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 5 | [antoniaci/blackbird](https://github.com/antoniaci/blackbird) | An OSINT tool to search for accounts by username and email in social networks. | 11,043 | +67 today | +0.6% | Python | no licence | 1 | Dev tools, Security | [GitHub trending](https://github.com/trending?since=daily) |
+| 6 | [pocket-id/pocket-id](https://github.com/pocket-id/pocket-id) | The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your… | 10,915 | +40 today | +0.4% | Go | BSD-2-Clause | 1 | Cloud, Security | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 7 | [moonD4rk/HackBrowserData](https://github.com/moonD4rk/HackBrowserData) | Decrypt and export passwords, cookies, history and more from 20 browsers on Windows, macOS and Linux. | 15,033 | +69 today | +0.5% | Go | MIT | 1 | Dev tools, Cloud +2 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 8 | [ruvnet/RuView](https://github.com/ruvnet/RuView) | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and… | 107,334 | +117 today | +0.1% | Rust | MIT | 1 | AI, Agents +4 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 9 | [kaifcodec/user-scanner](https://github.com/kaifcodec/user-scanner) |  (2-in-1) Email & Username OSINT suite featuring native MCP support for deep data extraction just from… | 6,040 | +38 today | +0.6% | Python | MIT | 1 | Agents, Dev tools +1 | [GitHub trending](https://github.com/trending/python?since=daily) |
+| 10 | [openbkn-ai/bkn-foundry](https://github.com/openbkn-ai/bkn-foundry) | BKN Foundry is the Ontology back-end foundation of OpenBKN. | 2,372 | +71 today | +3.1% | Go | Other | 1 | Cloud, Security +1 | [GitHub trending](https://github.com/trending/go?since=daily) |
 
 ## Papers
 
 | # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Enhanced Scalable, Generalizable, and Transferrable Cross-Domain Invariant Network…](https://arxiv.org/abs/2612.17175) | Network domain specific Intrusion Detection Systems(IDS) have diversified to target specific domains or… | Georg Thamer Francis, Selim Akyokus | cs.CR · new | preprint | 1 | AI, Security | [arXiv](https://arxiv.org/) |
-| 2 | [Generalizing Across Networks: Evaluating Model Transferability for Intrusion Detection](https://arxiv.org/abs/2612.17143) | As cyber threats continue to evolve, attackers improve their techniques to optimize the effectiveness of… | Miguel Silva, João Vitorino +4 | cs.CR · new | preprint | 1 | Security | [arXiv](https://arxiv.org/) |
-| 3 | [An Autonomous AI Agent for Validating External Attack-Surface Exploitability](https://arxiv.org/abs/2612.17044) | Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a… | Ralph Elsaghbini, Omran Berjawi +2 | cs.CR · new | preprint | 1 | AI, Agents +1 | [arXiv](https://arxiv.org/) |
-| 4 | [CAST: Composable Attack Scenarios with Traceable Labels](https://arxiv.org/abs/2612.17030) | Intrusion detection research depends on datasets whose environments, activities, telemetry, and labels are… | Abdullah Aldaihan, Shubh Sinhal +2 | cs.CR · new | preprint | 1 | Security, Data | [arXiv](https://arxiv.org/) |
+| 1 | [EigenMark : Robust and Undetectable Image Watermarking](https://arxiv.org/abs/2612.19030) | We study robust and computationally undetectable image watermarking for diffusion models. | Syamantak Kumar, Brian Jiang +2 | cs.CR · new | preprint | 1 | AI, AI media +1 | [arXiv](https://arxiv.org/) |
+| 2 | [SSTC: Towards a Fundamental Understanding of Sample-Specific and Sample-Agnostic…](https://arxiv.org/abs/2612.19015) | Existing backdoor attack evaluation paradigms primarily analyze the relationship among attack success rate… | Jianyao Yin, Luca Arnaboldi +2 | cs.CR · new | preprint | 1 | Security | [arXiv](https://arxiv.org/) |
+| 3 | [Text Preprocessing for Red Teaming of Large Language Models](https://arxiv.org/abs/2612.18946) | The growing popularity of LLMs (Large Language Models) comes with additional safety, security, and ethical… | Erion Çano, Ivan Habernal | cs.CR · new | preprint | 1 | AI, Security | [arXiv](https://arxiv.org/) |
+| 4 | [Behind the Façade: Towards Automated Fingerprinting and Identification of TLS Server…](https://arxiv.org/abs/2612.18289) | Transport Layer Security (TLS) is the predominant protocol for ensuring the security of Internet… | Ben Swierzy, Timo Pohl +2 | cs.CR · new | preprint | 1 | Security | [arXiv](https://arxiv.org/) |
 
 ## Hosted models
 
@@ -122,38 +128,34 @@ Exploited and new vulnerabilities, attacks, defence and security tooling.
 | 3 | [Anthropic: Claude Mythos 5](https://openrouter.ai/anthropic/claude-mythos-5) | Claude Mythos 5 is the same model as Claude Fable 5, offered by Anthropic to organizations verified through… | 10 | 50 | 1M | 29 Oct | 1 | AI, Security | [OpenRouter](https://openrouter.ai/models) |
 | 4 | [Anthropic: Claude Mythos 5.1](https://openrouter.ai/anthropic/claude-mythos-5.1) | Claude Mythos 5.1 is the same model as Claude Fable 5.1, offered by Anthropic to organizations verified… | 10 | 50 | 1M | 29 Oct | 1 | AI, Security | [OpenRouter](https://openrouter.ai/models) |
 
+## Datasets
+
+| # | Dataset | Why it matters | Task | Likes | Downloads 30 d | Licence | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | text-generation, question-answering | 3,300 | 161.9k | apache-2.0 | 1 | AI, Security +2 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+
 ## Discussions
 
 | # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [GitLab pushes a prompt injection to every instance](https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/) | Link to blog.dera.page | 556 | 304 | 52 pts/h | [open](https://news.ycombinator.com/item?id=50843712) | **2** <sub>Hacker News, Lobsters</sub> | Security | [Hacker News](https://news.ycombinator.com/) |
-| 2 | [The vulnerability flood is 40 years of technical debt \[pdf\]](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf) | Link to spaf.cerias.purdue.edu | 288 | 195 | 25 pts/h | [open](https://news.ycombinator.com/item?id=50842801) | 1 | Security | [Hacker News](https://news.ycombinator.com/) |
-| 3 | [Is your son an open source AI hacker?](https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html) | Link to trustmebrocertificateauthority.com | 162 | 29 | 83 pts/h | [open](https://news.ycombinator.com/item?id=50848787) | 1 | AI, Dev tools +1 | [Hacker News](https://news.ycombinator.com/) |
+| 1 | [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431) | Link to nvd.nist.gov | 225 | 79 | 35 pts/h | [open](https://news.ycombinator.com/item?id=50883369) | 1 | Security | [Hacker News](https://news.ycombinator.com/) |
+
+## Product launches
+
+| # | Product | Why it matters | Posted by | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Oriancy StackGuard](https://www.producthunt.com/products/oriancy-stackguard) | Offline AST security linter + Auto-Fix for MCP & Docker | Sébastien · Oriancy | 1 | Agents, Dev tools +2 | [Product Hunt](https://www.producthunt.com/) |
 
 ## Posts
 
 | # | Post | Tags | Engagement | Author | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [libexpat and Sorona.xyz are not on the same team](https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/) | #security | 62 score · 11 comments | — | 1 | Security | [Lobsters](https://lobste.rs/) |
-| 2 | [Unpatched critical vulnerabilities in orjson](https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/) | #python, #security | 40 score · 8 comments | — | 1 | Dev tools, Security | [Lobsters](https://lobste.rs/) |
-| 3 | [God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems](https://eaton-works.com/2026/12/10/god-mode-at-the-border/) | #security | 30 score · 2 comments | — | 1 | Security, Fintech | [Lobsters](https://lobste.rs/) |
+| 1 | [MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth…](https://www.openwall.com/lists/oss-security/2026/12/12/5) | #networking, #security | 11 score · 0 comments | — | 1 | Security | [Lobsters](https://lobste.rs/) |
 
-## Datasets
+## Models
 
-| # | Dataset | Why it matters | Task | Likes | Downloads 30 d | Licence | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | text-generation, question-answering | 3,081 | 147.6k | apache-2.0 | 1 | AI, Security +2 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| # | Model | Task · library | Likes | Downloads 30 d | Licence | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [sergiogmn/Qwen4-35B-A3B-Cyber-GGUF](https://huggingface.co/sergiogmn/Qwen4-35B-A3B-Cyber-GGUF) | image-text-to-text | 493 | 863.8k | apache-2.0 | 1 | AI, Security | [Hugging Face](https://huggingface.co/models?sort=trending) |
 
-## Topics
-
-| # | Topic | Context | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- |
-| 1 | [Cyberattacks hit Australia](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cea18f73e719) | Hacks spread from Woolworths and banks to government, and Anthony Albanese plans a national address. | 1 | Security, Fintech +1 | [Bluesky](https://bsky.app/) |
-
-## Searches
-
-| # | Search | Country | Searches | Top story | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [cve-2026-105519](https://trends.google.com/trending?geo=DE&q=cve-2026-105519) | DE | 200+ | [NemesIIS (CVE-2026-142748) exploitation targets ASP.NET machine keys](https://www.sophos.com/en-us/blog/nemesiis-exploitation-targets-asp-net-machine-keys) | 1 | Security | [Google Trends](https://trends.google.com/trending) |
-
-<sub>Every figure comes from the linked source, fetched 07:56 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+<sub>Every figure comes from the linked source, fetched 07:49 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
