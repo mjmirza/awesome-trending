@@ -2,52 +2,43 @@
 
 Business software, productivity, collaboration and the enterprise market.
 
-**11 December 2026** · 07:56 Europe/Berlin (UTC+1) · 12 items · daily snapshot, rebuilt every morning.
+**14 December 2026** · 07:49 Europe/Berlin (UTC+1) · 10 items · daily snapshot, rebuilt every morning.
 
 [← Main page](../README.md) · [Industry map](../README.md#map) · [How items get here](../docs/methodology.md#industries) · [Submit a repo](https://github.com/mjmirza/awesome-trending/issues/new?template=submit-repo.yml)
 
-**Sources with items here (7):** GitHub, Google News, Hugging Face, Smithery, TechCrunch, TechCrunch Enterprise, npm
+**Sources with items here (6):** GitHub, Hugging Face, Modern Retail, Product Hunt, Smithery, npm
 
-**By type:** [Repositories](#repositories) (4) · [Headlines](#headlines) (3) · [Packages](#packages) (2) · [MCP servers](#mcp-servers) (2) · [Datasets](#datasets) (1)
+**By type:** [Repositories](#repositories) (3) · [Product launches](#product-launches) (2) · [MCP servers](#mcp-servers) (2) · [Datasets](#datasets) (1) · [Headlines](#headlines) (1) · [Packages](#packages) (1)
 
 ## Top 10
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Repositories | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack /… | 22.3k stars · +832 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 3,081 likes · 147.6k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 3 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Repositories | Salesforce's curated collection of agent skills for building applications. | 1.4k stars · +6 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
-| 4 | [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | Repositories | Open source, composable payments platform \| PCI compliant \| SaaS and Self-host options \| Enables… | 46.5k stars · +164 today | 1 | 45 | [GitHub trending](https://github.com/trending/rust?since=daily) |
-| 5 | [chat](https://www.npmjs.com/package/chat) | Packages | Chat SDK — universal TypeScript toolkit for building multi-platform chat bots and AI agents on Slack, Teams… | 8.1M dl/week | 1 | 18 | [npm](https://www.npmjs.com/) |
-| 6 | [TSMC adds $100B to Arizona factory because everyone is thirsty for…](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) | Headlines | You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory. | TechCrunch Enterprise · 4 Dec 23:07 | 1 | 15 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
-| 7 | [Muse now integrates with Adobe, HubSpot, and more business platforms](https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/) | Headlines | Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also… | TechCrunch · 10 Dec 17:00 | 1 | 15 | [TechCrunch](https://techcrunch.com/category/artificial-intelligence/feed/) |
-| 8 | [Salesforce in talks to buy AI cybersecurity startup Noma Security…](https://news.google.com/rss/articles/CBMiekFVX3lxTFB6ZEg4Uk8tc3RlNDdMWUVoMG05NGMzRjdibXZkWmJ0eVd1ZnU3YzNjdjVJRmdNWnJpbUl5aW1zNmNDa29IUkdnajRhV3JDTHFuTlRacU5reDgzd0I1dHFnZVc3Yi1lUFc3Wm5IYjNpUlgwVmZzUmxGMEV3?oc=5) | Headlines | Headline via Google News (Beinsure) | Beinsure · 11 Dec 00:21 | 1 | 15 | [Google News](https://news.google.com/search?q=startup+raises+funding+round+OR+tech+acquisition+acquires&hl=en-US&gl=US&ceid=US%3Aen) |
-| 9 | [backfill-io/backfill](https://github.com/backfill-io/backfill) | Repositories | Accounting software that's actually fast and beautiful. | 82 stars · created 7 Dec | 1 | 13 | [GitHub](https://github.com/topics/fintech) |
-| 10 | [sap-mcp](https://registry.smithery.ai/servers/oobe-protocol/sap-mcp) | MCP servers | Use the SAP MCP Wizard or install the library from the npm registry to automatically create and configure a… | 34,350 uses | 1 | 12 | [Smithery](https://smithery.ai/) |
+| 1 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Datasets | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | 3,300 likes · 161.9k dl/30d | 1 | 60 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 2 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | Repositories | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord /… | 24.6k stars · +798 today | 1 | 36 | [GitHub trending](https://github.com/trending/python?since=daily) |
+| 3 | [elie222/inbox-zero](https://github.com/elie222/inbox-zero) | Repositories | The world's best AI personal assistant for email. | 13.4k stars · +32 today | 1 | 24 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
+| 4 | [CabinCRM](https://www.producthunt.com/products/cabincrm) | Product launches | A simple CRM that lives on your Mac. | Featured launch | 1 | 15 | [Product Hunt](https://www.producthunt.com/) |
+| 5 | [SoftSync](https://www.producthunt.com/products/softsync) | Product launches | The all-in-one AI CRM for growth | Featured launch | 1 | 15 | [Product Hunt](https://www.producthunt.com/) |
+| 6 | [How M.M.LaFleur uses Slack for customer engagement and IRL events](https://www.modernretail.co/marketing/how-m-m-lafleur-uses-slack-for-customer-engagement-and-irl-events/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | Headlines | M.M.LaFleur, which dresses women in the workforce, is using Slack to chat with customers, collect product… | Modern Retail · 14 Dec 06:00 | 1 | 15 | [Modern Retail](https://www.modernretail.co/feed/) |
+| 7 | [backfill-io/backfill](https://github.com/backfill-io/backfill) | Repositories | Accounting software that's actually fast and beautiful. | 99 stars · created 7 Dec | 1 | 13 | [GitHub](https://github.com/topics/fintech) |
+| 8 | [sap-mcp](https://registry.smithery.ai/servers/oobe-protocol/sap-mcp) | MCP servers | Use the SAP MCP Wizard or install the library from the npm registry to automatically create and configure a… | 34,350 uses | 1 | 12 | [Smithery](https://smithery.ai/) |
+| 9 | [chat](https://www.npmjs.com/package/chat) | Packages | Chat SDK — universal TypeScript toolkit for building multi-platform chat bots and AI agents on Slack, Teams… | 8.4M dl/week | 1 | 9 | [npm](https://www.npmjs.com/) |
+| 10 | [emblem-mcp](https://registry.smithery.ai/servers/emblemai/emblem-mcp) | MCP servers | # EmblemAI MCP EmblemAI is a hosted Model Context Protocol server that gives AI agents a full-featured… | 25,084 uses | 1 | 6 | [Smithery](https://smithery.ai/) |
 
 ## Repositories
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack /… | 22,273 | +832 today | +3.9% | Python | Apache-2.0 | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills) | Salesforce's curated collection of agent skills for building applications. | 1,408 | +6 today | +0.4% | Python | Apache-2.0 | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | Open source, composable payments platform \| PCI compliant \| SaaS and Self-host options \| Enables… | 46,483 | +164 today | +0.4% | Rust | Apache-2.0 | 1 | Dev tools, Cloud +5 | [GitHub trending](https://github.com/trending/rust?since=daily) |
-| 4 | [backfill-io/backfill](https://github.com/backfill-io/backfill) | Accounting software that's actually fast and beautiful. | 82 | new | — | Elixir | AGPL-3.0 · 3 d old | 1 | Dev tools, Cloud +2 | [GitHub](https://github.com/topics/fintech) |
+| 1 | [langbot-app/LangBot](https://github.com/langbot-app/LangBot) | AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord /… | 24,562 | +798 today | +3.4% | Python | Apache-2.0 | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending/python?since=daily) |
+| 2 | [elie222/inbox-zero](https://github.com/elie222/inbox-zero) | The world's best AI personal assistant for email. | 13,380 | +32 today | +0.2% | TypeScript | Other | 1 | AI, Dev tools +3 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
+| 3 | [backfill-io/backfill](https://github.com/backfill-io/backfill) | Accounting software that's actually fast and beautiful. | 99 | new | — | Elixir | AGPL-3.0 · 6 d old | 1 | Dev tools, Cloud +2 | [GitHub](https://github.com/topics/fintech) |
 
-## Headlines
+## Product launches
 
-| # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [TSMC adds $100B to Arizona factory because everyone is thirsty for chips](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/) | You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory. | TechCrunch Enterprise | 4 Dec 23:07 | 1 | Chips, SaaS | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
-| 2 | [Muse now integrates with Adobe, HubSpot, and more business platforms](https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/) | Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also… | TechCrunch | 10 Dec 17:00 | 1 | AI, Retail +1 | [TechCrunch](https://techcrunch.com/category/artificial-intelligence/feed/) |
-| 3 | [Salesforce in talks to buy AI cybersecurity startup Noma Security for $1.7 bn](https://news.google.com/rss/articles/CBMiekFVX3lxTFB6ZEg4Uk8tc3RlNDdMWUVoMG05NGMzRjdibXZkWmJ0eVd1ZnU3YzNjdjVJRmdNWnJpbUl5aW1zNmNDa29IUkdnajRhV3JDTHFuTlRacU5reDgzd0I1dHFnZVc3Yi1lUFc3Wm5IYjNpUlgwVmZzUmxGMEV3?oc=5) | Headline via Google News (Beinsure) | Beinsure <sub>beinsure.com · via Google News</sub> | 11 Dec 00:21 | 1 | AI, Security +2 | [Google News](https://news.google.com/search?q=startup+raises+funding+round+OR+tech+acquisition+acquires&hl=en-US&gl=US&ceid=US%3Aen) |
-
-## Packages
-
-| # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [chat](https://www.npmjs.com/package/chat) | Chat SDK — universal TypeScript toolkit for building multi-platform chat bots and AI agents on Slack, Teams… | npm | `4.47.0` | 8.1M dl/week | 8 Dec | MIT · stable | 1 | AI, Agents +3 | [npm](https://www.npmjs.com/) |
-| 2 | [@chat-adapter/slack](https://www.npmjs.com/package/@chat-adapter/slack) | Slack adapter for Chat SDK — webhooks, Block Kit cards, OAuth, slash commands, and AI streaming | npm | `4.47.0` | 3.6M dl/week | 8 Dec | MIT · stable | 1 | AI, Agents +3 | [npm](https://www.npmjs.com/) |
+| # | Product | Why it matters | Posted by | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | [CabinCRM](https://www.producthunt.com/products/cabincrm) | A simple CRM that lives on your Mac. | MELVIN GEORGE | 1 | SaaS | [Product Hunt](https://www.producthunt.com/) |
+| 2 | [SoftSync](https://www.producthunt.com/products/softsync) | The all-in-one AI CRM for growth | Zac Zuo | 1 | AI, SaaS | [Product Hunt](https://www.producthunt.com/) |
 
 ## MCP servers
 
@@ -60,6 +51,18 @@ Business software, productivity, collaboration and the enterprise market.
 
 | # | Dataset | Why it matters | Task | Likes | Downloads 30 d | Licence | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | text-generation, question-answering | 3,081 | 147.6k | apache-2.0 | 1 | AI, Security +2 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 1 | [Vyber07/cyber-security](https://huggingface.co/datasets/Vyber07/cyber-security) | Cybersecurity AI Knowledge Base — PhD-Level Dataset Overview This is the most… | text-generation, question-answering | 3,300 | 161.9k | apache-2.0 | 1 | AI, Security +2 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
 
-<sub>Every figure comes from the linked source, fetched 07:56 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+## Headlines
+
+| # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [How M.M.LaFleur uses Slack for customer engagement and IRL events](https://www.modernretail.co/marketing/how-m-m-lafleur-uses-slack-for-customer-engagement-and-irl-events/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | M.M.LaFleur, which dresses women in the workforce, is using Slack to chat with customers, collect product… | Modern Retail | 14 Dec 06:00 | 1 | Dev tools, Retail +1 | [Modern Retail](https://www.modernretail.co/feed/) |
+
+## Packages
+
+| # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [chat](https://www.npmjs.com/package/chat) | Chat SDK — universal TypeScript toolkit for building multi-platform chat bots and AI agents on Slack, Teams… | npm | `4.48.0` | 8.4M dl/week | 11 Dec | MIT · stable | 1 | AI, Agents +3 | [npm](https://www.npmjs.com/) |
+
+<sub>Every figure comes from the linked source, fetched 07:49 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
