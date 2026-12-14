@@ -2,95 +2,96 @@
 
 Laws, regulators, courts, antitrust, privacy and digital policy.
 
-**11 December 2026** · 07:56 Europe/Berlin (UTC+1) · 70 items · daily snapshot, rebuilt every morning.
+**14 December 2026** · 07:49 Europe/Berlin (UTC+1) · 59 items · daily snapshot, rebuilt every morning.
 
 [← Main page](../README.md) · [Industry map](../README.md#map) · [How items get here](../docs/methodology.md#industries) · [Submit a repo](https://github.com/mjmirza/awesome-trending/issues/new?template=submit-repo.yml)
 
-**Sources with items here (32):** BBC, BleepingComputer, Bloomberg, Bluesky, CNBC, Canary Media, CleanTechnica, CoinDesk, Crunchbase News, Dev.to, EFF Deeplinks, European Commission press corner, Federal Reserve, Financial Times, Game Developer, GitHub, Google News, Lobsters, MarketWatch, Mastodon, New York Times, OpenAI News, Product Hunt, Retail Dive, STAT News, SpaceNews, Tech.eu, TechCrunch, The Decoder, The Economist, The Robot Report, bioRxiv and medRxiv
+**Sources with items here (32):** Android Police, BleepingComputer, Bloomberg, Bluesky, CNBC, Canary Media, CleanTechnica, CoinDesk, EFF Deeplinks, ElevenLabs blog, European Commission press corner, Federal Reserve, Financial Times, Game Developer, GamesIndustry.biz, GitHub, Google News, Hacker News, Lobsters, Mastodon, New York Times, Nieman Lab, PYMNTS, STAT News, SpaceNews, TechCrunch, Techmeme, The Economist, The Guardian, The Robot Report, Tubefilter, arXiv
 
-**By type:** [Headlines](#headlines) (62) · [Topics](#topics) (3) · [Posts](#posts) (2) · [Repositories](#repositories) (1) · [Product launches](#product-launches) (1) · [Papers](#papers) (1)
+**By type:** [Headlines](#headlines) (50) · [Papers](#papers) (3) · [Repositories](#repositories) (2) · [Topics](#topics) (2) · [Posts](#posts) (1) · [Discussions](#discussions) (1)
 
 ## Top 10
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) | Posts | #law, #networking | 70 score · 19 comments | 1 | 60 | [Lobsters](https://lobste.rs/) |
-| 2 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | Repositories | The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one… | 7.7k stars · +1,102 today | 1 | 48 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [The UN, Mozilla, EFF, Citizen Lab, And Even Meta Warn Canada’s C-22…](https://www.techdirt.com/2026/12/09/the-un-mozilla-eff-citizen-lab-and-even-meta-warn-canadas-c-22-will-break-encryption-the-senate-overwhelmingly-passes-it-anyway/) | Headlines | — | Techdirt · 10 Dec 00:27 | 1 | 30 | [Mastodon](https://mastodon.social/explore/links) |
-| 4 | [Israeli government formation](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/43e155ffb555) | Topics | Users weigh what a Gadi Eisenkot-led government could mean for Gaza and settlements. | — | 1 | 24 | [Bluesky](https://bsky.app/) |
-| 5 | [Cyberattacks hit Australia](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cea18f73e719) | Topics | Hacks spread from Woolworths and banks to government, and Anthony Albanese plans a national address. | — | 1 | 22 | [Bluesky](https://bsky.app/) |
-| 6 | [Conway's Law](https://dev.to/linkbenjamin/conways-law-4d5k) | Posts | #leadership, #management, #software | 5 reactions · 0 comments | 1 | 17 | [Dev.to](https://dev.to/top/day) |
-| 7 | [Trump Administration Strips American Bar Association’s Ability to…](https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html) | Headlines | — | The New York Times · 10 Dec 01:26 | 1 | 17 | [Mastodon](https://mastodon.social/explore/links) |
-| 8 | [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information) | Headlines | Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise… | OpenAI News · 10 Dec 13:00 | 1 | 15 | [OpenAI News](https://openai.com/news/rss.xml) |
-| 9 | [Gemini Minis](https://www.producthunt.com/products/g-suite-2) | Product launches | An agent model built for privacy and teamwork | Featured launch | 1 | 15 | [Product Hunt](https://www.producthunt.com/) |
-| 10 | [Rocket Money promised subscription savings — now it’s paying $27.5M…](https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/) | Headlines | The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as… | TechCrunch · 10 Dec 22:58 | 1 | 15 | [TechCrunch](https://techcrunch.com/feed/) |
+| 1 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | Repositories | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for… | 12.9k stars · +1,646 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/) | Posts | #law, #privacy | 71 score · 10 comments | 1 | 56 | [Lobsters](https://lobste.rs/) |
+| 3 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | Repositories | Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. | 10.4k stars · +31 today | 1 | 48 | [GitHub trending](https://github.com/trending?since=daily) |
+| 4 | [Plan for 1m datacenters in space would come at ‘significant cost’ to…](https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say) | Headlines | FCC approved SpaceX Starmind network with no environmental review because space is not US territory… | The Guardian · 13 Dec 16:54 | **2** <sub>Mastodon, The Guardian</sub> | 33 | [Mastodon](https://mastodon.social/explore/links) |
+| 5 | [Microsoft president warns lack of public trust could hold back AI…](https://news.google.com/rss/articles/CBMieEFVX3lxTFBDdnE2U2lkREI0OUtZMWgxUEZ2Q3VHaUlGc1owVzlwZFEzS3pwblVWR0tEQV9LTFRtanVRdW1KdXdtUnVZby1QblMyNnh3ME9aMVdvWWFKcWV2dFBmSTFIR0QxZ0dCamNkdmlucWIzRDJSa2tQcVVyVdIBfkFVX3lxTE10UWU5a0x0RmF3bmJCU3JjcEZRSXlOaW9lSmJFTzdDeDZfOEdHVHc5TmJoVWRNc0ZUdFItaDdkVGJZa3NvVVZROHAySXlIemxWa3pBNDhzclJENU1OS3BYb3FYRVJZcUNVUF9kdXNvc1BkZjVnRHlnb1JqaGFWQQ?oc=5) | Headlines | Microsoft's Brad Smith urged Congress to move faster on AI safeguards, warning that safety risks could… | CNBC · 14 Dec 04:39 | **2** <sub>Google News, CNBC</sub> | 28 | [Google News](https://news.google.com/search?q=%22Microsoft+AI%22+OR+%22Microsoft+Copilot%22&hl=en-US&gl=US&ceid=US%3Aen) |
+| 6 | [Paul Martin dies at 88](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ddcf69f30a22) | Topics | Canada's former Liberal prime minister, who erased the deficit as finance minister, has died. | — | 1 | 20 | [Bluesky](https://bsky.app/) |
+| 7 | [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](https://arxiv.org/abs/2612.19031) | Papers | Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. | cs.MA · new | 1 | 15 | [arXiv](https://arxiv.org/) |
+| 8 | [FaceDiP: Identity-Level Differential Privacy for Massive Scale…](https://arxiv.org/abs/2612.19012) | Papers | Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for… | cs.CV · new | 1 | 15 | [arXiv](https://arxiv.org/) |
+| 9 | [A shared law of ageing for birth and death](https://arxiv.org/abs/2612.18549) | Papers | Every organism is born once and dies once. | stat.OT · new | 1 | 15 | [arXiv](https://arxiv.org/) |
+| 10 | [China lifts sanctions on Germany-based ASML supplier Sindlhauser…](https://www.techmeme.com/261214/p5#a261214p5) | Headlines | Bloomberg : China lifts sanctions on Germany-based ASML supplier Sindlhauser, whose addition to China's… | Techmeme · 14 Dec 07:20 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
 
 ## Headlines
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [The UN, Mozilla, EFF, Citizen Lab, And Even Meta Warn Canada’s C-22 Will Break…](https://www.techdirt.com/2026/12/09/the-un-mozilla-eff-citizen-lab-and-even-meta-warn-canadas-c-22-will-break-encryption-the-senate-overwhelmingly-passes-it-anyway/) | — | Techdirt | 10 Dec 00:27 | 1 | Policy | [Mastodon](https://mastodon.social/explore/links) |
-| 2 | [Trump Administration Strips American Bar Association’s Ability to Accredit Law Schools](https://www.nytimes.com/2026/12/09/us/american-bar-association-accreditation.html) | — | The New York Times | 10 Dec 01:26 | 1 | Education, Policy | [Mastodon](https://mastodon.social/explore/links) |
-| 3 | [Additional privacy information for Australian users](https://openai.com/policies/au-privacy-information) | Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise… | OpenAI News | 10 Dec 13:00 | 1 | AI, Policy | [OpenAI News](https://openai.com/news/rss.xml) |
-| 4 | [Rocket Money promised subscription savings — now it’s paying $27.5M to settle FTC claims](https://techcrunch.com/2026/12/10/rocket-money-promised-subscription-savings-now-its-paying-27-5m-to-settle-ftc-claims/) | The app that helps consumers cancel unwanted subscriptions allegedly required users to navigate as many as… | TechCrunch | 10 Dec 22:58 | 1 | Space, Policy | [TechCrunch](https://techcrunch.com/feed/) |
-| 5 | [ShinyHunters FBI breach exposed sensitive data of at least 100,000 people](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/) | The FBI informed Congress that the personal information of at least 100,000 people was compromised in a… | BleepingComputer | 10 Dec 20:39 | 1 | Security, Policy | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
-| 6 | [KuCoin calls EU sanctions plan confusing, says it was never heard](https://www.coindesk.com/policy/2026/12/10/crypto-exchange-kucoin-hits-back-at-proposed-eu-russia-sanctions-slap) | KuCoin is said to be included in the European Commission’s 22nd Russia sanctions package since the invasion… | CoinDesk | 11 Dec 06:09 | 1 | Crypto, Policy | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 7 | [STAT+: Massachusetts watchdog demands UnitedHealth, other firms rein in health spending](https://www.statnews.com/2026/12/10/massachusetts-health-care-cost-regulator-targets-bcbs-unitedhealthcare/?utm_campaign=rss) | State regulators are pushing major insurers and a hospital system to limit costs. | STAT News | 10 Dec 23:51 | 1 | Health, Policy | [STAT News](https://www.statnews.com/feed/) |
-| 8 | [STAT+: Democrats to target insurance execs](https://www.statnews.com/2026/12/10/democrats-health-insurer-hearings-medicare-for-all-government-shutdown/?utm_campaign=rss) | Key lawmakers plan to call health insurance execs in for hearings, and a government shutdown looms. | STAT News | 10 Dec 16:54 | 1 | Fintech, Health +1 | [STAT News](https://www.statnews.com/feed/) |
+| 1 | [Plan for 1m datacenters in space would come at ‘significant cost’ to humans and…](https://www.theguardian.com/us-news/2026/dec/13/trump-approval-1m-space-datacenters-reckless-experts-say) | — | The Guardian | 13 Dec 16:54 | **2** <sub>Mastodon, The Guardian</sub> | Cloud, Markets +2 | [Mastodon](https://mastodon.social/explore/links) |
+| 2 | [Microsoft president warns lack of public trust could hold back AI innovation](https://news.google.com/rss/articles/CBMieEFVX3lxTFBDdnE2U2lkREI0OUtZMWgxUEZ2Q3VHaUlGc1owVzlwZFEzS3pwblVWR0tEQV9LTFRtanVRdW1KdXdtUnVZby1QblMyNnh3ME9aMVdvWWFKcWV2dFBmSTFIR0QxZ0dCamNkdmlucWIzRDJSa2tQcVVyVdIBfkFVX3lxTE10UWU5a0x0RmF3bmJCU3JjcEZRSXlOaW9lSmJFTzdDeDZfOEdHVHc5TmJoVWRNc0ZUdFItaDdkVGJZa3NvVVZROHAySXlIemxWa3pBNDhzclJENU1OS3BYb3FYRVJZcUNVUF9kdXNvc1BkZjVnRHlnb1JqaGFWQQ?oc=5) | Headline via Google News (CNBC) | CNBC <sub>cnbc.com · via Google News</sub> | 14 Dec 04:39 | **2** <sub>Google News, CNBC</sub> | AI, Markets +1 | [Google News](https://news.google.com/search?q=%22Microsoft+AI%22+OR+%22Microsoft+Copilot%22&hl=en-US&gl=US&ceid=US%3Aen) |
+| 3 | [China lifts sanctions on Germany-based ASML supplier Sindlhauser, whose addition to…](https://www.techmeme.com/261214/p5#a261214p5) | Bloomberg : China lifts sanctions on Germany-based ASML supplier Sindlhauser, whose addition to China's… | Techmeme | 14 Dec 07:20 | 1 | Chips, Policy | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 4 | [Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2](https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/) | Cloudflare will withdraw its 1.1.1.1 public DNS resolver from Belgium on January 2, 2027, following a court… | BleepingComputer | 13 Dec 16:26 | 1 | Cloud, Security +1 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
+| 5 | [Benjamin Netanyahu endorses violent, racist Israeli anti-government protest](https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest) | — | The Guardian | 13 Dec 16:54 | 1 | Policy | [Mastodon](https://mastodon.social/explore/links) |
+| 6 | [Banks Lobby to Prevent 10% Cap on Credit Card Interest](https://www.pymnts.com/credit-cards/2026/banks-lobby-to-prevent-10-percent-cap-on-credit-card-interest/) | American banks are reportedly banding to block a government cap on credit card interest rates. | PYMNTS | 14 Dec 02:36 | 1 | Markets, Fintech +1 | [PYMNTS](https://www.pymnts.com/feed/) |
+| 7 | [Kalshi asks SCOTUS not to step in yet: State of Crypto](https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto) | The prediction market provider said new CFTC rules should send some of the legal cases it's involved in back… | CoinDesk | 13 Dec 20:30 | 1 | Crypto, Policy | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
+| 8 | [STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s…](https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss) | The Senate passed a short-term government funding bill that leaves out a significant bipartisan health care… | STAT News | 12 Dec 03:04 | 1 | Health, Policy | [STAT News](https://www.statnews.com/feed/) |
 | 9 | [Teradyne Robotics sues China’s Dobot over cobot patents](https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/) | The lawsuit names Shenzhen Dobot and its German subsidiary, Dobot Europe, as well as distributors Diatom, LW… | The Robot Report | 10 Dec 17:27 | 1 | Robotics, Policy | [The Robot Report](https://www.therobotreport.com/feed/) |
-| 10 | [New York governor is finally about to make a call on balcony solar bill](https://www.canarymedia.com/articles/balcony-solar/new-york-governor-balcony-solar-bill) | In May, the New York Legislature overwhelmingly passed a balcony solar bill to let people install small… | Canary Media | 9 Dec 20:30 | 1 | Energy, Policy | [Canary Media](https://www.canarymedia.com/rss.rss) |
+| 10 | [Virtual power plants may finally take off under new permitting law](https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law) | Most of the excitement — and anger — over the new energy permitting law has focused on how it will change… | Canary Media | 11 Dec 09:30 | 1 | Energy, Policy | [Canary Media](https://www.canarymedia.com/rss.rss) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [Sierra Club Argues for Less Fossil Fuels, Lower Costs in Court](https://cleantechnica.com/2026/12/10/sierra-club-argues-for-less-fossil-fuels-lower-costs-in-court/) | WASHINGTON, D.C. — Today, the Sierra Club and partner organizations argued at the United States Court of… | CleanTechnica | 11 Dec 00:28 | 1 | Energy, Policy | [CleanTechnica](https://cleantechnica.com/feed/) |
-| 12 | [New BAAJA Law Requires Entergy and Louisiana PSC to Start Over on Meta Gas Expansion…](https://cleantechnica.com/2026/12/10/new-baaja-law-requires-entergy-and-louisiana-psc-to-start-over-on-meta-gas-expansion-proposal/) | Sierra Club motions to reopen the record based on new permitting law requiring data centers to pay Baton… | CleanTechnica | 11 Dec 00:24 | 1 | Cloud, Energy +1 | [CleanTechnica](https://cleantechnica.com/feed/) |
-| 13 | [Port & Maritime Logistics Sector and T&E Call for Meaningful Action to Prevent Relay…](https://cleantechnica.com/2026/12/10/port-maritime-logistics-sector-and-te-call-for-meaningful-action-to-prevent-relay-transhipment-relocation-maintain-the-environmental-integrity-of-eu-ets-and-preserve-the-level-playing-field-in-th/) | On December 7, the ENVI Committee of the European Parliament adopted its report on the ETS revision. | CleanTechnica | 11 Dec 00:04 | 1 | Energy, Retail +1 | [CleanTechnica](https://cleantechnica.com/feed/) |
-| 14 | [Retail crime bill advances as part of military spending authorization](https://www.retaildive.com/news/retail-crime-bill-advances-as-part-of-military-spending-authorization/876966/) | Including the retail-related legislation in the annual defense bill smooths its chances, though critics say… | Retail Dive | 10 Dec 18:24 | 1 | Retail, Policy | [Retail Dive](https://www.retaildive.com/feeds/news/) |
-| 15 | [The ESA calls for a US video game tax credit](https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit) | The ESA has published an open letter extolling the virtues of video games in a bid to convince Congress to… | Game Developer | 10 Dec 21:03 | 1 | Gaming, Space +1 | [Game Developer](https://www.gamedeveloper.com/rss.xml) |
+| 11 | [Thanks To Donald Trump, There’s A New World Order In Energy](https://cleantechnica.com/2026/12/13/thanks-to-donald-trump-theres-a-new-world-order-in-energy/) | Actions have consequences, even for those who think they are above the law. | CleanTechnica | 13 Dec 17:44 | 1 | Energy, Policy | [CleanTechnica](https://cleantechnica.com/feed/) |
+| 12 | [ESA calls on US government to extend proposed tax incentive bill for film and TV…](https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry) | The Entertainment Software Association (ESA) is calling on the US government to extend proposed tax… | GamesIndustry.biz | 11 Dec 11:42 | 1 | Gaming, Media +2 | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
+| 13 | [The ESA calls for a US video game tax credit](https://www.gamedeveloper.com/business/the-esa-seeks-a-u-s-video-game-tax-credit) | The ESA has published an open letter extolling the virtues of video games in a bid to convince Congress to… | Game Developer | 10 Dec 21:03 | 1 | Gaming, Space +1 | [Game Developer](https://www.gamedeveloper.com/rss.xml) |
+| 14 | [Journalism’s class divides will become harder to ignore](https://www.niemanlab.org/2026/12/journalisms-class-divides-will-become-harder-to-ignore/) | As Americans look ahead to a new Congress in 2027 and the 2028 presidential election, the economy is likely… | Nieman Lab | 11 Dec 20:26 | 1 | Markets, Media +1 | [Nieman Lab](https://www.niemanlab.org/feed/) |
+| 15 | [A lawsuit alleges creators get less than half of what fans pay for Super Chats, after…](https://www.tubefilter.com/2026/12/13/youtube-lawsuit-super-chat-apple-fees/) | Legal firm Morgan & Morgan is one of YouTube‘s most prolific creator sponsors. | Tubefilter | 14 Dec 05:05 | 1 | Media, Policy | [Tubefilter](https://www.tubefilter.com/feed/) |
 | 16 | [Space Force targets budget and procurement rules in next phase of reforms](https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/) | Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from… | SpaceNews | 10 Dec 16:36 | 1 | Space, Policy | [SpaceNews](https://spacenews.com/feed/) |
-| 17 | [Unofficial “Recomps” of Grand Theft Auto 6 Spotlight the Need For Stronger User Rights](https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights) | The recent blockbuster release of Grand Theft Auto VI kicked off a frenzy of unofficial efforts to make the… | EFF Deeplinks | 11 Dec 00:15 | 1 | Gaming, Policy | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
-| 18 | [EFF Fights for the Right to Post Repair Guides Online](https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online) | When crucial medical devices break, people should be able to fix them. | EFF Deeplinks | 10 Dec 22:48 | 1 | Health, Policy | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
-| 19 | [Congress Can Learn Lessons From a Video Privacy Law Passed in the 1980s](https://www.eff.org/deeplinks/2026/12/congress-can-learn-lessons-video-privacy-law-passed-1980s) | The 1988 Video Privacy Protection Act (VPPA) was passed long before the modern internet, but it should serve… | EFF Deeplinks | 10 Dec 22:45 | 1 | Education, Policy | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
-| 20 | [Congress Can Take Action Now To Restore Strong Patent Reviews](https://www.eff.org/deeplinks/2026/12/congress-can-take-action-now-restore-strong-patent-reviews) | Small business owners and independent software developers are already beset by the thousands of bad software… | EFF Deeplinks | 9 Dec 19:01 | 1 | Dev tools, Policy | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
+| 17 | [Certbot 5.11.0, Out Now, Strengthens the Web’s Encryption](https://www.eff.org/deeplinks/2026/12/certbot-5110-out-now-strengthens-webs-encryption) | Last week we wrote about the changes to the security of popular encryption algorithms and how we were… | EFF Deeplinks | 11 Dec 21:12 | 1 | Security, Policy | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
+| 18 | [The U.S. Combined Federal Campaign Is Back](https://www.eff.org/deeplinks/2026/12/cfc-back-year) | In a surprise twist, the U.S. Office of Personnel Management (OPM) has brought the Combined Federal Campaign… | EFF Deeplinks | 11 Dec 18:23 | 1 | Policy | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
+| 19 | [Unofficial “Recomps” of Grand Theft Auto 6 Spotlight the Need For Stronger User Rights](https://www.eff.org/deeplinks/2026/12/unofficial-recomps-grand-theft-auto-6-spotlight-need-stronger-user-rights) | The recent blockbuster release of Grand Theft Auto VI kicked off a frenzy of unofficial efforts to make the… | EFF Deeplinks | 11 Dec 00:15 | 1 | Gaming, Policy | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
+| 20 | [EFF Fights for the Right to Post Repair Guides Online](https://www.eff.org/deeplinks/2026/12/eff-fights-right-post-repair-guides-online) | When crucial medical devices break, people should be able to fix them. | EFF Deeplinks | 10 Dec 22:48 | 1 | Health, Policy | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
 
 </details>
 
-<sub>42 more in today's archive.</sub>
-
-## Topics
-
-| # | Topic | Context | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- |
-| 1 | [Israeli government formation](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/43e155ffb555) | Users weigh what a Gadi Eisenkot-led government could mean for Gaza and settlements. | 1 | Policy | [Bluesky](https://bsky.app/) |
-| 2 | [Cyberattacks hit Australia](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cea18f73e719) | Hacks spread from Woolworths and banks to government, and Anthony Albanese plans a national address. | 1 | Security, Fintech +1 | [Bluesky](https://bsky.app/) |
-| 3 | [Nvidia cuts Jensen Huang's pay to $1](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e9b70ebdfda8) | Nvidia's delayed filing also warns of possible export fines and investor lawsuits. | 1 | Markets, Chips +1 | [Bluesky](https://bsky.app/) |
-
-## Posts
-
-| # | Post | Tags | Engagement | Author | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/) | #law, #networking | 70 score · 19 comments | — | 1 | Cloud, Policy | [Lobsters](https://lobste.rs/) |
-| 2 | [Conway's Law](https://dev.to/linkbenjamin/conways-law-4d5k) | #leadership, #management, #software | 5 reactions · 0 comments | Ben Link | 1 | Policy | [Dev.to](https://dev.to/top/day) |
-
-## Repositories
-
-| # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored) | The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one… | 7,651 | +1,102 today | +16.8% | TypeScript | AGPL-3.0 | 1 | AI, Agents +4 | [GitHub trending](https://github.com/trending?since=daily) |
-
-## Product launches
-
-| # | Product | Why it matters | Posted by | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Gemini Minis](https://www.producthunt.com/products/g-suite-2) | An agent model built for privacy and teamwork | Ankit Sharma | 1 | AI, Agents +1 | [Product Hunt](https://www.producthunt.com/) |
+<sub>30 more in today's archive.</sub>
 
 ## Papers
 
 | # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Retinoic acid oppositely regulates development of retinal ganglion cells and…](https://doi.org/10.64898/2026.12.05.771628) | Retinoic acid (RA) signaling is critical for cell fate specification and regionalization of the human retina… | Guy, B., Santiago, C. P. +6 | bioRxiv · developmental biology · new | preprint | 1 | Health, Policy | [bioRxiv and medRxiv](https://www.biorxiv.org/) |
+| 1 | [Beyond Compliance: Norm Internalisation in Multi-Agent Systems](https://arxiv.org/abs/2612.19031) | Social norms in multi-agent systems specify expected behaviours, and sanctions promote compliance with them. | Yining Yuan, Weiru Liu +1 | cs.MA · new | preprint | 1 | Agents, Policy | [arXiv](https://arxiv.org/) |
+| 2 | [FaceDiP: Identity-Level Differential Privacy for Massive Scale Open-Set Face Recognition](https://arxiv.org/abs/2612.19012) | Face recognition (FR) models are trained on millions of images, which creates potential privacy risks for… | Ünsal Öztürk, Hatef Otroshi Shahreza +1 | cs.CV · new | preprint | 1 | AI, Policy | [arXiv](https://arxiv.org/) |
+| 3 | [A shared law of ageing for birth and death](https://arxiv.org/abs/2612.18549) | Every organism is born once and dies once. | Annette Baudisch, Paola Vázquez-Castillo +1 | stat.OT · new | preprint | 1 | Policy | [arXiv](https://arxiv.org/) |
 
-<sub>Every figure comes from the linked source, fetched 07:56 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+## Repositories
+
+| # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for… | 12,859 | +1,646 today | +14.7% | TypeScript | AGPL-3.0 | 1 | Policy | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [MervinPraison/PraisonAI](https://github.com/MervinPraison/PraisonAI) | Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. | 10,401 | +31 today | +0.3% | Python | MIT | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending?since=daily) |
+
+## Topics
+
+| # | Topic | Context | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [Paul Martin dies at 88](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/ddcf69f30a22) | Canada's former Liberal prime minister, who erased the deficit as finance minister, has died. | 1 | Policy | [Bluesky](https://bsky.app/) |
+| 2 | [Russian flags greet Lavrov in Miami](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cb1825ab233c) | Trump administration displays US and Russian flags to welcome Russian Foreign Minister Sergey Lavrov. | 1 | Policy | [Bluesky](https://bsky.app/) |
+
+## Posts
+
+| # | Post | Tags | Engagement | Author | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Stop the STOP CSAM Act](https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/) | #law, #privacy | 71 score · 10 comments | — | 1 | Policy | [Lobsters](https://lobste.rs/) |
+
+## Discussions
+
+| # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [A guide through civil court for people who show up alone](https://free.law/justice-initiatives/litigant-portal/) | Link to free.law | 148 | 38 | 6 pts/h | [open](https://news.ycombinator.com/item?id=50872748) | 1 | Policy | [Hacker News](https://news.ycombinator.com/) |
+
+<sub>Every figure comes from the linked source, fetched 07:49 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
