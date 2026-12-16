@@ -2,96 +2,87 @@
 
 Chip design, fabs, GPUs, accelerators and the supply chain.
 
-**15 December 2026** · 07:55 Europe/Berlin (UTC+1) · 54 items · daily snapshot, rebuilt every morning.
+**16 December 2026** · 07:50 Europe/Berlin (UTC+1) · 67 items · daily snapshot, rebuilt every morning.
 
 [← Main page](../README.md) · [Industry map](../README.md#map) · [How items get here](../docs/methodology.md#industries) · [Submit a repo](https://github.com/mjmirza/awesome-trending/issues/new?template=submit-repo.yml)
 
-**Sources with items here (19):** BBC, Bloomberg, CNBC, Dev.to, EE Times, Financial Times, GitHub, GitHub releases, Google News, Hugging Face, NVIDIA blog, New York Times, PyPI, SemiWiki, TechCrunch, TechCrunch Enterprise, Techmeme, The Information, The Rundown AI
+**Sources with items here (24):** Android Police, BBC, Bloomberg, Bluesky, CNBC, Decrypt, EE Times, Financial Times, GitHub, GitHub releases, Google News, Hacker News, Hugging Face, MarketWatch, Mastodon, NVIDIA blog, New York Times, PyPI, SemiWiki, TechCrunch, TechCrunch Enterprise, Techmeme, The Information, The Rundown AI
 
-**By type:** [Headlines](#headlines) (45) · [Papers](#papers) (2) · [Repositories](#repositories) (2) · [Releases](#releases) (2) · [Datasets](#datasets) (1) · [Posts](#posts) (1) · [Packages](#packages) (1)
+**By type:** [Headlines](#headlines) (61) · [Discussions](#discussions) (1) · [Datasets](#datasets) (1) · [Topics](#topics) (1) · [Repositories](#repositories) (1) · [Packages](#packages) (1) · [Releases](#releases) (1)
 
 ## Top 10
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [NexTron: Next-Generation Training Engine for Frontier Models](https://huggingface.co/papers/2612.20313) | Papers | The cost of advancing frontier intelligence depends as much on software as on hardware. | 26 upvotes | 1 | 48 | [Hugging Face](https://huggingface.co/papers) |
-| 2 | [mudler/LocalAI](https://github.com/mudler/LocalAI) | Repositories | LocalAI is the open-source AI engine. | 50.9k stars · +26 today | 1 | 30 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 3 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Datasets | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | 2,371 likes · 2.4M dl/30d | 1 | 30 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 4 | [Oracle said it immediately sold Microsoft’s abandoned GPUs](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) | Headlines | Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. | TechCrunch · 15 Dec 02:06 | **2** <sub>TechCrunch, TechCrunch Enterprise</sub> | 28 | [TechCrunch](https://techcrunch.com/feed/) |
-| 5 | [SiliconCoder: Learning to Code Professionally across the…](https://huggingface.co/papers/2612.09384) | Papers | Large language models (LLMs) are adept at generating general-purpose code but struggle in semiconductor… | 16 upvotes | 1 | 28 | [Hugging Face](https://huggingface.co/papers) |
-| 6 | [With Thinking On, Gemma 4 E2B Reads Diagrams Like E4B on an 8 GB GPU](https://dev.to/gde/with-thinking-on-gemma-4-e2b-reads-diagrams-like-e4b-on-an-8-gb-gpu-52c0) | Posts | #gemma, #llm, #vision | 17 reactions · 8 comments | 1 | 24 | [Dev.to](https://dev.to/top/day) |
+| 1 | [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB…](https://github.com/cleett/amda) | Discussions | Link to github.com | 151 pts · 35 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/) |
+| 2 | [Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women…](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) | Headlines | The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent… | The New York Times · 16 Dec 01:12 | **2** <sub>Mastodon, New York Times</sub> | 41 | [Mastodon](https://mastodon.social/explore/links) |
+| 3 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Datasets | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | 2,404 likes · 2.4M dl/30d | 1 | 30 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 4 | [Jensen Huang discloses more affairs](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6432f154b888) | Topics | Nvidia's CEO told a closed congressional hearing of ties to foreign nationals, per the NYT. | — | 1 | 26 | [Bluesky](https://bsky.app/) |
+| 5 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | Repositories | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video… | 128.6k stars · +726 today | 1 | 24 | [GitHub trending](https://github.com/trending/python?since=daily) |
+| 6 | [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular…](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) | Headlines | — | Hugging Face blog · 15 Dec 19:00 | 1 | 15 | [Hugging Face blog](https://huggingface.co/blog/feed.xml) |
 | 7 | [torch](https://pypi.org/project/torch/) | Packages | Tensors and Dynamic neural networks in Python with strong GPU acceleration | 12.6M dl/week | 1 | 15 | [PyPI](https://pypi.org/) |
-| 8 | [ggml-org/llama.cpp b13326](https://github.com/ggml-org/llama.cpp/releases/tag/b13326) | Releases | New release of ggml-org/llama.cpp | b13326 · 15 Dec 02:39 | 1 | 15 | [GitHub releases](https://github.com/) |
-| 9 | [Sources: Nvidia tells Chinese customers it is halting shipments of…](https://www.techmeme.com/261215/p5#a261215p5) | Headlines | Reuters : Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro… | Techmeme · 15 Dec 07:15 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
-| 10 | [Oracle confirms Microsoft wound down a large cloud contract, saying…](https://www.techmeme.com/261215/p4#a261215p4) | Headlines | Julie Bort / TechCrunch : Oracle confirms Microsoft wound down a large cloud contract, saying it resold the… | Techmeme · 15 Dec 07:05 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 8 | [Filings: Oracle will refund customers ~$13.3B in "certain…](https://www.techmeme.com/261216/p7#a261216p7) | Headlines | Rafe Rosner-Uddin / Financial Times : Filings: Oracle will refund customers ~$13.3B in “certain… | Techmeme · 16 Dec 07:30 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 9 | [Chinese state media: at a private dinner after the G20 summit…](https://www.techmeme.com/261216/p6#a261216p6) | Headlines | Bloomberg : Chinese state media: at a private dinner after the G20 summit, President Trump told President Xi… | Techmeme · 16 Dec 07:20 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 10 | [US trade data: Malaysia led US exports of "digital processing…](https://www.techmeme.com/261216/p3#a261216p3) | Headlines | Matthew Boesler / Bloomberg : US trade data: Malaysia led US exports of “digital processing units”… | Techmeme · 16 Dec 06:45 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
 
 ## Headlines
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Oracle said it immediately sold Microsoft’s abandoned GPUs](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) | Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. | TechCrunch | 15 Dec 02:06 | **2** <sub>TechCrunch, TechCrunch Enterprise</sub> | Cloud, Data +2 | [TechCrunch](https://techcrunch.com/feed/) |
-| 2 | [Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000…](https://www.techmeme.com/261215/p5#a261215p5) | Reuters : Sources: Nvidia tells Chinese customers it is halting shipments of L20, RTX Pro 5000, RTX Pro… | Techmeme | 15 Dec 07:15 | 1 | Chips | [Techmeme](https://www.techmeme.com/feed.xml) |
-| 3 | [Oracle confirms Microsoft wound down a large cloud contract, saying it resold the GPU…](https://www.techmeme.com/261215/p4#a261215p4) | Julie Bort / TechCrunch : Oracle confirms Microsoft wound down a large cloud contract, saying it resold the… | Techmeme | 15 Dec 07:05 | 1 | Cloud, Chips | [Techmeme](https://www.techmeme.com/feed.xml) |
-| 4 | [Sources: Nvidia signed a contract earlier this year that gave Amazon 364 days to pay for…](https://www.techmeme.com/261215/p2#a261215p2) | Financial Times : Sources: Nvidia signed a contract earlier this year that gave Amazon 364 days to pay for… | Techmeme | 15 Dec 06:50 | 1 | Fintech, Chips +1 | [Techmeme](https://www.techmeme.com/feed.xml) |
-| 5 | [Perplexity raises at $35B valuation with participation from Nvidia](https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/) | Perplexity's pivot to enterprise AI is working. | TechCrunch | 14 Dec 21:41 | 1 | AI, Markets +2 | [TechCrunch](https://techcrunch.com/feed/) |
-| 6 | [PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design](https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design/) | AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. | EE Times | 15 Dec 00:00 | 1 | AI, Cloud +1 | [EE Times](https://www.eetimes.com/feed/) |
-| 7 | [Vision and Connectivity for Autonomous Agricultural Machinery](https://www.eetimes.com/vision-and-connectivity-for-autonomous-agricultural-machinery/) | Autonomous farm machinery depends on cameras, but long cable runs, harsh field conditions and tight latency… | EE Times | 14 Dec 16:00 | 1 | Chips | [EE Times](https://www.eetimes.com/feed/) |
-| 8 | [CES 2027: EMASS Shows Always-On Edge AI for Battery-Powered Devices](https://www.eetimes.com/ces-2027-emass-shows-always-on-edge-ai-for-battery-powered-devices/) | Battery-powered devices are now expected to see, hear, and sense their surroundings all the time. | EE Times | 14 Dec 15:00 | 1 | AI, Chips | [EE Times](https://www.eetimes.com/feed/) |
-| 9 | [Arm Challenges x86’s CPU Dominance in the Agentic AI Era](https://www.eetimes.com/arm-challenges-x86-cpu-dominance-in-the-agentic-ai-era/) | Agentic AI is reviving CPU demand in data centers, giving Arm new opportunities to challenge x86 through… | EE Times | 14 Dec 14:47 | 1 | AI, Agents +2 | [EE Times](https://www.eetimes.com/feed/) |
-| 10 | [Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms](https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/) | Lambda 51° chips for assisted driving, infotainment, and physical AI will be developed at Transparent… | EE Times | 14 Dec 07:59 | 1 | AI, Chips | [EE Times](https://www.eetimes.com/feed/) |
+| 1 | [Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns](https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html) | — | The New York Times | 16 Dec 01:12 | **2** <sub>Mastodon, New York Times</sub> | Markets, Chips | [Mastodon](https://mastodon.social/explore/links) |
+| 2 | [NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to…](https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model) | — | Hugging Face blog | 15 Dec 19:00 | 1 | AI, Chips | [Hugging Face blog](https://huggingface.co/blog/feed.xml) |
+| 3 | [Filings: Oracle will refund customers ~$13.3B in "certain pre-payments" after the US…](https://www.techmeme.com/261216/p7#a261216p7) | Rafe Rosner-Uddin / Financial Times : Filings: Oracle will refund customers ~$13.3B in “certain… | Techmeme | 16 Dec 07:30 | 1 | Fintech, Chips | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 4 | [Chinese state media: at a private dinner after the G20 summit, President Trump told…](https://www.techmeme.com/261216/p6#a261216p6) | Bloomberg : Chinese state media: at a private dinner after the G20 summit, President Trump told President Xi… | Techmeme | 16 Dec 07:20 | 1 | Chips, Media | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 5 | [US trade data: Malaysia led US exports of "digital processing units", including Nvidia…](https://www.techmeme.com/261216/p3#a261216p3) | Matthew Boesler / Bloomberg : US trade data: Malaysia led US exports of “digital processing units”… | Techmeme | 16 Dec 06:45 | 1 | AI, Chips | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 6 | [Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell](https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips) | The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce… | Decrypt | 15 Dec 21:26 | 1 | AI, Crypto +1 | [Decrypt](https://decrypt.co/feed) |
+| 7 | [Where Battery-Free Edge Vision Works and Where the Physics Fails](https://www.eetimes.com/where-battery-free-edge-vision-works-and-where-the-physics-fails/) | Autonomy Over Streaming: Battery Maintenance-Free Edge Vision On a lab bench, photovoltaic-powered edge… | EE Times | 16 Dec 07:40 | 1 | Chips, Media | [EE Times](https://www.eetimes.com/feed/) |
+| 8 | [Broadcom Bets on a Bigger Market for Custom AI Chips](https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/) | OpenAI’s Jalapeño shows why inference could drive growth in Broadcom’s custom accelerator business. | EE Times | 16 Dec 00:00 | 1 | AI, Chips | [EE Times](https://www.eetimes.com/feed/) |
+| 9 | [Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs](https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts/) | Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play… | EE Times | 15 Dec 19:17 | 1 | Chips | [EE Times](https://www.eetimes.com/feed/) |
+| 10 | [Research on the “Huaqiangbei Shanzhai (knockoff) Mobile Phone”](https://www.eetimes.com/research-on-the-huaqiangbei-shanzhai-knockoff-mobile-phone/) | A study of Huaqiangbei’s shanzhai mobile phone industry, tracing its origins, business ecosystem, global… | EE Times | 15 Dec 15:28 | 1 | Mobile, Chips | [EE Times](https://www.eetimes.com/feed/) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders](https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/) | Conference panelists say homegrown innovators need real customers and clear mission requirements, not just… | EE Times | 12 Dec 00:00 | 1 | Chips | [EE Times](https://www.eetimes.com/feed/) |
-| 12 | [What New Backside Power Delivery Export Controls Mean for Chip Designers and Foundries](https://semiwiki.com/semiconductor-manufacturers/intel/377483-what-new-backside-power-delivery-export-controls-mean-for-chip-designers-and-foundries/) | The U.S. Bureau of Industry and Security (BIS) is adding worldwide licensing requirements for certain… | SemiWiki | 14 Dec 21:00 | 1 | Security, Chips +1 | [SemiWiki](https://semiwiki.com/feed/) |
-| 13 | [CTO Interview with Adrian Simionescu of AMIQ EDA](https://semiwiki.com/eda/amiq-eda/377384-cto-interview-with-adrian-simionescu-amiq-eda/) | Adrian Simionescu (Simi) is Chief Technology Officer at AMIQ EDA, where he helps guide the evolution of… | SemiWiki | 14 Dec 19:00 | 1 | Chips | [SemiWiki](https://semiwiki.com/feed/) |
-| 14 | [Ceva’s Wireless Lead Gains New Relevance in the AI Device Era](https://semiwiki.com/ip/ceva/375838-cevas-wireless-lead-gains-new-relevance-in-the-ai-device-era/) | Artificial intelligence is spreading beyond cloud servers into devices that people wear, drive, operate and… | SemiWiki | 14 Dec 17:00 | 1 | AI, Cloud +1 | [SemiWiki](https://semiwiki.com/feed/) |
-| 15 | [WEBINAR: AI Alone Won’t Make Your First Chip Decisions](https://semiwiki.com/eda/innova/377350-webinar-ai-alone-wont-make-your-first-chip-decisions/) | Your AI assistant says the router can hit its clock target. | SemiWiki | 14 Dec 15:00 | 1 | AI, Chips | [SemiWiki](https://semiwiki.com/feed/) |
-| 16 | [CEO Interview with Margot Blouin of Cadstrom](https://semiwiki.com/ceo-interviews/377305-ceo-interview-with-margot-blouin-of-cadstrom/) | Margot Blouin is Founder and CEO of Cadstrom, the continuous AI validation platform for PCB design. | SemiWiki | 13 Dec 19:00 | 1 | AI, Robotics +1 | [SemiWiki](https://semiwiki.com/feed/) |
-| 17 | [Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA](https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/) | Perplexity is extending agents from the cloud to users’ local machines with Perplexity Computer, running… | NVIDIA blog | 8 Dec 17:12 | 1 | AI, Agents +2 | [NVIDIA blog](https://blogs.nvidia.com/feed/) |
-| 18 | [American Manufacturing Needs You, NVIDIA’s Suppliers Say](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/) | In many ways, the new industrial revolution underway can seem like something from a distant future. | NVIDIA blog | 8 Dec 00:05 | 1 | AI, Chips | [NVIDIA blog](https://blogs.nvidia.com/feed/) |
-| 19 | [NVIDIA Open Models Invite Researchers to Break Ground Across Fields](https://blogs.nvidia.com/blog/neurips-open-models-research/) | Researchers are best equipped to solve the problems that have long stumped their fields. | NVIDIA blog | 7 Dec 23:09 | 1 | AI, Chips | [NVIDIA blog](https://blogs.nvidia.com/feed/) |
-| 20 | [DB HiTek Enters Meta's AI Glasses Battery Chip Supply Chain, Targeting 5 Trillion Won…](https://news.google.com/rss/articles/CBMidkFVX3lxTE9aSW52cmlwQ0NOa1J3SVRORExCQW9DZ1IzdmFQLWpvUFlxeWZsbXZXbkxyRDVQMUZBS3FKb2lRLWdTRm1XQm9OZmx3ZHN0MXUzTHgzZ2ZvS2x2UE1nblBrUUVja1NUa3VFVzdlSVZuSXU0ZXhReWc?oc=5) | Headline via Google News (BigGo Finance) | BigGo Finance <sub>finance.biggo.com · via Google News</sub> | 15 Dec 03:25 | 1 | AI, Chips | [Google News](https://news.google.com/search?q=%22Meta+AI%22+OR+%22Meta+Superintelligence%22+OR+%22Llama%22+Meta&hl=en-US&gl=US&ceid=US%3Aen) |
+| 11 | [Designing What’s Next: Breaking Down Silos for the Future of 3D IC](https://www.eetimes.com/designing-whats-next-breaking-down-silos-for-the-future-of-3d-ic/) | Join this webinar as our expert explores how 3D IC design is evolving toward a more connected, system-level… | EE Times | 15 Dec 15:18 | 1 | Chips | [EE Times](https://www.eetimes.com/feed/) |
+| 12 | [The 24-Month Vehicle: Rethinking Automotive Development](https://www.eetimes.com/the-24-month-vehicle-rethinking-automotive-development/) | Discover why automakers are rethinking vehicle development and how virtual-first engineering can accelerate… | EE Times | 15 Dec 15:00 | 1 | Chips | [EE Times](https://www.eetimes.com/feed/) |
+| 13 | [Building confidence in parasitic extraction through netlist verification](https://semiwiki.com/eda/siemens-eda/377277-building-confidence-in-parasitic-extraction-through-netlist-verification/) | An extraction run has finished, and the parasitic netlist is ready for simulation. | SemiWiki | 15 Dec 19:00 | 1 | Chips | [SemiWiki](https://semiwiki.com/feed/) |
+| 14 | [How TSMC Boosted 2 nm SRAM Cell Current by 7% Without Sacrificing Yield](https://semiwiki.com/semiconductor-manufacturers/tsmc/377550-how-tsmc-boosted-2-nm-sram-cell-current-by-7-without-sacrificing-yield/) | At IEDM 2026, TSMC reported that it raised the maximum operating voltage of its 2 nm nanosheet SRAM by more… | SemiWiki | 15 Dec 19:00 | 1 | Markets, Chips | [SemiWiki](https://semiwiki.com/feed/) |
+| 15 | [The Places Where Silicon Valley Was Born: Then and Now](https://semiwiki.com/semiconductor-manufacturers/377363-the-places-where-silicon-valley-was-born-then-and-now/) | Part 1: From Shockley to Fairchild In my earlier SemiWiki article, The Pivotal Moments That Gave Rise to… | SemiWiki | 15 Dec 17:00 | 1 | Chips | [SemiWiki](https://semiwiki.com/feed/) |
+| 16 | [What Semiconductor Manufacturing Will Look Like in the Agentic Era](https://semiwiki.com/eda/pdf-solutions/377495-what-semiconductor-manufacturing-will-look-like-in-the-agentic-era/) | Changing the Way Semiconductor Manufacturing Is Done Automation: Merriam-Webster defines automation as “the… | SemiWiki | 15 Dec 15:00 | 1 | Agents, Chips | [SemiWiki](https://semiwiki.com/feed/) |
+| 17 | [What New Backside Power Delivery Export Controls Mean for Chip Designers and Foundries](https://semiwiki.com/semiconductor-manufacturers/intel/377483-what-new-backside-power-delivery-export-controls-mean-for-chip-designers-and-foundries/) | The U.S. Bureau of Industry and Security (BIS) is adding worldwide licensing requirements for certain… | SemiWiki | 14 Dec 21:00 | 1 | Security, Chips +1 | [SemiWiki](https://semiwiki.com/feed/) |
+| 18 | [Nvidia reportedly pauses AI chip shipments to China](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/) | Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell… | TechCrunch Enterprise | 15 Dec 16:11 | 1 | AI, Chips +1 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
+| 19 | [Oracle said it immediately sold Microsoft’s abandoned GPUs](https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/) | Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. | TechCrunch Enterprise | 15 Dec 02:06 | 1 | Cloud, Data +2 | [TechCrunch Enterprise](https://techcrunch.com/category/enterprise/feed/) |
+| 20 | [Nvidia's next Shield devices were just spotted in code](https://www.androidpolice.com/nvidia-shield-tv-successor-shows-up/) | We'll take what we can get | Android Police | 15 Dec 21:11 | 1 | Mobile, Chips | [Android Police](https://www.androidpolice.com/feed/) |
 
 </details>
 
-<sub>25 more in today's archive.</sub>
+<sub>41 more in today's archive.</sub>
 
-## Papers
+## Discussions
 
-| # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [NexTron: Next-Generation Training Engine for Frontier Models](https://huggingface.co/papers/2612.20313) | The cost of advancing frontier intelligence depends as much on software as on hardware. | Zhengqing Yuan, Jiahao Li +1 | 26 upvotes | preprint | 1 | AI, Robotics +1 | [Hugging Face](https://huggingface.co/papers) |
-| 2 | [SiliconCoder: Learning to Code Professionally across the Semiconductor Design Flow](https://huggingface.co/papers/2612.09384) | Large language models (LLMs) are adept at generating general-purpose code but struggle in semiconductor… | Hongcheng Gao, Yipeng Wei +8 | 16 upvotes | [repo](https://github.com/Zhiman-BJ/SiliconCoder) · 11 stars | 1 | AI, Chips | [Hugging Face](https://huggingface.co/papers) |
-
-## Repositories
-
-| # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [mudler/LocalAI](https://github.com/mudler/LocalAI) | LocalAI is the open-source AI engine. | 50,888 | +26 today | +0.1% | Go | MIT | 1 | AI, Agents +4 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 2 | [zed-industries/gpui](https://github.com/zed-industries/gpui) | A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. | 6,834 | +321 today | +4.9% | Rust | Other | 1 | Dev tools, Web +2 | [GitHub trending](https://github.com/trending/rust?since=daily) |
-
-## Releases
-
-| # | Project | Release | Stage | Published | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | [b13326](https://github.com/ggml-org/llama.cpp/releases/tag/b13326) | stable | 15 Dec 02:39 | 1 | AI, Chips | [GitHub releases](https://github.com/) |
-| 2 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [v1.4.0rc7](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7) | pre-release | 15 Dec 07:42 | 1 | AI, Chips | [GitHub releases](https://github.com/) |
+| # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda) | Link to github.com | 151 | 35 | 10 pts/h | [open](https://news.ycombinator.com/item?id=50906026) | 1 | Dev tools, Chips | [Hacker News](https://news.ycombinator.com/) |
 
 ## Datasets
 
 | # | Dataset | Why it matters | Task | Likes | Downloads 30 d | Licence | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | — | 2,371 | 2.4M | cc-by-4.0 | 1 | AI, Dev tools +2 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 1 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | — | 2,404 | 2.4M | cc-by-4.0 | 1 | AI, Dev tools +2 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
 
-## Posts
+## Topics
 
-| # | Post | Tags | Engagement | Author | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [With Thinking On, Gemma 4 E2B Reads Diagrams Like E4B on an 8 GB GPU](https://dev.to/gde/with-thinking-on-gemma-4-e2b-reads-diagrams-like-e4b-on-an-8-gb-gpu-52c0) | #gemma, #llm, #vision | 17 reactions · 8 comments | xbill | 1 | AI, Chips | [Dev.to](https://dev.to/top/day) |
+| # | Topic | Context | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [Jensen Huang discloses more affairs](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/6432f154b888) | Nvidia's CEO told a closed congressional hearing of ties to foreign nationals, per the NYT. | 1 | Chips | [Bluesky](https://bsky.app/) |
+
+## Repositories
+
+| # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio) | VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video… | 128,605 | +726 today | +0.6% | Python | AGPL-3.0 | 1 | AI, AI media +3 | [GitHub trending](https://github.com/trending/python?since=daily) |
 
 ## Packages
 
@@ -99,4 +90,10 @@ Chip design, fabs, GPUs, accelerators and the supply chain.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [torch](https://pypi.org/project/torch/) | Tensors and Dynamic neural networks in Python with strong GPU acceleration | PyPI | `2.15.0` | 12.6M dl/week | 28 Oct | Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND ISC AND MIT AND Zlib · stable | 1 | AI, Dev tools +1 | [PyPI](https://pypi.org/) |
 
-<sub>Every figure comes from the linked source, fetched 07:55 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+## Releases
+
+| # | Project | Release | Stage | Published | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [NVIDIA/TensorRT-LLM](https://github.com/NVIDIA/TensorRT-LLM) | [v1.4.0rc7](https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7) | pre-release | 15 Dec 07:42 | 1 | AI, Chips | [GitHub releases](https://github.com/) |
+
+<sub>Every figure comes from the linked source, fetched 07:50 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
