@@ -2,59 +2,59 @@
 
 Cryptocurrencies, blockchains, DeFi, stablecoins and tokenisation.
 
-**16 December 2026** · 07:50 Europe/Berlin (UTC+1) · 53 items · daily snapshot, rebuilt every morning.
+**17 December 2026** · 07:56 Europe/Berlin (UTC+1) · 51 items · daily snapshot, rebuilt every morning.
 
 [← Main page](../README.md) · [Industry map](../README.md#map) · [How items get here](../docs/methodology.md#industries) · [Submit a repo](https://github.com/mjmirza/awesome-trending/issues/new?template=submit-repo.yml)
 
-**Sources with items here (12):** Anthropic, Bloomberg, CNBC, CoinDesk, CoinGecko, Decrypt, European Central Bank, GitHub, PYMNTS, Smithery, The Hacker News, arXiv
+**Sources with items here (12):** Anthropic, CoinDesk, CoinGecko, Decrypt, EFF Deeplinks, GitHub, Google News, Hacker News, Hugging Face, Lobsters, PYMNTS, arXiv
 
-**By type:** [Crypto assets](#crypto-assets) (27) · [Headlines](#headlines) (20) · [Papers](#papers) (3) · [MCP servers](#mcp-servers) (2) · [Repositories](#repositories) (1)
+**By type:** [Crypto assets](#crypto-assets) (27) · [Headlines](#headlines) (17) · [Papers](#papers) (3) · [Posts](#posts) (2) · [Repositories](#repositories) (1) · [Discussions](#discussions) (1)
 
 ## Top 10
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Stellar-Pathfinder/stellar-pathfinder](https://github.com/Stellar-Pathfinder/stellar-pathfinder) | Repositories | A corridor-integrity monitor for the Stellar network. | 127 stars · created 6 Oct | 1 | 32 | [GitHub](https://github.com/topics/fintech) |
-| 2 | [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) | Crypto assets | Market-cap rank #1 | $44,392.28 · +0.9% 24h | 1 | 30 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 3 | [Pons (PONS)](https://www.coingecko.com/en/coins/pons) | Crypto assets | Market-cap rank #229 | $0.148633 · +13.6% 24h | 1 | 28 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 4 | [Lighter (LIT)](https://www.coingecko.com/en/coins/lighter) | Crypto assets | Market-cap rank #87 | $2.16 · +8.9% 24h | 1 | 26 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 5 | [Zcash (ZEC)](https://www.coingecko.com/en/coins/zcash) | Crypto assets | Market-cap rank #11 | $628.36 · +0.2% 24h | 1 | 24 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 6 | [Venice Token (VVV)](https://www.coingecko.com/en/coins/venice-token) | Crypto assets | Market-cap rank #59 | $24.04 · +12.9% 24h | 1 | 22 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 7 | [Pearl (PEARL)](https://www.coingecko.com/en/coins/pearl-2) | Crypto assets | Market-cap rank #79 | $1.63 · +14.3% 24h | 1 | 20 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 8 | [Ondo (ONDO)](https://www.coingecko.com/en/coins/ondo-finance) | Crypto assets | Market-cap rank #64 | $0.198337 · -0.7% 24h | 1 | 18 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 9 | [BNB (BNB)](https://www.coingecko.com/en/coins/binancecoin) | Crypto assets | Market-cap rank #5 | $431.29 · +2.1% 24h | 1 | 16 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 10 | [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language…](https://arxiv.org/abs/2612.25092) | Papers | Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. | cs.LG · new | 1 | 15 | [arXiv](https://arxiv.org/) |
+| 1 | [Pull-Push Vector Quantization: Learning Every Code without Auxiliary…](https://huggingface.co/papers/2612.21769) | Papers | Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a… | 30 upvotes | 1 | 52 | [Hugging Face](https://huggingface.co/papers) |
+| 2 | [Even old CPUs are fast. Stop assuming cryptography is expensive](https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/) | Posts | #cryptography | 53 score · 28 comments | 1 | 44 | [Lobsters](https://lobste.rs/) |
+| 3 | [Stellar-Pathfinder/stellar-pathfinder](https://github.com/Stellar-Pathfinder/stellar-pathfinder) | Repositories | A corridor-integrity monitor for the Stellar network. | 127 stars · created 6 Oct | 1 | 32 | [GitHub](https://github.com/topics/fintech) |
+| 4 | [Notcoin (NOT)](https://www.coingecko.com/en/coins/notcoin) | Crypto assets | Market-cap rank #441 | $0.000374 · +70.0% 24h | 1 | 30 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 5 | [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) | Crypto assets | Market-cap rank #1 | $45,185.29 · +1.9% 24h | 1 | 28 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 6 | [Lighter (LIT)](https://www.coingecko.com/en/coins/lighter) | Crypto assets | Market-cap rank #84 | $2.45 · +13.5% 24h | 1 | 26 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 7 | [GenLayer (GEN)](https://www.coingecko.com/en/coins/genlayer) | Crypto assets | Market-cap rank #422 | $0.039955 · +53.9% 24h | 1 | 24 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 8 | [Hyperliquid (HYPE)](https://www.coingecko.com/en/coins/hyperliquid) | Crypto assets | Market-cap rank #10 | $65.47 · +4.1% 24h | 1 | 22 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 9 | [TileStream: A Codec-Guided Omni Model for Offline and Streaming…](https://huggingface.co/papers/2612.24502) | Papers | Offline video understanding and streaming interaction require broad temporal coverage, but dense frame… | 10 upvotes | 1 | 20 | [Hugging Face](https://huggingface.co/papers) |
+| 10 | [Pons (PONS)](https://www.coingecko.com/en/coins/pons) | Crypto assets | Market-cap rank #235 | $0.140966 · -4.5% 24h | 1 | 20 | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
 
 ## Crypto assets
 
 | # | Asset | Market-cap rank | Price (USD) | 24 h | 7 d | Market cap | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) | 1 | 44,392.28 | +0.9% | — | $893,367,542,787 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 2 | [Pons (PONS)](https://www.coingecko.com/en/coins/pons) | 229 | 0.148633 | +13.6% | — | $99,046,754 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 3 | [Lighter (LIT)](https://www.coingecko.com/en/coins/lighter) | 87 | 2.16 | +8.9% | — | $541,247,390 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 4 | [Zcash (ZEC)](https://www.coingecko.com/en/coins/zcash) | 11 | 628.36 | +0.2% | — | $10,742,834,041 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 5 | [Venice Token (VVV)](https://www.coingecko.com/en/coins/venice-token) | 59 | 24.04 | +12.9% | — | $1,192,410,913 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 6 | [Pearl (PEARL)](https://www.coingecko.com/en/coins/pearl-2) | 79 | 1.63 | +14.3% | — | $667,264,641 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 7 | [Ondo (ONDO)](https://www.coingecko.com/en/coins/ondo-finance) | 64 | 0.198337 | -0.7% | — | $965,767,873 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 8 | [BNB (BNB)](https://www.coingecko.com/en/coins/binancecoin) | 5 | 431.29 | +2.1% | — | $56,718,718,939 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
-| 9 | [Tether (USDT)](https://www.coingecko.com/en/coins/tether) | 2 | 0.998984 | -0.0% | -0.0% | 171.7B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
-| 10 | [Ethereum (ETH)](https://www.coingecko.com/en/coins/ethereum) | 3 | 1,390.15 | +2.4% | -1.2% | 170.1B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
+| 1 | [Notcoin (NOT)](https://www.coingecko.com/en/coins/notcoin) | 441 | 0.000374 | +70.0% | — | $37,223,407 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 2 | [Bitcoin (BTC)](https://www.coingecko.com/en/coins/bitcoin) | 1 | 45,185.29 | +1.9% | — | $909,326,185,095 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 3 | [Lighter (LIT)](https://www.coingecko.com/en/coins/lighter) | 84 | 2.45 | +13.5% | — | $612,764,120 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 4 | [GenLayer (GEN)](https://www.coingecko.com/en/coins/genlayer) | 422 | 0.039955 | +53.9% | — | $39,645,141 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 5 | [Hyperliquid (HYPE)](https://www.coingecko.com/en/coins/hyperliquid) | 10 | 65.47 | +4.1% | — | $15,551,851,279 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 6 | [Pons (PONS)](https://www.coingecko.com/en/coins/pons) | 235 | 0.140966 | -4.5% | — | $93,932,166 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 7 | [Zcash (ZEC)](https://www.coingecko.com/en/coins/zcash) | 11 | 664.28 | +5.9% | — | $11,358,491,795 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 8 | [Bittensor (TAO)](https://www.coingecko.com/en/coins/bittensor) | 42 | 157.71 | +4.9% | — | $1,850,478,805 | 1 | Crypto | [CoinGecko](https://www.coingecko.com/en/highlights/trending-crypto) |
+| 9 | [Ethereum (ETH)](https://www.coingecko.com/en/coins/ethereum) | 2 | 1,405.83 | +1.2% | -5.3% | 171.9B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
+| 10 | [Tether (USDT)](https://www.coingecko.com/en/coins/tether) | 3 | 0.999065 | +0.0% | -0.1% | 171.6B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | Asset | Market-cap rank | Price (USD) | 24 h | 7 d | Market cap | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [USDC (USDC)](https://www.coingecko.com/en/coins/usd-coin) | 4 | 0.999547 | -0.0% | -0.0% | 69.1B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
-| 12 | [XRP (XRP)](https://www.coingecko.com/en/coins/ripple) | 6 | 0.737367 | +0.4% | -5.9% | 47B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
-| 13 | [Solana (SOL)](https://www.coingecko.com/en/coins/solana) | 7 | 55.26 | +0.8% | -6.4% | 32.9B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
-| 14 | [Figure Heloc (FIGR_HELOC)](https://www.coingecko.com/en/coins/figure-heloc) | 8 | 1.00 | +0.2% | -1.6% | 28.3B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
-| 15 | [TRON (TRX)](https://www.coingecko.com/en/coins/tron) | 9 | 0.280639 | +1.5% | +4.8% | 26.7B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
-| 16 | [Hyperliquid (HYPE)](https://www.coingecko.com/en/coins/hyperliquid) | 10 | 62.96 | +5.0% | +7.0% | 15B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
-| 17 | [LEO Token (LEO)](https://www.coingecko.com/en/coins/leo-token) | 12 | 9.50 | +0.2% | +4.1% | 8.7B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
-| 18 | [USDS (USDS)](https://www.coingecko.com/en/coins/usds) | 13 | 0.999954 | +0.0% | -0.0% | 7.4B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
-| 19 | [Dogecoin (DOGE)](https://www.coingecko.com/en/coins/dogecoin) | 14 | 0.044021 | -0.9% | -8.0% | 6.9B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
-| 20 | [Monero (XMR)](https://www.coingecko.com/en/coins/monero) | 15 | 357.44 | +3.5% | +3.5% | 6.7B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
+| 11 | [USDC (USDC)](https://www.coingecko.com/en/coins/usd-coin) | 4 | 0.999547 | +0.0% | -0.0% | 69.2B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
+| 12 | [BNB (BNB)](https://www.coingecko.com/en/coins/binancecoin) | 5 | 434.29 | +0.8% | -3.6% | 57.1B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
+| 13 | [XRP (XRP)](https://www.coingecko.com/en/coins/ripple) | 6 | 0.753368 | +2.2% | -8.2% | 48B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
+| 14 | [Solana (SOL)](https://www.coingecko.com/en/coins/solana) | 7 | 55.88 | +1.1% | -8.7% | 33.3B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
+| 15 | [Figure Heloc (FIGR_HELOC)](https://www.coingecko.com/en/coins/figure-heloc) | 8 | 1.05 | +4.2% | -3.5% | 29.5B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
+| 16 | [TRON (TRX)](https://www.coingecko.com/en/coins/tron) | 9 | 0.279886 | -0.3% | +2.9% | 26.6B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
+| 17 | [LEO Token (LEO)](https://www.coingecko.com/en/coins/leo-token) | 12 | 9.18 | -3.4% | -0.2% | 8.4B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
+| 18 | [USDS (USDS)](https://www.coingecko.com/en/coins/usds) | 13 | 1.00 | +0.0% | +0.0% | 7.4B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
+| 19 | [Dogecoin (DOGE)](https://www.coingecko.com/en/coins/dogecoin) | 14 | 0.045381 | +3.1% | -7.5% | 7.1B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
+| 20 | [Monero (XMR)](https://www.coingecko.com/en/coins/monero) | 15 | 351.66 | -1.7% | -0.9% | 6.6B | 1 | Crypto | [CoinGecko](https://www.coingecko.com/) |
 
 </details>
 
@@ -64,32 +64,29 @@ Cryptocurrencies, blockchains, DeFi, stablecoins and tokenisation.
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103…](https://thehackernews.com/2026/12/flawed-signatures-let-researchers.html) | Signatures generated by unidentified signing software carried a hidden pattern that allowed researchers to… | The Hacker News | 15 Dec 17:10 | 1 | Security, Crypto | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
-| 2 | [ESMA Urges EU Consumers to Pull Funds From Unlicensed Crypto Platforms](https://www.pymnts.com/cryptocurrency/2026/esma-urges-european-union-consumers-pull-funds-from-unlicensed-crypto-platforms/) | The European Securities and Markets Authority (ESMA) is urging consumers in the European Union to check… | PYMNTS | 16 Dec 00:00 | 1 | Fintech, Crypto | [PYMNTS](https://www.pymnts.com/feed/) |
-| 3 | [Strategy's bitcoin 'floor' falls to $16,152 after STRC buybacks](https://www.coindesk.com/markets/2026/12/16/strategy-cut-its-bitcoin-floor-price-to-usd16-152-through-strc-buybacks) | Michael Saylor's firm lowered the bitcoin price needed to match its net debt and preferred obligations by… | CoinDesk | 16 Dec 04:20 | 1 | Crypto | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 4 | [U.S. CFTC weighs wider trading hours, hearing from crypto veterans in 24/7 action](https://www.coindesk.com/policy/2026/12/15/u-s-cftc-weighs-wider-trading-hours-hearing-from-crypto-veterans-in-24-7-action) | Experts at a roundtable on 24/7 derivatives trading suggested only a limited range of products is likely… | CoinDesk | 15 Dec 22:19 | 1 | Fintech, Crypto | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 5 | [WisdomTree gets SEC relief that could open $16 trillion ETF market for tokenization](https://www.coindesk.com/tokenization/2026/12/15/wisdomtree-gets-sec-relief-that-could-open-usd16-trillion-etf-market-for-tokenization) | The SEC staff's no-action letter could provide a blueprint for other asset managers looking to issue… | CoinDesk | 15 Dec 18:43 | 1 | Crypto | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 6 | [U.S. Senator Warren previews next year, grilling Trump banking chief over World Liberty](https://www.coindesk.com/policy/2026/12/15/u-s-senator-warren-previews-next-year-grilling-trump-banking-chief-over-world-liberty) | In a hearing, Elizabeth Warren questioned the OCC chief over his agency's decision to give a banking charter… | CoinDesk | 15 Dec 18:35 | 1 | Fintech, Crypto | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 7 | [Gemini says it may sell bitcoin to meet redemptions on proposed $50 million retail yield…](https://www.coindesk.com/business/2026/12/15/gemini-says-it-may-sell-bitcoin-to-meet-redemptions-on-proposed-usd50-million-retail-yield-product) | The disclosure comes as Gemini shares touched a record low of $1.08, down nearly 98% from their September… | CoinDesk | 15 Dec 18:03 | 1 | AI, Markets +2 | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 8 | [Saylor's Strategy acknowledges mistakes: 'We did over-issue STRC'](https://www.coindesk.com/markets/2026/12/15/saylor-s-strategy-acknowledges-mistakes-we-did-over-issue-strc) | Strategy has been forced to sell its common stock to defend STRC, while bitcoin purchases have slowed to a… | CoinDesk | 15 Dec 15:55 | 1 | Markets, Crypto | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 9 | [xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead](https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead) | The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and… | Decrypt | 15 Dec 23:32 | 1 | AI, Agents +1 | [Decrypt](https://decrypt.co/feed) |
-| 10 | [Zcash Is Preparing to Go Quantum-Resistant: Here's How](https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet) | The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which… | Decrypt | 15 Dec 21:46 | 1 | Crypto | [Decrypt](https://decrypt.co/feed) |
+| 1 | [tokenizers v1.0.0: Faster. Correct. Everywhere.](https://huggingface.co/blog/tokenizers-v1-release) | — | Hugging Face blog | 16 Dec 01:00 | 1 | AI, Crypto | [Hugging Face blog](https://huggingface.co/blog/feed.xml) |
+| 2 | [Robinhood Pursues Crypto Custody With National Trust Bank Application](https://www.pymnts.com/legal/bank-regulation/2026/robinhood-targets-crypto-custody-with-national-trust-bank-application/) | Robinhood aims to form a national trust bank, according to a filing posted by the Office of the Comptroller… | PYMNTS | 17 Dec 02:52 | 1 | Fintech, Crypto | [PYMNTS](https://www.pymnts.com/feed/) |
+| 3 | [Major privacy coin debuts quantum defenses on its mainnet](https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch) | Zcash's Network Upgrade 8 adds quantum-resistant protection to public wallets. | CoinDesk | 17 Dec 06:19 | 1 | Crypto, Policy | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
+| 4 | [Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off](https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off) | The incoming Speaker of the House, Hakeem Jeffries, circulated a document that he says will form the… | CoinDesk | 16 Dec 22:13 | 1 | AI, Crypto +1 | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
+| 5 | [U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC](https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc) | The Ohio Democrat will run the Senate Agriculture Committee, which will play a major role in overseeing the… | CoinDesk | 16 Dec 19:50 | 1 | Crypto, Policy | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
+| 6 | [For the first time in three years, bitcoin is falling harder than other coins](https://www.coindesk.com/markets/2026/12/16/for-the-first-time-in-three-years-bitcoin-is-falling-harder-than-other-coins) | Quantum-computing fears and rising rates have hit every major token, but bitcoin has fallen hardest. | CoinDesk | 16 Dec 19:22 | 1 | Crypto | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
+| 7 | [Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto](https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto) | Prosecutors plan to use the proceeds for Ukraine's defense and to compensate victims of a hacking group… | CoinDesk | 16 Dec 18:53 | 1 | Markets, Crypto | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
+| 8 | [2026 in review: War in Iran, AI euphoria, and crypto capitulation](https://www.coindesk.com/markets/2026/12/16/2026-in-review-war-in-iran-ai-euphoria-and-crypto-capitulation) | — | CoinDesk | 16 Dec 17:01 | 1 | AI, Crypto | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
+| 9 | [From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy](https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy) | Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy… | Decrypt | 16 Dec 23:15 | 1 | AI, Crypto +1 | [Decrypt](https://decrypt.co/feed) |
+| 10 | [Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography—Should Holders Be Worried?](https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography) | A Tsinghua researcher says GPT-6.3 Astra found a new way to attack the mathematics behind Bitcoin's… | Decrypt | 16 Dec 21:36 | 1 | AI, Security +1 | [Decrypt](https://decrypt.co/feed) |
 
 <details>
-<summary>Show 10 more</summary>
+<summary>Show 7 more</summary>
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell](https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips) | The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce… | Decrypt | 15 Dec 21:26 | 1 | AI, Crypto +1 | [Decrypt](https://decrypt.co/feed) |
-| 12 | [Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal](https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal) | Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts… | Decrypt | 15 Dec 20:16 | 1 | AI, Cloud +2 | [Decrypt](https://decrypt.co/feed) |
-| 13 | [The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain](https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain) | The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and… | Decrypt | 15 Dec 19:46 | 1 | Crypto | [Decrypt](https://decrypt.co/feed) |
-| 14 | [Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying](https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying) | Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock… | Decrypt | 15 Dec 19:16 | 1 | Markets, Crypto +1 | [Decrypt](https://decrypt.co/feed) |
-| 15 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | Anthropic is an AI safety and research company that's working to build reliable, interpretable, and… | Anthropic | 5 Dec 20:47 | 1 | AI, Security +1 | [Anthropic](https://www.anthropic.com/news) |
-| 16 | [Joint statement on transition to post-quantum cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) | Anthropic is an AI safety and research company that's working to build reliable, interpretable, and… | Anthropic | 4 Dec 00:14 | 1 | AI, Security +1 | [Anthropic](https://www.anthropic.com/news) |
-| 17 | [SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market…](https://www.cnbc.com/2026/12/15/wisdomtree-tokenized-etf-sec-no-action-letter.html) | The Securities and Exchange Commission told WisdomTree it can proceed with tokenization of a core U.S. stock… | CNBC | 16 Dec 04:40 | 1 | Markets, Crypto | [CNBC](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114) |
-| 18 | [Coinbase launches stock perpetual futures for U.S. customers in push toward…](https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html) | The platform has listed perpetual futures on 55 stocks, including JPMorgan, McDonald's, Berkshire Hathaway… | CNBC | 15 Dec 21:25 | 1 | Markets, Fintech +2 | [CNBC](https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=19854910) |
-| 19 | [Pether: Bitcoin’s Quantum Risk Is No Reason to Exit](https://www.bloomberg.com/news/videos/2026-12-16/pether-bitcoin-s-quantum-risk-is-no-reason-to-exit-video) | Bitcoin has been floating around $45,000 mark as fragile risk appetite extended a selloff. | Bloomberg | 16 Dec 07:20 | 1 | Crypto | [Bloomberg](https://feeds.bloomberg.com/technology/news.rss) |
-| 20 | [Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html) | — | European Central Bank | 9 Dec 18:30 | 1 | AI, Security +3 | [European Central Bank](https://www.ecb.europa.eu/rss/press.html) |
+| 11 | [Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence](https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers) | The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers… | Decrypt | 16 Dec 20:46 | 1 | AI, Dev tools +1 | [Decrypt](https://decrypt.co/feed) |
+| 12 | [Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows](https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle) | The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming… | Decrypt | 16 Dec 20:17 | 1 | Crypto, Chips | [Decrypt](https://decrypt.co/feed) |
+| 13 | [US Justice Department Hit by AI-Powered Hackers Exploiting Microsoft Flaw](https://decrypt.co/385250/justice-department-ai-powered-hack-microsoft-flaw) | The Justice Department's emergency communications system reportedly fell victim to a growing wave of… | Decrypt | 16 Dec 19:19 | 1 | AI, Security +1 | [Decrypt](https://decrypt.co/feed) |
+| 14 | [Nvidia’s Jensen Huang Admits to More Affairs as Legal Troubles Mount](https://decrypt.co/385247/nvidias-jensen-huang-admits-more-affairs-legal-troubles-mount) | The Nvidia CEO reportedly disclosed additional relationships with foreign nationals during classified… | Decrypt | 16 Dec 18:15 | 1 | Crypto, Chips | [Decrypt](https://decrypt.co/feed) |
+| 15 | [Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer](https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer) | Recently news broke about cryptographic weaknesses , discovered independently by OpenAI and Anthropic. | EFF Deeplinks | 16 Dec 21:20 | 1 | AI, Security +2 | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
+| 16 | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) | Anthropic is an AI safety and research company that's working to build reliable, interpretable, and… | Anthropic | 5 Dec 20:47 | 1 | AI, Security +1 | [Anthropic](https://www.anthropic.com/news) |
+| 17 | [Hugging Face ships tokenizers 1.0 with up to 50x speedups](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWDl4MWN4aDBxckVzaFFKMWthdWVwWFhuQnRFWjQyQWZaWnNuTi1YSFJXTXV1RmJwamZ5TmprcFlodkdvY1hiU1AzWTB0dXBnNkVuTE9TbVpwckdHWmQwR3ZtV2liRktkX1NFMEhHLUdrWTNCNVZUVU4wUUcyTmNmSV9taml5cGlHdFlNZW1vcW9ncmFuZDkyXzkyMWljSGNpbkUtNjluYVR6Si02RWl5WFFWSS1PSDNw?oc=5) | Headline via Google News (MLQ.ai) | MLQ.ai <sub>mlq.ai · via Google News</sub> | 16 Dec 18:29 | 1 | AI, Crypto | [Google News](https://news.google.com/search?q=%22Hugging+Face%22&hl=en-US&gl=US&ceid=US%3Aen) |
 
 </details>
 
@@ -97,16 +94,16 @@ Cryptocurrencies, blockchains, DeFi, stablecoins and tokenisation.
 
 | # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Tokenizer Choice and the Measured AdamW--SGD Gap in Small Language Models](https://arxiv.org/abs/2612.25092) | Token-frequency imbalance is one proposed reason AdamW outperforms SGD in language modeling. | Anastasiia Barkina, Arsenii Varaksin +3 | cs.LG · new | preprint | 1 | AI, Crypto | [arXiv](https://arxiv.org/) |
-| 2 | [Revisiting Optimal Selfish Mining: Revenue Bounds and Optimal Stationary Policies](https://arxiv.org/abs/2612.24760) | Selfish mining showed that Bitcoin's proof-of-work protocol is not incentive-compatible. | Suhyeon Lee | cs.CR · new | preprint | 1 | Security, Markets +1 | [arXiv](https://arxiv.org/) |
-| 3 | [A Blockchain-Based Confidentiality-Preserving Electronic Voting System, with…](https://arxiv.org/abs/2612.24681) | Electronic voting systems face critical security challenges, including ballot privacy, coercion resistance… | Brian Yim Tam, Talgar Bayan +1 | cs.CR · new | preprint | 1 | Security, Crypto +1 | [arXiv](https://arxiv.org/) |
+| 1 | [Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses](https://huggingface.co/papers/2612.21769) | Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a… | Joowon Kim, Jung Hyun Lee +3 | 30 upvotes | preprint | 1 | AI, AI media +1 | [Hugging Face](https://huggingface.co/papers) |
+| 2 | [TileStream: A Codec-Guided Omni Model for Offline and Streaming Video Understanding](https://huggingface.co/papers/2612.24502) | Offline video understanding and streaming interaction require broad temporal coverage, but dense frame… | Kaichen Zhang, Wei Liu +5 | 10 upvotes | [repo](https://github.com/kcz358/TileStream) · 6 stars | 1 | AI, Security +2 | [Hugging Face](https://huggingface.co/papers) |
+| 3 | [Do Bitcoin Holders Move Quantum-Exposed Coins? Evidence from Key-Level Exposure and…](https://arxiv.org/abs/2612.26891) | A large quantum computer could derive a Bitcoin private key from its public key, and coins whose key is… | Saurabh Kumar, Marisha Sahay | cs.CR · new | preprint | 1 | Security, Crypto | [arXiv](https://arxiv.org/) |
 
-## MCP servers
+## Posts
 
-| # | Server | Why it matters | Signal | Maturity | Seen on | Industry | Source |
+| # | Post | Tags | Engagement | Author | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [sap-mcp](https://registry.smithery.ai/servers/oobe-protocol/sap-mcp) | Use the SAP MCP Wizard or install the library from the npm registry to automatically create and configure a… | 34,350 uses | unverified · remote | 1 | AI, Agents +3 | [Smithery](https://smithery.ai/) |
-| 2 | [emblem-mcp](https://registry.smithery.ai/servers/emblemai/emblem-mcp) | # EmblemAI MCP EmblemAI is a hosted Model Context Protocol server that gives AI agents a full-featured… | 25,084 uses | unverified · remote | 1 | AI, Agents +7 | [Smithery](https://smithery.ai/) |
+| 1 | [Even old CPUs are fast. Stop assuming cryptography is expensive](https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/) | #cryptography | 53 score · 28 comments | — | 1 | Security, Crypto | [Lobsters](https://lobste.rs/) |
+| 2 | [Post-quantum JWT and HTTP headers](https://00f.net/2026/12/09/post-quantum-jwt/) | #cryptography | 16 score · 4 comments | — | 1 | Security, Crypto | [Lobsters](https://lobste.rs/) |
 
 ## Repositories
 
@@ -114,4 +111,10 @@ Cryptocurrencies, blockchains, DeFi, stablecoins and tokenisation.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Stellar-Pathfinder/stellar-pathfinder](https://github.com/Stellar-Pathfinder/stellar-pathfinder) | A corridor-integrity monitor for the Stellar network. | 127 | new | — | Go | Apache-2.0 · 2 mo old | 1 | Fintech, Crypto | [GitHub](https://github.com/topics/fintech) |
 
-<sub>Every figure comes from the linked source, fetched 07:50 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+## Discussions
+
+| # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts](https://goldfish.getalby.com/) | Link to goldfish.getalby.com | 6 | 1 | 0 pts/h | [open](https://news.ycombinator.com/item?id=50916159) | 1 | Dev tools, Crypto | [Hacker News](https://news.ycombinator.com/show) |
+
+<sub>Every figure comes from the linked source, fetched 07:56 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
