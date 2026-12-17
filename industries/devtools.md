@@ -2,59 +2,59 @@
 
 Languages, editors, CLIs, package ecosystems and the software toolchain.
 
-**16 December 2026** · 07:50 Europe/Berlin (UTC+1) · 176 items · daily snapshot, rebuilt every morning.
+**17 December 2026** · 07:56 Europe/Berlin (UTC+1) · 167 items · daily snapshot, rebuilt every morning.
 
 [← Main page](../README.md) · [Industry map](../README.md#map) · [How items get here](../docs/methodology.md#industries) · [Submit a repo](https://github.com/mjmirza/awesome-trending/issues/new?template=submit-repo.yml)
 
-**Sources with items here (33):** 9to5Mac, Bloomberg, Dev.to, Digital Commerce 360, Docker Hub, Game Developer, GamesIndustry.biz, GitHub, GitHub Changelog, GitHub releases, Google News, Hacker News, Hugging Face, LWN.net, Latent Space, Lobsters, Modern Retail, NASA news releases, NVIDIA blog, New York Times, OpenAI News, OpenRouter, Product Hunt, PyPI, Simon Willison, Smithery, Stack Overflow, The Hacker News, The Information, UploadVR, arXiv, crates.io, npm
+**Sources with items here (30):** Canary Media, Decrypt, Dev.to, Digital Commerce 360, Docker Hub, GamesIndustry.biz, GitHub, GitHub Changelog, GitHub releases, Google News, Hacker News, Hugging Face, LWN.net, Latent Space, Lobsters, MCP Registry, Modern Retail, NVIDIA blog, OpenAI News, OpenRouter, Product Hunt, PyPI, Stack Overflow, Techmeme, The Hacker News, The Robot Report, UploadVR, arXiv, crates.io, npm
 
-**By type:** [Packages](#packages) (58) · [Repositories](#repositories) (41) · [Headlines](#headlines) (30) · [Posts](#posts) (10) · [Questions](#questions) (8) · [Discussions](#discussions) (7) · [Container images](#container-images) (7) · [Releases](#releases) (7) · [Papers](#papers) (2) · [Product launches](#product-launches) (2) · [MCP servers](#mcp-servers) (2) · [Datasets](#datasets) (1) · [Hosted models](#hosted-models) (1)
+**By type:** [Packages](#packages) (58) · [Repositories](#repositories) (41) · [Headlines](#headlines) (27) · [Releases](#releases) (9) · [Posts](#posts) (7) · [Questions](#questions) (7) · [Container images](#container-images) (6) · [Discussions](#discussions) (3) · [Product launches](#product-launches) (3) · [Datasets](#datasets) (2) · [Papers](#papers) (2) · [MCP servers](#mcp-servers) (1) · [Hosted models](#hosted-models) (1)
 
 ## Top 10
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) | Discussions | My comment on Ask HN: How do I stop getting dumber — Hacker News. | 601 pts · 430 comments | **2** <sub>Hacker News, Simon Willison</sub> | 73 | [Hacker News](https://news.ycombinator.com/ask) |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Repositories | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex… | 107.3k stars · +3,193 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Repositories | Minecraft 26.3 rewritten in Rust. | 14.2k stars · +1,216 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 4 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Repositories | Open-source, self-hosted customer support desk in a single binary. | 5.3k stars · +563 today | 1 | 60 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 5 | [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB…](https://github.com/cleett/amda) | Discussions | Link to github.com | 151 pts · 35 comments | 1 | 60 | [Hacker News](https://news.ycombinator.com/) |
-| 6 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | Packages | Model Context Protocol implementation for TypeScript | 102.6M dl/week | 1 | 60 | [npm](https://www.npmjs.com/) |
-| 7 | [Nobody Talks About the Boring Parts of Being a Developer](https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3) | Posts | #programming, #discuss, #webdev | 79 reactions · 60 comments | 1 | 60 | [Dev.to](https://dev.to/top/day) |
-| 8 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Packages | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | 51.5M dl/week | 1 | 57 | [npm](https://www.npmjs.com/) |
-| 9 | [NeonTerm - A new terminal emulator for DOS, with support for Unicode](https://luke8086.dev/neonterm/) | Posts | #retrocomputing, #unix | 19 score · 10 comments | 1 | 56 | [Lobsters](https://lobste.rs/) |
-| 10 | [gofiber/fiber](https://github.com/gofiber/fiber) | Repositories |  Express inspired web framework written in Go | 40.4k stars · +27 today | 1 | 54 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 1 | [openai/plugins](https://github.com/openai/plugins) | Repositories | OpenAI Plugins | 10.4k stars · +620 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Repositories | A fast, native Microsoft Teams chat client. | 2.7k stars · +825 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Repositories | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex… | 109k stars · +2,118 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 4 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | Packages | Model Context Protocol implementation for TypeScript | 103.2M dl/week | 1 | 60 | [npm](https://www.npmjs.com/) |
+| 5 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Packages | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | 52.8M dl/week | 1 | 57 | [npm](https://www.npmjs.com/) |
+| 6 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Repositories | Minecraft 26.3 rewritten in Rust. | 15k stars · +1,040 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
+| 7 | [ai](https://www.npmjs.com/package/ai) | Packages | The TypeScript AI library by Vercel. | 51.1M dl/week | 1 | 54 | [npm](https://www.npmjs.com/) |
+| 8 | [jushengzhang/robot-weight-debugging](https://github.com/jushengzhang/robot-weight-debugging) | Repositories | First release for Can LLMs Debug Robots by Editing Their Weights? | 805 stars · created 9 Nov | 1 | 54 | [GitHub](https://github.com/topics/robotics) |
+| 9 | [@ai-sdk/gateway](https://www.npmjs.com/package/@ai-sdk/gateway) | Packages | Vercel AI Gateway provider for the AI SDK — call 100+ models from OpenAI, Anthropic, Google, and more with… | 49.8M dl/week | 1 | 51 | [npm](https://www.npmjs.com/) |
+| 10 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Repositories | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 331 stars · created 6 Oct | 1 | 50 | [GitHub](https://github.com/topics/fintech) |
 
 ## Packages
 
 | # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | Model Context Protocol implementation for TypeScript | npm | `1.32.2` | 102.6M dl/week | 23 Oct | MIT · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
-| 2 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | npm | `2.5.0` | 51.5M dl/week | 8 Dec | Apache-2.0 · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
-| 3 | [ai](https://www.npmjs.com/package/ai) | The TypeScript AI library by Vercel. | npm | `7.1.7` | 50.6M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
-| 4 | [@ai-sdk/gateway](https://www.npmjs.com/package/@ai-sdk/gateway) | Vercel AI Gateway provider for the AI SDK — call 100+ models from OpenAI, Anthropic, Google, and more with… | npm | `4.0.169` | 49.4M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Dev tools +1 | [npm](https://www.npmjs.com/) |
-| 5 | [@modelcontextprotocol/server](https://www.npmjs.com/package/@modelcontextprotocol/server) | Model Context Protocol implementation for TypeScript - Server package | npm | `2.5.0` | 40.5M dl/week | 8 Dec | Apache-2.0 · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
-| 6 | [@ai-sdk/openai](https://www.npmjs.com/package/@ai-sdk/openai) | OpenAI provider for the AI SDK — use OpenAI models in TypeScript with typed structured outputs, streaming… | npm | `4.0.136` | 26.7M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
-| 7 | [@earendil-works/pi-ai](https://www.npmjs.com/package/@earendil-works/pi-ai) | Unified LLM API with automatic model discovery and provider configuration | npm | `1.10.0` | 16.6M dl/week | 11 Dec | MIT · stable | 1 | AI, Dev tools | [npm](https://www.npmjs.com/) |
-| 8 | [@ai-sdk/google](https://www.npmjs.com/package/@ai-sdk/google) | Google Generative AI provider for the AI SDK — use Gemini models in TypeScript with typed structured… | npm | `4.0.141` | 15.3M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
-| 9 | [@opentelemetry/instrumentation-openai](https://www.npmjs.com/package/@opentelemetry/instrumentation-openai) | OpenTelemetry instrumentation for the `openai` OpenAI client library | npm | `0.24.1` | 12.8M dl/week | 3 Dec | Apache-2.0 · pre-1.0 | 1 | AI, Dev tools | [npm](https://www.npmjs.com/) |
-| 10 | [@ai-sdk/mcp](https://www.npmjs.com/package/@ai-sdk/mcp) | The **Model Context Protocol (MCP) client** for the [AI SDK](https://ai-sdk.dev/docs) lets you connect to… | npm | `2.0.116` | 11.8M dl/week | 15 Dec | Apache-2.0 · stable | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
+| 1 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | Model Context Protocol implementation for TypeScript | npm | `1.32.2` | 103.2M dl/week | 23 Oct | MIT · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
+| 2 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | npm | `2.5.0` | 52.8M dl/week | 8 Dec | Apache-2.0 · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
+| 3 | [ai](https://www.npmjs.com/package/ai) | The TypeScript AI library by Vercel. | npm | `7.1.10` | 51.1M dl/week | 17 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
+| 4 | [@ai-sdk/gateway](https://www.npmjs.com/package/@ai-sdk/gateway) | Vercel AI Gateway provider for the AI SDK — call 100+ models from OpenAI, Anthropic, Google, and more with… | npm | `4.0.172` | 49.8M dl/week | 17 Dec | Apache-2.0 · stable | 1 | AI, Dev tools +1 | [npm](https://www.npmjs.com/) |
+| 5 | [@modelcontextprotocol/server](https://www.npmjs.com/package/@modelcontextprotocol/server) | Model Context Protocol implementation for TypeScript - Server package | npm | `2.5.0` | 41M dl/week | 8 Dec | Apache-2.0 · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
+| 6 | [@ai-sdk/openai](https://www.npmjs.com/package/@ai-sdk/openai) | OpenAI provider for the AI SDK — use OpenAI models in TypeScript with typed structured outputs, streaming… | npm | `4.0.138` | 27M dl/week | 17 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
+| 7 | [@ai-sdk/anthropic](https://www.npmjs.com/package/@ai-sdk/anthropic) | Anthropic provider for the AI SDK — use Claude models in TypeScript with typed structured outputs… | npm | `4.0.123` | 26.8M dl/week | 17 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
+| 8 | [@modelcontextprotocol/client](https://www.npmjs.com/package/@modelcontextprotocol/client) | Model Context Protocol implementation for TypeScript - Client package | npm | `2.5.0` | 25.6M dl/week | 8 Dec | Apache-2.0 · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
+| 9 | [@earendil-works/pi-ai](https://www.npmjs.com/package/@earendil-works/pi-ai) | Unified LLM API with automatic model discovery and provider configuration | npm | `1.10.0` | 16.6M dl/week | 11 Dec | MIT · stable | 1 | AI, Dev tools | [npm](https://www.npmjs.com/) |
+| 10 | [@ai-sdk/openai-compatible](https://www.npmjs.com/package/@ai-sdk/openai-compatible) | OpenAI-compatible provider for the AI SDK — connect Ollama, vLLM, LM Studio, and any OpenAI-compatible API… | npm | `3.0.107` | 15.7M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Dev tools | [npm](https://www.npmjs.com/) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | Coding agent CLI with read, bash, edit, write tools and session management | npm | `1.10.0` | 10.5M dl/week | 11 Dec | MIT · stable | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
-| 12 | [am-i-vibing](https://www.npmjs.com/package/am-i-vibing) | Detect agentic coding environments and AI assistant tools | npm | `0.5.0` | 10.1M dl/week | 23 Jun | MIT · pre-1.0 | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
-| 13 | [@langchain/core](https://www.npmjs.com/package/@langchain/core) | Core LangChain.js abstractions and schemas | npm | `1.5.5` | 9.7M dl/week | 14 Dec | MIT · stable | 1 | AI, Dev tools | [npm](https://www.npmjs.com/) |
-| 14 | [@vercel/detect-agent](https://www.npmjs.com/package/@vercel/detect-agent) | Detect if code is running in an AI agent or automated development environment | npm | `2.0.0` | 8.9M dl/week | 11 Dec | Apache-2.0 · stable | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
-| 15 | [chat](https://www.npmjs.com/package/chat) | Chat SDK — universal TypeScript toolkit for building multi-platform chat bots and AI agents on Slack, Teams… | npm | `4.49.0` | 8.6M dl/week | 14 Dec | MIT · stable | 1 | AI, Agents +3 | [npm](https://www.npmjs.com/) |
-| 16 | [@earendil-works/pi-mcp](https://www.npmjs.com/package/@earendil-works/pi-mcp) | Standalone Model Context Protocol client for pi and other applications | npm | `1.10.0` | 8.1M dl/week | 11 Dec | MIT · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
-| 17 | [uv](https://pypi.org/project/uv/) | An extremely fast Python package and project manager, written in Rust. | PyPI | `0.13.16` | 48.4M dl/week | 16 Dec | MIT OR Apache-2.0 · pre-1.0 | 1 | Dev tools | [PyPI](https://pypi.org/) |
-| 18 | [openai](https://pypi.org/project/openai/) | The official Python library for the openai API | PyPI | `3.70.0` | 97.5M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Dev tools | [PyPI](https://pypi.org/) |
-| 19 | [litellm](https://pypi.org/project/litellm/) | Library to easily interface with LLM API providers | PyPI | `1.113.5` | 31.8M dl/week | 15 Dec | MIT · stable | 1 | AI, Dev tools | [PyPI](https://pypi.org/) |
-| 20 | [langchain](https://pypi.org/project/langchain/) | Building applications with LLMs through composability | PyPI | `1.7.0` | 43.6M dl/week | 15 Dec | MIT · stable | 1 | AI, Dev tools | [PyPI](https://pypi.org/) |
+| 11 | [@ai-sdk/google](https://www.npmjs.com/package/@ai-sdk/google) | Google Generative AI provider for the AI SDK — use Gemini models in TypeScript with typed structured… | npm | `4.0.143` | 15.4M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
+| 12 | [@opentelemetry/instrumentation-openai](https://www.npmjs.com/package/@opentelemetry/instrumentation-openai) | OpenTelemetry instrumentation for the `openai` OpenAI client library | npm | `0.25.0` | 12.9M dl/week | 16 Dec | Apache-2.0 · pre-1.0 | 1 | AI, Dev tools | [npm](https://www.npmjs.com/) |
+| 13 | [@ai-sdk/mcp](https://www.npmjs.com/package/@ai-sdk/mcp) | The **Model Context Protocol (MCP) client** for the [AI SDK](https://ai-sdk.dev/docs) lets you connect to… | npm | `2.0.117` | 11.9M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
+| 14 | [am-i-vibing](https://www.npmjs.com/package/am-i-vibing) | Detect agentic coding environments and AI assistant tools | npm | `0.5.0` | 10.2M dl/week | 23 Jun | MIT · pre-1.0 | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
+| 15 | [@modelcontextprotocol/node](https://www.npmjs.com/package/@modelcontextprotocol/node) | Model Context Protocol implementation for TypeScript - Node.js middleware | npm | `2.1.2` | 10M dl/week | 23 Oct | Apache-2.0 · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
+| 16 | [@vercel/detect-agent](https://www.npmjs.com/package/@vercel/detect-agent) | Detect if code is running in an AI agent or automated development environment | npm | `2.0.0` | 8.9M dl/week | 11 Dec | Apache-2.0 · stable | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
+| 17 | [openai](https://pypi.org/project/openai/) | The official Python library for the openai API | PyPI | `3.72.0` | 98.2M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Dev tools | [PyPI](https://pypi.org/) |
+| 18 | [uv](https://pypi.org/project/uv/) | An extremely fast Python package and project manager, written in Rust. | PyPI | `0.13.17` | 49.5M dl/week | 16 Dec | MIT OR Apache-2.0 · pre-1.0 | 1 | Dev tools | [PyPI](https://pypi.org/) |
+| 19 | [litellm](https://pypi.org/project/litellm/) | Library to easily interface with LLM API providers | PyPI | `1.114.0` | 32.1M dl/week | 16 Dec | MIT · stable | 1 | AI, Dev tools | [PyPI](https://pypi.org/) |
+| 20 | [anthropic](https://pypi.org/project/anthropic/) | The official Python library for the anthropic API | PyPI | `2.22.0` | 53.8M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Dev tools | [PyPI](https://pypi.org/) |
 
 </details>
 
@@ -64,32 +64,32 @@ Languages, editors, CLIs, package ecosystems and the software toolchain.
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex… | 107,305 | +3,193 today | +3.1% | TypeScript | Apache-2.0 | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Minecraft 26.3 rewritten in Rust. | 14,236 | +1,216 today | +9.3% | Rust | Other | 1 | Dev tools, Cloud +1 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Open-source, self-hosted customer support desk in a single binary. | 5,329 | +563 today | +11.8% | Go | AGPL-3.0 | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 4 | [gofiber/fiber](https://github.com/gofiber/fiber) |  Express inspired web framework written in Go | 40,448 | +27 today | +0.1% | Go | MIT | 1 | Dev tools, Web | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 5 | [jushengzhang/robot-weight-debugging](https://github.com/jushengzhang/robot-weight-debugging) | First release for Can LLMs Debug Robots by Editing Their Weights? | 793 | new | — | Python | Apache-2.0 · 37 d old | 1 | AI, Dev tools +1 | [GitHub](https://github.com/topics/robotics) |
-| 6 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client. | 2,041 | +621 today | +43.7% | Rust | MIT | 1 | Dev tools | [GitHub trending](https://github.com/trending?since=daily) |
-| 7 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 331 | new | — | Python | MIT · 2 mo old | 1 | AI, Dev tools +3 | [GitHub](https://github.com/topics/fintech) |
-| 8 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | 122,248 | +265 today | +0.2% | TypeScript | MIT | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
-| 9 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds… | 40,282 | +48 today | +0.1% | Go | Apache-2.0 | 1 | Dev tools, Cloud +1 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 10 | [heise3/ExtremaRank](https://github.com/heise3/ExtremaRank) | Native R and Python sample-deletion robustness for omics: candidate certificates, minimum deletion bounds… | 265 | new | — | HTML | MIT · 2 mo old | 1 | Dev tools, Health | [GitHub](https://github.com/topics/bioinformatics) |
+| 1 | [openai/plugins](https://github.com/openai/plugins) | OpenAI Plugins | 10,442 | +620 today | +6.3% | JavaScript | no licence | 1 | AI, Dev tools | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | A fast, native Microsoft Teams chat client. | 2,749 | +825 today | +42.9% | Rust | MIT | 1 | Dev tools | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex… | 109,043 | +2,118 today | +2.0% | TypeScript | Apache-2.0 | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending?since=daily) |
+| 4 | [horizon-rust/horizon](https://github.com/horizon-rust/horizon) | Minecraft 26.3 rewritten in Rust. | 14,964 | +1,040 today | +7.5% | Rust | Other | 1 | Dev tools, Cloud +1 | [GitHub trending](https://github.com/trending?since=daily) |
+| 5 | [jushengzhang/robot-weight-debugging](https://github.com/jushengzhang/robot-weight-debugging) | First release for Can LLMs Debug Robots by Editing Their Weights? | 805 | new | — | Python | Apache-2.0 · 38 d old | 1 | AI, Dev tools +1 | [GitHub](https://github.com/topics/robotics) |
+| 6 | [LosaLosSantos/aurelio-finance](https://github.com/LosaLosSantos/aurelio-finance) | Open-source personal finance app with an AI financial advisor: track your net worth, investments, ETFs, cash… | 331 | new | — | Python | MIT · 2 mo old | 1 | AI, Dev tools +3 | [GitHub](https://github.com/topics/fintech) |
+| 7 | [vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend) | Community maintained hardware plugin for vLLM on Huawei Ascend | 3,413 | +6 today | +0.2% | Python | Apache-2.0 | 1 | AI, Dev tools +1 | [GitHub trending](https://github.com/trending?since=daily) |
+| 8 | [motiondivision/motion](https://github.com/motiondivision/motion) | A modern animation library for React and JavaScript | 36,795 | +120 today | +0.3% | TypeScript | MIT | 1 | Dev tools, Web | [GitHub trending](https://github.com/trending/typescript?since=daily) |
+| 9 | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own… | 4,504 | +166 today | +3.8% | Rust | GPL-3.0 | 1 | AI, Agents +4 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 10 | [heise3/ExtremaRank](https://github.com/heise3/ExtremaRank) | Native R and Python sample-deletion robustness for omics: candidate certificates, minimum deletion bounds… | 264 | new | — | HTML | MIT · 2 mo old | 1 | Dev tools, Health | [GitHub](https://github.com/topics/bioinformatics) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | Python tool for converting files and office documents to Markdown. | 202,179 | +274 today | +0.1% | Python | MIT | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending/python?since=daily) |
-| 12 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX: AI autonomous penetration testing system. | 43,177 | +1,303 today | +3.1% | Go | AGPL-3.0 | 1 | AI, Agents +5 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 13 | [malisper/pgrust](https://github.com/malisper/pgrust) | Postgres rewritten in Rust, now faster than Postgres and Clickhouse | 6,702 | +35 today | +0.5% | Rust | AGPL-3.0 | 1 | AI, Dev tools +1 | [GitHub trending](https://github.com/trending/rust?since=daily) |
-| 14 | [google/spindle](https://github.com/google/spindle) | A fast rust+wasm genome browser | 116 | new | — | JavaScript | Apache-2.0 · 19 d old | 1 | Dev tools, Web +1 | [GitHub](https://github.com/topics/bioinformatics) |
-| 15 | [Stellar-Kolo/kolo-frontend](https://github.com/Stellar-Kolo/kolo-frontend) | Kolo's Stellar community savings web app: Next.js member and admin dashboards, with wallet and Soroban… | 128 | new | — | TypeScript | MIT · 2 mo old | 1 | Dev tools, Web +1 | [GitHub](https://github.com/topics/fintech) |
-| 16 | [cursor/plugins](https://github.com/cursor/plugins) | Cursor plugin specification and official plugins | 25,413 | +594 today | +2.4% | TypeScript | no licence | 1 | Dev tools | [GitHub trending](https://github.com/trending/typescript?since=daily) |
-| 17 | [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | GDM Robotics Skills for agentic robotics workflows across simulation and real robots. | 579 | new | — | Python | Apache-2.0 · 29 d old | 1 | AI, Agents +2 | [GitHub](https://github.com/topics/robotics) |
-| 18 | [talharaziq/Advanced-Bioinformatics](https://github.com/talharaziq/Advanced-Bioinformatics) | A free, hands-on bioinformatics roadmap from Linux, Python & R to RNA-seq, genomics, Bioconductor, and… | 102 | new | — | — | Other · 55 d old | 1 | Dev tools, Cloud +4 | [GitHub](https://github.com/topics/bioinformatics) |
-| 19 | [openai/codex](https://github.com/openai/codex) | Coding agent that runs in your terminal | 138,717 | +193 today | +0.1% | Rust | Apache-2.0 | **2** <sub>GitHub, GitHub releases</sub> | AI, Agents +1 | [GitHub trending](https://github.com/trending/rust?since=daily) |
-| 20 | [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) | Rust GUI components for building fantastic cross-platform desktop application by using GPUI. | 23,017 | +467 today | +2.1% | Rust | Other | 1 | Dev tools | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 11 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | from vibe coding to agentic engineering - practice makes claude perfect | 71,647 | +753 today | +1.1% | HTML | MIT | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=daily) |
+| 12 | [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds… | 40,585 | +48 today | +0.1% | Go | Apache-2.0 | 1 | Dev tools, Cloud +1 | [GitHub trending](https://github.com/trending?since=daily) |
+| 13 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a… | 9,046 | +54 today | +0.6% | Python | AGPL-3.0 | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending/python?since=daily) |
+| 14 | [t8y2/dbx](https://github.com/t8y2/dbx) | lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis… | 33,674 | +191 today | +0.6% | Rust | Apache-2.0 | 1 | AI, Agents +4 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 15 | [gofiber/fiber](https://github.com/gofiber/fiber) |  Express inspired web framework written in Go | 40,776 | +33 today | +0.1% | Go | MIT | 1 | Dev tools, Web | [GitHub trending](https://github.com/trending?since=daily) |
+| 16 | [google/spindle](https://github.com/google/spindle) | A fast rust+wasm genome browser | 121 | new | — | JavaScript | Apache-2.0 · 20 d old | 1 | Dev tools, Web +1 | [GitHub](https://github.com/topics/bioinformatics) |
+| 17 | [Stellar-Kolo/kolo-frontend](https://github.com/Stellar-Kolo/kolo-frontend) | Kolo's Stellar community savings web app: Next.js member and admin dashboards, with wallet and Soroban… | 128 | new | — | TypeScript | MIT · 2 mo old | 1 | Dev tools, Web +1 | [GitHub](https://github.com/topics/fintech) |
+| 18 | [wshobson/agents](https://github.com/wshobson/agents) | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub… | 43,860 | +221 today | +0.5% | Python | MIT | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending/python?since=daily) |
+| 19 | [ionic-team/ionic-framework](https://github.com/ionic-team/ionic-framework) | A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with… | 52,816 | +6 today | +0.0% | TypeScript | MIT | 1 | Dev tools, Web +1 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
+| 20 | [CapSoftware/Cap](https://github.com/CapSoftware/Cap) | Open source Loom alternative. | 26,703 | +65 today | +0.2% | Rust | Other | 1 | Dev tools, Web | [GitHub trending](https://github.com/trending/rust?since=daily) |
 
 </details>
 
@@ -100,126 +100,120 @@ Languages, editors, CLIs, package ecosystems and the software toolchain.
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Dynamic Weird Machine Programming](https://openai.com/index/dynamic-weird-machine-programming) | OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. | OpenAI News | 15 Dec 19:00 | 1 | AI, Dev tools +2 | [OpenAI News](https://openai.com/news/rss.xml) |
-| 2 | [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) | Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags… | OpenAI News | 15 Dec 09:00 | 1 | AI, Agents +1 | [OpenAI News](https://openai.com/news/rss.xml) |
-| 3 | [Kdenlive 26.12 released](https://lwn.net/Articles/1114207/) | Version 26.12 of the Kdenlive video editor has been released. | LWN.net | 15 Dec 20:11 | 1 | Dev tools, Cloud | [LWN.net](https://lwn.net/headlines/rss) |
-| 4 | [Security updates for Tuesday](https://lwn.net/Articles/1114183/) | Security updates have been issued by AlmaLinux (dbus, grafana, and python-dns), Debian (gst-plugins-bad1.0… | LWN.net | 15 Dec 15:18 | 1 | Dev tools, Cloud +1 | [LWN.net](https://lwn.net/headlines/rss) |
-| 5 | [Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer…](https://thehackernews.com/2026/12/citizen-developer-security-why-every.html) | TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure… | The Hacker News | 15 Dec 12:00 | 1 | Dev tools, Cloud +1 | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
-| 6 | [Secret scanning adds detectors for Datadog and Siemens](https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/) | Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your… | GitHub Changelog | 16 Dec 03:20 | 1 | Dev tools | [GitHub Changelog](https://github.blog/changelog/feed/) |
-| 7 | [On-demand secret scanning expands to VS Code Chat](https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/) | On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support… | GitHub Changelog | 16 Dec 03:12 | 1 | AI, Dev tools | [GitHub Changelog](https://github.blog/changelog/feed/) |
-| 8 | [GitHub Copilot models deprecated on December 14, 2026](https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/) | As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences… | GitHub Changelog | 15 Dec 22:59 | 1 | AI, Dev tools | [GitHub Changelog](https://github.blog/changelog/feed/) |
-| 9 | [Kimi K3.1 Pro is now available in GitHub Copilot](https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/) | Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in… | GitHub Changelog | 15 Dec 22:31 | 1 | AI, Dev tools | [GitHub Changelog](https://github.blog/changelog/feed/) |
-| 10 | [GitHub Enterprise Cloud with data residency in India and Brazil is generally available](https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/) | GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub… | GitHub Changelog | 15 Dec 22:10 | 1 | Dev tools, Cloud | [GitHub Changelog](https://github.blog/changelog/feed/) |
+| 2 | [Sources: the UK is preparing to pause offers for grid connections to projects due to…](https://www.techmeme.com/261217/p4#a261217p4) | Financial Times : Sources: the UK is preparing to pause offers for grid connections to projects due to… | Techmeme | 17 Dec 07:20 | 1 | Dev tools, Cloud +1 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 3 | [\[$\] LWN.net Weekly Edition for December 17, 2026](https://lwn.net/Articles/1112856/) | Inside this week's LWN.net Weekly Edition: Front : openSUSE governance; Removing high memory; Python… | LWN.net | 17 Dec 01:15 | 1 | Dev tools, Cloud | [LWN.net](https://lwn.net/headlines/rss) |
+| 4 | [\[$\] Late-bound argument defaults for Python](https://lwn.net/Articles/1112333/) | Argument defaults for Python functions are calculated when the function is defined, which can lead to some… | LWN.net | 16 Dec 16:53 | 1 | Dev tools, Cloud | [LWN.net](https://lwn.net/headlines/rss) |
+| 5 | [Security updates for Wednesday](https://lwn.net/Articles/1114412/) | Security updates have been issued by AlmaLinux (emacs, expat, fontforge, gstreamer1-plugins-good, kernel… | LWN.net | 16 Dec 14:59 | 1 | Dev tools, Cloud +1 | [LWN.net](https://lwn.net/headlines/rss) |
+| 6 | [Kdenlive 26.12 released](https://lwn.net/Articles/1114207/) | Version 26.12 of the Kdenlive video editor has been released. | LWN.net | 15 Dec 20:11 | 1 | Dev tools, Cloud | [LWN.net](https://lwn.net/headlines/rss) |
+| 7 | [Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens](https://thehackernews.com/2026/12/hackers-breach-julia-programming.html) | Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia… | The Hacker News | 16 Dec 17:56 | 1 | Dev tools, Cloud +1 | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
+| 8 | [New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection](https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html) | Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only… | The Hacker News | 16 Dec 16:16 | 1 | Dev tools, Security | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
+| 9 | [GitHub Copilot is now generally available in Xcode](https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/) | With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing… | GitHub Changelog | 17 Dec 02:09 | 1 | AI, Dev tools +1 | [GitHub Changelog](https://github.blog/changelog/feed/) |
+| 10 | [GitHub CLI: Expiring tokens by default for new sign-ins](https://blog.github.com/changelog/2026-12-16-github-cli-expiring-tokens-by-default-for-new-logins-ga/) | Starting with GitHub CLI 2.108, when you sign in with gh auth login through the OAuth device flow in your… | GitHub Changelog | 16 Dec 22:58 | 1 | Dev tools, Web | [GitHub Changelog](https://github.blog/changelog/feed/) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [GitHub Enterprise Server 3.23 is now generally available](https://blog.github.com/changelog/2026-12-15-github-enterprise-server-3-23-ga/) | GitHub Enterprise Server (GHES) 3.23 is now available and introduces new capabilities across the platform. | GitHub Changelog | 15 Dec 21:55 | 1 | Dev tools | [GitHub Changelog](https://github.blog/changelog/feed/) |
-| 12 | [datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/) | Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent… | Simon Willison | 15 Dec 23:58 | 1 | AI, Agents +1 | [Simon Willison](https://simonwillison.net/atom/everything/) |
-| 13 | [datasette-secrets 0.3a1](https://simonwillison.net/2026/Dec/15/datasette-secrets/) | Release: datasette-secrets 0.3a1 This plugin allows you to manage secrets (API keys and suchlike) directly… | Simon Willison | 15 Dec 23:27 | 1 | AI, Dev tools | [Simon Willison](https://simonwillison.net/atom/everything/) |
-| 14 | [How M.M.LaFleur uses Slack for customer engagement and IRL events](https://www.modernretail.co/marketing/how-m-m-lafleur-uses-slack-for-customer-engagement-and-irl-events/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | M.M.LaFleur, which dresses women in the workforce, is using Slack to chat with customers, collect product… | Modern Retail | 14 Dec 06:00 | 1 | Dev tools, Retail +1 | [Modern Retail](https://www.modernretail.co/feed/) |
-| 15 | [What defending against AI fraud looks like in 2026](https://www.digitalcommerce360.com/2026/12/14/defending-against-ai-fraud/) | [Editor’s note: A version of this story first appeared in the report AI Spotlight: Enabling Purchases While… | Digital Commerce 360 | 15 Dec 00:57 | 1 | AI, Agents +2 | [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) |
-| 16 | [Edible Brands’ plan to scale last-mile fulfillment](https://www.digitalcommerce360.com/2026/12/11/edible-brands-plan-to-scale-last-mile-fulfillment/) | [Editor’s note: A version of this article previously appeared in the 2026 Fulfillment Trend Report, which is… | Digital Commerce 360 | 12 Dec 01:28 | 1 | Dev tools, Retail | [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) |
-| 17 | [Power Rangers: Battle for the Grid and ChronoBlade studio nWay announces closure](https://www.gamesindustry.biz/power-rangers-battle-for-the-grid-and-chronoblade-studio-nway-announces-closure) | Power Rangers: Battle for the Grid and ChronoBlade developer nWay is closing after 15 years. | GamesIndustry.biz | 15 Dec 11:52 | 1 | Dev tools, Gaming | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
-| 18 | [Power Rangers: Battle for the Grid developer nWay is shutting down](https://www.gamedeveloper.com/business/power-rangers-battle-for-the-grid-developer-nway-shutting-down) | Shortly after announcing it is delisting its two Power Rangers titles, nWay has revealed that it is closing… | Game Developer | 14 Dec 17:31 | 1 | Dev tools, Gaming | [Game Developer](https://www.gamedeveloper.com/rss.xml) |
-| 19 | [Video Exclusive - FlatOut 4: Total Insanity VR Developers On Bringing The Game To…](https://www.uploadvr.com/video-exclusive-flatout-4-total-insanity-vr-developers-on-bringing-the-game-to-playstation-vr2-today/) | We've got an exclusive video from the creators of FlatOut 4: Total Insanity VR ahead of the game's release… | UploadVR | 15 Dec 09:30 | 1 | Dev tools, Gaming +1 | [UploadVR](https://www.uploadvr.com/rss/) |
-| 20 | [NASA Sets Coverage for Crew-13 Dragon Space Station Relocation](https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/) | Editor’s note: This advisory was updated on Dec. | NASA news releases | 15 Dec 19:21 | 1 | Dev tools, Space | [NASA news releases](https://www.nasa.gov/news-release/feed/) |
+| 11 | [Enterprise teams now support up to 15,000 members](https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members/) | You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across… | GitHub Changelog | 16 Dec 22:24 | 1 | AI, Dev tools | [GitHub Changelog](https://github.blog/changelog/feed/) |
+| 12 | [Assign code scanning alerts to agentic autofix via REST API](https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/) | You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository… | GitHub Changelog | 16 Dec 20:42 | 1 | Agents, Dev tools | [GitHub Changelog](https://github.blog/changelog/feed/) |
+| 13 | [MCP Apps in the GitHub Copilot app](https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/) | You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. | GitHub Changelog | 16 Dec 17:50 | 1 | AI, Agents +1 | [GitHub Changelog](https://github.blog/changelog/feed/) |
+| 14 | [New IP ranges for GitHub Enterprise Importer](https://blog.github.com/changelog/2026-12-16-adding-new-github-enterprise-importer-gei-ip-ranges-to-support-gc-cus-02-traffic/) | If you've configured an allowlist for migrations to GitHub Enterprise Cloud, you'll need to add six new… | GitHub Changelog | 16 Dec 17:11 | 1 | Dev tools, Cloud | [GitHub Changelog](https://github.blog/changelog/feed/) |
+| 15 | [Anthropic Refuses to Share Full AI Safety Report With UK Lawmakers, Even in Confidence](https://decrypt.co/385254/anthropic-refuses-share-full-ai-safety-report-uk-lawmakers) | The Claude developer offered a private briefing instead, citing commercial and safety risks, as lawmakers… | Decrypt | 16 Dec 20:46 | 1 | AI, Dev tools +1 | [Decrypt](https://decrypt.co/feed) |
+| 16 | [ABB wants AI developers to put its robots to work](https://www.therobotreport.com/abb-wants-ai-developers-to-put-its-robots-to-work/) | OmniCore RobotDriver lets developers use C++, Python, and ROS 2 to control ABB robots and collect motion… | The Robot Report | 15 Dec 18:51 | 1 | AI, Dev tools +1 | [The Robot Report](https://www.therobotreport.com/feed/) |
+| 17 | [A long-fought plan to burn wood for power finally dies in Massachusetts](https://www.canarymedia.com/articles/emissions-reduction/long-fought-plan-to-burn-wood-dies) | A developer’s 18-year quest to build a wood-burning power plant in a Massachusetts city known for its high… | Canary Media | 16 Dec 21:00 | 1 | Dev tools, Energy | [Canary Media](https://www.canarymedia.com/rss.rss) |
+| 18 | [How M.M.LaFleur uses Slack for customer engagement and IRL events](https://www.modernretail.co/marketing/how-m-m-lafleur-uses-slack-for-customer-engagement-and-irl-events/?utm_campaign=modernretaildis&utm_medium=rss&utm_source=general-rss) | M.M.LaFleur, which dresses women in the workforce, is using Slack to chat with customers, collect product… | Modern Retail | 14 Dec 06:00 | 1 | Dev tools, Retail +1 | [Modern Retail](https://www.modernretail.co/feed/) |
+| 19 | [How Walmart, Newegg and Gap are adapting ecommerce for AI shopping agents](https://www.digitalcommerce360.com/2026/12/16/how-walmart-newegg-and-gap-are-adapting-ecommerce-for-ai-shopping-agents/) | [Editor’s note: A version of this story first appeared in the report AI Spotlight: How Agentic AI Is… | Digital Commerce 360 | 17 Dec 00:13 | 1 | AI, Agents +2 | [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) |
+| 20 | [What defending against AI fraud looks like in 2026](https://www.digitalcommerce360.com/2026/12/14/defending-against-ai-fraud/) | [Editor’s note: A version of this story first appeared in the report AI Spotlight: Enabling Purchases While… | Digital Commerce 360 | 15 Dec 00:57 | 1 | AI, Agents +2 | [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) |
 
 </details>
 
-<sub>10 more in today's archive.</sub>
-
-## Posts
-
-| # | Post | Tags | Engagement | Author | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Nobody Talks About the Boring Parts of Being a Developer](https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3) | #programming, #discuss, #webdev | 79 reactions · 60 comments | Hadil Ben Abdallah | 1 | Dev tools | [Dev.to](https://dev.to/top/day) |
-| 2 | [NeonTerm - A new terminal emulator for DOS, with support for Unicode](https://luke8086.dev/neonterm/) | #retrocomputing, #unix | 19 score · 10 comments | — | 1 | Dev tools | [Lobsters](https://lobste.rs/) |
-| 3 | [building a query system](https://bal-e.org/speed/krabby/2026/building-a-query-system/) | #compilers, #rust | 25 score · 1 comments | — | 1 | Dev tools | [Lobsters](https://lobste.rs/) |
-| 4 | [The Third Cup Has a New Door: Now on GitHub ](https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he) | #discuss, #programming, #community | 44 reactions · 11 comments | xulingfeng | 1 | Dev tools | [Dev.to](https://dev.to/top/day) |
-| 5 | [Open Source, Inc: The World's Largest Company Doesn't Even Exist](https://maevyn.codes/open-source-inc) | #finance, #philosophy | 5 score · 0 comments | — | 1 | Dev tools, Markets +1 | [Lobsters](https://lobste.rs/) |
-| 6 | [T+973 by p01](http://www.p01.org/T%2B973/) | #graphics, #javascript, #web | 13 score · 1 comments | — | 1 | Dev tools, Web | [Lobsters](https://lobste.rs/) |
-| 7 | [The Third Cup: My AI Fixed the Test by Skipping It](https://dev.to/thethirdcup/the-third-cup-my-ai-fixed-the-test-by-skipping-it-51o5) | #ai, #programming, #beginners | 63 reactions · 60 comments | CatNight A | 1 | AI, Dev tools | [Dev.to](https://dev.to/top/day) |
-| 8 | [How Do You Diagnose a Headless Cypress Session That Never Reaches a Test?](https://dev.to/gde/how-do-you-diagnose-a-headless-cypress-session-that-never-reaches-a-test-43d3) | #cypress, #testing, #webdev | 16 reactions · 7 comments | Raju Dandigam | 1 | Dev tools | [Dev.to](https://dev.to/top/day) |
-| 9 | [Better Software Conference 2026](https://bettersoftwareconference.com) | #event, #programming | 10 score · 5 comments | — | 1 | Dev tools | [Lobsters](https://lobste.rs/) |
-| 10 | [Your React Compiler Is Opting Out and Not Telling You](https://dev.to/johnnylemonny/your-react-compiler-is-opting-out-and-not-telling-you-3ckl) | #react, #javascript, #performance | 21 reactions · 12 comments | 𝗝𝗼𝗵𝗻 | 1 | Dev tools, Web | [Dev.to](https://dev.to/top/day) |
-
-## Questions
-
-| # | Question | Tags | Score | Answers | Views | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [HTML click same URL always go to same tab](https://stackoverflow.com/questions/80023283/html-click-same-url-always-go-to-same-tab) | #html | 0 | 1 | 35 | 1 | Dev tools, Web | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
-| 2 | [NSRunningApplication activate() doesn't bring a Wine-hosted window to the front, even…](https://stackoverflow.com/questions/80023281/nsrunningapplication-activate-doesnt-bring-a-wine-hosted-window-to-the-front) | #windows, #macos, #wine | 0 | 0 | 18 | 1 | Dev tools | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
-| 3 | [Accurate implementation of the error function erff() without the use of expf()](https://stackoverflow.com/questions/80023263/accurate-implementation-of-the-error-function-erff-without-the-use-of-expf) | #c++, #algorithm, #floating-point | 2 | 0 | 85 | 1 | Dev tools | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
-| 4 | [How Do I Make Two Divs' Borders Overlap?](https://stackoverflow.com/questions/80023267/how-do-i-make-two-divs-borders-overlap) | #html, #css | 0 | 1 | 85 | 1 | Dev tools, Web | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
-| 5 | [Ordered select subquery is mixed up outside of it](https://stackoverflow.com/questions/80023241/ordered-select-subquery-is-mixed-up-outside-of-it) | #sql, #sql-server, #t-sql | 1 | 1 (accepted) | 87 | 1 | Dev tools, Data | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
-| 6 | [How to get sliders to show up in R Shiny app when they depend on loading data into the app](https://stackoverflow.com/questions/80023262/how-to-get-sliders-to-show-up-in-r-shiny-app-when-they-depend-on-loading-data-in) | #r, #shiny, #shiny-reactivity | 0 | 0 | 34 | 1 | Dev tools | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
-| 7 | [Reconcile Xcode run destination simulators with Device Hub list?](https://stackoverflow.com/questions/80023257/reconcile-xcode-run-destination-simulators-with-device-hub-list) | #xcode27 | 0 | 0 | 55 | 1 | Dev tools, Mobile | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
-| 8 | [Why can't I refer in a typealias to a type parameter declared by its containing class or…](https://stackoverflow.com/questions/80023249/why-cant-i-refer-in-a-typealias-to-a-type-parameter-declared-by-its-containing) | #kotlin, #generics, #type-alias | 2 | 1 (accepted) | 87 | 1 | Dev tools, Mobile | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
-
-## Discussions
-
-| # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Ask HN: How do I stop getting dumber](https://news.ycombinator.com/item?id=50906074) | Discussion thread on HN | 601 | 430 | 39 pts/h | [open](https://news.ycombinator.com/item?id=50906074) | **2** <sub>Hacker News, Simon Willison</sub> | AI, Dev tools +1 | [Hacker News](https://news.ycombinator.com/ask) |
-| 2 | [Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)](https://github.com/cleett/amda) | Link to github.com | 151 | 35 | 10 pts/h | [open](https://news.ycombinator.com/item?id=50906026) | 1 | Dev tools, Chips | [Hacker News](https://news.ycombinator.com/) |
-| 3 | [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) | Link to openintelligence.foundation | 647 | 240 | 103 pts/h | [open](https://news.ycombinator.com/item?id=50913048) | 1 | Dev tools, Policy | [Hacker News](https://news.ycombinator.com/) |
-| 4 | [Show HN: DeskDive – 16 MB Rust open-source alternative to OpenAI Skydive](https://github.com/lymvista/DeskDive) | Link to github.com | 25 | 5 | 1 pts/h | [open](https://news.ycombinator.com/item?id=50905062) | 1 | AI, Dev tools | [Hacker News](https://news.ycombinator.com/show) |
-| 5 | [Ask HN: How to interview a new Software Developer candidate in the AI age?](https://news.ycombinator.com/item?id=50903238) | Discussion thread on HN | 41 | 31 | 2 pts/h | [open](https://news.ycombinator.com/item?id=50903238) | 1 | AI, Dev tools | [Hacker News](https://news.ycombinator.com/ask) |
-| 6 | [ZRuby: A Ruby Implementation in Zig](https://github.com/tenderlove/zruby) | Link to github.com | 237 | 41 | 15 pts/h | [open](https://news.ycombinator.com/item?id=50906148) | 1 | Dev tools | [Hacker News](https://news.ycombinator.com/) |
-| 7 | [Show HN: Ocelot – Compiled programming language for modelling programs with FSP](https://github.com/ocelotlang/ocelot) | Link to github.com | 12 | 0 | 1 pts/h | [open](https://news.ycombinator.com/item?id=50910147) | 1 | Dev tools | [Hacker News](https://news.ycombinator.com/show) |
-
-## Container images
-
-| # | Image | Why it matters | Pulls | Stars | Updated | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [memcached](https://hub.docker.com/_/memcached) | Free & open source, high-performance, distributed memory object caching system. | 13.5B | 2,479 | 16 Dec 06:34 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 2 | [python](https://hub.docker.com/_/python) | Python is an interpreted, interactive, object-oriented, open-source programming language. | 9.9B | 10,564 | 16 Dec 06:10 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 3 | [node](https://hub.docker.com/_/node) | Node.js is a JavaScript-based platform for server-side and networking applications. | 7.7B | 14,216 | 16 Dec 06:41 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 4 | [rabbitmq](https://hub.docker.com/_/rabbitmq) | RabbitMQ is an open source multi-protocol messaging broker. | 4B | 5,378 | 16 Dec 06:53 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 5 | [mariadb](https://hub.docker.com/_/mariadb) | MariaDB Server is a high performing open source relational database, forked from MySQL. | 3.3B | 6,121 | 16 Dec 06:37 | 1 | Dev tools, Cloud +1 | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 6 | [ruby](https://hub.docker.com/_/ruby) | Ruby is a dynamic, reflective, object-oriented, general-purpose, open-source programming language. | 1.6B | 2,411 | 16 Dec 06:00 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
-| 7 | [wordpress](https://hub.docker.com/_/wordpress) | The WordPress rich content management system can utilize plugins, widgets, and themes. | 1.5B | 5,896 | 16 Dec 07:17 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+<sub>7 more in today's archive.</sub>
 
 ## Releases
 
 | # | Project | Release | Stage | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [openai/openai-python](https://github.com/openai/openai-python) | [v3.70.0](https://github.com/openai/openai-python/releases/tag/v3.70.0) | stable | 16 Dec 02:52 | 1 | AI, Dev tools | [GitHub releases](https://github.com/) |
-| 2 | [microsoft/vscode](https://github.com/microsoft/vscode) | [1.151](https://github.com/microsoft/vscode/releases/tag/1.151.0) | stable | 15 Dec 14:31 | 1 | Dev tools | [GitHub releases](https://github.com/) |
-| 3 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [v2.21.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.21.0) | stable | 14 Dec 21:12 | 1 | AI, Dev tools | [GitHub releases](https://github.com/) |
-| 4 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | [Release v0.76.0-nightly.20261216.g92fd5619b](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261216.g92fd5619b) | pre-release | 16 Dec 02:12 | 1 | AI, Dev tools | [GitHub releases](https://github.com/) |
-| 5 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [v3.10.0](https://github.com/googleapis/python-genai/releases/tag/v3.10.0) | stable | 15 Dec 21:20 | 1 | AI, Dev tools | [GitHub releases](https://github.com/) |
-| 6 | [cohere-ai/cohere-python](https://github.com/cohere-ai/cohere-python) | [fern-generation-base--fernapi--fern-python-sdk](https://github.com/cohere-ai/cohere-python/releases/tag/fern-generation-base--fernapi--fern-python-sdk) | stable | 15 Dec 17:22 | 1 | AI, Dev tools | [GitHub releases](https://github.com/) |
-| 7 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [python-1.48.0](https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0) | stable | 8 Dec 16:20 | 1 | AI, Dev tools +1 | [GitHub releases](https://github.com/) |
+| 1 | [openai/openai-python](https://github.com/openai/openai-python) | [v3.72.0](https://github.com/openai/openai-python/releases/tag/v3.72.0) | stable | 16 Dec 23:29 | 1 | AI, Dev tools | [GitHub releases](https://github.com/) |
+| 2 | [anthropics/anthropic-sdk-python](https://github.com/anthropics/anthropic-sdk-python) | [v2.22.0](https://github.com/anthropics/anthropic-sdk-python/releases/tag/v2.22.0) | stable | 16 Dec 17:42 | 1 | AI, Dev tools | [GitHub releases](https://github.com/) |
+| 3 | [microsoft/vscode](https://github.com/microsoft/vscode) | [1.151](https://github.com/microsoft/vscode/releases/tag/1.151.0) | stable | 15 Dec 14:31 | 1 | Dev tools | [GitHub releases](https://github.com/) |
+| 4 | [QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) | [Release v0.30.5](https://github.com/QwenLM/qwen-code/releases/tag/v0.30.5) | stable | 17 Dec 03:27 | 1 | AI, Dev tools | [GitHub releases](https://github.com/) |
+| 5 | [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) | [Release v0.76.0-nightly.20261217.g34a994f4e](https://github.com/google-gemini/gemini-cli/releases/tag/v0.76.0-nightly.20261217.g34a994f4e) | pre-release | 17 Dec 02:16 | 1 | AI, Dev tools | [GitHub releases](https://github.com/) |
+| 6 | [googleapis/python-genai](https://github.com/googleapis/python-genai) | [v3.11.1](https://github.com/googleapis/python-genai/releases/tag/v3.11.1) | stable | 17 Dec 00:28 | 1 | AI, Dev tools | [GitHub releases](https://github.com/) |
+| 7 | [mistralai/client-python](https://github.com/mistralai/client-python) | [python - v3.12.0 - 2026-12-14 15:09:59](https://github.com/mistralai/client-python/releases/tag/v3.12.0) | stable | 16 Dec 09:54 | 1 | AI, Dev tools | [GitHub releases](https://github.com/) |
+| 8 | [cohere-ai/cohere-python](https://github.com/cohere-ai/cohere-python) | [fern-generation-base--fernapi--fern-python-sdk](https://github.com/cohere-ai/cohere-python/releases/tag/fern-generation-base--fernapi--fern-python-sdk) | stable | 15 Dec 17:22 | 1 | AI, Dev tools | [GitHub releases](https://github.com/) |
+| 9 | [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | [python-1.48.0](https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0) | stable | 8 Dec 16:20 | 1 | AI, Dev tools +1 | [GitHub releases](https://github.com/) |
 
-## Papers
+## Posts
 
-| # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
+| # | Post | Tags | Engagement | Author | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [is-kit Joins Standard Schema!!! ](https://dev.to/necoz/is-kit-joins-standard-schema-5o4) | #typescript, #opensource, #webdev | 83 reactions · 18 comments | nyaomaru | 1 | Dev tools | [Dev.to](https://dev.to/top/day) |
+| 2 | [I Built a 60fps Three.js & Canvas Studio for 14 YouTube Shorts—Got 16.9K Views, 16 Subs…](https://dev.to/dj29/i-built-a-60fps-threejs-canvas-studio-for-14-youtube-shorts-got-169k-views-16-subs-and-pulled-4n49) | #webdev, #threejs, #python | 52 reactions · 30 comments | Dhruv Jani | 1 | Dev tools, Media | [Dev.to](https://dev.to/top/day) |
+| 3 | [Termina: a lightweight Warp-style terminal](https://lyra-website.avrame.workers.dev/blog/termina/) | #programming, #show | 10 score · 1 comments | — | 1 | Dev tools | [Lobsters](https://lobste.rs/) |
+| 4 | [The Third Cup: Less Is More](https://dev.to/thethirdcup/the-third-cup-less-is-more-2005) | #discuss, #ai, #programming | 38 reactions · 9 comments | xulingfeng | 1 | AI, Dev tools | [Dev.to](https://dev.to/top/day) |
+| 5 | [Rewriting Paperback in Rust, mostly by hand](https://quin.fyi/posts/paperback-rust.html) | #rust | 14 score · 8 comments | — | 1 | Dev tools | [Lobsters](https://lobste.rs/) |
+| 6 | [React 19 ViewTransition Not Animating? I Counted the Calls](https://dev.to/shubhradev/react-19-viewtransition-not-animating-i-counted-the-calls-1iip) | #react, #javascript, #webdev | 44 reactions · 8 comments | Shubhra Pokhariya | 1 | Dev tools, Web | [Dev.to](https://dev.to/top/day) |
+| 7 | [Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval](https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid) | #adk, #gemini, #python | 20 reactions · 11 comments | xbill | 1 | AI, Agents +1 | [Dev.to](https://dev.to/top/day) |
+
+## Questions
+
+| # | Question | Tags | Score | Answers | Views | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Beyond Stateless Composition: Disentangling Interface Compliance and Stateful Transfer…](https://arxiv.org/abs/2612.24976) | Programmable logic controllers execute deterministic 10 ms scan loops in which persistent state latches… | Wei Zhang, Jian Yang +7 | cs.SE · new | preprint | 1 | Dev tools | [arXiv](https://arxiv.org/) |
-| 2 | [Some Rude Prompts Beat Polite Ones After Retries in Multilingual Code Generation and…](https://arxiv.org/abs/2612.24854) | We test how prompt tone affects code generation and repair on 250 Mostly Basic Python Problems (MBPP). | Saman Sarker Joy, Cleo Sarker | cs.SE · new | preprint | 1 | Dev tools | [arXiv](https://arxiv.org/) |
+| 1 | [Compiling a stand-alone .exe under Cygwin](https://stackoverflow.com/questions/80023489/compiling-a-stand-alone-exe-under-cygwin) | #c, #gcc, #cygwin | 0 | 0 | 35 | 1 | Dev tools | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
+| 2 | [PostgreSQL COALESCE fails with a type mismatch after migrating Oracle NVL queries](https://stackoverflow.com/questions/80023487/postgresql-coalesce-fails-with-a-type-mismatch-after-migrating-oracle-nvl-querie) | #postgresql | 1 | 0 | 17 | 1 | Dev tools, Data | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
+| 3 | [Unable to Extract Text Under &lt;div&gt;](https://stackoverflow.com/questions/80023471/unable-to-extract-text-under-div) | #python, #html, #web-scraping | 1 | 2 (accepted) | 103 | 1 | Dev tools, Web | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
+| 4 | [How to add a Rust GPUI datatable to a gridlayout?](https://stackoverflow.com/questions/80023470/how-to-add-a-rust-gpui-datatable-to-a-gridlayout) | #rust, #gpui | 0 | 0 | 55 | 1 | Dev tools | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
+| 5 | [How do I actually use ucontext_t in linux?](https://stackoverflow.com/questions/80023457/how-do-i-actually-use-ucontext-t-in-linux) | #c, #coroutine, #ucontext | 0 | 0 | 59 | 1 | Dev tools, Cloud | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
+| 6 | [C re-linking and recompiling project](https://stackoverflow.com/questions/80023450/c-re-linking-and-recompiling-project) | #c, #emulation, #reverse-engineering | 0 | 0 | 52 | 1 | Dev tools | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
+| 7 | [Proper syntax for AC_DEFINE_UNQUOTED](https://stackoverflow.com/questions/80023437/proper-syntax-for-ac-define-unquoted) | #autotools | 0 | 1 (accepted) | 101 | 1 | Dev tools | [Stack Overflow](https://stackoverflow.com/questions?tab=Hot) |
+
+## Container images
+
+| # | Image | Why it matters | Pulls | Stars | Updated | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [memcached](https://hub.docker.com/_/memcached) | Free & open source, high-performance, distributed memory object caching system. | 13.5B | 2,479 | 16 Dec 18:34 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 2 | [python](https://hub.docker.com/_/python) | Python is an interpreted, interactive, object-oriented, open-source programming language. | 9.9B | 10,564 | 16 Dec 12:10 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 3 | [rabbitmq](https://hub.docker.com/_/rabbitmq) | RabbitMQ is an open source multi-protocol messaging broker. | 4B | 5,378 | 16 Dec 15:53 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 4 | [golang](https://hub.docker.com/_/golang) | Go (golang) is a general purpose, higher-level, imperative programming language. | 2.9B | 5,125 | 16 Dec 11:24 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 5 | [ruby](https://hub.docker.com/_/ruby) | Ruby is a dynamic, reflective, object-oriented, general-purpose, open-source programming language. | 1.6B | 2,411 | 16 Dec 12:00 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+| 6 | [wordpress](https://hub.docker.com/_/wordpress) | The WordPress rich content management system can utilize plugins, widgets, and themes. | 1.5B | 5,896 | 16 Dec 10:19 | 1 | Dev tools, Cloud | [Docker Hub](https://hub.docker.com/search?badges=official) |
+
+## Discussions
+
+| # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Opensky – Open-source alternative to OpenAI Skydive](https://github.com/saadkamal/opensky) | Link to github.com | 484 | 121 | 31 pts/h | [open](https://news.ycombinator.com/item?id=50920909) | 1 | AI, Dev tools | [Hacker News](https://news.ycombinator.com/) |
+| 2 | [Show HN: Arden, open-source, local-first personal agent for Mac](https://github.com/arden-hq/arden) | Link to github.com | 12 | 1 | 1 pts/h | [open](https://news.ycombinator.com/item?id=50927116) | 1 | Agents, Dev tools | [Hacker News](https://news.ycombinator.com/show) |
+| 3 | [Show HN: Goldfish – A –$20 open-source Bitcoin signer from off-the-shelf parts](https://goldfish.getalby.com/) | Link to goldfish.getalby.com | 6 | 1 | 0 pts/h | [open](https://news.ycombinator.com/item?id=50916159) | 1 | Dev tools, Crypto | [Hacker News](https://news.ycombinator.com/show) |
 
 ## Product launches
 
 | # | Product | Why it matters | Posted by | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [LILY](https://www.producthunt.com/products/lily-10) | Deploy C, C++, JS and Rust apps without Docker or Kubernetes | Leon | 1 | Dev tools, Cloud | [Product Hunt](https://www.producthunt.com/) |
-| 2 | [RSCode](https://www.producthunt.com/products/rscode) | VS Code rebuilt as a native app in Rust on GPUI | rokartur | 1 | Dev tools | [Product Hunt](https://www.producthunt.com/) |
-
-## MCP servers
-
-| # | Server | Why it matters | Signal | Maturity | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [sap-mcp](https://registry.smithery.ai/servers/oobe-protocol/sap-mcp) | Use the SAP MCP Wizard or install the library from the npm registry to automatically create and configure a… | 34,350 uses | unverified · remote | 1 | AI, Agents +3 | [Smithery](https://smithery.ai/) |
-| 2 | [emblem-mcp](https://registry.smithery.ai/servers/emblemai/emblem-mcp) | # EmblemAI MCP EmblemAI is a hosted Model Context Protocol server that gives AI agents a full-featured… | 25,084 uses | unverified · remote | 1 | AI, Agents +7 | [Smithery](https://smithery.ai/) |
+| 1 | [Anime.js Editor](https://www.producthunt.com/products/anime-js-editor) | Animation editor for the web | Julian Garnier | 1 | Dev tools | [Product Hunt](https://www.producthunt.com/) |
+| 2 | [Motionmallow](https://www.producthunt.com/products/motionmallow) | The video editor for people who hate editing | Subhadip Saha | 1 | Dev tools | [Product Hunt](https://www.producthunt.com/) |
+| 3 | [Opendive](https://www.producthunt.com/products/opendive-2) | Open-source Skydive alternative for Windows and macOS | Sourabh | 1 | Dev tools | [Product Hunt](https://www.producthunt.com/) |
 
 ## Datasets
 
 | # | Dataset | Why it matters | Task | Likes | Downloads 30 d | Licence | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | — | 2,404 | 2.4M | cc-by-4.0 | 1 | AI, Dev tools +2 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 1 | [DSFFGFG456/fable-5-coding-and-debugging-traces](https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces) | Claude Fable 5 Agent Traces 2,380 TRAJECTORIES · 12,490 TRAINING ROWS · 14 MB PARQUET ·… | text-generation | 163 | 3.8k | cc-by-4.0 | 1 | AI, Agents +2 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 2 | [nvidia/simready-assets](https://huggingface.co/datasets/nvidia/simready-assets) | Welcome to NVIDIA SimReady Assets Welcome to NVIDIA's open-source SimReady Assets… | — | 2,426 | 2.4M | cc-by-4.0 | 1 | AI, Dev tools +2 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+
+## Papers
+
+| # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Nobody Reads the Code Anymore. Time for Software Engineering!](https://arxiv.org/abs/2612.26924) | Nobody reads the code anymore, or soon nobody will. | Giuseppe Destefanis, Daniel Graziotin | cs.SE · new | preprint | 1 | AI, Agents +1 | [arXiv](https://arxiv.org/) |
+| 2 | [When Skill Libraries Help Coding Agents: Lessons for Practice](https://arxiv.org/abs/2612.26833) | Coding agents increasingly use skill libraries for debugging, testing, and verification, but choosing or… | Kishanthan Thangarajah, Boyuan Chen +1 | cs.SE · new | preprint | 1 | Agents, Dev tools +1 | [arXiv](https://arxiv.org/) |
+
+## MCP servers
+
+| # | Server | Why it matters | Signal | Maturity | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Alocut](https://github.com/ebuilderme/alocut-mcp) | Turn your AI into a video editor for talking-head videos: cuts, captions, styles, music. | v0.1.2 · 17 Dec 07:01 | pre-1.0 | 1 | AI, Agents +2 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
 
 ## Hosted models
 
@@ -227,4 +221,4 @@ Languages, editors, CLIs, package ecosystems and the software toolchain.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [Google: Gemini 4 Neon](https://openrouter.ai/google/gemini-4-neon) | Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic… | 3 | 15 | 1M | 18 Nov | 1 | AI, Agents +1 | [OpenRouter](https://openrouter.ai/models) |
 
-<sub>Every figure comes from the linked source, fetched 07:50 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+<sub>Every figure comes from the linked source, fetched 07:56 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
