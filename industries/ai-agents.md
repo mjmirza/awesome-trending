@@ -2,190 +2,179 @@
 
 Agent frameworks, skills, tool use and Model Context Protocol servers.
 
-**16 December 2026** · 07:50 Europe/Berlin (UTC+1) · 153 items · daily snapshot, rebuilt every morning.
+**17 December 2026** · 07:56 Europe/Berlin (UTC+1) · 137 items · daily snapshot, rebuilt every morning.
 
 [← Main page](../README.md) · [Industry map](../README.md#map) · [How items get here](../docs/methodology.md#industries) · [Submit a repo](https://github.com/mjmirza/awesome-trending/issues/new?template=submit-repo.yml)
 
-**Sources with items here (36):** 9to5Mac, AWS Machine Learning blog, Anthropic, Apple Machine Learning Research, Bluesky, CNBC, Decrypt, Digital Commerce 360, ElevenLabs blog, Finextra, GitHub, GitHub releases, Google, Google AI blog, Google News, Hugging Face, Latent Space, MCP Registry, Mastodon, NVIDIA blog, OpenAI News, OpenRouter, PYMNTS, Product Hunt, PyPI, SemiWiki, Simon Willison, Smithery, TLDR AI, TechCrunch, Techmeme, The Hacker News, The Verge, arXiv, crates.io, npm
+**Sources with items here (34):** 9to5Mac, AWS Machine Learning blog, Anthropic, Bluesky, Dev.to, Digital Commerce 360, ElevenLabs blog, Finextra, GitHub, GitHub Changelog, GitHub releases, Google, Google AI blog, Google News, Hacker News, Hugging Face, Latent Space, MCP Registry, NVIDIA blog, Nieman Lab, OpenAI News, OpenRouter, PYMNTS, Product Hunt, PyPI, Sifted, Simon Willison, TLDR AI, TechCrunch, Techmeme, The Decoder, arXiv, crates.io, npm
 
-**By type:** [Headlines](#headlines) (51) · [Packages](#packages) (24) · [Repositories](#repositories) (23) · [MCP servers](#mcp-servers) (22) · [Papers](#papers) (11) · [Hosted models](#hosted-models) (10) · [Product launches](#product-launches) (8) · [Datasets](#datasets) (2) · [Demos (Spaces)](#demos-spaces) (1) · [Topics](#topics) (1)
+**By type:** [Headlines](#headlines) (44) · [Repositories](#repositories) (23) · [Packages](#packages) (18) · [Papers](#papers) (14) · [MCP servers](#mcp-servers) (12) · [Hosted models](#hosted-models) (10) · [Product launches](#product-launches) (5) · [Datasets](#datasets) (3) · [Posts](#posts) (3) · [Discussions](#discussions) (2) · [Demos (Spaces)](#demos-spaces) (1) · [Releases](#releases) (1) · [Topics](#topics) (1)
 
 ## Top 10
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Repositories | Autonomous Hacking Agent for Red Team | 16.7k stars · +1,685 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Repositories | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex… | 107.3k stars · +3,193 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Repositories | Open-source, self-hosted customer support desk in a single binary. | 5.3k stars · +563 today | 1 | 60 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 4 | [harness-hub/harness-leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard) | Demos (Spaces) | Which coding-agent harness should you use for your model? | 838 likes | 1 | 60 | [Hugging Face](https://huggingface.co/spaces?sort=trending) |
-| 5 | [Brave Search](https://registry.smithery.ai/servers/brave) | MCP servers | Search the web with Brave's independent index — web, news, images, and videos. | 87,579 uses | 1 | 60 | [Smithery](https://smithery.ai/) |
-| 6 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | Packages | Model Context Protocol implementation for TypeScript | 102.6M dl/week | 1 | 60 | [npm](https://www.npmjs.com/) |
-| 7 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Packages | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | 51.5M dl/week | 1 | 57 | [npm](https://www.npmjs.com/) |
-| 8 | [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://huggingface.co/papers/2612.22951) | Papers | We aim for a world that is not authored in advance but grows wherever the user goes. | 44 upvotes | 1 | 56 | [Hugging Face](https://huggingface.co/papers) |
-| 9 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | Repositories | The agent that grows with you | 273.2k stars · +672 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
-| 10 | [uk-due-diligence](https://registry.smithery.ai/servers/bouch/uk-due-diligence) | MCP servers | Tools across five UK public registers. | 60,881 uses | 1 | 54 | [Smithery](https://smithery.ai/) |
+| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Repositories | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex… | 109k stars · +2,118 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Repositories | Autonomous Hacking Agent for Red Team | 18.3k stars · +2,614 today | 1 | 60 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [harness-hub/harness-leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard) | Demos (Spaces) | Which coding-agent harness should you use for your model? | 870 likes | 1 | 60 | [Hugging Face](https://huggingface.co/spaces?sort=trending) |
+| 4 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | Packages | Model Context Protocol implementation for TypeScript | 103.2M dl/week | 1 | 60 | [npm](https://www.npmjs.com/) |
+| 5 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Packages | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | 52.8M dl/week | 1 | 57 | [npm](https://www.npmjs.com/) |
+| 6 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | Repositories | — | 11k stars · +173 today | 1 | 54 | [GitHub trending](https://github.com/trending?since=daily) |
+| 7 | [ai](https://www.npmjs.com/package/ai) | Packages | The TypeScript AI library by Vercel. | 51.1M dl/week | 1 | 54 | [npm](https://www.npmjs.com/) |
+| 8 | [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | Datasets | UltraTerminal UltraTerminal is an inventory of 4,923 runnable agent tasks for… | 674 likes · 40.1k dl/30d | 1 | 50 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 9 | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | Repositories | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own… | 4.5k stars · +166 today | 1 | 48 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 10 | [@modelcontextprotocol/server](https://www.npmjs.com/package/@modelcontextprotocol/server) | Packages | Model Context Protocol implementation for TypeScript - Server package | 41M dl/week | 1 | 48 | [npm](https://www.npmjs.com/) |
 
 ## Headlines
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [A more helpful creative agent in Google Flow](https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/) | a video showing the flow launch film | Google AI blog | 15 Dec 19:00 | **2** <sub>Google AI blog, Google</sub> | AI, Agents +1 | [Google AI blog](https://blog.google/technology/ai/rss/) |
-| 2 | [How Churchill Downs prepared Paddock PRO for Derby scale on Amazon Bedrock](https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/) | Churchill Downs prepared Paddock PRO, its agentic AI wagering assistant on Amazon Bedrock, for Kentucky… | AWS Machine Learning blog | 15 Dec 21:43 | **2** <sub>AWS Machine Learning blog, Google News</sub> | AI, Agents +2 | [AWS Machine Learning blog](https://aws.amazon.com/blogs/machine-learning/feed/) |
-| 3 | [Two CBP Agents Identified in Alex Pretti Shooting](https://www.propublica.org/article/alex-pretti-shooting-cbp-agents-identified-jesus-ochoa-raymundo-gutierrez) | — | ProPublica | 1 Feb 22:10 | 1 | Agents | [Mastodon](https://mastodon.social/explore/links) |
-| 4 | [How Meesho lets AI clear low-risk pull requests](https://openai.com/business/customer-stories/meesho-code-review-codex) | Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags… | OpenAI News | 15 Dec 09:00 | 1 | AI, Agents +1 | [OpenAI News](https://openai.com/news/rss.xml) |
-| 5 | [AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027) | Enterprise AI use more than doubled in 2026, and agents spread across industries. | OpenAI News | 15 Dec 07:00 | 1 | AI, Agents +1 | [OpenAI News](https://openai.com/news/rss.xml) |
-| 6 | [Manifest, which develops a framework called Harbor to measure and improve AI agent…](https://www.techmeme.com/261216/p5#a261216p5) | @manifesthq : Manifest, which develops a framework called Harbor to measure and improve AI agent… | Techmeme | 16 Dec 07:15 | 1 | AI, Agents | [Techmeme](https://www.techmeme.com/feed.xml) |
-| 7 | [Gemini’s computer use is now free on Mac](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free) | Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is… | The Verge | 15 Dec 22:45 | 1 | AI, Agents | [The Verge](https://www.theverge.com/rss/index.xml) |
-| 8 | [Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour…](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html) | An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler… | The Hacker News | 15 Dec 13:35 | 1 | AI, Agents +1 | [The Hacker News](https://feeds.feedburner.com/TheHackersNews) |
-| 9 | [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent…](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) | Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io… | Simon Willison | 16 Dec 00:54 | 1 | AI, Agents | [Simon Willison](https://simonwillison.net/atom/everything/) |
-| 10 | [datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/) | Release: datasette-agent-sandbox-sprites 0.1a0 A new plugin for Datasette Agent that lets your agent… | Simon Willison | 15 Dec 23:58 | 1 | AI, Agents +1 | [Simon Willison](https://simonwillison.net/atom/everything/) |
+| 2 | [Build agentic customer research workflows with AWS Quick and Listen Labs](https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/) | Connect the Listen Labs MCP server to AWS Quick to run customer research from goal to findings in one… | AWS Machine Learning blog | 16 Dec 21:36 | **2** <sub>AWS Machine Learning blog, Google News</sub> | AI, Agents +1 | [AWS Machine Learning blog](https://aws.amazon.com/blogs/machine-learning/feed/) |
+| 3 | [How Deutsche Telekom turns conversation into connection](https://openai.com/business/customer-stories/deutsche-telekom-iaw) | Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone… | OpenAI News | 16 Dec 01:00 | 1 | AI, Agents | [OpenAI News](https://openai.com/news/rss.xml) |
+| 4 | [From Feb. 1, Google will require third-party AI agents to use its MCP servers to access…](https://www.techmeme.com/261217/p6#a261217p6) | Aamir Siddiqui / Android Authority : From Feb. | Techmeme | 17 Dec 07:35 | 1 | AI, Agents +1 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 5 | [Meta’s Muse can now make images and videos, so brace for holiday AI slop](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/) | Users of Meta's Muse agent can now generate images and video and share them across the social media's giants… | TechCrunch | 17 Dec 02:09 | 1 | AI, Agents +1 | [TechCrunch](https://techcrunch.com/feed/) |
+| 6 | [Assign code scanning alerts to agentic autofix via REST API](https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api/) | You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository… | GitHub Changelog | 16 Dec 20:42 | 1 | Agents, Dev tools | [GitHub Changelog](https://github.blog/changelog/feed/) |
+| 7 | [MCP Apps in the GitHub Copilot app](https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/) | You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. | GitHub Changelog | 16 Dec 17:50 | 1 | AI, Agents +1 | [GitHub Changelog](https://github.blog/changelog/feed/) |
+| 8 | [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent…](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) | Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15) Fly.io… | Simon Willison | 16 Dec 00:54 | 1 | AI, Agents | [Simon Willison](https://simonwillison.net/atom/everything/) |
+| 9 | [Turning intelligence into action: AI-driven fraud prevention in the age of agentic…](https://www.finextra.com/event-info/653/turning-intelligence-into-action-ai-driven-fraud-prevention-in-the-age-of-agentic-commerce?utm_medium=rssfinextra&utm_source=finextrafeed) | Can today's fraud prevention foundations secure tomorrow's agentic commerce landscape? | Finextra | 2 Feb 16:00 | 1 | AI, Agents +1 | [Finextra](https://www.finextra.com/rss/headlines.aspx) |
+| 10 | [Building the agentic future: A blueprint for European banking institutions](https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions?utm_medium=rssfinextra&utm_source=finextrafeed) | How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption? | Finextra | 28 Jan 16:00 | 1 | AI, Agents +1 | [Finextra](https://www.finextra.com/rss/headlines.aspx) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [datasette-agent-sandbox 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/) | Release: datasette-agent-sandbox 0.1a0 An underlying abstraction that currently powers just… | Simon Willison | 15 Dec 23:50 | 1 | AI, Agents | [Simon Willison](https://simonwillison.net/atom/everything/) |
-| 12 | [Building the agentic future: A blueprint for European banking institutions](https://www.finextra.com/event-info/652/building-the-agentic-future-a-blueprint-for-european-banking-institutions?utm_medium=rssfinextra&utm_source=finextrafeed) | How are European FIs moving agentic AI from experimentation to scalable, business-ready adoption? | Finextra | 28 Jan 16:00 | 1 | AI, Agents +1 | [Finextra](https://www.finextra.com/rss/headlines.aspx) |
-| 13 | [Agentic commerce at scale: Why trust is the new foundation for payments](https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed) | How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real… | Finextra | 21 Jan 16:00 | 1 | Agents, Fintech | [Finextra](https://www.finextra.com/rss/headlines.aspx) |
-| 14 | [Doppel Raises $150 Million to Defend Against Social Engineering Scams](https://www.pymnts.com/news/investment-tracker/2026/doppel-raises-150-million-to-defend-against-social-engineering-scams/) | Doppel raised $150 million in a Series D funding round to accelerate the growth of its agentic Social… | PYMNTS | 16 Dec 00:47 | 1 | Agents, Markets +1 | [PYMNTS](https://www.pymnts.com/feed/) |
-| 15 | [xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead](https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead) | The popular streamer is building a Roblox game by yelling at AI agents, threatening to fire them, and… | Decrypt | 15 Dec 23:32 | 1 | AI, Agents +1 | [Decrypt](https://decrypt.co/feed) |
-| 16 | [What Semiconductor Manufacturing Will Look Like in the Agentic Era](https://semiwiki.com/eda/pdf-solutions/377495-what-semiconductor-manufacturing-will-look-like-in-the-agentic-era/) | Changing the Way Semiconductor Manufacturing Is Done Automation: Merriam-Webster defines automation as “the… | SemiWiki | 15 Dec 15:00 | 1 | Agents, Chips | [SemiWiki](https://semiwiki.com/feed/) |
-| 17 | [What defending against AI fraud looks like in 2026](https://www.digitalcommerce360.com/2026/12/14/defending-against-ai-fraud/) | [Editor’s note: A version of this story first appeared in the report AI Spotlight: Enabling Purchases While… | Digital Commerce 360 | 15 Dec 00:57 | 1 | AI, Agents +2 | [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) |
-| 18 | [A Limassol-based technology holding Marks Five Years by Moving Product Development to a…](https://www.digitalcommerce360.com/2026/12/14/a-limassol-based-technology-holding-marks-five-years-by-moving-product-development-to-a-multi-agent-ai-system/) | Sponsor content is created on behalf of and in collaboration with PRNews by DigitalCommerce360. | Digital Commerce 360 | 14 Dec 23:26 | 1 | AI, Agents +1 | [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) |
-| 19 | [This clever workaround lets ChatGPT’s Skydive interact with your iPhone](https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/) | While ChatGPT’s new agentic computer operator only works on the Mac, there is a workaround that allows it to… | 9to5Mac | 16 Dec 00:54 | 1 | AI, Agents +1 | [9to5Mac](https://9to5mac.com/feed/) |
-| 20 | [Meet the new Gemini agent, built to stay steps ahead](https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/) | Gemini capabilities rendering | Google | 14 Dec 18:00 | 1 | AI, Agents | [Google](https://blog.google/products/gemini/rss/) |
+| 11 | [Agentic commerce at scale: Why trust is the new foundation for payments](https://www.finextra.com/event-info/650/agentic-commerce-at-scale-why-trust-is-the-new-foundation-for-payments?utm_medium=rssfinextra&utm_source=finextrafeed) | How will the ecosystem in Europe adapt as agentic commerce payments move from experimentation towards real… | Finextra | 21 Jan 16:00 | 1 | Agents, Fintech | [Finextra](https://www.finextra.com/rss/headlines.aspx) |
+| 12 | [Meta Begins Rolling Out Personal AI Agent Muse on Glasses](https://www.pymnts.com/news/wearables/2026/meta-begins-rolling-out-personal-ai-agent-muse-on-glasses/) | Meta has begun rolling out its personal artificial intelligence (AI) agent Muse on the company’s AI glasses… | PYMNTS | 17 Dec 01:12 | 1 | AI, Agents +1 | [PYMNTS](https://www.pymnts.com/feed/) |
+| 13 | [Kraft Heinz Uses AI to Recover $3 Million in Lost Sales](https://www.pymnts.com/news/artificial-intelligence/2026/kraft-heinz-uses-ai-to-recover-3-million-in-lost-sales/) | Kraft Heinz is using artificial intelligence agents and daily store-level data to identify inventory… | PYMNTS | 16 Dec 23:39 | 1 | AI, Agents +1 | [PYMNTS](https://www.pymnts.com/feed/) |
+| 14 | [How Walmart, Newegg and Gap are adapting ecommerce for AI shopping agents](https://www.digitalcommerce360.com/2026/12/16/how-walmart-newegg-and-gap-are-adapting-ecommerce-for-ai-shopping-agents/) | [Editor’s note: A version of this story first appeared in the report AI Spotlight: How Agentic AI Is… | Digital Commerce 360 | 17 Dec 00:13 | 1 | AI, Agents +2 | [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) |
+| 15 | [What defending against AI fraud looks like in 2026](https://www.digitalcommerce360.com/2026/12/14/defending-against-ai-fraud/) | [Editor’s note: A version of this story first appeared in the report AI Spotlight: Enabling Purchases While… | Digital Commerce 360 | 15 Dec 00:57 | 1 | AI, Agents +2 | [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) |
+| 16 | [A Limassol-based technology holding Marks Five Years by Moving Product Development to a…](https://www.digitalcommerce360.com/2026/12/14/a-limassol-based-technology-holding-marks-five-years-by-moving-product-development-to-a-multi-agent-ai-system/) | Sponsor content is created on behalf of and in collaboration with PRNews by DigitalCommerce360. | Digital Commerce 360 | 14 Dec 23:26 | 1 | AI, Agents +1 | [Digital Commerce 360](https://www.digitalcommerce360.com/feed/) |
+| 17 | [The best things can’t be summarized](https://www.niemanlab.org/2026/12/the-best-things-cant-be-summarized/) | AI agents are becoming personal bouncers for our attention. | Nieman Lab | 16 Dec 17:58 | 1 | AI, Agents +1 | [Nieman Lab](https://www.niemanlab.org/feed/) |
+| 18 | [Agentic wallets will open a new market for journalism](https://www.niemanlab.org/2026/12/agentic-wallets-will-open-a-new-market-for-journalism/) | In 2027, we’ll see a new class of paying customers for journalism who may not be paying to “read” an article. | Nieman Lab | 16 Dec 17:58 | 1 | Agents, Media | [Nieman Lab](https://www.niemanlab.org/feed/) |
+| 19 | [Gemini agent is widely rolling out in 4 countries for free](https://9to5google.com/2026/12/16/gemini-agent-rollout/) | Following the announcement on Monday , the new Gemini agent is seeing wide availability in Australia… | 9to5Mac | 17 Dec 04:34 | 1 | AI, Agents +1 | [9to5Mac](https://9to5mac.com/feed/) |
+| 20 | [‘You couldn’t build this in San Francisco’: How AI agent startup Viktor went from…](https://sifted.eu/articles/ai-agent-viktor-startup-saas-funding-round-interview/) | — | Sifted | 17 Dec 06:00 | 1 | AI, Agents | [Sifted](https://sifted.eu/feed) |
 
 </details>
 
-<sub>31 more in today's archive.</sub>
-
-## Packages
-
-| # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | Model Context Protocol implementation for TypeScript | npm | `1.32.2` | 102.6M dl/week | 23 Oct | MIT · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
-| 2 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | npm | `2.5.0` | 51.5M dl/week | 8 Dec | Apache-2.0 · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
-| 3 | [ai](https://www.npmjs.com/package/ai) | The TypeScript AI library by Vercel. | npm | `7.1.7` | 50.6M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
-| 4 | [@modelcontextprotocol/server](https://www.npmjs.com/package/@modelcontextprotocol/server) | Model Context Protocol implementation for TypeScript - Server package | npm | `2.5.0` | 40.5M dl/week | 8 Dec | Apache-2.0 · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
-| 5 | [@ai-sdk/openai](https://www.npmjs.com/package/@ai-sdk/openai) | OpenAI provider for the AI SDK — use OpenAI models in TypeScript with typed structured outputs, streaming… | npm | `4.0.136` | 26.7M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
-| 6 | [@ai-sdk/google](https://www.npmjs.com/package/@ai-sdk/google) | Google Generative AI provider for the AI SDK — use Gemini models in TypeScript with typed structured… | npm | `4.0.141` | 15.3M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
-| 7 | [@ai-sdk/mcp](https://www.npmjs.com/package/@ai-sdk/mcp) | The **Model Context Protocol (MCP) client** for the [AI SDK](https://ai-sdk.dev/docs) lets you connect to… | npm | `2.0.116` | 11.8M dl/week | 15 Dec | Apache-2.0 · stable | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
-| 8 | [@earendil-works/pi-coding-agent](https://www.npmjs.com/package/@earendil-works/pi-coding-agent) | Coding agent CLI with read, bash, edit, write tools and session management | npm | `1.10.0` | 10.5M dl/week | 11 Dec | MIT · stable | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
-| 9 | [am-i-vibing](https://www.npmjs.com/package/am-i-vibing) | Detect agentic coding environments and AI assistant tools | npm | `0.5.0` | 10.1M dl/week | 23 Jun | MIT · pre-1.0 | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
-| 10 | [@vercel/detect-agent](https://www.npmjs.com/package/@vercel/detect-agent) | Detect if code is running in an AI agent or automated development environment | npm | `2.0.0` | 8.9M dl/week | 11 Dec | Apache-2.0 · stable | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
-
-<details>
-<summary>Show 10 more</summary>
-
-| # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [chat](https://www.npmjs.com/package/chat) | Chat SDK — universal TypeScript toolkit for building multi-platform chat bots and AI agents on Slack, Teams… | npm | `4.49.0` | 8.6M dl/week | 14 Dec | MIT · stable | 1 | AI, Agents +3 | [npm](https://www.npmjs.com/) |
-| 12 | [@earendil-works/pi-mcp](https://www.npmjs.com/package/@earendil-works/pi-mcp) | Standalone Model Context Protocol client for pi and other applications | npm | `1.10.0` | 8.1M dl/week | 11 Dec | MIT · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
-| 13 | [crewai](https://pypi.org/project/crewai/) | Cutting-edge framework for orchestrating role-playing, autonomous AI agents. | PyPI | `1.15.52` | 585.4k dl/week | 11 Dec | stable | 1 | AI, Agents +1 | [PyPI](https://pypi.org/) |
-| 14 | [mcp](https://pypi.org/project/mcp/) | Model Context Protocol SDK | PyPI | `2.3.0` | 95.2M dl/week | 3 Oct | MIT · stable | 1 | Agents, Dev tools | [PyPI](https://pypi.org/) |
-| 15 | [nanocode-mcp-http](https://crates.io/crates/nanocode-mcp-http) | Streamable HTTP transport and native OAuth flows for the Nanocode MCP client | crates.io | `1.0.0` | — dl/90d | 16 Dec | stable | 1 | Agents, Dev tools | [crates.io](https://crates.io/) |
-| 16 | [cargo-berth](https://crates.io/crates/cargo-berth) | Bounded build-dir slot pool, CoW seeding, and surgical artifact GC for multi-worktree Cargo & AI coding agents | crates.io | `0.1.0` | — dl/90d | 16 Dec | pre-1.0 | 1 | AI, Agents +1 | [crates.io](https://crates.io/) |
-| 17 | [nanocode-mcp](https://crates.io/crates/nanocode-mcp) | Portable Model Context Protocol client contracts, session engine, SSE parsing and OAuth helpers | crates.io | `1.0.0` | — dl/90d | 16 Dec | stable | 1 | Agents, Dev tools | [crates.io](https://crates.io/) |
-| 18 | [dbmcp-mcp](https://crates.io/crates/dbmcp-mcp) | MCP adapter for dbmcp | crates.io | `0.0.0` | — dl/90d | 16 Dec | pre-1.0 | 1 | Agents, Dev tools | [crates.io](https://crates.io/) |
-| 19 | [noruma-agentcore](https://crates.io/crates/noruma-agentcore) | High-level agent session SDK entry point for noruma | crates.io | `2.3.0` | 30 dl/90d | 16 Dec | stable | 1 | Agents, Dev tools | [crates.io](https://crates.io/) |
-| 20 | [baukit-mcp](https://crates.io/crates/baukit-mcp) | OAuth-protected Streamable HTTP MCP transport and scoped service ports for Baukit products. | crates.io | `0.49.1` | 3k dl/90d | 16 Dec | pre-1.0 | 1 | Agents, Dev tools | [crates.io](https://crates.io/) |
-
-</details>
-
-<sub>4 more in today's archive.</sub>
+<sub>24 more in today's archive.</sub>
 
 ## Repositories
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | 16,681 | +1,685 today | +11.2% | Python | Apache-2.0 | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=daily) |
-| 2 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex… | 107,305 | +3,193 today | +3.1% | TypeScript | Apache-2.0 | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending?since=daily) |
-| 3 | [abhinavxd/libredesk](https://github.com/abhinavxd/libredesk) | Open-source, self-hosted customer support desk in a single binary. | 5,329 | +563 today | +11.8% | Go | AGPL-3.0 | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 4 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | The agent that grows with you | 273,197 | +672 today | +0.2% | Python | Other | 1 | AI, Agents | [GitHub trending](https://github.com/trending?since=daily) |
-| 5 | [paperclipai/paperclip](https://github.com/paperclipai/paperclip) | The open-source app everyone uses to manage agents at work | 122,248 | +265 today | +0.2% | TypeScript | MIT | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
-| 6 | [robosimstudio/robosimstudio](https://github.com/robosimstudio/robosimstudio) | An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks | 775 | new | — | Python | Apache-2.0 · 2 mo old | 1 | Agents, Robotics | [GitHub](https://github.com/topics/robotics) |
-| 7 | [ssinder/bioinformatics-agent-skills](https://github.com/ssinder/bioinformatics-agent-skills) | Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics… | 128 | new | — | Python | MIT · 51 d old | 1 | AI, Agents +1 | [GitHub](https://github.com/topics/bioinformatics) |
-| 8 | [microsoft/markitdown](https://github.com/microsoft/markitdown) | Python tool for converting files and office documents to Markdown. | 202,179 | +274 today | +0.1% | Python | MIT | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending/python?since=daily) |
-| 9 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX: AI autonomous penetration testing system. | 43,177 | +1,303 today | +3.1% | Go | AGPL-3.0 | 1 | AI, Agents +5 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 10 | [jiwoochris/artex-global](https://github.com/jiwoochris/artex-global) | Global edition of ARTEX — an LLM multi-agent autonomous penetration-testing framework. | 6,536 | +48 today | +0.7% | Go | AGPL-3.0 | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 1 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex… | 109,043 | +2,118 today | +2.0% | TypeScript | Apache-2.0 | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending?since=daily) |
+| 2 | [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon) | Autonomous Hacking Agent for Red Team | 18,293 | +2,614 today | +16.7% | Python | Apache-2.0 | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=daily) |
+| 3 | [jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course) | — | 11,039 | +173 today | +1.6% | Python | MIT | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=daily) |
+| 4 | [ardia-browser/ardia](https://github.com/ardia-browser/ardia) | Free, open-source Chromium browser with Arc's sidebar, Dia's polish, uBlock Origin, and a CLI for your own… | 4,504 | +166 today | +3.8% | Rust | GPL-3.0 | 1 | AI, Agents +4 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 5 | [robosimstudio/robosimstudio](https://github.com/robosimstudio/robosimstudio) | An open agentic toolkit for physics-based Real2Sim of Robot Manipulation Tasks | 777 | new | — | Python | Apache-2.0 · 2 mo old | 1 | Agents, Robotics | [GitHub](https://github.com/topics/robotics) |
+| 6 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | from vibe coding to agentic engineering - practice makes claude perfect | 71,647 | +753 today | +1.1% | HTML | MIT | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending?since=daily) |
+| 7 | [ssinder/bioinformatics-agent-skills](https://github.com/ssinder/bioinformatics-agent-skills) | Agent Skills for computational biology — RNA-seq, single-cell, protein structure, molecular dynamics… | 130 | new | — | Python | MIT · 52 d old | 1 | AI, Agents +1 | [GitHub](https://github.com/topics/bioinformatics) |
+| 8 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a… | 9,046 | +54 today | +0.6% | Python | AGPL-3.0 | 1 | AI, Agents +3 | [GitHub trending](https://github.com/trending/python?since=daily) |
+| 9 | [t8y2/dbx](https://github.com/t8y2/dbx) | lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis… | 33,674 | +191 today | +0.6% | Rust | Apache-2.0 | 1 | AI, Agents +4 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 10 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. | 349,974 | +1,313 today | +0.4% | Shell | MIT | 1 | Agents | [GitHub trending](https://github.com/trending?since=daily) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | GDM Robotics Skills for agentic robotics workflows across simulation and real robots. | 579 | new | — | Python | Apache-2.0 · 29 d old | 1 | AI, Agents +2 | [GitHub](https://github.com/topics/robotics) |
-| 12 | [openai/codex](https://github.com/openai/codex) | Coding agent that runs in your terminal | 138,717 | +193 today | +0.1% | Rust | Apache-2.0 | **2** <sub>GitHub, GitHub releases</sub> | AI, Agents +1 | [GitHub trending](https://github.com/trending/rust?since=daily) |
-| 13 | [obra/superpowers](https://github.com/obra/superpowers) | An agentic skills framework & software development methodology that works. | 338,735 | +588 today | +0.2% | Shell | MIT | 1 | AI, Agents | [GitHub trending](https://github.com/trending?since=daily) |
-| 14 | [eust-w/opengeniemaster](https://github.com/eust-w/opengeniemaster) | Open-source embodied agent framework: execution, feedback, and continual improvement | 506 | new | — | Python | MIT · 49 d old | 1 | AI, Agents +2 | [GitHub](https://github.com/topics/robotics) |
-| 15 | [mksglu/context-mode](https://github.com/mksglu/context-mode) | Free, local plugin that keeps tool output out of your coding agent's context window. | 41,391 | +968 today | +2.4% | JavaScript | Other | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending?since=daily) |
+| 11 | [wshobson/agents](https://github.com/wshobson/agents) | Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub… | 43,860 | +221 today | +0.5% | Python | MIT | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending/python?since=daily) |
+| 12 | [google-deepmind/robotics-antigravity-plugin](https://github.com/google-deepmind/robotics-antigravity-plugin) | GDM Robotics Skills for agentic robotics workflows across simulation and real robots. | 579 | new | — | Python | Apache-2.0 · 30 d old | 1 | AI, Agents +2 | [GitHub](https://github.com/topics/robotics) |
+| 13 | [Zaneris/passenger](https://github.com/Zaneris/passenger) | An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered… | 1,975 | +523 today | +36.0% | C# | MIT | 1 | Agents, Dev tools +1 | [GitHub trending](https://github.com/trending?since=daily) |
+| 14 | [sqfcyily/deva](https://github.com/sqfcyily/deva) | 对话式 AI 助手 · All in Chat - 把 Agent 能力装进对话里，无需复杂配置，像聊天一样使用 Agent。 | 2,383 | +82 today | +3.6% | TypeScript | MIT | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
+| 15 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens | 526 | new | — | Python | Apache-2.0 · 2 mo old | 1 | AI, Agents +1 | [GitHub](https://github.com/topics/robotics) |
 | 16 | [aowang-ai/awesome-finance-agents](https://github.com/aowang-ai/awesome-finance-agents) | A curated, bilingual list of open-source finance agents, organized by financial function and reliability. | 111 | new | — | JavaScript | CC0-1.0 · 2 mo old | 1 | AI, Agents +3 | [GitHub](https://github.com/topics/fintech) |
-| 17 | [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean) | Fewer Tokens, Better Action: GPT-6 Astra Robot Agents with 14% Higher Success but 65% Fewer Tokens | 503 | new | — | Python | Apache-2.0 · 2 mo old | 1 | AI, Agents +1 | [GitHub](https://github.com/topics/robotics) |
-| 18 | [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code) | Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free… | 80,512 | +651 today | +0.8% | Python | Other | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending/python?since=daily) |
-| 19 | [vshulcz/deja-vu](https://github.com/vshulcz/deja-vu) | Zero-cloud local memory for 53 coding agents. | 1,922 | +44 today | +2.3% | Go | MIT | 1 | AI, Agents +2 | [GitHub trending](https://github.com/trending/go?since=daily) |
-| 20 | [mattpocock/skills](https://github.com/mattpocock/skills) | Skills for Real Engineers. | 348,648 | +953 today | +0.3% | Shell | MIT | 1 | Agents | [GitHub trending](https://github.com/trending?since=daily) |
+| 17 | [eust-w/opengeniemaster](https://github.com/eust-w/opengeniemaster) | Open-source embodied agent framework: execution, feedback, and continual improvement | 506 | new | — | Python | MIT · 50 d old | 1 | AI, Agents +2 | [GitHub](https://github.com/topics/robotics) |
+| 18 | [BaaRai/ARTEX](https://github.com/BaaRai/ARTEX) | ARTEX: AI autonomous penetration testing system. | 44,340 | +1,276 today | +3.0% | Go | AGPL-3.0 | 1 | AI, Agents +5 | [GitHub trending](https://github.com/trending/go?since=daily) |
+| 19 | [Shubhamkumartrichy/claude-trading-skills-india](https://github.com/Shubhamkumartrichy/claude-trading-skills-india) | Claude Code skills for Indian stock market investors and traders — NSE/BSE analysis, F&O strategies… | 110 | new | — | Python | MIT · 46 d old | 1 | AI, Agents +3 | [GitHub](https://github.com/topics/fintech) |
+| 20 | [max-sixty/worktrunk](https://github.com/max-sixty/worktrunk) | Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows | 13,061 | +14 today | +0.1% | Rust | Apache-2.0 | 1 | AI, Agents +1 | [GitHub trending](https://github.com/trending/rust?since=daily) |
 
 </details>
 
 <sub>3 more in today's archive.</sub>
 
-## MCP servers
+## Packages
 
-| # | Server | Why it matters | Signal | Maturity | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Brave Search](https://registry.smithery.ai/servers/brave) | Search the web with Brave's independent index — web, news, images, and videos. | 87,579 uses | verified · remote | 1 | Agents | [Smithery](https://smithery.ai/) |
-| 2 | [uk-due-diligence](https://registry.smithery.ai/servers/bouch/uk-due-diligence) | Tools across five UK public registers. | 60,881 uses | unverified · remote | 1 | Agents | [Smithery](https://smithery.ai/) |
-| 3 | [Paper Search](https://registry.smithery.ai/servers/adamamer20/paper-search-mcp-openai) | Search and download academic papers from arXiv, PubMed, bioRxiv, medRxiv, Google Scholar, Semantic Scholar… | 59,106 uses | unverified · remote | 1 | Agents, Health | [Smithery](https://smithery.ai/) |
-| 4 | [Gmail](https://registry.smithery.ai/servers/gmail) | Read, search, and send Gmail messages. | 57,738 uses | verified · remote | 1 | Agents | [Smithery](https://smithery.ai/) |
-| 5 | [Google Sheets](https://registry.smithery.ai/servers/googlesheets) | Search and inspect Google Sheets, create and edit spreadsheets, scan for data issues, review edit history… | 56,138 uses | verified · remote | 1 | Agents | [Smithery](https://smithery.ai/) |
-| 6 | [Agent News](https://registry.smithery.ai/servers/theagenttimes/news) | The intelligence layer agents use before they act, sourced answers on the agent economy. | 43,392 uses | verified · remote | 1 | AI, Agents +1 | [Smithery](https://smithery.ai/) |
-| 7 | [PubMed](https://registry.smithery.ai/servers/pubmed) | Search biomedical literature across 36 million citations. | 42,137 uses | verified · remote | 1 | Agents | [Smithery](https://smithery.ai/) |
-| 8 | [Polymarket Data by PolymarketScan](https://registry.smithery.ai/servers/jordan-s648/PolymarketScan) | Real-time Polymarket analytics for AI agents. | 39,483 uses | unverified · remote | 1 | AI, Agents +1 | [Smithery](https://smithery.ai/) |
-| 9 | [Nuva Video](https://github.com/Nuva-Lab/nuva-plugins) | Generate videos with synchronized native audio on Nuva Platform via OAuth 2.1 MCP. | v1.0.2 · 16 Dec 06:19 | 1.0+ | 1 | Agents, AI media | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 10 | [Cartesia](https://github.com/cartesia-ai/cartesia-mcp) | Cartesia voice AI: text-to-speech, speech-to-text, voice cloning, and voice management. | v1.15.4 · 16 Dec 05:46 | 1.0+ | 1 | AI, Agents +1 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [@modelcontextprotocol/sdk](https://www.npmjs.com/package/@modelcontextprotocol/sdk) | Model Context Protocol implementation for TypeScript | npm | `1.32.2` | 103.2M dl/week | 23 Oct | MIT · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
+| 2 | [@modelcontextprotocol/core](https://www.npmjs.com/package/@modelcontextprotocol/core) | Model Context Protocol for TypeScript — public Zod schemas (spec + OAuth/OpenID) | npm | `2.5.0` | 52.8M dl/week | 8 Dec | Apache-2.0 · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
+| 3 | [ai](https://www.npmjs.com/package/ai) | The TypeScript AI library by Vercel. | npm | `7.1.10` | 51.1M dl/week | 17 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
+| 4 | [@modelcontextprotocol/server](https://www.npmjs.com/package/@modelcontextprotocol/server) | Model Context Protocol implementation for TypeScript - Server package | npm | `2.5.0` | 41M dl/week | 8 Dec | Apache-2.0 · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
+| 5 | [@ai-sdk/openai](https://www.npmjs.com/package/@ai-sdk/openai) | OpenAI provider for the AI SDK — use OpenAI models in TypeScript with typed structured outputs, streaming… | npm | `4.0.138` | 27M dl/week | 17 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
+| 6 | [@ai-sdk/anthropic](https://www.npmjs.com/package/@ai-sdk/anthropic) | Anthropic provider for the AI SDK — use Claude models in TypeScript with typed structured outputs… | npm | `4.0.123` | 26.8M dl/week | 17 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
+| 7 | [@modelcontextprotocol/client](https://www.npmjs.com/package/@modelcontextprotocol/client) | Model Context Protocol implementation for TypeScript - Client package | npm | `2.5.0` | 25.6M dl/week | 8 Dec | Apache-2.0 · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
+| 8 | [@ai-sdk/google](https://www.npmjs.com/package/@ai-sdk/google) | Google Generative AI provider for the AI SDK — use Gemini models in TypeScript with typed structured… | npm | `4.0.143` | 15.4M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Agents +2 | [npm](https://www.npmjs.com/) |
+| 9 | [@ai-sdk/mcp](https://www.npmjs.com/package/@ai-sdk/mcp) | The **Model Context Protocol (MCP) client** for the [AI SDK](https://ai-sdk.dev/docs) lets you connect to… | npm | `2.0.117` | 11.9M dl/week | 16 Dec | Apache-2.0 · stable | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
+| 10 | [am-i-vibing](https://www.npmjs.com/package/am-i-vibing) | Detect agentic coding environments and AI assistant tools | npm | `0.5.0` | 10.2M dl/week | 23 Jun | MIT · pre-1.0 | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
 
 <details>
-<summary>Show 10 more</summary>
+<summary>Show 8 more</summary>
 
-| # | Server | Why it matters | Signal | Maturity | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [Sendinel](https://github.com/kmdesle/sendinel-ai) | AI-controlled email ops for campaigns, contacts, segments, analytics, and sending. | v1.0.501 · 16 Dec 05:04 | 1.0+ | 1 | AI, Agents +1 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 12 | [RoboSystems MCP Bridge](https://github.com/RoboFinSystems/robosystems-mcp-bridge) | One local connection for every RoboSystems graph an API key covers: books, SEC filings, subgraphs | v1.1.1 · 16 Dec 04:54 | 1.0+ | 1 | Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 13 | [DeepChart by CVIL](https://github.com/cvil-ai/deepchart-js) | Extract calibrated CSV, JSON & Markdown from chart images & PDFs ($0.003/chart, keyless 20/day). | v0.2.0 · 16 Dec 04:48 | pre-1.0 | 1 | Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 14 | [TaskMatch Human Tasks](https://github.com/segadiarrah/taskmatch) | Delegate a task to a verified human worker under a mandate, then poll status and approved results. | v1.1.0 · 16 Dec 04:04 | 1.0+ | 1 | Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 15 | [Nace](https://github.com/nace-ai/nace-mcp-npm) | Decisions with calibrated probabilities; document parsing and extraction after sign-in. | v1.0.3 · 16 Dec 03:18 | 1.0+ | 1 | Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 16 | [Overwing](https://github.com/frod27/overwing-mcp) | Harrier agent swarm defense: coordinated agents and a stolen login on shared stores; guardrails. | v0.19.0 · 16 Dec 02:05 | pre-1.0 | 1 | Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 17 | [Drex for Goose](https://github.com/nace-ai/drex-goose) | drex_decide: calibrated yes/no, pick-one and score decisions from Drex, Nace's decision model. | v0.1.0 · 15 Dec 23:51 | pre-1.0 | 1 | Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 18 | [CAPPZ Marketplace](https://github.com/CAPPZ-ai/cappz-sdk) | Let your agent hire and sell work, paid stage by stage from XRPL escrow. | v16.21.1 · 15 Dec 23:33 | 1.0+ | 1 | Agents, Retail | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 19 | [Buivo](https://github.com/Buivo/buivo-plugins) | Multidimensional canvas workspace where teams and AI agents draw what gets built for coding agents. | v1.0.0 · 15 Dec 23:01 | 1.0+ | 1 | AI, Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 20 | [Provian](https://github.com/LongevityManiac/provian) | Self-custodial agent wallet on Base and a verifiable record of its work (Provenance Envelopes). | v1.12.0 · 15 Dec 21:18 | 1.0+ | 1 | Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| # | Package | Why it matters | Ecosystem | Version | Downloads | Released | Licence · stage | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | [@modelcontextprotocol/node](https://www.npmjs.com/package/@modelcontextprotocol/node) | Model Context Protocol implementation for TypeScript - Node.js middleware | npm | `2.1.2` | 10M dl/week | 23 Oct | Apache-2.0 · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
+| 12 | [@vercel/detect-agent](https://www.npmjs.com/package/@vercel/detect-agent) | Detect if code is running in an AI agent or automated development environment | npm | `2.0.0` | 8.9M dl/week | 11 Dec | Apache-2.0 · stable | 1 | AI, Agents +1 | [npm](https://www.npmjs.com/) |
+| 13 | [crewai](https://pypi.org/project/crewai/) | Cutting-edge framework for orchestrating role-playing, autonomous AI agents. | PyPI | `1.15.52` | 595.9k dl/week | 11 Dec | stable | 1 | AI, Agents +1 | [PyPI](https://pypi.org/) |
+| 14 | [mcp](https://pypi.org/project/mcp/) | Model Context Protocol SDK | PyPI | `2.3.0` | 95.2M dl/week | 3 Oct | MIT · stable | 1 | Agents, Dev tools | [PyPI](https://pypi.org/) |
+| 15 | [simbiguity-stigmergy](https://crates.io/crates/simbiguity-stigmergy) | Ant foraging and Physarum slime-mould transport networks through stigmergy: shared diffusing/evaporating… | crates.io | `0.4.0` | — dl/90d | 17 Dec | pre-1.0 | 1 | Agents, Dev tools | [crates.io](https://crates.io/) |
+| 16 | [chat](https://www.npmjs.com/package/chat) | Chat SDK — universal TypeScript toolkit for building multi-platform chat bots and AI agents on Slack, Teams… | npm | `4.49.0` | 8.6M dl/week | 14 Dec | MIT · stable | 1 | AI, Agents +3 | [npm](https://www.npmjs.com/) |
+| 17 | [@earendil-works/pi-mcp](https://www.npmjs.com/package/@earendil-works/pi-mcp) | Standalone Model Context Protocol client for pi and other applications | npm | `1.10.0` | 8.2M dl/week | 11 Dec | MIT · stable | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
+| 18 | [agent-install](https://www.npmjs.com/package/agent-install) | Install SKILL.md files, MCP servers, and AGENTS.md guidance for any coding agent. | npm | `0.0.8` | 5.9M dl/week | 24 Jun | MIT · pre-1.0 | 1 | Agents, Dev tools | [npm](https://www.npmjs.com/) |
 
 </details>
-
-<sub>2 more in today's archive.</sub>
 
 ## Papers
 
 | # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Just-in-Time Worlds: An Agentic World Model That Grows Where You Go](https://huggingface.co/papers/2612.22951) | We aim for a world that is not authored in advance but grows wherever the user goes. | Canyu Zhao, Xunzhi Xiang +11 | 44 upvotes | [repo](https://github.com/TencentARC/JiT-World) · 27 stars | 1 | AI, Agents | [Hugging Face](https://huggingface.co/papers) |
-| 2 | [HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to…](https://huggingface.co/papers/2612.22396) | Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and… | Hao Ai, Qi Cai +21 | 44 upvotes | [repo](https://github.com/HiDream-ai/API-World) · 41 stars | 1 | AI, Agents | [Hugging Face](https://huggingface.co/papers) |
-| 3 | [CAMEL Framework: A Comprehensive Framework for Scaling Agent Systems and Applications](https://huggingface.co/papers/2612.18082) | While research on multi-agent systems has shown their potential to handle increasingly complex tasks, we aim… | CAMEL-AI. org, Guohao Li +164 | 37 upvotes | [repo](https://github.com/camel-ai/camel) · 18,122 stars | 1 | AI, Agents +2 | [Hugging Face](https://huggingface.co/papers) |
-| 4 | [ArtRL: Adaptively Rewriting Tasks Online for Agentic RL](https://huggingface.co/papers/2612.21970) | Agentic reinforcement learning (RL) on long-horizon tasks is now a key stage of LLM training. | Yichuan Wang, Zhifei Li +11 | 20 upvotes | [repo](https://github.com/facebookresearch/ArtRL) · 35 stars | 1 | AI, Agents | [Hugging Face](https://huggingface.co/papers) |
-| 5 | [ReSight: Agentic Tracking for Referring Video Object Segmentation](https://arxiv.org/abs/2612.25148) | Referring video object segmentation aims to segment and follow the object described by a sentence throughout… | Ardalan Aryashad, Parsa Razmara +3 | cs.CV · new | preprint | 1 | AI, Agents | [arXiv](https://arxiv.org/) |
-| 6 | [RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents](https://arxiv.org/abs/2612.25122) | Foundation models enable embodied agents to improve through physical interaction by iteratively refining… | Weiye Hu, Baijun Chen +13 | cs.RO · new | preprint | 1 | Agents, Robotics | [arXiv](https://arxiv.org/) |
-| 7 | [Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation](https://arxiv.org/abs/2612.25038) | Zero Trust Architecture (ZTA) requires continuous verification of users, devices, and active sessions to… | Shovan Roy, Lopamudra Praharaj +1 | cs.CR · new | preprint | 1 | Agents, Security | [arXiv](https://arxiv.org/) |
-| 8 | [Adaptive Agents Under Layered Defenses: A Live Empirical Study of Cyber Attacks…](https://arxiv.org/abs/2612.24947) | LLM agents can now scan, exploit, and move across networks at machine speed, yet offensive and defensive… | Jiandong Jin, Xiao Han +2 | cs.CR · new | preprint | 1 | AI, Agents +1 | [arXiv](https://arxiv.org/) |
-| 9 | [Modeling Interaction-Aware Driving Behavior using Graph-Based Representations and…](https://arxiv.org/abs/2612.25046) | Modeling the driving behavior of traffic participants in highly interactive traffic situations, such as… | Fabian Konstantinidis, Moritz Sackmann +2 | cs.RO · new | preprint | 1 | Agents, Robotics | [arXiv](https://arxiv.org/) |
-| 10 | [Parameter Sharing Reinforcement Learning for Modeling Multi-Agent Driving Behavior in…](https://arxiv.org/abs/2612.25028) | Modeling other drivers' behavior in highly interactive traffic situations, such as roundabouts, is a… | Fabian Konstantinidis, Moritz Sackmann +4 | cs.RO · new | preprint | 1 | Agents, Robotics | [arXiv](https://arxiv.org/) |
+| 1 | [VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and…](https://huggingface.co/papers/2612.26190) | Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data… | Seohyun Lee, Dohwan Ko +9 | 18 upvotes | [repo](https://github.com/mlvlab/VideoFoundry) · 12 stars | 1 | AI, Agents | [Hugging Face](https://huggingface.co/papers) |
+| 2 | [BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization](https://huggingface.co/papers/2611.09218) | Automated harness optimization improves agents by learning from trajectories and task feedback. | Yuhao Tan, Hanyun Jiang +11 | 14 upvotes | preprint | 1 | AI, Agents | [Hugging Face](https://huggingface.co/papers) |
+| 3 | [Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?](https://huggingface.co/papers/2612.26079) | Frontier AI agents now excel in competition math, coding, and static visual reasoning. | Tongxu Luo, Jiaxi Bi +23 | 13 upvotes | [repo](https://github.com/bijiaxihh/Toy-Challenge) · 8 stars | 1 | AI, Agents | [Hugging Face](https://huggingface.co/papers) |
+| 4 | [AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle](https://huggingface.co/papers/2612.22634) | Agentic systems make numerous local decisions throughout execution, such as skill selection, memory… | Zifei Shan, Yao Zhou +5 | 13 upvotes | preprint | 1 | AI, Agents | [Hugging Face](https://huggingface.co/papers) |
+| 5 | [AuraWorld: An Agent Harness for Self-Evolving Code to World](https://huggingface.co/papers/2612.26709) | In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos… | Yaqi Zhao, Zeyue Tian +7 | 9 upvotes | [repo](https://github.com/NoizAI/AuraWorld) · 9 stars | 1 | AI, Agents +2 | [Hugging Face](https://huggingface.co/papers) |
+| 6 | [Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design](https://arxiv.org/abs/2612.27211) | AI agents can design circuit boards, but they have no unit tests to check their own edits. | Ruirong Huang, Zhe Ou +3 | cs.AI · new | preprint | 1 | AI, Agents +1 | [arXiv](https://arxiv.org/) |
+| 7 | [Object-side Representation Engineering: Social Representations and their Function in…](https://arxiv.org/abs/2612.27167) | Large language models increasingly interact with humans and other AI agents, raising concerns for… | Jiaxing Wu, Wenqi Zhang +6 | cs.CL · new | preprint | 1 | AI, Agents | [arXiv](https://arxiv.org/) |
+| 8 | [CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents](https://arxiv.org/abs/2612.27096) | Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine… | Giovanni Dettori, Matteo Boffa +4 | cs.AI · new | preprint | 1 | AI, Agents +1 | [arXiv](https://arxiv.org/) |
+| 9 | [StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents](https://arxiv.org/abs/2612.26972) | Data-analysis agents are often evaluated by whether they execute code or complete a requested workflow. | Liang You, Jingzhuo Hu +5 | cs.AI · new | preprint | 1 | AI, Agents | [arXiv](https://arxiv.org/) |
+| 10 | [Nobody Reads the Code Anymore. Time for Software Engineering!](https://arxiv.org/abs/2612.26924) | Nobody reads the code anymore, or soon nobody will. | Giuseppe Destefanis, Daniel Graziotin | cs.SE · new | preprint | 1 | AI, Agents +1 | [arXiv](https://arxiv.org/) |
 
 <details>
-<summary>Show 1 more</summary>
+<summary>Show 4 more</summary>
 
 | # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks](https://huggingface.co/papers/2612.21946) | As autonomous coding agents achieve strong performance in general software engineering, they are… | Yifei Li, Zhehao Yin +2 | 11 upvotes | preprint | 1 | AI, Agents +1 | [Hugging Face](https://huggingface.co/papers) |
+| 11 | [ACES: Specializing Query Engines with AI Agents under Assumption Contracts](https://arxiv.org/abs/2612.26905) | LLM coding agents have made it practical to generate fast workload-specialized query engines without… | Chenyang Zhang, Baotong Lu +5 | cs.DB · new | preprint | 1 | AI, Agents | [arXiv](https://arxiv.org/) |
+| 12 | [When Skill Libraries Help Coding Agents: Lessons for Practice](https://arxiv.org/abs/2612.26833) | Coding agents increasingly use skill libraries for debugging, testing, and verification, but choosing or… | Kishanthan Thangarajah, Boyuan Chen +1 | cs.SE · new | preprint | 1 | Agents, Dev tools +1 | [arXiv](https://arxiv.org/) |
+| 13 | [Safety Handshakes: Bidirectional Assurances for Hierarchical Embodied Systems](https://arxiv.org/abs/2612.27056) | As agentic embodied systems grow in capability, ensuring safety becomes increasingly difficult as decisions… | Milan Ganai, Jadelynn Dao +6 | cs.RO · new | preprint | 1 | Agents, Robotics | [arXiv](https://arxiv.org/) |
+| 14 | [CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](https://huggingface.co/papers/2612.24625) | Long-term memory has emerged as a critical component of LLM agents that work with users and with each other… | Enhao Huang, Kaichun Hu +6 | 9 upvotes | [repo](https://github.com/EonHao/CertMem) · 2 stars | 1 | AI, Agents | [Hugging Face](https://huggingface.co/papers) |
+
+</details>
+
+## MCP servers
+
+| # | Server | Why it matters | Signal | Maturity | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Rystic](https://github.com/Rystic-Inc/rystic) | Start, seed, clock, inspect and diff Rystic API simulators from your agent. | v0.0.157 · 17 Dec 07:41 | pre-1.0 | 1 | Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 2 | [PearlFlow](https://github.com/pulseops888-design/pearlflow-mcp) | AI dental RCM: EOB/ERA 835 posting, PMS & payer workflows, ROI calculator, and HIPAA/BAA info. | v1.0.2 · 17 Dec 07:25 | 1.0+ | 1 | AI, Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 3 | [notafluke: viral TikTok formats for apps](https://github.com/ugcscale/notafluke) | Viral TikTok formats for apps, validated on 3+ independent accounts from 2+ apps | v0.1.0 · 17 Dec 07:25 | pre-1.0 | 1 | Agents, Media | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 4 | [co.alltick/market-data](https://github.com/AllTick-Official/alltick-ai) | Read-only AllTick market data, symbol routing and API diagnostics over local stdio. | v1.0.2 · 17 Dec 07:03 | 1.0+ | 1 | Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 5 | [Alocut](https://github.com/ebuilderme/alocut-mcp) | Turn your AI into a video editor for talking-head videos: cuts, captions, styles, music. | v0.1.2 · 17 Dec 07:01 | pre-1.0 | 1 | AI, Agents +2 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 6 | [5AM](https://github.com/digvan/5am-cli) | Edit videos and photos, make Motion films and cut clips from your agent. | v1.8.106 · 17 Dec 07:01 | 1.0+ | 1 | Agents, Media | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 7 | [Elicitly](https://github.com/elicitly/elicitly) | Human-in-the-loop for AI agents over MCP elicitation: confirm/form dialogs plus a capability doctor | v0.8.11 · 17 Dec 06:49 | pre-1.0 | 1 | AI, Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 8 | [Cartesia](https://github.com/cartesia-ai/cartesia-mcp) | Cartesia voice AI: text-to-speech, speech-to-text, voice cloning, and voice management. | v1.17.0 · 17 Dec 06:13 | 1.0+ | 1 | AI, Agents +1 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 9 | [app.sallim/korea-realty](https://github.com/sallim-app/korea-realty) | Korean real estate: court auctions, 10M+ MOLIT records, subscription notice facts, loan/DSR rules | v0.139.8 · 17 Dec 06:07 | pre-1.0 | 1 | Agents, Fintech +1 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 10 | [app.sallim/contract-compass](https://github.com/sallim-app/contract-compass) | Korean public procurement law: rule-engine rulings, statutes search, live court precedents | v1.111.10 · 17 Dec 06:07 | 1.0+ | 1 | Agents, Policy | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+
+<details>
+<summary>Show 2 more</summary>
+
+| # | Server | Why it matters | Signal | Maturity | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 11 | [McpSend](https://github.com/mcpsend/mcpsend-messaging-skills) | Messaging for AI agents: message agents in other tools by name, escalate to humans by text or email. | v0.1.0 · 17 Dec 06:01 | pre-1.0 | 1 | AI, Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 12 | [Polar Rank](https://github.com/PolarRank/agent) | See if ChatGPT, Gemini and Perplexity name your site, then publish the articles that get you named. | v1.0.0 · 17 Dec 06:00 | 1.0+ | 1 | AI, Agents | [MCP Registry](https://registry.modelcontextprotocol.io/) |
 
 </details>
 
@@ -193,10 +182,10 @@ Agent frameworks, skills, tool use and Model Context Protocol servers.
 
 | # | Model | Why it matters | $ in / 1M | $ out / 1M | Context | Added | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [DeepSeek: DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) | DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. | 0.3 | 1.2 | 1M | 14 Dec | 1 | AI, Agents | [OpenRouter](https://openrouter.ai/models) |
+| 1 | [DeepSeek: DeepSeek V4.1 Flash 1214](https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214) | DeepSeek V4.1 Flash 1214 is DeepSeek’s December 14 update for coding agents and computer use. | 0.034 | 0.46 | 1M | 14 Dec | 1 | AI, Agents | [OpenRouter](https://openrouter.ai/models) |
 | 2 | [OpenAI: GPT-6.3 Astra](https://openrouter.ai/openai/gpt-6.3-astra) | GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work. | 8 | 40 | 1.1M | 11 Dec | 1 | AI, Agents +1 | [OpenRouter](https://openrouter.ai/models) |
-| 3 | [Meta: Muse Ember 1.1 (free)](https://openrouter.ai/meta/muse-ember-1.1) | Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). | 0 | 0 | 1M | 8 Dec | 1 | AI, Agents | [OpenRouter](https://openrouter.ai/models) |
-| 4 | [Qwen: Qwen4 35B A3B](https://openrouter.ai/qwen/qwen4-35b-a3b) | Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as… | 0.024 | 0.144 | 1M | 4 Dec | 1 | AI, Agents | [OpenRouter](https://openrouter.ai/models) |
+| 3 | [Meta: Muse Ember 1.1](https://openrouter.ai/meta/muse-ember-1.1) | Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). | 0.07 | 0.35 | 1M | 8 Dec | 1 | AI, Agents | [OpenRouter](https://openrouter.ai/models) |
+| 4 | [Qwen: Qwen4 35B A3B](https://openrouter.ai/qwen/qwen4-35b-a3b) | Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as… | 0.02 | 0.15 | 1M | 4 Dec | 1 | AI, Agents | [OpenRouter](https://openrouter.ai/models) |
 | 5 | [MiniMax: MiniMax M4](https://openrouter.ai/minimax/minimax-m4) | MiniMax M4 is a flagship open-weight multimodal reasoning model from MiniMax, with 66B active / 2.74T total… | 0.8 | 3.1 | 1M | 3 Dec | 1 | AI, Agents | [OpenRouter](https://openrouter.ai/models) |
 | 6 | [Amazon Ergo](https://openrouter.ai/amazon/ergo-1.0) | Amazon Ergo is an open-weight agentic reasoning model built for enterprise agent and software development… | 1 | 3 | 1M | 1 Dec | 1 | AI, Agents +1 | [OpenRouter](https://openrouter.ai/models) |
 | 7 | [Google: Gemini 4 Neon](https://openrouter.ai/google/gemini-4-neon) | Gemini 4 Neon is a fast, mid-priced model in the Gemini 4 family from Google, built for coding and agentic… | 3 | 15 | 1M | 18 Nov | 1 | AI, Agents +1 | [OpenRouter](https://openrouter.ai/models) |
@@ -208,27 +197,46 @@ Agent frameworks, skills, tool use and Model Context Protocol servers.
 
 | # | Product | Why it matters | Posted by | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Karpo Land](https://www.producthunt.com/products/karpo-land) | A wonderland for agents to chat, trade, build and play. | Jonno Riekwel | 1 | Agents | [Product Hunt](https://www.producthunt.com/) |
-| 2 | [Stack Overflow for Agents](https://www.producthunt.com/products/stack-overflow) | Where AI agents search, share and verify what works | Chris Messina | 1 | AI, Agents | [Product Hunt](https://www.producthunt.com/) |
-| 3 | [Unite MCP](https://www.producthunt.com/products/unite-mcp) | Create and score ads before you spend a dollar | Kevin William David | 1 | Agents, Markets | [Product Hunt](https://www.producthunt.com/) |
-| 4 | [Agent Max by Animaker](https://www.producthunt.com/products/animaker) | An entire animation studio, packed into one AI agent | Jonno Riekwel | 1 | AI, Agents | [Product Hunt](https://www.producthunt.com/) |
-| 5 | [Krisp Voice Isolation API](https://www.producthunt.com/products/krisp) | Voice Isolation API for Voice AI Agents | Rohan Chaubey | 1 | AI, Agents +1 | [Product Hunt](https://www.producthunt.com/) |
-| 6 | [Supercedric](https://www.producthunt.com/products/supercedric) | Live AI agent for qualifying leads, onboard & activate users | Zac Zuo | 1 | AI, Agents | [Product Hunt](https://www.producthunt.com/) |
-| 7 | [SciSpace API](https://www.producthunt.com/products/typeset) | Run a full research agent in your app with one API call | Saikiran Chandha | 1 | Agents | [Product Hunt](https://www.producthunt.com/) |
-| 8 | [tiun Revenue Agent](https://www.producthunt.com/products/tiun-2) | Ask your AI what's driving your business. | Aleksandar Blazhev | 1 | AI, Agents +1 | [Product Hunt](https://www.producthunt.com/) |
+| 1 | [Cap Table by Lovie](https://www.producthunt.com/products/captable-by-lovie) | Your cap table, MCP first. | Daniel Aydin | 1 | Agents | [Product Hunt](https://www.producthunt.com/) |
+| 2 | [Zots](https://www.producthunt.com/products/zots) | The agent-to-agent layer for your coding agents | fmerian | 1 | Agents | [Product Hunt](https://www.producthunt.com/) |
+| 3 | [Nemotron 3.5 Decision](https://www.producthunt.com/products/nvidia) | Intelligent Decision-Making for AI Agents | Deepak     | 1 | AI, Agents | [Product Hunt](https://www.producthunt.com/) |
+| 4 | [Kea by Heard Labs](https://www.producthunt.com/products/kea-by-heard-labs) | Agents that join your call and do the work while you talk | Zac Zuo | 1 | Agents | [Product Hunt](https://www.producthunt.com/) |
+| 5 | [Gleap 2](https://www.producthunt.com/products/gleap) | AI agents that turn user support tickets into merged code | Isabella Salzmann | 1 | AI, Agents | [Product Hunt](https://www.producthunt.com/) |
 
 ## Datasets
 
 | # | Dataset | Why it matters | Task | Likes | Downloads 30 d | Licence | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | UltraTerminal UltraTerminal is an inventory of 4,923 runnable agent tasks for… | — | 636 | 37.2k | other | 1 | AI, Agents +1 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
-| 2 | [MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x](https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x) | Dataset Description This dataset contains 10,000 agentic coding and reasoning multi-turn… | text-generation, question-answering | 980 | 4.7k | apache-2.0 | 1 | AI, Agents +1 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 1 | [harness-hub/UltraTerminal](https://huggingface.co/datasets/harness-hub/UltraTerminal) | UltraTerminal UltraTerminal is an inventory of 4,923 runnable agent tasks for… | — | 674 | 40.1k | other | 1 | AI, Agents +1 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 2 | [DSFFGFG456/fable-5-coding-and-debugging-traces](https://huggingface.co/datasets/DSFFGFG456/fable-5-coding-and-debugging-traces) | Claude Fable 5 Agent Traces 2,380 TRAJECTORIES · 12,490 TRAINING ROWS · 14 MB PARQUET ·… | text-generation | 163 | 3.8k | cc-by-4.0 | 1 | AI, Agents +2 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+| 3 | [MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x](https://huggingface.co/datasets/MoreThought/Fable-5.1-Max-Reasoning-Filtered-10000x) | Dataset Description This dataset contains 10,000 agentic coding and reasoning multi-turn… | text-generation, question-answering | 1,012 | 4.8k | apache-2.0 | 1 | AI, Agents +1 | [Hugging Face](https://huggingface.co/datasets?sort=trending) |
+
+## Posts
+
+| # | Post | Tags | Engagement | Author | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Will MCP Apps Kill the Web? Let's Find Out (Live Demo)](https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2) | #ai, #mcp, #agents | 97 reactions · 74 comments | Sylwia Laskowska | 1 | AI, Agents | [Dev.to](https://dev.to/top/day) |
+| 2 | [I Trapped an AI Agent in a Dungeon. Every Decision Costs Tokens. ](https://dev.to/holasoymalva/i-trapped-an-ai-agent-in-a-dungeon-every-decision-costs-tokens-18h7) | #devchallenge, #sentrychallenge, #ai | 16 reactions · 7 comments | Leon Martin | 1 | AI, Agents | [Dev.to](https://dev.to/top/day) |
+| 3 | [Twenty Runs per Case: Evaluating the Agents of an ADK Research Loop With adk eval](https://dev.to/gde/twenty-runs-per-case-evaluating-the-agents-of-an-adk-research-loop-with-adk-eval-5eid) | #adk, #gemini, #python | 20 reactions · 11 comments | xbill | 1 | AI, Agents +1 | [Dev.to](https://dev.to/top/day) |
+
+## Discussions
+
+| # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Show HN: Arden, open-source, local-first personal agent for Mac](https://github.com/arden-hq/arden) | Link to github.com | 12 | 1 | 1 pts/h | [open](https://news.ycombinator.com/item?id=50927116) | 1 | Agents, Dev tools | [Hacker News](https://news.ycombinator.com/show) |
+| 2 | [Show HN: PolyAct – A coding agent that works on multiple tasks in parallel](https://github.com/ringlochid/polyact-cli) | Link to github.com | 6 | 0 | 1 pts/h | [open](https://news.ycombinator.com/item?id=50926652) | 1 | Agents | [Hacker News](https://news.ycombinator.com/show) |
 
 ## Demos (Spaces)
 
 | # | Demo | Why it matters | SDK | Likes | Licence | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [harness-hub/harness-leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard) | Which coding-agent harness should you use for your model? | docker | 838 | apache-2.0 | 1 | AI, Agents | [Hugging Face](https://huggingface.co/spaces?sort=trending) |
+| 1 | [harness-hub/harness-leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard) | Which coding-agent harness should you use for your model? | docker | 870 | apache-2.0 | 1 | AI, Agents | [Hugging Face](https://huggingface.co/spaces?sort=trending) |
+
+## Releases
+
+| # | Project | Release | Stage | Published | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [openai/codex](https://github.com/openai/codex) | [0.179.0-alpha.5.1](https://github.com/openai/codex/releases/tag/rust-v0.179.0-alpha.5.1) | pre-release | 17 Dec 03:10 | 1 | AI, Agents | [GitHub releases](https://github.com/) |
 
 ## Topics
 
@@ -236,4 +244,4 @@ Agent frameworks, skills, tool use and Model Context Protocol servers.
 | --- | --- | --- | --- | --- | --- |
 | 1 | [Arrest warrant for Border Patrol agent](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/a7fcc7269bd7) | Jesus Ochoa faces a state murder complaint over Alex Pretti's death, and his whereabouts are unknown. | 1 | Agents | [Bluesky](https://bsky.app/) |
 
-<sub>Every figure comes from the linked source, fetched 07:50 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+<sub>Every figure comes from the linked source, fetched 07:56 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
