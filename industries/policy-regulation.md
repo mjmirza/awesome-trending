@@ -2,90 +2,101 @@
 
 Laws, regulators, courts, antitrust, privacy and digital policy.
 
-**17 December 2026** · 07:56 Europe/Berlin (UTC+1) · 64 items · daily snapshot, rebuilt every morning.
+**18 December 2026** · 07:51 Europe/Berlin (UTC+1) · 74 items · daily snapshot, rebuilt every morning.
 
 [← Main page](../README.md) · [Industry map](../README.md#map) · [How items get here](../docs/methodology.md#industries) · [Submit a repo](https://github.com/mjmirza/awesome-trending/issues/new?template=submit-repo.yml)
 
-**Sources with items here (31):** Anthropic, BBC, BleepingComputer, Bluesky, CNBC, Canary Media, CoinDesk, Decrypt, EFF Deeplinks, EdSurge, European Commission press corner, Federal Reserve, Financial Times, GamesIndustry.biz, GitHub, Google News, Hacker News, Interconnects, Lobsters, MCP Registry, MarketWatch, Mastodon, New York Times, Retail Dive, STAT News, SpaceNews, TechCrunch, TechCrunch Transportation, Techmeme, The Guardian, Tubefilter
+**Sources with items here (37):** Anthropic, BBC, BleepingComputer, Bloomberg, Bluesky, CNBC, CleanTechnica, CoinDesk, Decrypt, EFF Deeplinks, EdSurge, European Commission press corner, Federal Reserve, Financial Times, GitHub, Google News, Hacker News, Interconnects, Lobsters, MCP Registry, MarketWatch, Mastodon, New York Times, PYMNTS, Retail Dive, STAT News, Tech.eu, TechCrunch, TechCrunch Transportation, The Decoder, The Guardian, The Information, The Rundown AI, The Verge, Tubefilter, arXiv, bioRxiv and medRxiv
 
-**By type:** [Headlines](#headlines) (56) · [Topics](#topics) (3) · [Discussions](#discussions) (2) · [MCP servers](#mcp-servers) (2) · [Repositories](#repositories) (1)
+**By type:** [Headlines](#headlines) (65) · [Papers](#papers) (3) · [Topics](#topics) (2) · [Discussions](#discussions) (1) · [Repositories](#repositories) (1) · [MCP servers](#mcp-servers) (1) · [Hashtags](#hashtags) (1)
 
 ## Top 10
 
 | # | Item | Type | Why it matters | Key metric | Seen on | Score | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Own Your Phone](https://www.ownyourphone.org/) | Discussions | #android, #hardware, #law | 989 pts · 274 comments | **2** <sub>Hacker News, Lobsters</sub> | 67 | [Hacker News](https://news.ycombinator.com/) |
-| 2 | [Tell HN: Canada just passed privacy-destroying Bill C-22, companies…](https://news.ycombinator.com/item?id=50927980) | Discussions | Discussion thread on HN | 1,143 pts · 451 comments | 1 | 57 | [Hacker News](https://news.ycombinator.com/) |
-| 3 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | Repositories | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for… | 18.8k stars · +1,859 today | 1 | 54 | [GitHub trending](https://github.com/trending/typescript?since=daily) |
-| 4 | [Tesla kicks off regulatory push to bring robotaxi service to…](https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/) | Headlines | Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch… | TechCrunch · 16 Dec 23:30 | **2** <sub>TechCrunch, TechCrunch Transportation</sub> | 28 | [TechCrunch](https://techcrunch.com/feed/) |
-| 5 | [Google FTC AI mode case](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3e17c12cecd3) | Topics | FTC case against Alphabet over AI search features, Gemini, and parent and school controls. | — | 1 | 24 | [Bluesky](https://bsky.app/) |
-| 6 | [An Ex-CEO Told the FBI He Illegally Bankrolled Top Democrat Brian…](https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek) | Headlines | — | ProPublica · 16 Dec 12:30 | 1 | 20 | [Mastodon](https://mastodon.social/explore/links) |
-| 7 | [Supreme Court weighs Carroll defamation appeal](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cb2a03a7a56b) | Topics | Donald Trump claims presidential immunity in E. | — | 1 | 16 | [Bluesky](https://bsky.app/) |
-| 8 | [app.sallim/korea-realty](https://github.com/sallim-app/korea-realty) | MCP servers | Korean real estate: court auctions, 10M+ MOLIT records, subscription notice facts, loan/DSR rules | v0.139.8 · 17 Dec 06:07 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 9 | [app.sallim/contract-compass](https://github.com/sallim-app/contract-compass) | MCP servers | Korean public procurement law: rule-engine rulings, statutes search, live court precedents | v1.111.10 · 17 Dec 06:07 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 10 | [In written testimony for Thursday's Senate Banking Committee…](https://www.techmeme.com/261217/p5#a261217p5) | Headlines | Jasper Goodman / Politico : In written testimony for Thursday's Senate Banking Committee hearing, Howard… | Techmeme · 17 Dec 07:25 | 1 | 15 | [Techmeme](https://www.techmeme.com/feed.xml) |
+| 1 | [Own Your Phone](https://www.ownyourphone.org/) | Discussions | Link to ownyourphone.org | 1,789 pts · 512 comments | **2** <sub>Hacker News, Lobsters</sub> | 70 | [Hacker News](https://news.ycombinator.com/) |
+| 2 | [Automattic/harper](https://github.com/Automattic/harper) | Repositories | Offline, privacy-first grammar checker. | 18.5k stars · +39 today | 1 | 30 | [GitHub trending](https://github.com/trending/rust?since=daily) |
+| 3 | [European Union Hits Donald Trump Jr.’s Wedding Benefactor With…](https://www.propublica.org/article/kremlev-banned-european-union-sanctions) | Headlines | — | ProPublica · 17 Dec 19:50 | 1 | 25 | [Mastodon](https://mastodon.social/explore/links) |
+| 4 | [Thames Water deliberately underinvested for years causing serious…](https://www.theguardian.com/business/2026/dec/17/thames-water-deliberately-underinvested-pollution-court-rules-ofwat) | Headlines | — | The Guardian · 17 Dec 12:44 | 1 | 20 | [Mastodon](https://mastodon.social/explore/links) |
+| 5 | [Thomas Castellanos sues NCAA](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7aa1752cc557) | Topics | Texas Tech's quarterback wants a court order letting him play Miami in the playoff. | — | 1 | 16 | [Bluesky](https://bsky.app/) |
+| 6 | [Privacy-Preserving Stream Joins](https://arxiv.org/abs/2612.29270) | Papers | A growing number of cloud applications process sensitive streaming data. | cs.DB · new | 1 | 15 | [arXiv](https://arxiv.org/) |
+| 7 | [Zero-Budget Denoising for Optimizing Differentially Private…](https://arxiv.org/abs/2612.29134) | Papers | Private Evolution (PE) is an API-only framework for differentially private (DP) synthetic text (Lin et al… | cs.CR · new | 1 | 15 | [arXiv](https://arxiv.org/) |
+| 8 | [Acquill Canadian Tax](https://github.com/Etchedy/acquill-canadian-tax) | MCP servers | Canadian tax research with citations: CRA guidance, federal tax law, court decisions, dated rates. | v0.4.0 · 18 Dec 05:12 | 1 | 15 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 9 | [Meta’s massive AI data center is putting Congress’ new permitting…](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law) | Headlines | To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new… | The Verge · 18 Dec 03:01 | 1 | 15 | [The Verge](https://www.theverge.com/rss/index.xml) |
+| 10 | [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing) | Headlines | Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel… | The Verge · 17 Dec 22:56 | 1 | 15 | [The Verge](https://www.theverge.com/rss/index.xml) |
 
 ## Headlines
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Tesla kicks off regulatory push to bring robotaxi service to California](https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/) | Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch… | TechCrunch | 16 Dec 23:30 | **2** <sub>TechCrunch, TechCrunch Transportation</sub> | Robotics, Space +1 | [TechCrunch](https://techcrunch.com/feed/) |
-| 2 | [An Ex-CEO Told the FBI He Illegally Bankrolled Top Democrat Brian Schatz’s First Senate…](https://www.propublica.org/article/brian-schatz-campaign-contributions-martin-kao-navatek) | — | ProPublica | 16 Dec 12:30 | 1 | Policy | [Mastodon](https://mastodon.social/explore/links) |
-| 3 | [In written testimony for Thursday's Senate Banking Committee hearing, Howard Lutnick…](https://www.techmeme.com/261217/p5#a261217p5) | Jasper Goodman / Politico : In written testimony for Thursday's Senate Banking Committee hearing, Howard… | Techmeme | 17 Dec 07:25 | 1 | Fintech, Chips +1 | [Techmeme](https://www.techmeme.com/feed.xml) |
-| 4 | [US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/) | The U.S. Department of Justice (DOJ) is investigating a data breach after hackers compromised its emergency… | BleepingComputer | 17 Dec 02:34 | 1 | AI, Security +1 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
-| 5 | [Major privacy coin debuts quantum defenses on its mainnet](https://www.coindesk.com/tech/2026/12/17/major-privacy-coin-debuts-quantum-defenses-on-its-mainnet-with-a-catch) | Zcash's Network Upgrade 8 adds quantum-resistant protection to public wallets. | CoinDesk | 17 Dec 06:19 | 1 | Crypto, Policy | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 6 | [Next U.S. House Speaker pushing AI bill of rights that starts with power to switch it off](https://www.coindesk.com/policy/2026/12/16/next-u-s-house-speaker-pushing-ai-bill-of-rights-that-starts-with-power-to-switch-it-off) | The incoming Speaker of the House, Hakeem Jeffries, circulated a document that he says will form the… | CoinDesk | 16 Dec 22:13 | 1 | AI, Crypto +1 | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 7 | [U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC](https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc) | The Ohio Democrat will run the Senate Agriculture Committee, which will play a major role in overseeing the… | CoinDesk | 16 Dec 19:50 | 1 | Crypto, Policy | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
-| 8 | [From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy](https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy) | Early experiments suggest OpenAI's newest model can infer information hidden from cameras, raising privacy… | Decrypt | 16 Dec 23:15 | 1 | AI, Crypto +1 | [Decrypt](https://decrypt.co/feed) |
-| 9 | [STAT+: Lawmakers introduce legislation to block prediction market bets on clinical…](https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss) | Rep. Alexandria Ocasio-Cortez is a co-sponsor of legislation that would prohibit prediction markets from… | STAT News | 16 Dec 18:07 | 1 | Health, Policy | [STAT News](https://www.statnews.com/feed/) |
-| 10 | [STAT+: Pharmalittle: We’re reading about a GSK data licensing deal, the FDA user fee…](https://www.statnews.com/pharmalot/2026/12/16/gsk-data-licensing-deal-fda-user-fee-system/?utm_campaign=rss) | Incoming Senate health committee chair Bernie Sanders plans to push for structural changes to the user fee… | STAT News | 16 Dec 15:35 | 1 | Health, Policy | [STAT News](https://www.statnews.com/feed/) |
+| 1 | [European Union Hits Donald Trump Jr.’s Wedding Benefactor With Sanctions](https://www.propublica.org/article/kremlev-banned-european-union-sanctions) | — | ProPublica | 17 Dec 19:50 | 1 | Policy | [Mastodon](https://mastodon.social/explore/links) |
+| 2 | [Thames Water deliberately underinvested for years causing serious pollution, court rules](https://www.theguardian.com/business/2026/dec/17/thames-water-deliberately-underinvested-pollution-court-rules-ofwat) | — | The Guardian | 17 Dec 12:44 | 1 | Policy | [Mastodon](https://mastodon.social/explore/links) |
+| 3 | [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law) | To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new… | The Verge | 18 Dec 03:01 | 1 | AI, Cloud +2 | [The Verge](https://www.theverge.com/rss/index.xml) |
+| 4 | [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing) | Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel… | The Verge | 17 Dec 22:56 | 1 | Energy, Policy | [The Verge](https://www.theverge.com/rss/index.xml) |
+| 5 | [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/) | The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him… | TechCrunch | 17 Dec 23:16 | 1 | AI, Policy | [TechCrunch](https://techcrunch.com/feed/) |
+| 6 | [FTC seeks $1 billion Google settlement over children’s Gemini privacy](https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/) | The Federal Trade Commission (FTC) is seeking a $1 billion settlement with Google over charges that it… | BleepingComputer | 17 Dec 16:29 | 1 | AI, Security +1 | [BleepingComputer](https://www.bleepingcomputer.com/feed/) |
+| 7 | [At least 16 files disappear from DOJ site for Epstein documents, including Trump photo](https://www.pbs.org/newshour/politics/at-least-16-files-disappear-from-doj-site-for-epstein-documents-including-trump-photo) | — | PBS News | 21 Dec 00:55 | 1 | Policy | [Mastodon](https://mastodon.social/explore/links) |
+| 8 | [American Express and Mercantile Launch Business Card for Michigan Law Firms](https://www.pymnts.com/credit-cards/2026/american-express-and-mercantile-launch-business-card-for-michigan-law-firms/) | Financial services platform Mercantile and the State Bar of Michigan (SBM) have partnered on a small… | PYMNTS | 18 Dec 02:52 | 1 | Fintech, Policy | [PYMNTS](https://www.pymnts.com/feed/) |
+| 9 | [FinTechs Want to Cut the Cost of Winning Bank Business](https://www.pymnts.com/legal/bank-regulation/2026/fintechs-want-to-cut-the-cost-of-winning-bank-business/) | FinTechs want federal banking regulators to recognize that independent assessments of their security and… | PYMNTS | 18 Dec 01:54 | 1 | Security, Fintech +1 | [PYMNTS](https://www.pymnts.com/feed/) |
+| 10 | [Can Crypto’s Washington Strategy Survive the Senate’s New Leadership?](https://www.pymnts.com/cryptocurrency/2026/can-cryptos-washington-strategy-survive-the-senates-new-leadership/) | The most expensive political investments the crypto industry made in 2026 might come back to haunt it in 2027. | PYMNTS | 18 Dec 01:08 | 1 | Fintech, Crypto +1 | [PYMNTS](https://www.pymnts.com/feed/) |
 
 <details>
 <summary>Show 10 more</summary>
 
 | # | Headline | Why it matters | Outlet | Published | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 11 | [California homes and businesses face tax hike for solar and batteries](https://www.canarymedia.com/articles/solar/california-tax-hike-for-solar-batteries) | Since 1980, California law has protected property owners from paying higher taxes if they install solar or… | Canary Media | 14 Dec 22:30 | 1 | Energy, Policy | [Canary Media](https://www.canarymedia.com/rss.rss) |
-| 12 | [NYC’s surveillance pricing ban takes effect](https://www.retaildive.com/news/new-york-city-retail-surveillance-pricing-ban-takes-effect/877372/) | The law allows the city to investigate suspected violators and issue fines, though it carves out exceptions… | Retail Dive | 15 Dec 18:19 | 1 | Retail, Policy | [Retail Dive](https://www.retaildive.com/feeds/news/) |
-| 13 | [Cabela’s parent to buy Sportsman’s Warehouse for $120M](https://www.retaildive.com/news/outdoor-retailer-cabelas-owner-acquires-sportsmans-warehouse/877350/) | The agreement revives a deal, for much more money, scuttled by the Federal Trade Commission five years ago… | Retail Dive | 15 Dec 17:51 | 1 | Data, Retail +1 | [Retail Dive](https://www.retaildive.com/feeds/news/) |
-| 14 | [EU state aid rules now cover games, letting member states fund studios without…](https://www.gamesindustry.biz/eu-state-aid-rules-now-cover-games-letting-member-states-fund-studios-without-commission-sign-off) | The European Commission has adopted new state aid rules that explicitly cover games for the first time… | GamesIndustry.biz | 16 Dec 21:48 | 1 | Gaming, Policy | [GamesIndustry.biz](https://www.gamesindustry.biz/feed) |
-| 15 | [Google Reverses Course and Will Allow Schools to Separate AI from Search](https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search) | The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC… | EdSurge | 16 Dec 01:00 | 1 | AI, Education +1 | [EdSurge](https://www.edsurge.com/articles_rss) |
-| 16 | [Meta is putting more pressure on YouTube and TikTok to adopt its “new standards for teens”](https://www.tubefilter.com/2026/12/16/meta-teen-safety-settlement-youtube-tiktok/) | Back in August, Meta settled a lawsuit brought by dozens of U.S. state attorneys general by agreeing to pay… | Tubefilter | 17 Dec 00:35 | 1 | Media, Policy | [Tubefilter](https://www.tubefilter.com/feed/) |
-| 17 | [Space Force targets budget and procurement rules in next phase of reforms](https://spacenews.com/space-force-targets-budget-and-procurement-rules-in-next-phase-of-reforms/) | Schiess outlines plans to delegate authority over technical requirements and seek greater flexibility from… | SpaceNews | 10 Dec 16:36 | 1 | Space, Policy | [SpaceNews](https://spacenews.com/feed/) |
-| 18 | [Cryptography Research Ban from OpenAI and Anthropic Doesn’t Make Us Safer](https://www.eff.org/deeplinks/2026/12/cryptography-research-ban-openai-and-anthropic-doesnt-make-us-safer) | Recently news broke about cryptographic weaknesses , discovered independently by OpenAI and Anthropic. | EFF Deeplinks | 16 Dec 21:20 | 1 | AI, Security +2 | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
-| 19 | [Why Did the Cop Search the Flock ALPR Data? "Because."](https://www.eff.org/deeplinks/2026/12/why-did-cop-search-flock-alpr-data-because) | "BECAUSE." That's the one-word reason a San Joaquin County deputy sheriff cited to justify 28 searches of… | EFF Deeplinks | 14 Dec 23:01 | 1 | Policy | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
-| 20 | [EFF Launches Tool to Help People Take Control of AI](https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai) | New Browser Extension Provides the Power of Choice Over AI Search Summaries SAN FRANCISCO – The Electronic… | EFF Deeplinks | 14 Dec 18:00 | 1 | AI, Web +1 | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
+| 11 | [Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations](https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations) | Block didn’t maintain an effective anti-money laundering program, the DOJ said. | CoinDesk | 17 Dec 22:47 | 1 | Fintech, Crypto +1 | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
+| 12 | [EU cuts off Kyrgyzstan’s entire crypto sector in latest Russia sanctions package](https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package) | Crypto exchange KuCoin rejected the allegations that it had undermined EU sanctions and reiterated its… | CoinDesk | 17 Dec 17:09 | 1 | Crypto, Policy | [CoinDesk](https://www.coindesk.com/arc/outboundfeeds/rss/) |
+| 13 | [Senate Panel Threatens to Compel Nvidia’s Board Chair to Testify Over AI Chip Exports to…](https://decrypt.co/385333/senate-panel-threatens-nvidia-board-testify-ai-chip-exports-china) | Senators also want to hear from all three directors Nvidia put in charge of overseeing export controls a… | Decrypt | 17 Dec 22:35 | 1 | AI, Crypto +2 | [Decrypt](https://decrypt.co/feed) |
+| 14 | [STAT+: CDC backs vaccines in measles fight](https://www.statnews.com/2026/12/17/cdc-mmr-vaccines-measles-elimination-status-senate-health-package/?utm_campaign=rss) | Time is running out for the Senate to pass a major health package, and vaccines are a major component of the… | STAT News | 17 Dec 16:16 | 1 | Health, Policy | [STAT News](https://www.statnews.com/feed/) |
+| 15 | [Cybercabs Misbehaving As Tesla CEO Elon Musk Faces Off Against Congress](https://cleantechnica.com/2026/12/17/tesla-cybercab-crashes-elon-musk-congress-investigates/) | Tesla CEO Elon Musk has some 'splaining to do before Congress with the Cybercab being just the tip of an… | CleanTechnica | 18 Dec 04:50 | 1 | Security, Data +2 | [CleanTechnica](https://cleantechnica.com/feed/) |
+| 16 | [Senator calls on retailers to keep tariff refunds out of executive pay packages](https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/) | Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements… | Retail Dive | 17 Dec 18:13 | 1 | Markets, Retail +1 | [Retail Dive](https://www.retaildive.com/feeds/news/) |
+| 17 | [Google Reverses Course and Will Allow Schools to Separate AI from Search](https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search) | The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC… | EdSurge | 16 Dec 01:00 | 1 | AI, Education +1 | [EdSurge](https://www.edsurge.com/articles_rss) |
+| 18 | [The EU just fined TikTok $2 billion. TikTok says it’s a “political decision.”](https://www.tubefilter.com/2026/12/17/european-commission-tiktok-two-billion-dollar-fine/) | It’s been a rough week for TikTok. | Tubefilter | 18 Dec 00:31 | 1 | Media, Policy | [Tubefilter](https://www.tubefilter.com/feed/) |
+| 19 | [Tesla kicks off regulatory push to bring robotaxi service to California](https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/) | Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch… | TechCrunch Transportation | 16 Dec 23:30 | 1 | Robotics, Space +1 | [TechCrunch Transportation](https://techcrunch.com/category/transportation/feed/) |
+| 20 | [Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.](https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search) | Google announced that as part of an FTC settlement , it will let schools choose a version of its search… | EFF Deeplinks | 17 Dec 22:52 | 1 | AI, Education +1 | [EFF Deeplinks](https://www.eff.org/rss/updates.xml) |
 
 </details>
 
-<sub>36 more in today's archive.</sub>
+<sub>45 more in today's archive.</sub>
+
+## Papers
+
+| # | Paper | Why it matters | Authors | Signal | Code · maturity | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Privacy-Preserving Stream Joins](https://arxiv.org/abs/2612.29270) | A growing number of cloud applications process sensitive streaming data. | Kajetan Maliszewski, Ioannis Demertzis +1 | cs.DB · new | preprint | 1 | Cloud, Media +1 | [arXiv](https://arxiv.org/) |
+| 2 | [Zero-Budget Denoising for Optimizing Differentially Private Synthetic Data Generation](https://arxiv.org/abs/2612.29134) | Private Evolution (PE) is an API-only framework for differentially private (DP) synthetic text (Lin et al… | Weizhao Jin, Tancrede Lepoint | cs.CR · new | preprint | 1 | Security, Policy | [arXiv](https://arxiv.org/) |
+| 3 | [TGFB Signalling Controls Murine Renal Patterning and Nephrogenesis Via Cell Adhesion…](https://doi.org/10.64898/2026.12.14.772600) | Nephron formation requires coordinated signaling between stromal cells and nephron progenitors to regulate… | Qubisi, S., Dumbrava, M. G. +6 | bioRxiv · developmental biology · new | preprint | 1 | Health, Policy | [bioRxiv and medRxiv](https://www.biorxiv.org/) |
 
 ## Topics
 
 | # | Topic | Context | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [Google FTC AI mode case](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/3e17c12cecd3) | FTC case against Alphabet over AI search features, Gemini, and parent and school controls. | 1 | AI, Education +1 | [Bluesky](https://bsky.app/) |
-| 2 | [Supreme Court weighs Carroll defamation appeal](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/cb2a03a7a56b) | Donald Trump claims presidential immunity in E. Jean Carroll's $83 million case, asking justices to step in. | 1 | Policy | [Bluesky](https://bsky.app/) |
-| 3 | [Howard Lutnick faces Senate scrutiny](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/bd8415955451) | The Commerce Secretary will testify about Nvidia chip sales to China and his ties to USA Rare Earth. | 1 | Chips, Policy | [Bluesky](https://bsky.app/) |
+| 1 | [Thomas Castellanos sues NCAA](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/7aa1752cc557) | Texas Tech's quarterback wants a court order letting him play Miami in the playoff. | 1 | Policy | [Bluesky](https://bsky.app/) |
+| 2 | [Ted Cruz blocks Valkyries resolution](https://bsky.app/profile/did:plc:qrz3lhbyuxbeilrc6nekdqme/feed/e33e4be6f71a) | Senate honor for WNBA champions stalls after Adam Schiff refuses to remove diversity language. | 1 | Policy | [Bluesky](https://bsky.app/) |
 
 ## Discussions
 
 | # | Story | Why it matters | Points | Comments | Velocity | Thread | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [Own Your Phone](https://www.ownyourphone.org/) | Link to ownyourphone.org | 989 | 274 | 90 pts/h | [open](https://news.ycombinator.com/item?id=50925154) | **2** <sub>Hacker News, Lobsters</sub> | Security, Mobile +2 | [Hacker News](https://news.ycombinator.com/) |
-| 2 | [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) | Discussion thread on HN | 1,143 | 451 | 158 pts/h | [open](https://news.ycombinator.com/item?id=50927980) | 1 | Policy | [Hacker News](https://news.ycombinator.com/) |
-
-## MCP servers
-
-| # | Server | Why it matters | Signal | Maturity | Seen on | Industry | Source |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [app.sallim/korea-realty](https://github.com/sallim-app/korea-realty) | Korean real estate: court auctions, 10M+ MOLIT records, subscription notice facts, loan/DSR rules | v0.139.8 · 17 Dec 06:07 | pre-1.0 | 1 | Agents, Fintech +1 | [MCP Registry](https://registry.modelcontextprotocol.io/) |
-| 2 | [app.sallim/contract-compass](https://github.com/sallim-app/contract-compass) | Korean public procurement law: rule-engine rulings, statutes search, live court precedents | v1.111.10 · 17 Dec 06:07 | 1.0+ | 1 | Agents, Policy | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+| 1 | [Own Your Phone](https://www.ownyourphone.org/) | Link to ownyourphone.org | 1,789 | 512 | 51 pts/h | [open](https://news.ycombinator.com/item?id=50925154) | **2** <sub>Hacker News, Lobsters</sub> | Security, Mobile +2 | [Hacker News](https://news.ycombinator.com/) |
 
 ## Repositories
 
 | # | Repository | Why it matters | Stars | Gained | Momentum | Lang | Licence · age | Seen on | Industry | Source |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park) | 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for… | 18,820 | +1,859 today | +11.0% | TypeScript | AGPL-3.0 | 1 | Policy | [GitHub trending](https://github.com/trending/typescript?since=daily) |
+| 1 | [Automattic/harper](https://github.com/Automattic/harper) | Offline, privacy-first grammar checker. | 18,482 | +39 today | +0.2% | Rust | Apache-2.0 | 1 | Dev tools, Web +1 | [GitHub trending](https://github.com/trending/rust?since=daily) |
 
-<sub>Every figure comes from the linked source, fetched 07:56 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
+## MCP servers
+
+| # | Server | Why it matters | Signal | Maturity | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | [Acquill Canadian Tax](https://github.com/Etchedy/acquill-canadian-tax) | Canadian tax research with citations: CRA guidance, federal tax law, court decisions, dated rates. | v0.4.0 · 18 Dec 05:12 | pre-1.0 | 1 | Agents, Policy | [MCP Registry](https://registry.modelcontextprotocol.io/) |
+
+## Hashtags
+
+| # | Hashtag | Posts (2 d) | Accounts (2 d) | Seen on | Industry | Source |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | [#dsa](https://mastodon.social/tags/dsa) | 35 | 30 | 1 | Policy | [Mastodon](https://mastodon.social/explore/tags) |
+
+<sub>Every figure comes from the linked source, fetched 07:51 Europe/Berlin (UTC+1). See the [sources table](../README.md#sources).</sub>
